@@ -1,0 +1,160 @@
+{
+ "id": "pt-n3-l10",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 10,
+ "cecrl": "B1",
+ "titre": "Um e-mail formal",
+ "objectifs": [
+  "Écrire un e-mail formel"
+ ],
+ "resume": "Prezado senhor, Escrevo para… Gostaria de saber… Atenciosamente.",
+ "devoir": "Écris un e-mail formel pour demander des informations sur un cours.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "E-mail formel : « Prezado senhor / Prezada senhora » → « Escrevo para… » → la demande au conditionnel (Poderia…? Gostaria…) → « Aguardo seu retorno. Atenciosamente ».",
+   "en": "Prezada senhora, escrevo para pedir informações.",
+   "exemples": [
+    {
+     "en": "Gostaria de saber o preço do curso.",
+     "fr": "J'aimerais connaître le prix du cours."
+    },
+    {
+     "en": "Atenciosamente.",
+     "fr": "Cordialement."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "prezado / prezada",
+     "fr": "cher / chère (formel)",
+     "pron": "pré-za-dou"
+    },
+    {
+     "en": "escrevo para",
+     "fr": "je vous écris pour",
+     "pron": "ésh-kré-vou pa-ra"
+    },
+    {
+     "en": "as informações",
+     "fr": "les informations",
+     "pron": "inn-for-ma-ssoïnss"
+    },
+    {
+     "en": "a inscrição",
+     "fr": "l'inscription",
+     "pron": "inns-kri-ssaon"
+    },
+    {
+     "en": "aguardo seu retorno",
+     "fr": "dans l'attente de votre réponse",
+     "pron": "a-gouar-dou séou ré-tor-nou"
+    },
+    {
+     "en": "atenciosamente",
+     "fr": "cordialement",
+     "pron": "a-ténn-ssio-za-mènn-tchi"
+    },
+    {
+     "en": "em anexo",
+     "fr": "ci-joint",
+     "pron": "èïn a-nè-kssou"
+    },
+    {
+     "en": "desde já",
+     "fr": "d'avance",
+     "pron": "déj-dji ja"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Como você termina um e-mail formal?",
+     "fr": "Comment termines-tu un e-mail formel ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Com « Aguardo seu retorno. Atenciosamente ».",
+     "fr": "Avec « Dans l'attente de votre réponse. Cordialement »."
+    },
+    {
+     "qui": "prof",
+     "en": "E para pedir algo?",
+     "fr": "Et pour demander quelque chose ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Uso o futuro do pretérito: « Poderia me enviar…? »",
+     "fr": "J'utilise le conditionnel : « Pourriez-vous m'envoyer… ? »"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Formule finale formelle :",
+   "choix": [
+    "Um abraço",
+    "Atenciosamente",
+    "Beijos"
+   ],
+   "bonne": 1,
+   "explication": "atenciosamente."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je vous remercie d'avance » =",
+   "choix": [
+    "Desde já agradeço.",
+    "Já obrigado antes.",
+    "Obrigado depois."
+   ],
+   "bonne": 0,
+   "explication": "desde já agradeço."
+  },
+  {
+   "type": "ordre",
+   "en": "Escrevo para pedir informações",
+   "fr": "Je vous écris pour demander des informations"
+  },
+  {
+   "type": "traduire",
+   "fr": "Pourriez-vous m'envoyer le programme ?",
+   "reponses": [
+    "Poderia me enviar o programa?",
+    "O senhor poderia me enviar o programa?"
+   ]
+  },
+  {
+   "type": "dictee",
+   "en": "Prezada senhora, escrevo para pedir informações sobre o curso de português. Gostaria de saber o preço e o horário. Aguardo seu retorno. Atenciosamente.",
+   "fr": "Chère Madame, je vous écris pour demander des informations sur le cours de portugais. J'aimerais connaître le prix et l'horaire. Dans l'attente de votre réponse. Cordialement.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Écris un e-mail formel à une école de langues au Brésil (80 à 100 mots).",
+   "consignes": [
+    "Commence par « Prezado senhor / Prezada senhora »",
+    "Présente-toi",
+    "Explique pourquoi tu écris",
+    "Pose 2 questions au conditionnel",
+    "Termine par « Atenciosamente »"
+   ],
+   "mots": [
+    "Prezado",
+    "escrevo para",
+    "gostaria",
+    "poderia",
+    "atenciosamente"
+   ],
+   "modele": "Prezado senhor, meu nome é Kevin Kouassi e sou estudante em Abidjan, na Costa do Marfim. Escrevo para pedir informações sobre os cursos de português de verão. Gostaria de saber quanto custa o curso intensivo e se vocês oferecem hospedagem com famílias. O senhor poderia também me enviar as datas de inscrição? Desde já agradeço a atenção. Aguardo seu retorno. Atenciosamente, Kevin Kouassi."
+  }
+ ]
+}

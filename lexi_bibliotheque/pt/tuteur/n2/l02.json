@@ -1,0 +1,166 @@
+{
+ "id": "pt-n2-l02",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 2,
+ "cecrl": "A2",
+ "titre": "O tempo e a roupa",
+ "objectifs": [
+  "Parler du temps qu'il fait",
+  "Décrire ses vêtements"
+ ],
+ "resume": "Está quente. Está chovendo. Eu estou usando uma camisa azul.",
+ "devoir": "Décris le temps d'aujourd'hui et ce que tu portes.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Météo : está quente / faz calor (il fait chaud), está frio (il fait froid), está chovendo (il pleut), está ensolarado (il y a du soleil), está ventando (il y a du vent).",
+   "en": "Hoje está muito quente.",
+   "exemples": [
+    {
+     "en": "Em Abidjan chove muito em junho.",
+     "fr": "À Abidjan il pleut beaucoup en juin."
+    },
+    {
+     "en": "Está ventando.",
+     "fr": "Il y a du vent."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a camisa",
+     "fr": "la chemise",
+     "pron": "ka-miza"
+    },
+    {
+     "en": "a calça",
+     "fr": "le pantalon",
+     "pron": "kaou-ssa"
+    },
+    {
+     "en": "a saia",
+     "fr": "la jupe",
+     "pron": "saï-a"
+    },
+    {
+     "en": "o vestido",
+     "fr": "la robe",
+     "pron": "vésh-tchidou"
+    },
+    {
+     "en": "os sapatos",
+     "fr": "les chaussures",
+     "pron": "sa-pa-touss"
+    },
+    {
+     "en": "usar",
+     "fr": "porter (vêtement)",
+     "pron": "ou-zar"
+    },
+    {
+     "en": "a chuva",
+     "fr": "la pluie",
+     "pron": "chou-va"
+    },
+    {
+     "en": "o guarda-chuva",
+     "fr": "le parapluie",
+     "pron": "gouar-da chou-va"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« Usar » = porter un vêtement. Les couleurs s'accordent : uma camisa branca, uns sapatos pretos.",
+   "en": "Estou usando uma saia vermelha.",
+   "exemples": [
+    {
+     "en": "Ele usa uma calça preta.",
+     "fr": "Il porte un pantalon noir."
+    },
+    {
+     "en": "O que você está usando?",
+     "fr": "Que portes-tu ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Como está o tempo hoje?",
+     "fr": "Quel temps fait-il aujourd'hui ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Está chovendo. Vou levar meu guarda-chuva.",
+     "fr": "Il pleut. Je vais prendre mon parapluie."
+    },
+    {
+     "qui": "prof",
+     "en": "E que roupa você está usando?",
+     "fr": "Et quels vêtements portes-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Um vestido amarelo e sandálias.",
+     "fr": "Une robe jaune et des sandales."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Il fait chaud » =",
+   "choix": [
+    "É quente.",
+    "Está quente.",
+    "Tem quente."
+   ],
+   "bonne": 1,
+   "explication": "météo → está."
+  },
+  {
+   "type": "qcm",
+   "question": "« uns sapatos ___ » (noirs)",
+   "choix": [
+    "preto",
+    "pretos",
+    "pretas"
+   ],
+   "bonne": 1,
+   "explication": "masculin pluriel."
+  },
+  {
+   "type": "ordre",
+   "en": "Hoje está ensolarado e muito quente",
+   "fr": "Aujourd'hui il fait soleil et très chaud"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il pleut beaucoup.",
+   "reponses": [
+    "Está chovendo muito.",
+    "Chove muito."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Está frio, estou usando um casaco.",
+   "choix": [
+    "Il fait froid, je porte un manteau.",
+    "Il fait chaud, je porte une robe.",
+    "Il pleut beaucoup."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Hoje está quente e estou usando uma camisa branca.",
+   "fr": "Aujourd'hui il fait chaud et je porte une chemise blanche."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "pt-n3-l07",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 7,
+ "cecrl": "B1",
+ "titre": "A pessoa que…",
+ "objectifs": [
+  "Faire des phrases plus longues"
+ ],
+ "resume": "O menino que mora aqui. A cidade onde nasci. A professora com quem falo.",
+ "devoir": "Décris 3 personnes importantes avec « que » et « onde ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« que » relie deux phrases : o livro que leio. « onde » pour un lieu : a cidade onde moro. « quem » après une préposition pour une personne : a amiga com quem viajo.",
+   "en": "É a cidade onde nasci.",
+   "exemples": [
+    {
+     "en": "O menino que canta é meu primo.",
+     "fr": "Le garçon qui chante est mon cousin."
+    },
+    {
+     "en": "A senhora com quem falei é médica.",
+     "fr": "La dame avec qui j'ai parlé est médecin."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "que",
+     "fr": "qui, que",
+     "pron": "ki"
+    },
+    {
+     "en": "onde",
+     "fr": "où",
+     "pron": "onn-dji"
+    },
+    {
+     "en": "quem",
+     "fr": "qui (personne)",
+     "pron": "kèïn"
+    },
+    {
+     "en": "nascer",
+     "fr": "naître",
+     "pron": "na-ssér"
+    },
+    {
+     "en": "o bairro",
+     "fr": "le quartier",
+     "pron": "baï-rrou"
+    },
+    {
+     "en": "o vizinho",
+     "fr": "le voisin",
+     "pron": "vi-zi-gnou"
+    },
+    {
+     "en": "crescer",
+     "fr": "grandir",
+     "pron": "kré-ssér"
+    },
+    {
+     "en": "a lembrança",
+     "fr": "le souvenir",
+     "pron": "lémm-brann-ssa"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Quem é a pessoa mais importante para você?",
+     "fr": "Qui est la personne la plus importante pour toi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Minha avó, que mora em Man.",
+     "fr": "Ma grand-mère, qui vit à Man."
+    },
+    {
+     "qui": "prof",
+     "en": "É a cidade onde você nasceu?",
+     "fr": "C'est la ville où tu es né ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "É, e é o lugar onde tenho as melhores lembranças.",
+     "fr": "Oui, et c'est l'endroit où j'ai mes meilleurs souvenirs."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« La maison où je vis » =",
+   "choix": [
+    "A casa que moro",
+    "A casa onde moro",
+    "A casa quem moro"
+   ],
+   "bonne": 1,
+   "explication": "lieu → onde."
+  },
+  {
+   "type": "qcm",
+   "question": "« L'amie avec qui je voyage » =",
+   "choix": [
+    "a amiga com quem viajo",
+    "a amiga com que viajo",
+    "a amiga onde viajo"
+   ],
+   "bonne": 0,
+   "explication": "personne → quem."
+  },
+  {
+   "type": "ordre",
+   "en": "O livro que leio é muito interessante",
+   "fr": "Le livre que je lis est très intéressant"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le garçon qui chante est mon frère.",
+   "reponses": [
+    "O menino que canta é meu irmão."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "É o bairro onde cresci.",
+   "choix": [
+    "C'est le quartier où j'ai grandi.",
+    "C'est mon quartier préféré.",
+    "Je n'aime pas ce quartier."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Abidjan é a cidade onde moro.",
+   "fr": "Abidjan est la ville où je vis."
+  }
+ ]
+}

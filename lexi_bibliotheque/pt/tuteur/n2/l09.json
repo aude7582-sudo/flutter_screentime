@@ -1,0 +1,151 @@
+{
+ "id": "pt-n2-l09",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 9,
+ "cecrl": "A2",
+ "titre": "Eu comprei ele",
+ "objectifs": [
+  "Éviter les répétitions"
+ ],
+ "resume": "Você comprou o pão? — Comprei. / Comprei ele. (oral) — Comprei-o. (écrit)",
+ "devoir": "Écris 5 questions-réponses sans répéter le nom.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "À l'écrit : o, a, os, as (Comprei-o / Eu o comprei). Mais à l'oral au Brésil, on dit souvent « ele / ela » après le verbe (Comprei ele), ou on répète juste le verbe : — Você viu a Fatou? — Vi!",
+   "en": "Você tem a passagem? — Tenho.",
+   "exemples": [
+    {
+     "en": "Eu a conheço.",
+     "fr": "Je la connais (écrit)."
+    },
+    {
+     "en": "Conheço ela, sim!",
+     "fr": "Je la connais, oui ! (oral)"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o / a",
+     "fr": "le / la (écrit)",
+     "pron": "ou / a"
+    },
+    {
+     "en": "ele / ela",
+     "fr": "le / la (oral)",
+     "pron": "éli / èla"
+    },
+    {
+     "en": "comprar",
+     "fr": "acheter",
+     "pron": "komm-prar"
+    },
+    {
+     "en": "o presente",
+     "fr": "le cadeau",
+     "pron": "pré-zènn-tchi"
+    },
+    {
+     "en": "embrulhar",
+     "fr": "emballer",
+     "pron": "émm-brou-lhar"
+    },
+    {
+     "en": "o aniversário",
+     "fr": "l'anniversaire",
+     "pron": "a-ni-vér-sa-riou"
+    },
+    {
+     "en": "conhecer",
+     "fr": "connaître",
+     "pron": "ko-gné-sér"
+    },
+    {
+     "en": "as flores",
+     "fr": "les fleurs",
+     "pron": "flo-riss"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Você comprou o presente para a Aya?",
+     "fr": "As-tu acheté le cadeau pour Aya ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Comprei! Comprei ontem.",
+     "fr": "Oui ! Je l'ai acheté hier."
+    },
+    {
+     "qui": "prof",
+     "en": "E as flores?",
+     "fr": "Et les fleurs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Vou comprar elas amanhã.",
+     "fr": "Je vais les acheter demain."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "À l'écrit, « Je la connais » =",
+   "choix": [
+    "Eu a conheço.",
+    "Eu conheço a ela.",
+    "Eu ela conheço."
+   ],
+   "bonne": 0,
+   "explication": "écrit : a avant le verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "Réponse naturelle à « Você viu o filme? »",
+   "choix": [
+    "Vi.",
+    "O vi.",
+    "Vi o."
+   ],
+   "bonne": 0,
+   "explication": "on répète le verbe."
+  },
+  {
+   "type": "ordre",
+   "en": "Vou comprar elas amanhã",
+   "fr": "Je vais les acheter demain"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je le connais.",
+   "reponses": [
+    "Eu o conheço.",
+    "Conheço ele.",
+    "Eu conheço ele."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "O pão? Já comprei.",
+   "choix": [
+    "Le pain ? Je l'ai déjà acheté.",
+    "Le pain ? Je n'en ai pas.",
+    "Je veux du pain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "O presente? Está aqui.",
+   "fr": "Le cadeau ? Il est ici."
+  }
+ ]
+}

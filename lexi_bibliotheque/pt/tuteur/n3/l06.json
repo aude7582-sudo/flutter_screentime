@@ -1,0 +1,147 @@
+{
+ "id": "pt-n3-l06",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 6,
+ "cecrl": "B1",
+ "titre": "Por e para",
+ "objectifs": [
+  "Ne plus confondre por et para"
+ ],
+ "resume": "Estudo para passar. Obrigado pela ajuda. Passeio pela praia. O ônibus para Salvador.",
+ "devoir": "Écris 6 phrases : 3 avec por, 3 avec para.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "PARA = but, destination, destinataire (estudo para aprender, um presente para você). POR = cause, échange, lieu traversé, moyen (obrigado por, pela rua, por telefone). por + o = pelo, por + a = pela.",
+   "en": "Este presente é para você.",
+   "exemples": [
+    {
+     "en": "Obrigada pela ajuda.",
+     "fr": "Merci pour l'aide."
+    },
+    {
+     "en": "A gente conversa por telefone.",
+     "fr": "On discute par téléphone."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "para",
+     "fr": "pour (but)",
+     "pron": "pa-ra"
+    },
+    {
+     "en": "por",
+     "fr": "pour / par (cause)",
+     "pron": "pour"
+    },
+    {
+     "en": "pelo / pela",
+     "fr": "par le / par la",
+     "pron": "pé-lou / pé-la"
+    },
+    {
+     "en": "passear",
+     "fr": "se promener",
+     "pron": "pa-ssi-ar"
+    },
+    {
+     "en": "por isso",
+     "fr": "c'est pourquoi",
+     "pron": "pour i-ssou"
+    },
+    {
+     "en": "para sempre",
+     "fr": "pour toujours",
+     "pron": "pa-ra sèmm-pri"
+    },
+    {
+     "en": "o objetivo",
+     "fr": "l'objectif",
+     "pron": "ob-jé-tchi-vou"
+    },
+    {
+     "en": "o motivo",
+     "fr": "la raison",
+     "pron": "mo-tchi-vou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Para que você estuda português?",
+     "fr": "Dans quel but étudies-tu le portugais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Para trabalhar em Angola ou no Brasil.",
+     "fr": "Pour travailler en Angola ou au Brésil."
+    },
+    {
+     "qui": "prof",
+     "en": "Muito bem! Obrigada pelo esforço.",
+     "fr": "Très bien ! Merci pour l'effort."
+    },
+    {
+     "qui": "eleve",
+     "en": "Por isso pratico todo dia.",
+     "fr": "C'est pourquoi je pratique tous les jours."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Estudo ___ ser médico. »",
+   "choix": [
+    "por",
+    "para"
+   ],
+   "bonne": 1,
+   "explication": "but → para."
+  },
+  {
+   "type": "qcm",
+   "question": "« Obrigado ___ presente. »",
+   "choix": [
+    "para o",
+    "pelo"
+   ],
+   "bonne": 1,
+   "explication": "remerciement → por + o = pelo."
+  },
+  {
+   "type": "ordre",
+   "en": "A gente passeia pela praia de Assinie",
+   "fr": "On se promène sur la plage d'Assinie"
+  },
+  {
+   "type": "traduire",
+   "fr": "C'est pour toi.",
+   "reponses": [
+    "É para você."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Te ligo por telefone amanhã.",
+   "choix": [
+    "Je t'appelle demain par téléphone.",
+    "Je t'ai appelé hier.",
+    "Appelle-moi demain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Estudo muito para passar na prova.",
+   "fr": "J'étudie beaucoup pour réussir l'examen."
+  }
+ ]
+}

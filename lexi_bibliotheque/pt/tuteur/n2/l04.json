@@ -1,0 +1,150 @@
+{
+ "id": "pt-n2-l04",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 4,
+ "cecrl": "A2",
+ "titre": "Maior que…",
+ "objectifs": [
+  "Comparer des choses et des personnes"
+ ],
+ "resume": "Abidjan é maior que Bouaké. Sou tão alto quanto você. É o melhor.",
+ "devoir": "Compare 4 choses (villes, aliments, sports).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "mais… (do) que = plus… que, menos… (do) que = moins… que, tão… quanto = aussi… que. Irréguliers : maior (plus grand), menor (plus petit), melhor (meilleur), pior (pire).",
+   "en": "Abidjan é maior do que Bouaké.",
+   "exemples": [
+    {
+     "en": "A manga é mais doce que o limão.",
+     "fr": "La mangue est plus sucrée que le citron."
+    },
+    {
+     "en": "Meu irmão é mais velho que eu.",
+     "fr": "Mon frère est plus âgé que moi."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "mais… que",
+     "fr": "plus… que",
+     "pron": "maïss… ki"
+    },
+    {
+     "en": "menos… que",
+     "fr": "moins… que",
+     "pron": "mé-nouss… ki"
+    },
+    {
+     "en": "tão… quanto",
+     "fr": "aussi… que",
+     "pron": "taon… kouann-tou"
+    },
+    {
+     "en": "melhor",
+     "fr": "meilleur",
+     "pron": "mé-lhor"
+    },
+    {
+     "en": "pior",
+     "fr": "pire",
+     "pron": "pi-or"
+    },
+    {
+     "en": "maior",
+     "fr": "plus grand",
+     "pron": "maï-or"
+    },
+    {
+     "en": "mais velho",
+     "fr": "plus âgé",
+     "pron": "maïss vè-lhou"
+    },
+    {
+     "en": "mais novo",
+     "fr": "plus jeune",
+     "pron": "maïss no-vou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Qual cidade é mais bonita, Abidjan ou Yamoussoukro?",
+     "fr": "Quelle ville est plus belle, Abidjan ou Yamoussoukro ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Abidjan é maior, mas Yamoussoukro é mais tranquila.",
+     "fr": "Abidjan est plus grande, mais Yamoussoukro est plus calme."
+    },
+    {
+     "qui": "prof",
+     "en": "E a comida?",
+     "fr": "Et la nourriture ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "A comida da minha mãe é a melhor!",
+     "fr": "La cuisine de ma mère est la meilleure !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Aussi grand que » =",
+   "choix": [
+    "tão grande quanto",
+    "mais grande que",
+    "tão grande que"
+   ],
+   "bonne": 0,
+   "explication": "tão… quanto."
+  },
+  {
+   "type": "qcm",
+   "question": "« Plus grand » =",
+   "choix": [
+    "mais grande",
+    "maior",
+    "melhor"
+   ],
+   "bonne": 1,
+   "explication": "grande → maior."
+  },
+  {
+   "type": "ordre",
+   "en": "O futebol é mais popular que o tênis",
+   "fr": "Le football est plus populaire que le tennis"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ma sœur est plus jeune que moi.",
+   "reponses": [
+    "Minha irmã é mais nova que eu.",
+    "Minha irmã é mais nova do que eu."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "O peixe é mais barato que a carne.",
+   "choix": [
+    "Le poisson est moins cher que la viande.",
+    "La viande est moins chère.",
+    "J'aime le poisson."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Minha cidade é mais tranquila que Abidjan.",
+   "fr": "Ma ville est plus calme qu'Abidjan."
+  }
+ ]
+}

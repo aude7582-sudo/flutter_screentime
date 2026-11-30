@@ -1,0 +1,151 @@
+{
+ "id": "pt-n3-l01",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 1,
+ "cecrl": "B1",
+ "titre": "O futuro",
+ "objectifs": [
+  "Parler de l'avenir",
+  "Faire des prédictions"
+ ],
+ "resume": "Estudarei medicina. Moraremos em Abidjan. Haverá mais trabalho.",
+ "devoir": "Écris 6 phrases sur ta vie dans 10 ans.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le futur simple : infinitif + ei, á, emos, ão (falarei, comerá, viveremos). À l'oral, les Brésiliens préfèrent « vou + infinitif », mais le futur simple s'écrit beaucoup. Irréguliers : fazer → farei, dizer → direi, trazer → trarei.",
+   "en": "Daqui a dez anos terei minha própria empresa.",
+   "exemples": [
+    {
+     "en": "Amanhã choverá.",
+     "fr": "Demain il pleuvra."
+    },
+    {
+     "en": "O que você fará depois do bac?",
+     "fr": "Que feras-tu après le bac ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o futuro",
+     "fr": "l'avenir",
+     "pron": "fou-tou-rou"
+    },
+    {
+     "en": "a empresa",
+     "fr": "l'entreprise",
+     "pron": "émm-pré-za"
+    },
+    {
+     "en": "a faculdade",
+     "fr": "l'université",
+     "pron": "fa-koul-da-dji"
+    },
+    {
+     "en": "terei",
+     "fr": "j'aurai",
+     "pron": "té-réï"
+    },
+    {
+     "en": "farei",
+     "fr": "je ferai",
+     "pron": "fa-réï"
+    },
+    {
+     "en": "poderei",
+     "fr": "je pourrai",
+     "pron": "po-dé-réï"
+    },
+    {
+     "en": "haverá",
+     "fr": "il y aura",
+     "pron": "a-vé-ra"
+    },
+    {
+     "en": "talvez",
+     "fr": "peut-être",
+     "pron": "taou-véss"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que você fará depois do ensino médio?",
+     "fr": "Que feras-tu après le lycée ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Estudarei informática na faculdade.",
+     "fr": "J'étudierai l'informatique à l'université."
+    },
+    {
+     "qui": "prof",
+     "en": "E onde você morará?",
+     "fr": "Et où vivras-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Talvez em Abidjan. Terei um bom emprego.",
+     "fr": "Peut-être à Abidjan. J'aurai un bon travail."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je ferai » =",
+   "choix": [
+    "fazerei",
+    "farei",
+    "fiz"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier : farei."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il y aura » =",
+   "choix": [
+    "haverá",
+    "há",
+    "tem"
+   ],
+   "bonne": 0,
+   "explication": "haver → haverá."
+  },
+  {
+   "type": "ordre",
+   "en": "No futuro morarei numa casa grande",
+   "fr": "Dans le futur je vivrai dans une grande maison"
+  },
+  {
+   "type": "traduire",
+   "fr": "Demain il pleuvra.",
+   "reponses": [
+    "Amanhã choverá.",
+    "Amanhã vai chover."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Sairemos às oito.",
+   "choix": [
+    "Nous sortirons à huit heures.",
+    "Nous sommes sortis à huit heures.",
+    "Nous sortons à huit heures."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Um dia falarei português perfeitamente.",
+   "fr": "Un jour je parlerai parfaitement portugais."
+  }
+ ]
+}

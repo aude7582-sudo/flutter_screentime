@@ -1,0 +1,151 @@
+{
+ "id": "pt-n4-l01",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 1,
+ "cecrl": "B2",
+ "titre": "Se eu tivesse dinheiro…",
+ "objectifs": [
+  "Faire des hypothèses irréelles"
+ ],
+ "resume": "Se eu tivesse dinheiro, viajaria. Se eu fosse presidente, construiria escolas.",
+ "devoir": "Écris 6 phrases : « Se eu fosse… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Hypothèse irréelle : se + subjonctif imparfait, conditionnel. Le subjonctif imparfait se forme sur le passé « eles » : tiveram → tivesse, foram → fosse, falaram → falasse.",
+   "en": "Se eu tivesse tempo, leria mais.",
+   "exemples": [
+    {
+     "en": "Se eu fosse rico, ajudaria minha aldeia.",
+     "fr": "Si j'étais riche, j'aiderais mon village."
+    },
+    {
+     "en": "Se eu pudesse, moraria na praia.",
+     "fr": "Si je pouvais, je vivrais à la plage."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "tivesse",
+     "fr": "j'avais (subj.)",
+     "pron": "tchi-vè-ssi"
+    },
+    {
+     "en": "fosse",
+     "fr": "j'étais (subj.)",
+     "pron": "fo-ssi"
+    },
+    {
+     "en": "pudesse",
+     "fr": "je pouvais (subj.)",
+     "pron": "pou-dè-ssi"
+    },
+    {
+     "en": "fizesse",
+     "fr": "je faisais (subj.)",
+     "pron": "fi-zè-ssi"
+    },
+    {
+     "en": "ganhar na loteria",
+     "fr": "gagner au loto",
+     "pron": "ga-gnar na lo-té-ri-a"
+    },
+    {
+     "en": "mudar",
+     "fr": "changer",
+     "pron": "mou-dar"
+    },
+    {
+     "en": "o mundo",
+     "fr": "le monde",
+     "pron": "mounn-dou"
+    },
+    {
+     "en": "imagine",
+     "fr": "imagine",
+     "pron": "i-ma-ji-ni"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que você faria se ganhasse na loteria?",
+     "fr": "Que ferais-tu si tu gagnais au loto ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Se eu ganhasse, construiria uma escola na minha aldeia.",
+     "fr": "Si je gagnais, je construirais une école dans mon village."
+    },
+    {
+     "qui": "prof",
+     "en": "Que bonito! E se você fosse ministro?",
+     "fr": "Que c'est beau ! Et si tu étais ministre ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Se eu fosse ministro, daria internet grátis para todos os estudantes.",
+     "fr": "Si j'étais ministre, je donnerais internet gratuit à tous les étudiants."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Se eu ___ tempo, iria. »",
+   "choix": [
+    "teria",
+    "tivesse",
+    "tenho"
+   ],
+   "bonne": 1,
+   "explication": "se + subj. imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "Subjonctif imparfait de « ser » (eu) =",
+   "choix": [
+    "seria",
+    "fosse",
+    "era"
+   ],
+   "bonne": 1,
+   "explication": "foram → fosse."
+  },
+  {
+   "type": "ordre",
+   "en": "Se eu pudesse viajaria pelo mundo todo",
+   "fr": "Si je pouvais je voyagerais dans le monde entier"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si j'étais riche, j'aiderais ma famille.",
+   "reponses": [
+    "Se eu fosse rico, ajudaria minha família.",
+    "Se eu fosse rica, ajudaria minha família.",
+    "Se fosse rico, ajudaria minha família."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Se fizesse sol, iríamos à praia.",
+   "choix": [
+    "S'il faisait beau, nous irions à la plage.",
+    "Il fait beau, allons à la plage.",
+    "Nous sommes allés à la plage."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Se eu tivesse asas, voaria.",
+   "fr": "Si j'avais des ailes, je volerais."
+  }
+ ]
+}

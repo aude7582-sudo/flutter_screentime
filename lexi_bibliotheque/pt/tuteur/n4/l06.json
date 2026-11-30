@@ -1,0 +1,152 @@
+{
+ "id": "pt-n4-l06",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 6,
+ "cecrl": "B2",
+ "titre": "Diz-se que…",
+ "objectifs": [
+  "Parler de façon impersonnelle",
+  "Comprendre les informations"
+ ],
+ "resume": "Fala-se português em 9 países. Vendem-se casas. A ponte foi construída em 2014.",
+ "devoir": "Écris 5 phrases sur ton pays avec « se ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Se » impersonnel = on : fala-se português, vendem-se casas (accord au pluriel !). À l'oral brésilien, on dit plutôt « a gente » ou « eles » : Dizem que… (on dit que). Passif : ser + participe (foi construída).",
+   "en": "Na Costa do Marfim fala-se francês.",
+   "exemples": [
+    {
+     "en": "Vendem-se mangas.",
+     "fr": "On vend des mangues."
+    },
+    {
+     "en": "A ponte foi inaugurada em 2014.",
+     "fr": "Le pont a été inauguré en 2014."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "dizem que",
+     "fr": "on dit que",
+     "pron": "dji-zèïn ki"
+    },
+    {
+     "en": "a notícia",
+     "fr": "la nouvelle",
+     "pron": "no-tchi-ssia"
+    },
+    {
+     "en": "o jornal",
+     "fr": "le journal",
+     "pron": "jor-naou"
+    },
+    {
+     "en": "a manchete",
+     "fr": "le gros titre",
+     "pron": "mann-chè-tchi"
+    },
+    {
+     "en": "segundo",
+     "fr": "selon",
+     "pron": "sé-gounn-dou"
+    },
+    {
+     "en": "inaugurar",
+     "fr": "inaugurer",
+     "pron": "i-naou-gou-rar"
+    },
+    {
+     "en": "a pesquisa",
+     "fr": "le sondage, l'enquête",
+     "pron": "pésh-ki-za"
+    },
+    {
+     "en": "o jornalista",
+     "fr": "le journaliste",
+     "pron": "jor-na-lish-ta"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Você leu a notícia?",
+     "fr": "As-tu lu la nouvelle ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Li, dizem que vão construir um metrô em Abidjan.",
+     "fr": "Oui, on dit qu'ils vont construire un métro à Abidjan."
+    },
+    {
+     "qui": "prof",
+     "en": "Segundo o jornal, será inaugurado em breve.",
+     "fr": "Selon le journal, il sera inauguré bientôt."
+    },
+    {
+     "qui": "eleve",
+     "en": "Tomara! Perde-se muito tempo no trânsito.",
+     "fr": "Pourvu ! On perd beaucoup de temps dans les embouteillages."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« On vend des maisons » =",
+   "choix": [
+    "Vende-se casas.",
+    "Vendem-se casas.",
+    "Se vende casas."
+   ],
+   "bonne": 1,
+   "explication": "accord pluriel (norme)."
+  },
+  {
+   "type": "qcm",
+   "question": "« Le pont a été construit » =",
+   "choix": [
+    "A ponte foi construída.",
+    "A ponte se construiu por.",
+    "A ponte era construir."
+   ],
+   "bonne": 0,
+   "explication": "ser + participe (accord féminin)."
+  },
+  {
+   "type": "ordre",
+   "en": "Dizem que a prova vai ser difícil",
+   "fr": "On dit que l'examen va être difficile"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ici on parle portugais.",
+   "reponses": [
+    "Aqui se fala português.",
+    "Aqui fala-se português.",
+    "Fala-se português aqui."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Segundo a pesquisa, os jovens leem pouco.",
+   "choix": [
+    "Selon l'enquête, les jeunes lisent peu.",
+    "Les jeunes lisent beaucoup.",
+    "Le journal est jeune."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "No meu país falam-se muitas línguas.",
+   "fr": "Dans mon pays on parle beaucoup de langues."
+  }
+ ]
+}

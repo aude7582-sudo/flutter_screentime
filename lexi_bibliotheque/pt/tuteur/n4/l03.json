@@ -1,0 +1,150 @@
+{
+ "id": "pt-n4-l03",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 3,
+ "cecrl": "B2",
+ "titre": "Eu já tinha saído",
+ "objectifs": [
+  "Situer une action avant une autre dans le passé"
+ ],
+ "resume": "Quando cheguei, o ônibus já tinha saído. Nunca tinha visto algo assim.",
+ "devoir": "Raconte une journée où tout est allé de travers.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Plus-que-parfait = ter à l'imparfait (tinha, tínhamos, tinham) + participe. Il exprime une action antérieure à une autre action passée.",
+   "en": "Quando cheguei à parada, o ônibus já tinha saído.",
+   "exemples": [
+    {
+     "en": "Eu nunca tinha comido acarajé.",
+     "fr": "Je n'avais jamais mangé d'acarajé."
+    },
+    {
+     "en": "Ele disse que tinha perdido as chaves.",
+     "fr": "Il a dit qu'il avait perdu les clés."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "já",
+     "fr": "déjà",
+     "pron": "ja"
+    },
+    {
+     "en": "ainda não",
+     "fr": "pas encore",
+     "pron": "a-inn-da naon"
+    },
+    {
+     "en": "perder",
+     "fr": "perdre",
+     "pron": "pér-dér"
+    },
+    {
+     "en": "esquecer",
+     "fr": "oublier",
+     "pron": "ésh-ké-ssér"
+    },
+    {
+     "en": "a parada",
+     "fr": "l'arrêt (bus)",
+     "pron": "pa-ra-da"
+    },
+    {
+     "en": "o atraso",
+     "fr": "le retard",
+     "pron": "a-tra-zou"
+    },
+    {
+     "en": "perceber",
+     "fr": "se rendre compte",
+     "pron": "pér-ssé-bér"
+    },
+    {
+     "en": "por sorte",
+     "fr": "heureusement",
+     "pron": "pour sor-tchi"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Por que você chegou atrasado?",
+     "fr": "Pourquoi es-tu arrivé en retard ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Quando cheguei à parada, o gbaka já tinha saído.",
+     "fr": "Quand je suis arrivé à l'arrêt, le gbaka était déjà parti."
+    },
+    {
+     "qui": "prof",
+     "en": "E você não tinha saído cedo?",
+     "fr": "Et tu n'étais pas parti tôt ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Tinha, mas percebi que tinha esquecido meu caderno.",
+     "fr": "Si, mais je me suis rendu compte que j'avais oublié mon cahier."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« J'avais oublié » =",
+   "choix": [
+    "esqueci",
+    "tinha esquecido",
+    "esquecia"
+   ],
+   "bonne": 1,
+   "explication": "tinha + participe."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nós já ___ comido. »",
+   "choix": [
+    "tínhamos",
+    "temos tido",
+    "tinham"
+   ],
+   "bonne": 0,
+   "explication": "nós → tínhamos."
+  },
+  {
+   "type": "ordre",
+   "en": "O ônibus já tinha saído quando cheguei",
+   "fr": "Le bus était déjà parti quand je suis arrivé"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je n'avais jamais vu la mer.",
+   "reponses": [
+    "Eu nunca tinha visto o mar.",
+    "Nunca tinha visto o mar."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ele disse que tinha terminado.",
+   "choix": [
+    "Il a dit qu'il avait terminé.",
+    "Il dit qu'il termine.",
+    "Il va terminer."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Quando cheguei, todos já tinham ido embora.",
+   "fr": "Quand je suis arrivé, tout le monde était déjà parti."
+  }
+ ]
+}

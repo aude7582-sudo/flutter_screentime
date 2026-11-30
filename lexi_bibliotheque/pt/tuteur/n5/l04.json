@@ -1,0 +1,151 @@
+{
+ "id": "pt-n5-l04",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 4,
+ "cecrl": "C1",
+ "titre": "Nuances do subjuntivo",
+ "objectifs": [
+  "Maîtriser les tournures subtiles avec le subjonctif"
+ ],
+ "resume": "Fala como se fosse o chefe. Por mais que você insista, não vou. Seja como for…",
+ "devoir": "Écris 5 phrases avec « como se » et « por mais que ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Como se » + subjonctif imparfait (comme si). « Por mais que » + subjonctif (avoir beau). « Seja como for » (quoi qu'il en soit). « Digam o que disserem » (quoi qu'ils disent — avec le futur du subjonctif !). « A não ser que » + subjonctif (à moins que).",
+   "en": "Ele fala como se soubesse tudo.",
+   "exemples": [
+    {
+     "en": "Por mais que eu estude, não entendo.",
+     "fr": "J'ai beau étudier, je ne comprends pas."
+    },
+    {
+     "en": "Digam o que disserem, vou em frente.",
+     "fr": "Quoi qu'ils disent, j'avance."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "como se",
+     "fr": "comme si",
+     "pron": "ko-mou si"
+    },
+    {
+     "en": "por mais que",
+     "fr": "avoir beau",
+     "pron": "pour maïss ki"
+    },
+    {
+     "en": "seja como for",
+     "fr": "quoi qu'il en soit",
+     "pron": "sé-ja ko-mou for"
+    },
+    {
+     "en": "o que quer que",
+     "fr": "quoi que",
+     "pron": "ou ki kèr ki"
+    },
+    {
+     "en": "onde quer que",
+     "fr": "où que",
+     "pron": "onn-dji kèr ki"
+    },
+    {
+     "en": "quem quer que",
+     "fr": "qui que",
+     "pron": "kèïn kèr ki"
+    },
+    {
+     "en": "ir em frente",
+     "fr": "aller de l'avant",
+     "pron": "ir èïn frènn-tchi"
+    },
+    {
+     "en": "a não ser que",
+     "fr": "à moins que",
+     "pron": "a naon sér ki"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "eleve",
+     "en": "Meu vizinho fala como se fosse o dono do bairro.",
+     "fr": "Mon voisin parle comme s'il était le propriétaire du quartier."
+    },
+    {
+     "qui": "prof",
+     "en": "Seja como for, não vale a pena brigar.",
+     "fr": "Quoi qu'il en soit, ça ne vaut pas la peine de se disputer."
+    },
+    {
+     "qui": "eleve",
+     "en": "Por mais que eu explique, ele não escuta.",
+     "fr": "J'ai beau lui expliquer, il n'écoute pas."
+    },
+    {
+     "qui": "prof",
+     "en": "Então deixa pra lá, a não ser que ele te incomode de verdade.",
+     "fr": "Alors laisse tomber, à moins qu'il ne te dérange vraiment."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« comme s'il savait » =",
+   "choix": [
+    "como se sabe",
+    "como se soubesse",
+    "como se saberia"
+   ],
+   "bonne": 1,
+   "explication": "como se + subj. imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai beau insister » =",
+   "choix": [
+    "Por mais que eu insista",
+    "Embora insisto muito",
+    "Muito que insisto"
+   ],
+   "bonne": 0,
+   "explication": "por mais que + subj."
+  },
+  {
+   "type": "ordre",
+   "en": "Digam o que disserem vou em frente",
+   "fr": "Quoi qu'ils disent je vais de l'avant"
+  },
+  {
+   "type": "traduire",
+   "fr": "Quoi qu'il en soit, nous partirons.",
+   "reponses": [
+    "Seja como for, vamos sair.",
+    "Seja como for, sairemos.",
+    "Seja como for, vamos embora."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ele me olhou como se não me conhecesse.",
+   "choix": [
+    "Il m'a regardé comme s'il ne me connaissait pas.",
+    "Il ne m'a pas regardé.",
+    "Il me connaît bien."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Por mais difícil que seja, vou conseguir.",
+   "fr": "Aussi difficile que ce soit, j'y arriverai."
+  }
+ ]
+}

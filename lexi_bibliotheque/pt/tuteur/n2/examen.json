@@ -1,0 +1,138 @@
+{
+ "id": "pt-n2-examen",
+ "langue": "pt",
+ "niveau": 2,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Nous nous levons » =",
+   "choix": [
+    "nós nos levantamos",
+    "nós se levantamos",
+    "nos levantamos-nós"
+   ],
+   "bonne": 0,
+   "explication": "pronominal."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il fait froid » =",
+   "choix": [
+    "É frio.",
+    "Está frio.",
+    "Tem frio."
+   ],
+   "bonne": 1,
+   "explication": "météo → está."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je vais voyager » =",
+   "choix": [
+    "Vou a viajar.",
+    "Vou viajar.",
+    "Vou de viajar."
+   ],
+   "bonne": 1,
+   "explication": "ir + infinitif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Meilleur » =",
+   "choix": [
+    "mais bom",
+    "melhor",
+    "maior"
+   ],
+   "bonne": 1,
+   "explication": "melhor."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tourne à gauche » =",
+   "choix": [
+    "Vire à esquerda.",
+    "Vire à direita.",
+    "Siga em frente."
+   ],
+   "bonne": 0,
+   "explication": "esquerda."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai fait » =",
+   "choix": [
+    "fazi",
+    "fiz",
+    "fazia"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier."
+  },
+  {
+   "type": "qcm",
+   "question": "« Quand j'étais enfant, je ___ au village. »",
+   "choix": [
+    "morei",
+    "morava",
+    "moro"
+   ],
+   "bonne": 1,
+   "explication": "habitude → imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai mal à la tête » =",
+   "choix": [
+    "Estou com dor de cabeça.",
+    "Tenho cabeça dor.",
+    "Sou dor de cabeça."
+   ],
+   "bonne": 0,
+   "explication": "estar com dor de."
+  },
+  {
+   "type": "qcm",
+   "question": "« Où est la pharmacie ? » =",
+   "choix": [
+    "Onde fica a farmácia?",
+    "Onde é farmácia de?",
+    "Aonde farmácia?"
+   ],
+   "bonne": 0,
+   "explication": "ficar."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tu dois étudier » =",
+   "choix": [
+    "Você tem que estudar.",
+    "Você tem estudar.",
+    "Você deve de que estudar."
+   ],
+   "bonne": 0,
+   "explication": "ter que."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je n'ai jamais vu la neige » =",
+   "choix": [
+    "Nunca vi a neve.",
+    "Nunca tenho visto neve.",
+    "Não vi nunca a neve ontem."
+   ],
+   "bonne": 0,
+   "explication": "nunca + pretérito."
+  },
+  {
+   "type": "traduire",
+   "fr": "Demain je vais aller au marché.",
+   "reponses": [
+    "Amanhã vou ao mercado.",
+    "Amanhã vou ir ao mercado.",
+    "Amanhã eu vou ao mercado."
+   ]
+  }
+ ]
+}

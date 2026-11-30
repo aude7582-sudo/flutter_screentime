@@ -1,0 +1,150 @@
+{
+ "id": "pt-n4-l02",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 2,
+ "cecrl": "B2",
+ "titre": "Quando eu tiver…",
+ "objectifs": [
+  "Utiliser le futur du subjonctif après quando, se, assim que"
+ ],
+ "resume": "Quando eu tiver tempo, vou ler. Se você puder, me ligue. Assim que chegar, aviso.",
+ "devoir": "Écris 5 phrases avec « Quando eu… » pour tes projets.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le portugais a un temps unique : le futur du subjonctif ! On l'utilise après quando, se, assim que, enquanto pour une action future. Il se forme sur « eles » au passé sans -am : tiveram → tiver, puderam → puder, foram → for, falaram → falar.",
+   "en": "Quando eu terminar o ensino médio, vou para a faculdade.",
+   "exemples": [
+    {
+     "en": "Se você puder, me ligue.",
+     "fr": "Si tu peux, appelle-moi."
+    },
+    {
+     "en": "Assim que eu chegar, te aviso.",
+     "fr": "Dès que j'arrive, je te préviens."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "quando eu tiver",
+     "fr": "quand j'aurai",
+     "pron": "kouann-dou éou tchi-vèr"
+    },
+    {
+     "en": "se você puder",
+     "fr": "si tu peux",
+     "pron": "si vo-ssé pou-dèr"
+    },
+    {
+     "en": "assim que",
+     "fr": "dès que",
+     "pron": "a-ssinn ki"
+    },
+    {
+     "en": "quando eu for",
+     "fr": "quand je serai / j'irai",
+     "pron": "kouann-dou éou for"
+    },
+    {
+     "en": "se formar",
+     "fr": "obtenir son diplôme",
+     "pron": "si for-mar"
+    },
+    {
+     "en": "aposentar-se",
+     "fr": "prendre sa retraite",
+     "pron": "a-po-zènn-tar-si"
+    },
+    {
+     "en": "mudar-se",
+     "fr": "déménager",
+     "pron": "mou-dar-si"
+    },
+    {
+     "en": "avisar",
+     "fr": "prévenir",
+     "pron": "a-vi-zar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que você vai fazer quando se formar?",
+     "fr": "Que feras-tu quand tu auras ton diplôme ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Quando eu me formar, vou procurar emprego no turismo.",
+     "fr": "Quand j'aurai mon diplôme, je chercherai du travail dans le tourisme."
+    },
+    {
+     "qui": "prof",
+     "en": "E se você tiver uma oportunidade no Brasil?",
+     "fr": "Et si tu as une opportunité au Brésil ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Se eu tiver, vou aceitar na hora!",
+     "fr": "Si j'en ai une, j'accepterai tout de suite !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Quand je serai grand » =",
+   "choix": [
+    "Quando eu sou grande",
+    "Quando eu for grande",
+    "Quando eu seria grande"
+   ],
+   "bonne": 1,
+   "explication": "futur du subjonctif : for."
+  },
+  {
+   "type": "qcm",
+   "question": "« Se você ___, me ligue. » (pouvoir)",
+   "choix": [
+    "pode",
+    "puder",
+    "poderia"
+   ],
+   "bonne": 1,
+   "explication": "puderam → puder."
+  },
+  {
+   "type": "ordre",
+   "en": "Assim que eu chegar em casa te ligo",
+   "fr": "Dès que j'arrive à la maison je t'appelle"
+  },
+  {
+   "type": "traduire",
+   "fr": "Quand j'aurai de l'argent, j'achèterai une voiture.",
+   "reponses": [
+    "Quando eu tiver dinheiro, vou comprar um carro.",
+    "Quando eu tiver dinheiro, comprarei um carro."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Se fizer sol amanhã, vamos à praia.",
+   "choix": [
+    "S'il fait beau demain, nous irons à la plage.",
+    "Il a fait beau hier.",
+    "Nous allons à la plage maintenant."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Quando eu terminar meus estudos, vou viajar.",
+   "fr": "Quand je finirai mes études, je voyagerai."
+  }
+ ]
+}

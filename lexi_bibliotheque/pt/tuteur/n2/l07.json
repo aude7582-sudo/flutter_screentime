@@ -1,0 +1,151 @@
+{
+ "id": "pt-n2-l07",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 7,
+ "cecrl": "A2",
+ "titre": "Quando eu era criança",
+ "objectifs": [
+  "Raconter ses souvenirs"
+ ],
+ "resume": "Quando eu era criança, morava na aldeia. Jogava futebol todos os dias.",
+ "devoir": "Raconte ton enfance en 6 phrases à l'imparfait.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "L'imparfait décrit les habitudes du passé : -ar → -ava (jogava), -er / -ir → -ia (comia, dormia). Irréguliers : ser → era, ter → tinha, ir → ia, vir → vinha.",
+   "en": "Quando eu era pequena, morava em Daloa.",
+   "exemples": [
+    {
+     "en": "A gente brincava na rua.",
+     "fr": "On jouait dans la rue."
+    },
+    {
+     "en": "Meu avô contava histórias.",
+     "fr": "Mon grand-père racontait des histoires."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a criança",
+     "fr": "l'enfant",
+     "pron": "kri-ann-ssa"
+    },
+    {
+     "en": "a aldeia",
+     "fr": "le village",
+     "pron": "al-déï-a"
+    },
+    {
+     "en": "brincar",
+     "fr": "jouer (enfant)",
+     "pron": "brinn-kar"
+    },
+    {
+     "en": "contar",
+     "fr": "raconter",
+     "pron": "konn-tar"
+    },
+    {
+     "en": "a história",
+     "fr": "l'histoire",
+     "pron": "ish-to-ria"
+    },
+    {
+     "en": "sempre",
+     "fr": "toujours",
+     "pron": "sèmm-pri"
+    },
+    {
+     "en": "muitas vezes",
+     "fr": "souvent",
+     "pron": "mouïn-tass vé-ziss"
+    },
+    {
+     "en": "todo dia",
+     "fr": "tous les jours",
+     "pron": "to-dou dji-a"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Onde você morava quando era criança?",
+     "fr": "Où vivais-tu enfant ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Morava na aldeia com meus avós.",
+     "fr": "Je vivais au village avec mes grands-parents."
+    },
+    {
+     "qui": "prof",
+     "en": "E o que você fazia?",
+     "fr": "Et que faisais-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Brincava com meus primos e ouvia as histórias da minha avó.",
+     "fr": "Je jouais avec mes cousins et j'écoutais les histoires de ma grand-mère."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je jouais » (enfant) =",
+   "choix": [
+    "brinquei",
+    "brincava",
+    "brinco"
+   ],
+   "bonne": 1,
+   "explication": "imparfait -ava."
+  },
+  {
+   "type": "qcm",
+   "question": "« ter » à l'imparfait (eu) =",
+   "choix": [
+    "tive",
+    "tinha",
+    "tenho"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier : tinha."
+  },
+  {
+   "type": "ordre",
+   "en": "Quando eu era criança morava na aldeia",
+   "fr": "Quand j'étais enfant je vivais au village"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nous jouions tous les jours.",
+   "reponses": [
+    "Nós brincávamos todo dia.",
+    "A gente brincava todo dia.",
+    "Brincávamos todos os dias."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Minha avó sempre cozinhava arroz.",
+   "choix": [
+    "Ma grand-mère cuisinait toujours du riz.",
+    "Ma grand-mère a cuisiné du riz hier.",
+    "Ma grand-mère va cuisiner."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Quando eu era pequeno, brincava muito.",
+   "fr": "Quand j'étais petit, je jouais beaucoup."
+  }
+ ]
+}

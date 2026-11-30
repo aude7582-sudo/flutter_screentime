@@ -1,0 +1,150 @@
+{
+ "id": "pt-n5-l09",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 9,
+ "cecrl": "C1",
+ "titre": "Falsos amigos",
+ "objectifs": [
+  "Éviter les faux amis"
+ ],
+ "resume": "a esquisita = bizarre (pas exquise). puxar = tirer. o polvo = le poulpe. a borracha = la gomme.",
+ "devoir": "Écris 6 phrases avec des faux amis bien utilisés.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Faux amis à connaître : « esquisito » = bizarre (pas exquis), « puxar » = tirer (pas pousser ; pousser = empurrar), « a borracha » = la gomme, « o polvo » = le poulpe, « o talher » = le couvert, « a salsa » = le persil, « o ônibus » = le bus.",
+   "en": "Que comida esquisita!",
+   "exemples": [
+    {
+     "en": "Puxe a porta.",
+     "fr": "Tirez la porte."
+    },
+    {
+     "en": "Me empresta a borracha?",
+     "fr": "Tu me prêtes ta gomme ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "esquisito",
+     "fr": "bizarre",
+     "pron": "ésh-ki-zi-tou"
+    },
+    {
+     "en": "puxar",
+     "fr": "tirer",
+     "pron": "pou-char"
+    },
+    {
+     "en": "empurrar",
+     "fr": "pousser",
+     "pron": "émm-pou-rrar"
+    },
+    {
+     "en": "a borracha",
+     "fr": "la gomme",
+     "pron": "bo-rra-cha"
+    },
+    {
+     "en": "o polvo",
+     "fr": "le poulpe",
+     "pron": "poou-vou"
+    },
+    {
+     "en": "a salsa",
+     "fr": "le persil",
+     "pron": "saou-ssa"
+    },
+    {
+     "en": "o talher",
+     "fr": "le couvert",
+     "pron": "ta-lhèr"
+    },
+    {
+     "en": "o pastel",
+     "fr": "le beignet salé",
+     "pron": "pash-tèou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Por que você está rindo?",
+     "fr": "Pourquoi tu ris ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Um amigo francês empurrou a porta que dizia « PUXE ».",
+     "fr": "Un ami français a poussé la porte où c'était écrit « TIREZ »."
+    },
+    {
+     "qui": "prof",
+     "en": "Clássico! Puxar é o contrário de empurrar.",
+     "fr": "Classique ! Puxar est le contraire d'empurrar."
+    },
+    {
+     "qui": "eleve",
+     "en": "E ele achou a comida esquisita, mas era deliciosa.",
+     "fr": "Et il a trouvé la nourriture bizarre, mais elle était délicieuse."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« esquisito » =",
+   "choix": [
+    "exquis",
+    "bizarre",
+    "esquissé"
+   ],
+   "bonne": 1,
+   "explication": "faux ami."
+  },
+  {
+   "type": "qcm",
+   "question": "« Poussez » (sur une porte) =",
+   "choix": [
+    "Puxe",
+    "Empurre",
+    "Abra"
+   ],
+   "bonne": 1,
+   "explication": "empurrar = pousser."
+  },
+  {
+   "type": "ordre",
+   "en": "Puxe a porta para abrir",
+   "fr": "Tirez la porte pour ouvrir"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tu me prêtes ta gomme ?",
+   "reponses": [
+    "Me empresta a borracha?",
+    "Você me empresta a borracha?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Esse polvo está delicioso.",
+   "choix": [
+    "Ce poulpe est délicieux.",
+    "Cette poudre est délicieuse.",
+    "Ce poulet est délicieux."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Que coisa esquisita!",
+   "fr": "Quelle chose bizarre !"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "pt-n3-l02",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 2,
+ "cecrl": "B1",
+ "titre": "Eu gostaria…",
+ "objectifs": [
+  "Exprimer un souhait",
+  "Demander poliment",
+  "Donner un conseil"
+ ],
+ "resume": "Eu gostaria de viajar. Você poderia me ajudar? No seu lugar, eu estudaria mais.",
+ "devoir": "Écris ce que tu ferais si tu avais une journée libre.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Conditionnel : infinitif + ia, ia, íamos, iam (falaria, comeria). Irréguliers : faria, diria, traria. Politesse : Você poderia…? Conseil : No seu lugar, eu… (à ta place, je…).",
+   "en": "Eu gostaria de visitar o Rio.",
+   "exemples": [
+    {
+     "en": "Você poderia falar mais devagar?",
+     "fr": "Pourriez-vous parler plus lentement ?"
+    },
+    {
+     "en": "No seu lugar, eu descansaria.",
+     "fr": "À ta place, je me reposerais."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "gostaria",
+     "fr": "j'aimerais",
+     "pron": "gosh-ta-ri-a"
+    },
+    {
+     "en": "poderia",
+     "fr": "je pourrais",
+     "pron": "po-dé-ri-a"
+    },
+    {
+     "en": "deveria",
+     "fr": "je devrais",
+     "pron": "dé-vé-ri-a"
+    },
+    {
+     "en": "no seu lugar",
+     "fr": "à ta place",
+     "pron": "nou séou lou-gar"
+    },
+    {
+     "en": "o conselho",
+     "fr": "le conseil",
+     "pron": "konn-sé-lhou"
+    },
+    {
+     "en": "ajudar",
+     "fr": "aider",
+     "pron": "a-jou-dar"
+    },
+    {
+     "en": "devagar",
+     "fr": "lentement",
+     "pron": "dé-va-gar"
+    },
+    {
+     "en": "adorar",
+     "fr": "adorer",
+     "pron": "a-do-rar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "eleve",
+     "en": "Estou cansado e tenho prova amanhã.",
+     "fr": "Je suis fatigué et j'ai un examen demain."
+    },
+    {
+     "qui": "prof",
+     "en": "No seu lugar, eu dormiria cedo.",
+     "fr": "À ta place, je dormirais tôt."
+    },
+    {
+     "qui": "eleve",
+     "en": "Você poderia explicar o subjuntivo de novo?",
+     "fr": "Tu pourrais réexpliquer le subjonctif ?"
+    },
+    {
+     "qui": "prof",
+     "en": "Claro! Eu adoraria.",
+     "fr": "Bien sûr ! Avec grand plaisir."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je devrais » =",
+   "choix": [
+    "deveria",
+    "deverei",
+    "devo"
+   ],
+   "bonne": 0,
+   "explication": "conditionnel -ia."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je ferais » =",
+   "choix": [
+    "fazeria",
+    "faria",
+    "farei"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier."
+  },
+  {
+   "type": "ordre",
+   "en": "Eu gostaria de ser médico",
+   "fr": "J'aimerais être médecin"
+  },
+  {
+   "type": "traduire",
+   "fr": "Pourrais-tu m'aider ?",
+   "reponses": [
+    "Você poderia me ajudar?",
+    "Poderia me ajudar?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Você deveria beber mais água.",
+   "choix": [
+    "Tu devrais boire plus d'eau.",
+    "Tu bois beaucoup d'eau.",
+    "Tu as bu de l'eau."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Eu gostaria de conhecer o Brasil um dia.",
+   "fr": "J'aimerais connaître le Brésil un jour."
+  }
+ ]
+}

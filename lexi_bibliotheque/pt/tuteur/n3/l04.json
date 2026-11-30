@@ -1,0 +1,150 @@
+{
+ "id": "pt-n3-l04",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 4,
+ "cecrl": "B1",
+ "titre": "Espero que você venha",
+ "objectifs": [
+  "Exprimer un souhait pour quelqu'un"
+ ],
+ "resume": "Espero que você esteja bem. Quero que você me ajude. Tomara que dê certo!",
+ "devoir": "Écris 6 souhaits pour tes amis avec « Espero que… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Subjonctif présent : on part du « eu » du présent et on change la voyelle. -ar → -e (fale), -er / -ir → -a (coma). ter → tenho → tenha. Irréguliers : ser → seja, estar → esteja, ir → vá, dar → dê. Après espero que, quero que, tomara que.",
+   "en": "Espero que você tenha um bom dia.",
+   "exemples": [
+    {
+     "en": "Quero que você estude mais.",
+     "fr": "Je veux que tu étudies plus."
+    },
+    {
+     "en": "Tomara que chova.",
+     "fr": "Pourvu qu'il pleuve."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "esperar que",
+     "fr": "espérer que",
+     "pron": "ésh-pé-rar ki"
+    },
+    {
+     "en": "querer que",
+     "fr": "vouloir que",
+     "pron": "ké-rér ki"
+    },
+    {
+     "en": "tomara que",
+     "fr": "pourvu que",
+     "pron": "to-ma-ra ki"
+    },
+    {
+     "en": "a sorte",
+     "fr": "la chance",
+     "pron": "sor-tchi"
+    },
+    {
+     "en": "passar na prova",
+     "fr": "réussir l'examen",
+     "pron": "pa-ssar na pro-va"
+    },
+    {
+     "en": "seja",
+     "fr": "soit",
+     "pron": "sé-ja"
+    },
+    {
+     "en": "esteja",
+     "fr": "soit (état)",
+     "pron": "ésh-té-ja"
+    },
+    {
+     "en": "dar certo",
+     "fr": "bien marcher",
+     "pron": "dar sèr-tou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Amanhã é a sua prova, né?",
+     "fr": "Demain c'est ton examen, hein ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "É. Tomara que seja fácil.",
+     "fr": "Oui. Pourvu qu'il soit facile."
+    },
+    {
+     "qui": "prof",
+     "en": "Espero que você durma bem hoje.",
+     "fr": "J'espère que tu dormiras bien ce soir."
+    },
+    {
+     "qui": "eleve",
+     "en": "Obrigado. Quero que você fique orgulhosa de mim!",
+     "fr": "Merci. Je veux que tu sois fière de moi !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Subjonctif de « ter » (você) =",
+   "choix": [
+    "tem",
+    "tenha",
+    "terá"
+   ],
+   "bonne": 1,
+   "explication": "tenho → tenha."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tomara que » est suivi…",
+   "choix": [
+    "de l'indicatif",
+    "du subjonctif",
+    "de l'infinitif"
+   ],
+   "bonne": 1,
+   "explication": "souhait → subjonctif."
+  },
+  {
+   "type": "ordre",
+   "en": "Espero que você passe na prova",
+   "fr": "J'espère que tu réussiras l'examen"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bonne chance ! (Que tu aies de la chance)",
+   "reponses": [
+    "Boa sorte!",
+    "Que você tenha sorte!"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Quero que você venha à minha festa.",
+   "choix": [
+    "Je veux que tu viennes à ma fête.",
+    "Je viens à ta fête.",
+    "Tu es venu à ma fête."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Espero que tudo dê certo.",
+   "fr": "J'espère que tout ira bien."
+  }
+ ]
+}

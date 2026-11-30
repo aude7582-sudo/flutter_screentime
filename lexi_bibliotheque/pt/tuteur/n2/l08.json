@@ -1,0 +1,156 @@
+{
+ "id": "pt-n2-l08",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 8,
+ "cecrl": "A2",
+ "titre": "No médico",
+ "objectifs": [
+  "Dire où on a mal",
+  "Donner des conseils"
+ ],
+ "resume": "Estou com dor de cabeça. Você tem que descansar. Você deve beber água.",
+ "devoir": "Écris un petit dialogue chez le médecin.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour dire où on a mal : « Estou com dor de cabeça » (j'ai mal à la tête), « dói » / « doem » (ça fait mal) : Meu pé dói. Conseils : ter que + infinitif (devoir), dever + infinitif.",
+   "en": "Estou com dor de barriga.",
+   "exemples": [
+    {
+     "en": "Meus olhos doem.",
+     "fr": "J'ai mal aux yeux."
+    },
+    {
+     "en": "Você tem que tomar o remédio.",
+     "fr": "Tu dois prendre le médicament."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a cabeça",
+     "fr": "la tête",
+     "pron": "ka-bé-ssa"
+    },
+    {
+     "en": "a barriga",
+     "fr": "le ventre",
+     "pron": "ba-rri-ga"
+    },
+    {
+     "en": "a garganta",
+     "fr": "la gorge",
+     "pron": "gar-gann-ta"
+    },
+    {
+     "en": "a febre",
+     "fr": "la fièvre",
+     "pron": "fè-bri"
+    },
+    {
+     "en": "a malária",
+     "fr": "le paludisme",
+     "pron": "ma-la-ria"
+    },
+    {
+     "en": "descansar",
+     "fr": "se reposer",
+     "pron": "désh-kann-ssar"
+    },
+    {
+     "en": "o remédio",
+     "fr": "le médicament",
+     "pron": "ré-mè-djiou"
+    },
+    {
+     "en": "doente",
+     "fr": "malade",
+     "pron": "do-ènn-tchi"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "O que você está sentindo?",
+     "fr": "Qu'est-ce que vous ressentez ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Estou com dor de cabeça e com febre.",
+     "fr": "J'ai mal à la tête et de la fièvre."
+    },
+    {
+     "qui": "autre",
+     "en": "Você tem que fazer um teste de malária.",
+     "fr": "Vous devez faire un test de paludisme."
+    },
+    {
+     "qui": "eleve",
+     "en": "Tá bom, doutor. E devo descansar?",
+     "fr": "D'accord, docteur. Et je dois me reposer ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Sim, e deve beber muita água.",
+     "fr": "Oui, et vous devez boire beaucoup d'eau."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai mal à la gorge » =",
+   "choix": [
+    "Estou com dor de garganta.",
+    "Tenho garganta dor.",
+    "Sou dor de garganta."
+   ],
+   "bonne": 0,
+   "explication": "estar com dor de."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tu dois te reposer » =",
+   "choix": [
+    "Você tem que descansar.",
+    "Você tem descansar.",
+    "Você tem de que descansar."
+   ],
+   "bonne": 0,
+   "explication": "ter que."
+  },
+  {
+   "type": "ordre",
+   "en": "Estou com muita dor de garganta",
+   "fr": "J'ai très mal à la gorge"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai de la fièvre.",
+   "reponses": [
+    "Estou com febre.",
+    "Tenho febre."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Você deve tomar o remédio.",
+   "choix": [
+    "Tu dois prendre le médicament.",
+    "Tu ne dois pas sortir.",
+    "Tu es malade."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Estou com dor de cabeça.",
+   "fr": "J'ai mal à la tête."
+  }
+ ]
+}

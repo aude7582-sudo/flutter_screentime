@@ -1,0 +1,152 @@
+{
+ "id": "pt-n4-l10",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 10,
+ "cecrl": "B2",
+ "titre": "Redação argumentativa",
+ "objectifs": [
+  "Écrire un texte argumentatif organisé"
+ ],
+ "resume": "Introdução → Em primeiro lugar… Além disso… Por outro lado… Em conclusão…",
+ "devoir": "Écris un texte argumentatif de 150 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un texte argumentatif : introduction, arguments avec connecteurs (em primeiro lugar, além disso, por outro lado, no entanto), conclusion (em conclusão, portanto, em suma).",
+   "en": "Em suma, o celular é útil se for usado com moderação.",
+   "exemples": [
+    {
+     "en": "Em primeiro lugar, permite comunicar.",
+     "fr": "En premier lieu, il permet de communiquer."
+    },
+    {
+     "en": "Por outro lado, cria dependência.",
+     "fr": "D'autre part, il crée une dépendance."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "em primeiro lugar",
+     "fr": "en premier lieu",
+     "pron": "èïn pri-méï-rou lou-gar"
+    },
+    {
+     "en": "em segundo lugar",
+     "fr": "en second lieu",
+     "pron": "èïn sé-gounn-dou"
+    },
+    {
+     "en": "além disso",
+     "fr": "de plus",
+     "pron": "a-lèïn dji-ssou"
+    },
+    {
+     "en": "em conclusão",
+     "fr": "en conclusion",
+     "pron": "èïn konn-klou-zaon"
+    },
+    {
+     "en": "em suma",
+     "fr": "en somme",
+     "pron": "èïn sou-ma"
+    },
+    {
+     "en": "com moderação",
+     "fr": "avec modération",
+     "pron": "konn mo-dé-ra-ssaon"
+    },
+    {
+     "en": "a dependência",
+     "fr": "la dépendance",
+     "pron": "dé-pènn-dènn-ssia"
+    },
+    {
+     "en": "hoje em dia",
+     "fr": "de nos jours",
+     "pron": "o-ji èïn dji-a"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Como você organiza sua redação?",
+     "fr": "Comment organises-tu ta rédaction ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Introdução, dois argumentos a favor, um contra e conclusão.",
+     "fr": "Introduction, deux arguments pour, un contre et conclusion."
+    },
+    {
+     "qui": "prof",
+     "en": "E que conectores você usa?",
+     "fr": "Et quels connecteurs utilises-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Em primeiro lugar, além disso, no entanto e em suma.",
+     "fr": "En premier lieu, de plus, cependant et en somme."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Pour conclure :",
+   "choix": [
+    "Em primeiro lugar",
+    "Em suma",
+    "Além disso"
+   ],
+   "bonne": 1,
+   "explication": "em suma."
+  },
+  {
+   "type": "qcm",
+   "question": "« De plus » =",
+   "choix": [
+    "além disso",
+    "portanto",
+    "no entanto"
+   ],
+   "bonne": 0,
+   "explication": "além disso."
+  },
+  {
+   "type": "ordre",
+   "en": "Em primeiro lugar o celular é muito útil",
+   "fr": "En premier lieu le portable est très utile"
+  },
+  {
+   "type": "dictee",
+   "en": "Hoje em dia, os jovens passam muitas horas na frente das telas. Em primeiro lugar, a internet permite aprender. No entanto, o excesso pode causar dependência. Em suma, é preciso encontrar um equilíbrio.",
+   "fr": "De nos jours, les jeunes passent beaucoup d'heures devant les écrans. En premier lieu, internet permet d'apprendre. Cependant, l'excès peut causer une dépendance. En somme, il faut trouver un équilibre.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "« Os celulares deveriam ser proibidos na escola? » — Écris un texte argumentatif (150 mots).",
+   "consignes": [
+    "Introduis le sujet",
+    "Donne 2 arguments pour",
+    "Donne 1 argument contre avec « no entanto »",
+    "Conclus avec ton avis",
+    "Utilise au moins une fois le subjonctif"
+   ],
+   "mots": [
+    "em primeiro lugar",
+    "além disso",
+    "no entanto",
+    "duvido que",
+    "em suma"
+   ],
+   "modele": "Hoje em dia, quase todos os alunos têm um celular. Será que ele deveria ser proibido na escola? Em primeiro lugar, o celular distrai: muitos alunos olham as redes sociais em vez de ouvir o professor. Além disso, ele pode provocar conflitos e cyberbullying. No entanto, também é uma ferramenta útil: com um dicionário ou um aplicativo como a Léxi, aprende-se mais rápido. Duvido que a proibição total seja a melhor solução. Em suma, acho que os celulares deveriam ficar desligados na sala de aula, mas ser permitidos quando o professor precisar deles para uma atividade."
+  }
+ ]
+}

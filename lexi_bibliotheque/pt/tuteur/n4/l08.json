@@ -1,0 +1,151 @@
+{
+ "id": "pt-n4-l08",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 8,
+ "cecrl": "B2",
+ "titre": "O português no mundo",
+ "objectifs": [
+  "Découvrir les différences entre Brésil, Portugal et Afrique lusophone"
+ ],
+ "resume": "Brasil: ônibus, celular, você. Portugal: autocarro, telemóvel, tu. Angola, Moçambique, Cabo Verde…",
+ "devoir": "Écris 5 mots qui changent entre le Brésil et le Portugal.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le portugais est parlé par 260 millions de personnes, dont beaucoup en Afrique : Angola, Moçambique, Cabo Verde, Guiné-Bissau, São Tomé e Príncipe (les PALOP). Au Portugal et en Afrique, on dit souvent « tu », et certains mots changent.",
+   "en": "Em Angola e Moçambique fala-se português.",
+   "exemples": [
+    {
+     "en": "Brasil: o ônibus / Portugal: o autocarro.",
+     "fr": "Brésil : le bus / Portugal : le bus."
+    },
+    {
+     "en": "Brasil: o celular / Portugal: o telemóvel.",
+     "fr": "Brésil : le portable / Portugal : le portable."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o ônibus / o autocarro",
+     "fr": "le bus (BR / PT)",
+     "pron": "o-ni-bouss / aou-to-ka-rrou"
+    },
+    {
+     "en": "o celular / o telemóvel",
+     "fr": "le portable (BR / PT)",
+     "pron": "sé-lou-lar / té-lé-mo-vèl"
+    },
+    {
+     "en": "o trem / o comboio",
+     "fr": "le train (BR / PT)",
+     "pron": "trèïn / komm-boï-ou"
+    },
+    {
+     "en": "o café da manhã / o pequeno-almoço",
+     "fr": "le petit-déjeuner",
+     "pron": "pé-ké-nou al-mo-ssou"
+    },
+    {
+     "en": "a lusofonia",
+     "fr": "la lusophonie",
+     "pron": "lou-zo-fo-ni-a"
+    },
+    {
+     "en": "Angola",
+     "fr": "Angola",
+     "pron": "ann-go-la"
+    },
+    {
+     "en": "Moçambique",
+     "fr": "Mozambique",
+     "pron": "mo-ssamm-bi-ki"
+    },
+    {
+     "en": "Cabo Verde",
+     "fr": "Cap-Vert",
+     "pron": "ka-bou vér-dji"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Você sabe quantos países africanos falam português?",
+     "fr": "Sais-tu combien de pays africains parlent portugais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Cinco: Angola, Moçambique, Cabo Verde, Guiné-Bissau e São Tomé.",
+     "fr": "Cinq : Angola, Mozambique, Cap-Vert, Guinée-Bissau et São Tomé."
+    },
+    {
+     "qui": "prof",
+     "en": "Muito bem! E como se diz « ônibus » em Portugal?",
+     "fr": "Très bien ! Et comment dit-on « bus » au Portugal ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Autocarro!",
+     "fr": "Autocarro !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Pays lusophone d'Afrique :",
+   "choix": [
+    "Ghana",
+    "Angola",
+    "Sénégal"
+   ],
+   "bonne": 1,
+   "explication": "Angola."
+  },
+  {
+   "type": "qcm",
+   "question": "« le portable » au Portugal =",
+   "choix": [
+    "o celular",
+    "o telemóvel",
+    "o portátil"
+   ],
+   "bonne": 1,
+   "explication": "telemóvel."
+  },
+  {
+   "type": "ordre",
+   "en": "Em Moçambique fala-se português",
+   "fr": "Au Mozambique on parle portugais"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je prends le bus. (Brésil)",
+   "reponses": [
+    "Pego o ônibus.",
+    "Eu pego o ônibus.",
+    "Vou de ônibus."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Vou de comboio para Lisboa.",
+   "choix": [
+    "Je vais à Lisbonne en train.",
+    "Je vais à Lisbonne en bus.",
+    "Je suis à Lisbonne."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "O português é falado em quatro continentes.",
+   "fr": "Le portugais est parlé sur quatre continents."
+  }
+ ]
+}

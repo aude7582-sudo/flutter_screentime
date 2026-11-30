@@ -76,12 +76,304 @@
      "theme": "raconter sa journée"
     }
    ]
+  },
+  {
+   "niveau": 2,
+   "nom": "Intermédiaire",
+   "cecrl": "A2",
+   "profs": [
+    "zeynab",
+    "abdul",
+    "doudou"
+   ],
+   "langue_prof": "En français, avec beaucoup de phrases en portugais à écouter et répéter.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Minha rotina",
+     "grammaire": "verbes pronominaux (levantar-se)",
+     "theme": "la routine du matin"
+    },
+    {
+     "n": 2,
+     "titre": "O tempo e a roupa",
+     "grammaire": "está + adjectif, faz calor",
+     "theme": "météo et vêtements"
+    },
+    {
+     "n": 3,
+     "titre": "Vou viajar",
+     "grammaire": "ir + infinitif (futur proche)",
+     "theme": "projets et vacances"
+    },
+    {
+     "n": 4,
+     "titre": "Maior que…",
+     "grammaire": "comparatifs mais / menos / tão… quanto",
+     "theme": "comparer"
+    },
+    {
+     "n": 5,
+     "titre": "Onde fica?",
+     "grammaire": "prépositions de lieu, impératif",
+     "theme": "demander son chemin"
+    },
+    {
+     "n": 6,
+     "titre": "Já comi",
+     "grammaire": "pretérito perfeito : expériences",
+     "theme": "expériences"
+    },
+    {
+     "n": 7,
+     "titre": "Quando eu era criança",
+     "grammaire": "imparfait (imperfeito)",
+     "theme": "souvenirs d'enfance"
+    },
+    {
+     "n": 8,
+     "titre": "No médico",
+     "grammaire": "estar com dor de, ter que, dever",
+     "theme": "la santé"
+    },
+    {
+     "n": 9,
+     "titre": "Eu comprei ele",
+     "grammaire": "pronoms COD (o, a / ele, ela)",
+     "theme": "les courses, les cadeaux"
+    },
+    {
+     "n": 10,
+     "titre": "Uma carta para um amigo",
+     "grammaire": "révision : présent, passé, futur proche",
+     "theme": "écrire à un ami"
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nom": "Difficile",
+   "cecrl": "B1",
+   "profs": [
+    "letty",
+    "narcisse"
+   ],
+   "langue_prof": "En français pour la grammaire, en portugais pour les dialogues.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "O futuro",
+     "grammaire": "futur simple (falarei)",
+     "theme": "l'avenir"
+    },
+    {
+     "n": 2,
+     "titre": "Eu gostaria…",
+     "grammaire": "conditionnel (futuro do pretérito)",
+     "theme": "souhaits et politesse"
+    },
+    {
+     "n": 3,
+     "titre": "Enquanto eu dormia…",
+     "grammaire": "perfeito ou imperfeito",
+     "theme": "raconter une histoire"
+    },
+    {
+     "n": 4,
+     "titre": "Espero que você venha",
+     "grammaire": "subjonctif présent",
+     "theme": "souhaits pour les autres"
+    },
+    {
+     "n": 5,
+     "titre": "Eu acho que…",
+     "grammaire": "opinion : indicatif ou subjonctif",
+     "theme": "donner son avis"
+    },
+    {
+     "n": 6,
+     "titre": "Por e para",
+     "grammaire": "por / para, pelo / pela",
+     "theme": "voyages et objectifs"
+    },
+    {
+     "n": 7,
+     "titre": "A pessoa que…",
+     "grammaire": "relatifs que, onde, quem",
+     "theme": "décrire"
+    },
+    {
+     "n": 8,
+     "titre": "Cuidar do planeta",
+     "grammaire": "impératif et impératif négatif",
+     "theme": "l'environnement"
+    },
+    {
+     "n": 9,
+     "titre": "Uma entrevista de emprego",
+     "grammaire": "o senhor / a senhora",
+     "theme": "le monde du travail"
+    },
+    {
+     "n": 10,
+     "titre": "Um e-mail formal",
+     "grammaire": "révision B1 : lettre formelle",
+     "theme": "écrire un e-mail formel"
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nom": "Avancé",
+   "cecrl": "B2",
+   "profs": [
+    "karine",
+    "sagesse"
+   ],
+   "langue_prof": "En français pour les pièges, tout le reste en portugais.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Se eu tivesse dinheiro…",
+     "grammaire": "se + subjonctif imparfait + conditionnel",
+     "theme": "hypothèses"
+    },
+    {
+     "n": 2,
+     "titre": "Quando eu tiver…",
+     "grammaire": "futur du subjonctif (spécial portugais !)",
+     "theme": "projets et conditions"
+    },
+    {
+     "n": 3,
+     "titre": "Eu já tinha saído",
+     "grammaire": "plus-que-parfait (tinha feito)",
+     "theme": "raconter dans l'ordre"
+    },
+    {
+     "n": 4,
+     "titre": "Ele disse que…",
+     "grammaire": "discours rapporté",
+     "theme": "rapporter des paroles"
+    },
+    {
+     "n": 5,
+     "titre": "Embora chova",
+     "grammaire": "embora, apesar de, no entanto",
+     "theme": "nuancer, concéder"
+    },
+    {
+     "n": 6,
+     "titre": "Diz-se que…",
+     "grammaire": "se impersonnel et voix passive",
+     "theme": "les médias, les infos"
+    },
+    {
+     "n": 7,
+     "titre": "Expressões brasileiras",
+     "grammaire": "expressions idiomatiques",
+     "theme": "parler comme un natif"
+    },
+    {
+     "n": 8,
+     "titre": "O português no mundo",
+     "grammaire": "Brésil, Portugal, Afrique (PALOP)",
+     "theme": "la lusophonie"
+    },
+    {
+     "n": 9,
+     "titre": "Debater",
+     "grammaire": "argumenter, exprimer le doute",
+     "theme": "débat de société"
+    },
+    {
+     "n": 10,
+     "titre": "Redação argumentativa",
+     "grammaire": "révision B2 : texte argumentatif",
+     "theme": "écrire un essai"
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nom": "Expert",
+   "cecrl": "C1",
+   "profs": [
+    "malika",
+    "malik"
+   ],
+   "langue_prof": "Explications courtes en français, tout le reste en portugais.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Se eu tivesse sabido…",
+     "grammaire": "se + plus-que-parfait du subjonctif + conditionnel passé",
+     "theme": "regrets"
+    },
+    {
+     "n": 2,
+     "titre": "O infinitivo pessoal",
+     "grammaire": "infinitif personnel (spécial portugais !)",
+     "theme": "nuances"
+    },
+    {
+     "n": 3,
+     "titre": "Registros",
+     "grammaire": "registres : familier, courant, soutenu",
+     "theme": "adapter sa langue"
+    },
+    {
+     "n": 4,
+     "titre": "Nuances do subjuntivo",
+     "grammaire": "como se, por mais que, seja como for",
+     "theme": "nuances"
+    },
+    {
+     "n": 5,
+     "titre": "Imprensa e opinião",
+     "grammaire": "lire la presse, nominalisation",
+     "theme": "comprendre un éditorial"
+    },
+    {
+     "n": 6,
+     "titre": "Literatura lusófona",
+     "grammaire": "style littéraire",
+     "theme": "Machado de Assis, Jorge Amado, Mia Couto…"
+    },
+    {
+     "n": 7,
+     "titre": "Falar em público",
+     "grammaire": "discours, rhétorique",
+     "theme": "faire un exposé"
+    },
+    {
+     "n": 8,
+     "titre": "Negociar",
+     "grammaire": "conditionnel, subjonctif dans la négociation",
+     "theme": "affaires"
+    },
+    {
+     "n": 9,
+     "titre": "Falsos amigos",
+     "grammaire": "faux amis français-portugais",
+     "theme": "éviter les pièges"
+    },
+    {
+     "n": 10,
+     "titre": "Ensaio final",
+     "grammaire": "révision C1 : essai",
+     "theme": "l'Afrique et la lusophonie"
+    }
+   ]
   }
  ],
  "placement": {
   "regle": "Pour commencer au niveau N (N>1), il faut réussir l'examen du niveau N-1 (9/12).",
   "fichiers": {
-   "2": "n1/examen.json"
+   "2": "n1/examen.json",
+   "3": "n2/examen.json",
+   "4": "n3/examen.json",
+   "5": "n4/examen.json"
   }
  }
 }

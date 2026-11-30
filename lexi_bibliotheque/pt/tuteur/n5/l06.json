@@ -1,0 +1,152 @@
+{
+ "id": "pt-n5-l06",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 6,
+ "cecrl": "C1",
+ "titre": "Literatura lusófona",
+ "objectifs": [
+  "Découvrir des auteurs lusophones",
+  "Analyser un style"
+ ],
+ "resume": "Machado de Assis (Brasil), Jorge Amado (Bahia), Mia Couto (Moçambique), Pepetela (Angola).",
+ "devoir": "Présente un auteur lusophone en 100 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "La littérature lusophone est riche : Machado de Assis (le grand classique brésilien), Jorge Amado (Bahia, culture afro-brésilienne), José Saramago (prix Nobel, Portugal), et en Afrique Mia Couto (Mozambique) et Pepetela (Angola), qui mêlent contes, mémoire et histoire.",
+   "en": "Mia Couto mistura a língua portuguesa com as tradições de Moçambique.",
+   "exemples": [
+    {
+     "en": "Saramago ganhou o Prêmio Nobel em 1998.",
+     "fr": "Saramago a reçu le prix Nobel en 1998."
+    },
+    {
+     "en": "Jorge Amado escreveu sobre a Bahia.",
+     "fr": "Jorge Amado a écrit sur Bahia."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o romance",
+     "fr": "le roman",
+     "pron": "ro-mann-ssi"
+    },
+    {
+     "en": "o conto",
+     "fr": "la nouvelle, le conte",
+     "pron": "konn-tou"
+    },
+    {
+     "en": "o poema",
+     "fr": "le poème",
+     "pron": "po-é-ma"
+    },
+    {
+     "en": "o personagem",
+     "fr": "le personnage",
+     "pron": "pér-so-na-jèïn"
+    },
+    {
+     "en": "o narrador",
+     "fr": "le narrateur",
+     "pron": "na-rra-dor"
+    },
+    {
+     "en": "o enredo",
+     "fr": "l'intrigue",
+     "pron": "énn-ré-dou"
+    },
+    {
+     "en": "a oralidade",
+     "fr": "l'oralité",
+     "pron": "o-ra-li-da-dji"
+    },
+    {
+     "en": "a metáfora",
+     "fr": "la métaphore",
+     "pron": "mé-ta-fo-ra"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Você conhece Mia Couto?",
+     "fr": "Connais-tu Mia Couto ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Conheço! Ele inventa palavras e conta histórias como os nossos griôs.",
+     "fr": "Oui ! Il invente des mots et raconte des histoires comme nos griots."
+    },
+    {
+     "qui": "prof",
+     "en": "Exato. A oralidade africana está muito presente.",
+     "fr": "Exactement. L'oralité africaine est très présente."
+    },
+    {
+     "qui": "eleve",
+     "en": "Gostaria de ler « Terra Sonâmbula ».",
+     "fr": "J'aimerais lire « Terre somnambule »."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Auteur mozambicain :",
+   "choix": [
+    "Machado de Assis",
+    "Mia Couto",
+    "Jorge Amado"
+   ],
+   "bonne": 1,
+   "explication": "Mia Couto."
+  },
+  {
+   "type": "qcm",
+   "question": "« o enredo » =",
+   "choix": [
+    "l'intrigue",
+    "l'enfant",
+    "l'endroit"
+   ],
+   "bonne": 0,
+   "explication": "enredo = intrigue."
+  },
+  {
+   "type": "ordre",
+   "en": "O narrador conta a história de uma família",
+   "fr": "Le narrateur raconte l'histoire d'une famille"
+  },
+  {
+   "type": "traduire",
+   "fr": "C'est mon roman préféré.",
+   "reponses": [
+    "É o meu romance favorito.",
+    "É meu romance preferido.",
+    "É meu romance favorito."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "O personagem principal é uma mulher corajosa.",
+   "choix": [
+    "Le personnage principal est une femme courageuse.",
+    "La femme est fatiguée.",
+    "Le livre est court."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "A literatura nos permite viver outras vidas.",
+   "fr": "La littérature nous permet de vivre d'autres vies."
+  }
+ ]
+}

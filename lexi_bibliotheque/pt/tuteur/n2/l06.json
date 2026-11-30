@@ -1,0 +1,150 @@
+{
+ "id": "pt-n2-l06",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 6,
+ "cecrl": "A2",
+ "titre": "Já comi",
+ "objectifs": [
+  "Parler de ce qu'on a déjà fait"
+ ],
+ "resume": "Já comi feijoada. Você já foi ao Brasil? Nunca vi neve.",
+ "devoir": "Écris 5 choses que tu as déjà faites et 2 que tu n'as jamais faites.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En portugais, le pretérito perfeito (comi, falei, fui) sert aussi pour les expériences, avec « já » (déjà) et « nunca » (jamais). Você já foi ao Brasil? = Es-tu déjà allé au Brésil ? Attention : « tenho comido » veut dire « je mange (ces temps-ci) ».",
+   "en": "Já comi feijoada.",
+   "exemples": [
+    {
+     "en": "Você já viu o mar?",
+     "fr": "As-tu déjà vu la mer ?"
+    },
+    {
+     "en": "Nunca viajei de avião.",
+     "fr": "Je n'ai jamais voyagé en avion."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "já",
+     "fr": "déjà",
+     "pron": "ja"
+    },
+    {
+     "en": "ainda não",
+     "fr": "pas encore",
+     "pron": "a-inn-da naon"
+    },
+    {
+     "en": "nunca",
+     "fr": "jamais",
+     "pron": "nounn-ka"
+    },
+    {
+     "en": "fui",
+     "fr": "je suis allé",
+     "pron": "foui"
+    },
+    {
+     "en": "vi",
+     "fr": "j'ai vu",
+     "pron": "vi"
+    },
+    {
+     "en": "fiz",
+     "fr": "j'ai fait",
+     "pron": "fiss"
+    },
+    {
+     "en": "escrevi",
+     "fr": "j'ai écrit",
+     "pron": "ésh-kré-vi"
+    },
+    {
+     "en": "a feijoada",
+     "fr": "la feijoada (plat brésilien)",
+     "pron": "féï-jou-a-da"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Você já fez o dever de casa?",
+     "fr": "As-tu déjà fait les devoirs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Ainda não. Ajudei minha mãe.",
+     "fr": "Pas encore. J'ai aidé ma mère."
+    },
+    {
+     "qui": "prof",
+     "en": "Você já foi ao Brasil?",
+     "fr": "Es-tu déjà allé au Brésil ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Não, nunca fui à América do Sul.",
+     "fr": "Non, je ne suis jamais allé en Amérique du Sud."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai fait » =",
+   "choix": [
+    "fazi",
+    "fiz",
+    "fazei"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier : fiz."
+  },
+  {
+   "type": "qcm",
+   "question": "« pas encore » =",
+   "choix": [
+    "ainda não",
+    "já não",
+    "nunca"
+   ],
+   "bonne": 0,
+   "explication": "ainda não."
+  },
+  {
+   "type": "ordre",
+   "en": "Nunca vi a neve",
+   "fr": "Je n'ai jamais vu la neige"
+  },
+  {
+   "type": "traduire",
+   "fr": "As-tu déjà mangé ?",
+   "reponses": [
+    "Você já comeu?",
+    "Já comeu?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Já terminei.",
+   "choix": [
+    "J'ai déjà fini.",
+    "Je n'ai pas encore fini.",
+    "Je vais finir."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Hoje aprendi muitas palavras.",
+   "fr": "Aujourd'hui j'ai appris beaucoup de mots."
+  }
+ ]
+}

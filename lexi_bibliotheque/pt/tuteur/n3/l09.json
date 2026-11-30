@@ -1,0 +1,150 @@
+{
+ "id": "pt-n3-l09",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 9,
+ "cecrl": "B1",
+ "titre": "Uma entrevista de emprego",
+ "objectifs": [
+  "Se présenter dans un entretien"
+ ],
+ "resume": "Muito prazer. Tenho experiência em vendas. Sou responsável e pontual.",
+ "devoir": "Prépare 5 réponses pour un entretien d'embauche.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour vouvoyer avec respect : o senhor / a senhora (+ verbe 3e personne). O senhor tem experiência? Pour parler de soi : sou + qualité, tenho experiência em…, trabalhei como…",
+   "en": "Por que a senhora quer trabalhar aqui?",
+   "exemples": [
+    {
+     "en": "Trabalhei como vendedor.",
+     "fr": "J'ai travaillé comme vendeur."
+    },
+    {
+     "en": "Sou uma pessoa organizada.",
+     "fr": "Je suis une personne organisée."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a entrevista",
+     "fr": "l'entretien",
+     "pron": "énn-tré-vish-ta"
+    },
+    {
+     "en": "a experiência",
+     "fr": "l'expérience",
+     "pron": "ésh-pé-ri-ènn-ssia"
+    },
+    {
+     "en": "a vaga",
+     "fr": "le poste",
+     "pron": "va-ga"
+    },
+    {
+     "en": "o salário",
+     "fr": "le salaire",
+     "pron": "sa-la-riou"
+    },
+    {
+     "en": "responsável",
+     "fr": "responsable",
+     "pron": "résh-ponn-sa-vèou"
+    },
+    {
+     "en": "pontual",
+     "fr": "ponctuel",
+     "pron": "ponn-tou-aou"
+    },
+    {
+     "en": "o currículo",
+     "fr": "le CV",
+     "pron": "kou-rri-kou-lou"
+    },
+    {
+     "en": "contratar",
+     "fr": "embaucher",
+     "pron": "konn-tra-tar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Bom dia. Sente-se, por favor. Por que a senhora quer esta vaga?",
+     "fr": "Bonjour. Asseyez-vous. Pourquoi voulez-vous ce poste ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Porque adoro o contato com os clientes.",
+     "fr": "Parce que j'adore le contact avec les clients."
+    },
+    {
+     "qui": "autre",
+     "en": "A senhora tem experiência?",
+     "fr": "Avez-vous de l'expérience ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sim, trabalhei dois anos como recepcionista. Sou pontual e responsável.",
+     "fr": "Oui, j'ai travaillé deux ans comme réceptionniste. Je suis ponctuelle et responsable."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Avez-vous de l'expérience ? » (monsieur) =",
+   "choix": [
+    "Você tem experiência?",
+    "O senhor tem experiência?",
+    "Vocês têm experiência?"
+   ],
+   "bonne": 1,
+   "explication": "o senhor."
+  },
+  {
+   "type": "qcm",
+   "question": "« le poste » (emploi) =",
+   "choix": [
+    "a vaga",
+    "a carta",
+    "o posto de gasolina"
+   ],
+   "bonne": 0,
+   "explication": "vaga."
+  },
+  {
+   "type": "ordre",
+   "en": "Trabalhei como recepcionista",
+   "fr": "J'ai travaillé comme réceptionniste"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis ponctuel.",
+   "reponses": [
+    "Sou pontual.",
+    "Eu sou pontual."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ligaremos para o senhor na semana que vem.",
+   "choix": [
+    "Nous vous appellerons la semaine prochaine.",
+    "Appelez-nous demain.",
+    "Vous êtes embauché."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Sou uma pessoa responsável e trabalhadora.",
+   "fr": "Je suis une personne responsable et travailleuse."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "pt-n5-l10",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 10,
+ "cecrl": "C1",
+ "titre": "Ensaio final",
+ "objectifs": [
+  "Écrire un essai nuancé de niveau C1"
+ ],
+ "resume": "Problemática → desenvolvimento com nuances → conclusão pessoal.",
+ "devoir": "Écris un essai de 200 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "L'essai C1 : une problématique, des arguments nuancés (ainda que…, não é menos verdade que…), des exemples précis et une conclusion personnelle. Avec l'Angola et le Mozambique, le portugais est une grande langue africaine.",
+   "en": "Ainda que o inglês domine, não é menos verdade que o português cresce na África.",
+   "exemples": [
+    {
+     "en": "A África tem cinco países lusófonos.",
+     "fr": "L'Afrique compte cinq pays lusophones."
+    },
+    {
+     "en": "À guisa de conclusão…",
+     "fr": "En guise de conclusion…"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "ainda que",
+     "fr": "bien que, même si",
+     "pron": "a-inn-da ki"
+    },
+    {
+     "en": "não é menos verdade que",
+     "fr": "il n'en est pas moins vrai que",
+     "pron": "naon è mé-nouss vér-da-dji ki"
+    },
+    {
+     "en": "à guisa de conclusão",
+     "fr": "en guise de conclusion",
+     "pron": "a gui-za dji konn-klou-zaon"
+    },
+    {
+     "en": "a problemática",
+     "fr": "la problématique",
+     "pron": "pro-blé-ma-tchi-ka"
+    },
+    {
+     "en": "lusófono",
+     "fr": "lusophone",
+     "pron": "lou-zo-fo-nou"
+    },
+    {
+     "en": "o vínculo",
+     "fr": "le lien",
+     "pron": "vinn-kou-lou"
+    },
+    {
+     "en": "enriquecer",
+     "fr": "enrichir",
+     "pron": "énn-ri-ké-ssér"
+    },
+    {
+     "en": "a diversidade",
+     "fr": "la diversité",
+     "pron": "dji-vér-ssi-da-dji"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Por que aprender português na Costa do Marfim?",
+     "fr": "Pourquoi apprendre le portugais en Côte d'Ivoire ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Ainda que o inglês seja mais útil, não é menos verdade que o português abre as portas do Brasil e de cinco países africanos.",
+     "fr": "Même si l'anglais est plus utile, il n'en est pas moins vrai que le portugais ouvre les portes du Brésil et de cinq pays africains."
+    },
+    {
+     "qui": "prof",
+     "en": "Excelente nuance. Algum exemplo?",
+     "fr": "Excellente nuance. Un exemple ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "O comércio com Angola e o petróleo, por exemplo.",
+     "fr": "Le commerce avec l'Angola et le pétrole, par exemple."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ainda que » est suivi…",
+   "choix": [
+    "de l'indicatif",
+    "du subjonctif"
+   ],
+   "bonne": 1,
+   "explication": "concession → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "Nombre de pays africains lusophones :",
+   "choix": [
+    "2",
+    "5",
+    "10"
+   ],
+   "bonne": 1,
+   "explication": "les PALOP."
+  },
+  {
+   "type": "ordre",
+   "en": "À guisa de conclusão aprender línguas nos enriquece",
+   "fr": "En guise de conclusion apprendre des langues nous enrichit"
+  },
+  {
+   "type": "dictee",
+   "en": "Ainda que o inglês domine o mundo, não é menos verdade que o português é falado em quatro continentes. Aprendê-lo nos aproxima do Brasil e de cinco países africanos.",
+   "fr": "Même si l'anglais domine le monde, il n'en est pas moins vrai que le portugais est parlé sur quatre continents. L'apprendre nous rapproche du Brésil et de cinq pays africains.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "« Por que um jovem africano deveria aprender português hoje? » — Essai de 200 mots.",
+   "consignes": [
+    "Pose la problématique",
+    "Donne 3 arguments nuancés",
+    "Utilise « ainda que… não é menos verdade que »",
+    "Cite un exemple concret",
+    "Termine par une conclusion personnelle"
+   ],
+   "mots": [
+    "ainda que",
+    "não é menos verdade que",
+    "outrossim",
+    "cumpre salientar",
+    "à guisa de conclusão"
+   ],
+   "modele": "Num mundo cada vez mais conectado, falar várias línguas tornou-se uma necessidade. Por que, então, um jovem africano deveria aprender português? Ainda que o inglês continue sendo a língua dos negócios, não é menos verdade que o português, falado por mais de 260 milhões de pessoas, oferece enormes oportunidades. Em primeiro lugar, abre as portas do Brasil, uma das maiores economias do mundo. Além disso, cumpre salientar que cinco países africanos, como Angola e Moçambique, têm o português como língua oficial, o que facilita o comércio entre vizinhos. Por outro lado, o turismo e a diplomacia procuram profissionais plurilíngues. Por fim, aprender português permite descobrir culturas ricas e próximas das nossas, da música de Cabo Verde aos contos de Mia Couto. À guisa de conclusão, acredito que o português não concorre com o francês nem com o inglês: ele os completa e nos torna cidadãos do mundo."
+  }
+ ]
+}

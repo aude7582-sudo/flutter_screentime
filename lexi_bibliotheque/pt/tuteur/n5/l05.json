@@ -1,0 +1,149 @@
+{
+ "id": "pt-n5-l05",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 5,
+ "cecrl": "C1",
+ "titre": "Imprensa e opinião",
+ "objectifs": [
+  "Comprendre un article d'opinion"
+ ],
+ "resume": "O aumento dos preços. O crescimento do desemprego. A implementação do projeto.",
+ "devoir": "Résume un article d'actualité en 100 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "La presse aime la nominalisation : aumentar → o aumento, crescer → o crescimento, implementar → a implementação. Le style devient plus dense et plus formel.",
+   "en": "O aumento dos preços preocupa as famílias.",
+   "exemples": [
+    {
+     "en": "A construção da ponte terminou.",
+     "fr": "La construction du pont s'est achevée."
+    },
+    {
+     "en": "O crescimento econômico foi de 6 %.",
+     "fr": "La croissance économique a été de 6 %."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o aumento",
+     "fr": "l'augmentation",
+     "pron": "aou-mènn-tou"
+    },
+    {
+     "en": "o crescimento",
+     "fr": "la croissance",
+     "pron": "kré-ssi-mènn-tou"
+    },
+    {
+     "en": "o desemprego",
+     "fr": "le chômage",
+     "pron": "déz-émm-pré-gou"
+    },
+    {
+     "en": "a implementação",
+     "fr": "la mise en œuvre",
+     "pron": "imm-plé-mènn-ta-ssaon"
+    },
+    {
+     "en": "o editorial",
+     "fr": "l'éditorial",
+     "pron": "é-dji-to-ri-aou"
+    },
+    {
+     "en": "o colunista",
+     "fr": "le chroniqueur",
+     "pron": "ko-lou-nish-ta"
+    },
+    {
+     "en": "a medida",
+     "fr": "la mesure",
+     "pron": "mé-dji-da"
+    },
+    {
+     "en": "o governo",
+     "fr": "le gouvernement",
+     "pron": "go-vér-nou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Sobre o que é o editorial?",
+     "fr": "De quoi parle l'éditorial ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sobre o aumento do preço do arroz e suas consequências.",
+     "fr": "De l'augmentation du prix du riz et de ses conséquences."
+    },
+    {
+     "qui": "prof",
+     "en": "E o que o colunista propõe?",
+     "fr": "Et que propose le chroniqueur ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "A implementação de medidas para apoiar os agricultores locais.",
+     "fr": "La mise en œuvre de mesures pour soutenir les agriculteurs locaux."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Nom de « crescer » =",
+   "choix": [
+    "o crescimento",
+    "a crescida",
+    "o crescer"
+   ],
+   "bonne": 0,
+   "explication": "crescimento."
+  },
+  {
+   "type": "qcm",
+   "question": "« le chômage » =",
+   "choix": [
+    "o desemprego",
+    "o emprego",
+    "a empresa"
+   ],
+   "bonne": 0,
+   "explication": "desemprego."
+  },
+  {
+   "type": "ordre",
+   "en": "O aumento dos preços preocupa todo mundo",
+   "fr": "L'augmentation des prix inquiète tout le monde"
+  },
+  {
+   "type": "traduire",
+   "fr": "La croissance économique est forte.",
+   "reponses": [
+    "O crescimento econômico é forte."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "O governo anunciou novas medidas.",
+   "choix": [
+    "Le gouvernement a annoncé de nouvelles mesures.",
+    "Le gouvernement a démissionné.",
+    "Les mesures sont anciennes."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "A implementação do projeto será em janeiro.",
+   "fr": "La mise en œuvre du projet sera en janvier."
+  }
+ ]
+}

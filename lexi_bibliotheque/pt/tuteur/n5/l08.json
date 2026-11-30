@@ -1,0 +1,150 @@
+{
+ "id": "pt-n5-l08",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 8,
+ "cecrl": "C1",
+ "titre": "Negociar",
+ "objectifs": [
+  "Négocier poliment",
+  "Faire des propositions"
+ ],
+ "resume": "Estaríamos dispostos a… Desde que… Proponho que… O que o senhor acharia de…?",
+ "devoir": "Écris un dialogue de négociation (prix, délai).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En négociation : le conditionnel adoucit (estaríamos dispostos a, o que o senhor acharia de…?), « desde que » + subjonctif pose une condition (à condition que), « proponho que » + subjonctif.",
+   "en": "Estaríamos dispostos a baixar o preço, desde que paguem adiantado.",
+   "exemples": [
+    {
+     "en": "O que o senhor acharia de um desconto de 10 %?",
+     "fr": "Que diriez-vous d'une remise de 10 % ?"
+    },
+    {
+     "en": "Proponho que assinemos amanhã.",
+     "fr": "Je propose que nous signions demain."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "disposto a",
+     "fr": "prêt à",
+     "pron": "djish-posh-tou a"
+    },
+    {
+     "en": "desde que",
+     "fr": "à condition que",
+     "pron": "déj-dji ki"
+    },
+    {
+     "en": "contanto que",
+     "fr": "pourvu que",
+     "pron": "konn-tann-tou ki"
+    },
+    {
+     "en": "o desconto",
+     "fr": "la remise",
+     "pron": "désh-konn-tou"
+    },
+    {
+     "en": "o prazo",
+     "fr": "le délai",
+     "pron": "pra-zou"
+    },
+    {
+     "en": "o contrato",
+     "fr": "le contrat",
+     "pron": "konn-tra-tou"
+    },
+    {
+     "en": "assinar",
+     "fr": "signer",
+     "pron": "a-ssi-nar"
+    },
+    {
+     "en": "adiantado",
+     "fr": "d'avance",
+     "pron": "a-dji-ann-ta-dou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "O preço é de dois milhões de francos.",
+     "fr": "Le prix est de deux millions de francs."
+    },
+    {
+     "qui": "eleve",
+     "en": "O que o senhor acharia de um desconto de dez por cento?",
+     "fr": "Que diriez-vous d'une remise de dix pour cent ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Estaríamos dispostos, desde que o pedido seja grande.",
+     "fr": "Nous serions prêts, à condition que la commande soit importante."
+    },
+    {
+     "qui": "eleve",
+     "en": "Combinado. Proponho que assinemos o contrato na segunda.",
+     "fr": "Entendu. Je propose que nous signions le contrat lundi."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« desde que » (condition) + …",
+   "choix": [
+    "indicatif",
+    "subjonctif"
+   ],
+   "bonne": 1,
+   "explication": "condition."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nous serions prêts » =",
+   "choix": [
+    "Estaríamos dispostos",
+    "Estamos dispostos",
+    "Estaremos dispostos"
+   ],
+   "bonne": 0,
+   "explication": "conditionnel."
+  },
+  {
+   "type": "ordre",
+   "en": "Proponho que assinemos na segunda",
+   "fr": "Je propose que nous signions lundi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Que diriez-vous d'une remise ?",
+   "reponses": [
+    "O que o senhor acharia de um desconto?",
+    "O que a senhora acharia de um desconto?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Aceitamos, contanto que respeitem o prazo.",
+   "choix": [
+    "Nous acceptons, pourvu que vous respectiez le délai.",
+    "Nous refusons le délai.",
+    "Le délai est terminé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Estaríamos dispostos a negociar.",
+   "fr": "Nous serions prêts à négocier."
+  }
+ ]
+}

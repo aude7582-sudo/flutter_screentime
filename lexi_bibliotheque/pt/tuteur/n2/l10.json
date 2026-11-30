@@ -1,0 +1,160 @@
+{
+ "id": "pt-n2-l10",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 10,
+ "cecrl": "A2",
+ "titre": "Uma carta para um amigo",
+ "objectifs": [
+  "Écrire une petite lettre"
+ ],
+ "resume": "Querido Pedro, tudo bem? Ontem fui… Agora estou… No sábado vou…",
+ "devoir": "Écris une lettre de 80 mots à un ami brésilien.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Une lettre amicale commence par « Querido / Querida… » et finit par « Um abraço » ou « Beijos ». On raconte le passé (ontem fui), le présent (agora estudo) et les projets (vou…).",
+   "en": "Querida Ana, tudo bem?",
+   "exemples": [
+    {
+     "en": "Te escrevo de Abidjan.",
+     "fr": "Je t'écris d'Abidjan."
+    },
+    {
+     "en": "Um grande abraço!",
+     "fr": "Je t'embrasse fort !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "querido / querida",
+     "fr": "cher / chère",
+     "pron": "ké-ri-dou"
+    },
+    {
+     "en": "te escrevo",
+     "fr": "je t'écris",
+     "pron": "tchi ésh-kré-vou"
+    },
+    {
+     "en": "um abraço",
+     "fr": "je t'embrasse",
+     "pron": "oun a-bra-ssou"
+    },
+    {
+     "en": "beijos",
+     "fr": "bisous",
+     "pron": "béï-jouss"
+    },
+    {
+     "en": "a novidade",
+     "fr": "la nouvelle",
+     "pron": "no-vi-da-dji"
+    },
+    {
+     "en": "com saudade",
+     "fr": "avec nostalgie, tu me manques",
+     "pron": "konn saou-da-dji"
+    },
+    {
+     "en": "logo",
+     "fr": "bientôt",
+     "pron": "lo-gou"
+    },
+    {
+     "en": "responder",
+     "fr": "répondre",
+     "pron": "résh-ponn-dér"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Como você começa uma carta para um amigo?",
+     "fr": "Comment commences-tu une lettre à un ami ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Com « Querido » e o nome dele.",
+     "fr": "Avec « Querido » et son prénom."
+    },
+    {
+     "qui": "prof",
+     "en": "E como termina?",
+     "fr": "Et comment termines-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Com « Um abraço » e meu nome.",
+     "fr": "Avec « Um abraço » et mon prénom."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Pour une amie : …",
+   "choix": [
+    "Querido Ana",
+    "Querida Ana",
+    "Queridas Ana"
+   ],
+   "bonne": 1,
+   "explication": "féminin → querida."
+  },
+  {
+   "type": "qcm",
+   "question": "« Estou com saudade » =",
+   "choix": [
+    "Tu me manques",
+    "Je suis fatigué",
+    "Je suis content"
+   ],
+   "bonne": 0,
+   "explication": "saudade = le manque, la nostalgie."
+  },
+  {
+   "type": "ordre",
+   "en": "Te escrevo de Abidjan",
+   "fr": "Je t'écris d'Abidjan"
+  },
+  {
+   "type": "traduire",
+   "fr": "À bientôt !",
+   "reponses": [
+    "Até logo!",
+    "Até breve!"
+   ]
+  },
+  {
+   "type": "dictee",
+   "en": "Querido Pedro, ontem fui à praia com minha família. Hoje estudo português. No sábado vou visitar meus avós. Um abraço.",
+   "fr": "Cher Pedro, hier je suis allé à la plage avec ma famille. Aujourd'hui j'étudie le portugais. Samedi je vais rendre visite à mes grands-parents. Je t'embrasse.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Écris une lettre à un ami brésilien (60 à 80 mots).",
+   "consignes": [
+    "Commence par « Querido / Querida »",
+    "Raconte une chose d'hier",
+    "Dis ce que tu fais maintenant",
+    "Parle d'un projet (vou…)",
+    "Termine par « Um abraço »"
+   ],
+   "mots": [
+    "Querido",
+    "ontem",
+    "agora",
+    "vou",
+    "um abraço"
+   ],
+   "modele": "Querida Juliana, tudo bem? Te escrevo de Abidjan. Ontem fui ao mercado com minha mãe e comprei um vestido muito bonito. Agora estou estudando português com a Léxi. No mês que vem vou visitar meus avós na aldeia. Estou com saudade! Um abraço, Awa."
+  }
+ ]
+}

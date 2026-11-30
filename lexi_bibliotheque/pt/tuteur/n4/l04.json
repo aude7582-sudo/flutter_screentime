@@ -1,0 +1,150 @@
+{
+ "id": "pt-n4-l04",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 4,
+ "cecrl": "B2",
+ "titre": "Ele disse que…",
+ "objectifs": [
+  "Rapporter ce que quelqu'un a dit"
+ ],
+ "resume": "« Estou cansado » → Disse que estava cansado. « Venha » → Pediu que eu fosse.",
+ "devoir": "Rapporte une conversation de 5 répliques.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Au passé, les temps reculent : présent → imparfait, passé → plus-que-parfait (tinha feito), futur → conditionnel. Un ordre devient « pedir que + subjonctif imparfait ».",
+   "en": "Ele disse que viria amanhã.",
+   "exemples": [
+    {
+     "en": "« Tenho fome » → Disse que tinha fome.",
+     "fr": "« J'ai faim » → Il a dit qu'il avait faim."
+    },
+    {
+     "en": "« Estude » → Pediu que eu estudasse.",
+     "fr": "« Étudie » → Il m'a demandé d'étudier."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "dizer",
+     "fr": "dire",
+     "pron": "dji-zér"
+    },
+    {
+     "en": "perguntar se",
+     "fr": "demander si",
+     "pron": "pér-gounn-tar si"
+    },
+    {
+     "en": "pedir que",
+     "fr": "demander de",
+     "pron": "pé-djir ki"
+    },
+    {
+     "en": "responder",
+     "fr": "répondre",
+     "pron": "résh-ponn-dér"
+    },
+    {
+     "en": "explicar",
+     "fr": "expliquer",
+     "pron": "ésh-pli-kar"
+    },
+    {
+     "en": "prometer",
+     "fr": "promettre",
+     "pron": "pro-mé-tér"
+    },
+    {
+     "en": "acrescentar",
+     "fr": "ajouter",
+     "pron": "a-kréss-ssènn-tar"
+    },
+    {
+     "en": "segundo",
+     "fr": "selon",
+     "pron": "sé-gounn-dou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que sua mãe disse?",
+     "fr": "Qu'a dit ta mère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Disse que voltaria tarde e pediu que eu cozinhasse.",
+     "fr": "Elle a dit qu'elle rentrerait tard et m'a demandé de cuisiner."
+    },
+    {
+     "qui": "prof",
+     "en": "E seu irmão?",
+     "fr": "Et ton frère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Perguntou se eu tinha feito o dever.",
+     "fr": "Il m'a demandé si j'avais fait les devoirs."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Virei » → Disse que…",
+   "choix": [
+    "virá",
+    "viria",
+    "vem"
+   ],
+   "bonne": 1,
+   "explication": "futur → conditionnel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Me ajude » → Pediu que eu o…",
+   "choix": [
+    "ajudo",
+    "ajudasse",
+    "ajudarei"
+   ],
+   "bonne": 1,
+   "explication": "subj. imparfait."
+  },
+  {
+   "type": "ordre",
+   "en": "Ele perguntou se eu queria vir",
+   "fr": "Il m'a demandé si je voulais venir"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle a dit qu'elle était fatiguée.",
+   "reponses": [
+    "Ela disse que estava cansada.",
+    "Disse que estava cansada."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ele prometeu que ligaria.",
+   "choix": [
+    "Il a promis qu'il appellerait.",
+    "Il appelle maintenant.",
+    "Il n'a pas appelé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Minha professora disse que a prova seria fácil.",
+   "fr": "Ma professeure a dit que l'examen serait facile."
+  }
+ ]
+}

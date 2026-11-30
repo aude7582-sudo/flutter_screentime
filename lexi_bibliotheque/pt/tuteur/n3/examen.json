@@ -1,0 +1,135 @@
+{
+ "id": "pt-n3-examen",
+ "langue": "pt",
+ "niveau": 3,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Je ferai » =",
+   "choix": [
+    "fazerei",
+    "farei",
+    "faço"
+   ],
+   "bonne": 1,
+   "explication": "futur irrégulier."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'aimerais » =",
+   "choix": [
+    "gostaria",
+    "gostarei",
+    "gosto"
+   ],
+   "bonne": 0,
+   "explication": "conditionnel."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ quando o telefone tocou. » (je dormais)",
+   "choix": [
+    "Dormi",
+    "Dormia",
+    "Durmo"
+   ],
+   "bonne": 1,
+   "explication": "décor → imperfeito."
+  },
+  {
+   "type": "qcm",
+   "question": "« Espero que você ___ bem. »",
+   "choix": [
+    "está",
+    "esteja",
+    "estará"
+   ],
+   "bonne": 1,
+   "explication": "subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Não acho que ___ fácil. »",
+   "choix": [
+    "é",
+    "seja",
+    "será"
+   ],
+   "bonne": 1,
+   "explication": "doute → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Estudo ___ aprender. »",
+   "choix": [
+    "por",
+    "para"
+   ],
+   "bonne": 1,
+   "explication": "but."
+  },
+  {
+   "type": "qcm",
+   "question": "« La ville où je suis né » =",
+   "choix": [
+    "a cidade que nasci",
+    "a cidade onde nasci",
+    "a cidade quem nasci"
+   ],
+   "bonne": 1,
+   "explication": "onde."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ne jette pas » =",
+   "choix": [
+    "Não joga.",
+    "Não jogue.",
+    "Não jogar."
+   ],
+   "bonne": 1,
+   "explication": "impératif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Avez-vous… ? » (à un monsieur) =",
+   "choix": [
+    "Você tem…?",
+    "O senhor tem…?",
+    "Tens…?"
+   ],
+   "bonne": 1,
+   "explication": "o senhor."
+  },
+  {
+   "type": "qcm",
+   "question": "« Cordialement » =",
+   "choix": [
+    "Atenciosamente",
+    "Um abraço",
+    "Até logo"
+   ],
+   "bonne": 0,
+   "explication": "formel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Merci pour l'aide » =",
+   "choix": [
+    "Obrigado para a ajuda.",
+    "Obrigado pela ajuda.",
+    "Obrigado por a ajuda."
+   ],
+   "bonne": 1,
+   "explication": "por + a = pela."
+  },
+  {
+   "type": "traduire",
+   "fr": "J'espère que tu réussiras l'examen.",
+   "reponses": [
+    "Espero que você passe na prova."
+   ]
+  }
+ ]
+}

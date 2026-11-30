@@ -1,0 +1,150 @@
+{
+ "id": "pt-n5-l01",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 1,
+ "cecrl": "C1",
+ "titre": "Se eu tivesse sabido…",
+ "objectifs": [
+  "Exprimer un regret, une hypothèse dans le passé"
+ ],
+ "resume": "Se eu tivesse sabido, teria vindo. Quem dera eu tivesse estudado mais!",
+ "devoir": "Écris 5 regrets avec « Se eu tivesse… teria… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Hypothèse dans le passé : se + tivesse + participe, teria + participe. « Se eu tivesse estudado, teria passado. » Pour un regret : « Quem dera… » (si seulement…).",
+   "en": "Se eu tivesse saído mais cedo, não teria perdido o ônibus.",
+   "exemples": [
+    {
+     "en": "Quem dera você tivesse me contado!",
+     "fr": "Si seulement tu me l'avais dit !"
+    },
+    {
+     "en": "Eu teria preferido ficar.",
+     "fr": "J'aurais préféré rester."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "tivesse sabido",
+     "fr": "j'avais su (subj.)",
+     "pron": "tchi-vè-ssi sa-bi-dou"
+    },
+    {
+     "en": "teria vindo",
+     "fr": "je serais venu",
+     "pron": "té-ri-a vinn-dou"
+    },
+    {
+     "en": "arrepender-se",
+     "fr": "regretter",
+     "pron": "a-rré-pènn-dér-si"
+    },
+    {
+     "en": "a oportunidade",
+     "fr": "l'occasion",
+     "pron": "o-por-tou-ni-da-dji"
+    },
+    {
+     "en": "aproveitar",
+     "fr": "profiter de",
+     "pron": "a-pro-véï-tar"
+    },
+    {
+     "en": "a tempo",
+     "fr": "à temps",
+     "pron": "a tèmm-pou"
+    },
+    {
+     "en": "quem dera",
+     "fr": "si seulement",
+     "pron": "kèïn dè-ra"
+    },
+    {
+     "en": "lamentar",
+     "fr": "déplorer",
+     "pron": "la-mènn-tar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Você se arrepende de alguma coisa?",
+     "fr": "Regrettes-tu quelque chose ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Se eu tivesse aprendido português antes, teria aproveitado a bolsa para Lisboa.",
+     "fr": "Si j'avais appris le portugais plus tôt, j'aurais profité de la bourse pour Lisbonne."
+    },
+    {
+     "qui": "prof",
+     "en": "Nunca é tarde. Haverá outras oportunidades.",
+     "fr": "Il n'est jamais trop tard. Il y aura d'autres occasions."
+    },
+    {
+     "qui": "eleve",
+     "en": "A senhora tem razão. Quem dera alguém tivesse me falado antes!",
+     "fr": "Vous avez raison. Si seulement quelqu'un m'en avait parlé avant !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Si je l'avais su, je serais venu » =",
+   "choix": [
+    "Se eu teria sabido, tivesse vindo.",
+    "Se eu tivesse sabido, teria vindo.",
+    "Se eu sabia, vinha."
+   ],
+   "bonne": 1,
+   "explication": "tivesse / teria."
+  },
+  {
+   "type": "qcm",
+   "question": "« Si seulement… » =",
+   "choix": [
+    "Quem dera…",
+    "Quem sabe…",
+    "Quando…"
+   ],
+   "bonne": 0,
+   "explication": "quem dera."
+  },
+  {
+   "type": "ordre",
+   "en": "Se eu tivesse estudado teria passado",
+   "fr": "Si j'avais étudié j'aurais réussi"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aurais préféré rester.",
+   "reponses": [
+    "Eu teria preferido ficar.",
+    "Teria preferido ficar."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Se eu soubesse, não teria vindo.",
+   "choix": [
+    "Si j'avais su, je ne serais pas venu.",
+    "Je savais que tu viendrais.",
+    "Je viendrai demain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Se eu tivesse tido tempo, teria te ligado.",
+   "fr": "Si j'avais eu le temps, je t'aurais appelé."
+  }
+ ]
+}

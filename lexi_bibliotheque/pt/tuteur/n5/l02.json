@@ -1,0 +1,150 @@
+{
+ "id": "pt-n5-l02",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 2,
+ "cecrl": "C1",
+ "titre": "O infinitivo pessoal",
+ "objectifs": [
+  "Utiliser l'infinitif conjugué"
+ ],
+ "resume": "É importante estudarmos. Antes de vocês saírem, fechem a porta. Para eles entenderem…",
+ "devoir": "Écris 5 phrases avec l'infinitif personnel.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le portugais peut CONJUGUER l'infinitif ! eu falar, você falar, nós falarmos, eles falarem. On l'utilise quand le sujet est différent ou pour être plus clair : « É importante (nós) estudarmos » = il est important que nous étudiions.",
+   "en": "É importante estudarmos todos os dias.",
+   "exemples": [
+    {
+     "en": "Antes de vocês saírem, desliguem a luz.",
+     "fr": "Avant que vous sortiez, éteignez la lumière."
+    },
+    {
+     "en": "O professor explicou para os alunos entenderem.",
+     "fr": "Le professeur a expliqué pour que les élèves comprennent."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "falarmos",
+     "fr": "(que) nous parlions",
+     "pron": "fa-lar-mouss"
+    },
+    {
+     "en": "falarem",
+     "fr": "(qu')ils parlent",
+     "pron": "fa-la-rèïn"
+    },
+    {
+     "en": "saírem",
+     "fr": "(qu')ils sortent",
+     "pron": "sa-i-rèïn"
+    },
+    {
+     "en": "entenderem",
+     "fr": "(qu')ils comprennent",
+     "pron": "énn-ténn-dé-rèïn"
+    },
+    {
+     "en": "antes de",
+     "fr": "avant de",
+     "pron": "ann-tchiss dji"
+    },
+    {
+     "en": "depois de",
+     "fr": "après",
+     "pron": "dé-poïss dji"
+    },
+    {
+     "en": "sem",
+     "fr": "sans",
+     "pron": "sèïn"
+    },
+    {
+     "en": "ao + inf.",
+     "fr": "en / au moment de",
+     "pron": "aou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Por que você repete as palavras?",
+     "fr": "Pourquoi répètes-tu les mots ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Para não esquecermos! Eu e minha irmã estudamos juntas.",
+     "fr": "Pour que nous n'oubliions pas ! Ma sœur et moi étudions ensemble."
+    },
+    {
+     "qui": "prof",
+     "en": "Ótimo. E antes de vocês dormirem?",
+     "fr": "Super. Et avant que vous dormiez ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Depois de jantarmos, revisamos dez minutos.",
+     "fr": "Après avoir dîné, nous révisons dix minutes."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Il est important que nous étudiions » =",
+   "choix": [
+    "É importante estudamos.",
+    "É importante estudarmos.",
+    "É importante estudar-nós."
+   ],
+   "bonne": 1,
+   "explication": "infinitif personnel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Antes de eles ___ » (sortir)",
+   "choix": [
+    "saírem",
+    "saem",
+    "saíssem"
+   ],
+   "bonne": 0,
+   "explication": "infinitif personnel : saírem."
+  },
+  {
+   "type": "ordre",
+   "en": "É importante estudarmos todos os dias",
+   "fr": "Il est important que nous étudiions tous les jours"
+  },
+  {
+   "type": "traduire",
+   "fr": "Après avoir dîné, nous révisons.",
+   "reponses": [
+    "Depois de jantarmos, revisamos.",
+    "Depois de jantar, revisamos."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "O professor falou devagar para entendermos.",
+   "choix": [
+    "Le professeur a parlé lentement pour que nous comprenions.",
+    "Le professeur parle vite.",
+    "Nous avons compris le professeur."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "É melhor sairmos agora.",
+   "fr": "Il vaut mieux que nous partions maintenant."
+  }
+ ]
+}

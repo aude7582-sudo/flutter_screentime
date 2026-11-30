@@ -1,0 +1,150 @@
+{
+ "id": "pt-n5-l07",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 7,
+ "cecrl": "C1",
+ "titre": "Falar em público",
+ "objectifs": [
+  "Structurer un exposé oral"
+ ],
+ "resume": "Bom dia a todos. Hoje vou falar sobre… Para começar… Para terminar… Muito obrigado pela atenção.",
+ "devoir": "Prépare un exposé de 2 minutes sur ta ville.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un bon exposé : saluer, annoncer le sujet (hoje vou falar sobre), le plan (primeiro… depois… por fim), des exemples, une conclusion et remercier. On s'adresse au public avec « vocês ».",
+   "en": "Hoje vou falar sobre a minha cidade, Abidjan.",
+   "exemples": [
+    {
+     "en": "Como vocês podem ver nesta imagem…",
+     "fr": "Comme vous pouvez le voir sur cette image…"
+    },
+    {
+     "en": "Muito obrigado pela atenção.",
+     "fr": "Merci beaucoup de votre attention."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a apresentação",
+     "fr": "l'exposé",
+     "pron": "a-pré-zènn-ta-ssaon"
+    },
+    {
+     "en": "o público",
+     "fr": "le public",
+     "pron": "pou-bli-kou"
+    },
+    {
+     "en": "para começar",
+     "fr": "pour commencer",
+     "pron": "pa-ra ko-mé-ssar"
+    },
+    {
+     "en": "por fim",
+     "fr": "enfin",
+     "pron": "pour finn"
+    },
+    {
+     "en": "em seguida",
+     "fr": "ensuite",
+     "pron": "èïn sé-gui-da"
+    },
+    {
+     "en": "destacar",
+     "fr": "souligner",
+     "pron": "désh-ta-kar"
+    },
+    {
+     "en": "o slide",
+     "fr": "la diapositive",
+     "pron": "slaï-dji"
+    },
+    {
+     "en": "alguma pergunta?",
+     "fr": "des questions ?",
+     "pron": "al-gou-ma pér-gounn-ta"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Como você começa a sua apresentação?",
+     "fr": "Comment commences-tu ton exposé ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Bom dia a todos. Hoje vou falar sobre o cacau na Costa do Marfim.",
+     "fr": "Bonjour à tous. Aujourd'hui je vais vous parler du cacao en Côte d'Ivoire."
+    },
+    {
+     "qui": "prof",
+     "en": "E como termina?",
+     "fr": "Et comment termines-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Por fim, muito obrigado pela atenção. Alguma pergunta?",
+     "fr": "Enfin, merci beaucoup de votre attention. Des questions ?"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Enfin » (dernier point) =",
+   "choix": [
+    "por fim",
+    "por isso",
+    "no começo"
+   ],
+   "bonne": 0,
+   "explication": "por fim."
+  },
+  {
+   "type": "qcm",
+   "question": "« Merci de votre attention » =",
+   "choix": [
+    "Obrigado pela atenção.",
+    "Obrigado para atenção.",
+    "Obrigado da atenção."
+   ],
+   "bonne": 0,
+   "explication": "por + a = pela."
+  },
+  {
+   "type": "ordre",
+   "en": "Hoje vou falar sobre o cacau",
+   "fr": "Aujourd'hui je vais parler du cacao"
+  },
+  {
+   "type": "traduire",
+   "fr": "Comme vous pouvez le voir…",
+   "reponses": [
+    "Como vocês podem ver…",
+    "Como vocês podem ver"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Em seguida, vamos ver os números.",
+   "choix": [
+    "Ensuite, nous allons voir les chiffres.",
+    "Enfin, merci.",
+    "Pour commencer, bonjour."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "A Costa do Marfim é o maior produtor de cacau do mundo.",
+   "fr": "La Côte d'Ivoire est le plus grand producteur de cacao au monde."
+  }
+ ]
+}

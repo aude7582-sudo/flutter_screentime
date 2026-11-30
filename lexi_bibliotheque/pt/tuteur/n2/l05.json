@@ -1,0 +1,149 @@
+{
+ "id": "pt-n2-l05",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 5,
+ "cecrl": "A2",
+ "titre": "Onde fica?",
+ "objectifs": [
+  "Demander et indiquer le chemin"
+ ],
+ "resume": "Vire à direita. Siga em frente. O banco fica ao lado da farmácia.",
+ "devoir": "Explique le chemin de ta maison à l'école.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour un lieu fixe, on utilise « ficar » : Onde fica a farmácia? Pour indiquer : vire (tourne), siga (continue), atravesse (traverse), pegue (prends). à direita = à droite, à esquerda = à gauche, em frente = tout droit.",
+   "en": "Vire à esquerda e siga em frente.",
+   "exemples": [
+    {
+     "en": "Atravesse a rua.",
+     "fr": "Traverse la rue."
+    },
+    {
+     "en": "Pegue a primeira rua.",
+     "fr": "Prends la première rue."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "à direita",
+     "fr": "à droite",
+     "pron": "a dji-rèïta"
+    },
+    {
+     "en": "à esquerda",
+     "fr": "à gauche",
+     "pron": "a ésh-kér-da"
+    },
+    {
+     "en": "em frente",
+     "fr": "tout droit",
+     "pron": "èïn frènn-tchi"
+    },
+    {
+     "en": "ao lado de",
+     "fr": "à côté de",
+     "pron": "aou la-dou dji"
+    },
+    {
+     "en": "em frente a",
+     "fr": "en face de",
+     "pron": "èïn frènn-tchi a"
+    },
+    {
+     "en": "perto / longe",
+     "fr": "près / loin",
+     "pron": "pèr-tou / lonn-ji"
+    },
+    {
+     "en": "a farmácia",
+     "fr": "la pharmacie",
+     "pron": "far-ma-ssia"
+    },
+    {
+     "en": "a esquina",
+     "fr": "le coin",
+     "pron": "ésh-kina"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Com licença, onde fica a farmácia?",
+     "fr": "Excusez-moi, où est la pharmacie ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Siga em frente e vire à direita.",
+     "fr": "Continuez tout droit et tournez à droite."
+    },
+    {
+     "qui": "autre",
+     "en": "É longe?",
+     "fr": "C'est loin ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Não, é perto, em frente ao banco.",
+     "fr": "Non, c'est près, en face de la banque."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« à gauche » =",
+   "choix": [
+    "à direita",
+    "à esquerda",
+    "em frente"
+   ],
+   "bonne": 1,
+   "explication": "esquerda = gauche."
+  },
+  {
+   "type": "qcm",
+   "question": "« Où est la gare ? » =",
+   "choix": [
+    "Onde fica a estação?",
+    "Onde está estação?",
+    "Onde é a estação de?"
+   ],
+   "bonne": 0,
+   "explication": "ficar pour un lieu."
+  },
+  {
+   "type": "ordre",
+   "en": "A farmácia fica ao lado do banco",
+   "fr": "La pharmacie est à côté de la banque"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tourne à droite.",
+   "reponses": [
+    "Vire à direita."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "O mercado fica longe daqui.",
+   "choix": [
+    "Le marché est loin d'ici.",
+    "Le marché est à côté.",
+    "Le marché est fermé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Com licença, onde fica a estação?",
+   "fr": "Excusez-moi, où est la gare ?"
+  }
+ ]
+}

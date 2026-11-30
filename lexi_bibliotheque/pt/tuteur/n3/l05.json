@@ -1,0 +1,149 @@
+{
+ "id": "pt-n3-l05",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 5,
+ "cecrl": "B1",
+ "titre": "Eu acho que…",
+ "objectifs": [
+  "Donner son opinion"
+ ],
+ "resume": "Acho que é importante. Não acho que seja fácil. Concordo com você.",
+ "devoir": "Donne ton opinion sur les réseaux sociaux en 6 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Acho que / penso que + indicatif. Não acho que / duvido que + subjonctif. É importante que + subjonctif. « Concordo » = je suis d'accord.",
+   "en": "Acho que o português é útil.",
+   "exemples": [
+    {
+     "en": "Não acho que seja difícil.",
+     "fr": "Je ne crois pas que ce soit difficile."
+    },
+    {
+     "en": "É importante que você leia.",
+     "fr": "Il est important que tu lises."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "achar",
+     "fr": "trouver, penser",
+     "pron": "a-char"
+    },
+    {
+     "en": "concordar",
+     "fr": "être d'accord",
+     "pron": "konn-kor-dar"
+    },
+    {
+     "en": "discordar",
+     "fr": "ne pas être d'accord",
+     "pron": "djiss-kor-dar"
+    },
+    {
+     "en": "na minha opinião",
+     "fr": "à mon avis",
+     "pron": "na mi-gna o-pi-gnaon"
+    },
+    {
+     "en": "as redes sociais",
+     "fr": "les réseaux sociaux",
+     "pron": "ré-djiss so-ssiaïss"
+    },
+    {
+     "en": "útil",
+     "fr": "utile",
+     "pron": "ou-tchiou"
+    },
+    {
+     "en": "perigoso",
+     "fr": "dangereux",
+     "pron": "pé-ri-go-zou"
+    },
+    {
+     "en": "porém",
+     "fr": "cependant",
+     "pron": "po-rèïn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que você acha das redes sociais?",
+     "fr": "Que penses-tu des réseaux sociaux ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Acho que são úteis, mas a gente passa tempo demais nelas.",
+     "fr": "Je trouve qu'ils sont utiles, mais on y passe trop de temps."
+    },
+    {
+     "qui": "prof",
+     "en": "Concordo. Porém, não acho que sejam ruins.",
+     "fr": "Je suis d'accord. Cependant, je ne crois pas qu'ils soient mauvais."
+    },
+    {
+     "qui": "eleve",
+     "en": "É importante que a gente limite o tempo de tela.",
+     "fr": "Il est important qu'on limite le temps d'écran."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Não acho que ___ verdade. »",
+   "choix": [
+    "é",
+    "seja",
+    "será"
+   ],
+   "bonne": 1,
+   "explication": "não acho que + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Acho que ___ útil. »",
+   "choix": [
+    "é",
+    "seja"
+   ],
+   "bonne": 0,
+   "explication": "acho que + indicatif."
+  },
+  {
+   "type": "ordre",
+   "en": "Na minha opinião as redes sociais são úteis",
+   "fr": "À mon avis les réseaux sociaux sont utiles"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis d'accord avec toi.",
+   "reponses": [
+    "Concordo com você.",
+    "Eu concordo com você."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Duvido que seja perigoso.",
+   "choix": [
+    "Je doute que ce soit dangereux.",
+    "Je pense que c'est dangereux.",
+    "C'est très dangereux."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Acho que aprender línguas é importante.",
+   "fr": "Je trouve qu'apprendre des langues est important."
+  }
+ ]
+}

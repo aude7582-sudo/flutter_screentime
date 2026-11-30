@@ -1,0 +1,134 @@
+{
+ "id": "pt-n5-examen",
+ "langue": "pt",
+ "niveau": 5,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Si je l'avais su, je serais venu » =",
+   "choix": [
+    "Se eu tivesse sabido, teria vindo.",
+    "Se eu teria sabido, tivesse vindo.",
+    "Se eu sabia, vinha."
+   ],
+   "bonne": 0,
+   "explication": "tivesse / teria."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il est important que nous étudiions » =",
+   "choix": [
+    "É importante estudarmos.",
+    "É importante estudamos.",
+    "É importante estudar-nós."
+   ],
+   "bonne": 0,
+   "explication": "infinitif personnel."
+  },
+  {
+   "type": "qcm",
+   "question": "Registre soutenu :",
+   "choix": [
+    "tá ligado",
+    "cumpre salientar",
+    "cara"
+   ],
+   "bonne": 1,
+   "explication": "soutenu."
+  },
+  {
+   "type": "qcm",
+   "question": "« comme s'il savait » =",
+   "choix": [
+    "como se sabe",
+    "como se soubesse",
+    "como se saberia"
+   ],
+   "bonne": 1,
+   "explication": "como se + subj."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai beau étudier » =",
+   "choix": [
+    "Por mais que eu estude",
+    "Embora estudo",
+    "Muito estudo"
+   ],
+   "bonne": 0,
+   "explication": "por mais que."
+  },
+  {
+   "type": "qcm",
+   "question": "« la croissance » =",
+   "choix": [
+    "o crescimento",
+    "a crescida",
+    "o crescente"
+   ],
+   "bonne": 0,
+   "explication": "nominalisation."
+  },
+  {
+   "type": "qcm",
+   "question": "Auteur mozambicain :",
+   "choix": [
+    "Mia Couto",
+    "Machado de Assis",
+    "Saramago"
+   ],
+   "bonne": 0,
+   "explication": "Mia Couto."
+  },
+  {
+   "type": "qcm",
+   "question": "« desde que » (condition) + …",
+   "choix": [
+    "indicatif",
+    "subjonctif"
+   ],
+   "bonne": 1,
+   "explication": "condition."
+  },
+  {
+   "type": "qcm",
+   "question": "« esquisito » =",
+   "choix": [
+    "bizarre",
+    "exquis",
+    "esquissé"
+   ],
+   "bonne": 0,
+   "explication": "faux ami."
+  },
+  {
+   "type": "qcm",
+   "question": "« Poussez » =",
+   "choix": [
+    "Puxe",
+    "Empurre"
+   ],
+   "bonne": 1,
+   "explication": "empurrar."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ainda que » + …",
+   "choix": [
+    "indicatif",
+    "subjonctif"
+   ],
+   "bonne": 1,
+   "explication": "concession."
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aurais préféré rester.",
+   "reponses": [
+    "Eu teria preferido ficar.",
+    "Teria preferido ficar."
+   ]
+  }
+ ]
+}

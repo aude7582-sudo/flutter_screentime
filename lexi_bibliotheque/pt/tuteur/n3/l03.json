@@ -1,0 +1,151 @@
+{
+ "id": "pt-n3-l03",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 3,
+ "cecrl": "B1",
+ "titre": "Enquanto eu dormia…",
+ "objectifs": [
+  "Raconter une histoire au passé"
+ ],
+ "resume": "Enquanto eu dormia, o telefone tocou. Estava calor quando chegamos.",
+ "devoir": "Raconte une anecdote (décor à l'imparfait, actions au perfeito).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Décor et habitudes → imperfeito (estava cansado, chovia). Action précise et terminée → perfeito (chegou, tocou). Souvent : « Enquanto + imperfeito, perfeito ».",
+   "en": "Enquanto eu cozinhava, meu tio chegou.",
+   "exemples": [
+    {
+     "en": "Era noite e chovia.",
+     "fr": "Il faisait nuit et il pleuvait."
+    },
+    {
+     "en": "De repente, a luz acabou.",
+     "fr": "Soudain, il y a eu une coupure de courant."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "enquanto",
+     "fr": "pendant que",
+     "pron": "énn-kouann-tou"
+    },
+    {
+     "en": "de repente",
+     "fr": "soudain",
+     "pron": "dji ré-pènn-tchi"
+    },
+    {
+     "en": "tocar",
+     "fr": "sonner",
+     "pron": "to-kar"
+    },
+    {
+     "en": "chegar",
+     "fr": "arriver",
+     "pron": "ché-gar"
+    },
+    {
+     "en": "a luz",
+     "fr": "la lumière, le courant",
+     "pron": "louss"
+    },
+    {
+     "en": "levar um susto",
+     "fr": "avoir peur",
+     "pron": "lé-var oun sous-tou"
+    },
+    {
+     "en": "no final",
+     "fr": "à la fin",
+     "pron": "nou fi-naou"
+    },
+    {
+     "en": "então",
+     "fr": "alors",
+     "pron": "énn-taon"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que aconteceu ontem à noite?",
+     "fr": "Que s'est-il passé hier soir ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Eu estava em casa e via TV. De repente, a luz acabou.",
+     "fr": "J'étais à la maison et je regardais la télé. Soudain, il y a eu une coupure."
+    },
+    {
+     "qui": "prof",
+     "en": "E o que você fez?",
+     "fr": "Et qu'as-tu fait ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Acendi uma vela e liguei para minha mãe.",
+     "fr": "J'ai allumé une bougie et j'ai appelé ma mère."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Il pleuvait quand je suis sorti » =",
+   "choix": [
+    "Chovia quando saí.",
+    "Choveu quando saía.",
+    "Chove quando saí."
+   ],
+   "bonne": 0,
+   "explication": "décor → imperfeito."
+  },
+  {
+   "type": "qcm",
+   "question": "« De repente, o telefone ___. »",
+   "choix": [
+    "tocava",
+    "tocou",
+    "toca"
+   ],
+   "bonne": 1,
+   "explication": "action soudaine → perfeito."
+  },
+  {
+   "type": "ordre",
+   "en": "Enquanto eu estudava meu irmão chegou",
+   "fr": "Pendant que j'étudiais mon frère est arrivé"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il faisait beau.",
+   "reponses": [
+    "Fazia tempo bom.",
+    "O tempo estava bom.",
+    "Estava sol."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Quando cheguei, todos dormiam.",
+   "choix": [
+    "Quand je suis arrivé, tout le monde dormait.",
+    "Quand j'arrive, tout le monde dort.",
+    "Tout le monde est arrivé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Era um dia tranquilo quando, de repente, começou a chover.",
+   "fr": "C'était un jour calme quand, soudain, il a commencé à pleuvoir."
+  }
+ ]
+}

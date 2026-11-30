@@ -1,0 +1,152 @@
+{
+ "id": "pt-n4-l05",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 5,
+ "cecrl": "B2",
+ "titre": "Embora chova",
+ "objectifs": [
+  "Exprimer la concession",
+  "Relier ses idées"
+ ],
+ "resume": "Embora chova, vou sair. Apesar do calor, trabalhamos. No entanto, discordo.",
+ "devoir": "Écris un paragraphe « pour et contre » avec 4 connecteurs.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Embora » est TOUJOURS suivi du subjonctif (embora esteja cansado). « Mesmo que » + subjonctif (même si). « Apesar de » + nom / infinitif. « No entanto », « contudo », « porém » = cependant.",
+   "en": "Embora esteja cansado, vou estudar.",
+   "exemples": [
+    {
+     "en": "Apesar da chuva, saímos.",
+     "fr": "Malgré la pluie, nous sommes sortis."
+    },
+    {
+     "en": "Mesmo que seja difícil, vou tentar.",
+     "fr": "Même si c'est difficile, je vais essayer."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "embora",
+     "fr": "bien que",
+     "pron": "émm-bo-ra"
+    },
+    {
+     "en": "mesmo que",
+     "fr": "même si",
+     "pron": "méj-mou ki"
+    },
+    {
+     "en": "apesar de",
+     "fr": "malgré",
+     "pron": "a-pé-zar dji"
+    },
+    {
+     "en": "no entanto",
+     "fr": "cependant",
+     "pron": "nou énn-tann-tou"
+    },
+    {
+     "en": "além disso",
+     "fr": "de plus",
+     "pron": "a-lèïn dji-ssou"
+    },
+    {
+     "en": "portanto",
+     "fr": "donc",
+     "pron": "por-tann-tou"
+    },
+    {
+     "en": "por outro lado",
+     "fr": "d'un autre côté",
+     "pron": "pour o-trou la-dou"
+    },
+    {
+     "en": "contudo",
+     "fr": "toutefois",
+     "pron": "konn-tou-dou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Vale a pena estudar no exterior?",
+     "fr": "Est-ce que ça vaut la peine d'étudier à l'étranger ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Por um lado, você aprende muito. Por outro lado, é caro.",
+     "fr": "D'un côté, on apprend beaucoup. De l'autre, c'est cher."
+    },
+    {
+     "qui": "prof",
+     "en": "E você faria isso?",
+     "fr": "Et toi, tu le ferais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Mesmo que seja difícil, eu tentaria.",
+     "fr": "Même si c'est difficile, j'essaierais."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Bien qu'il pleuve » =",
+   "choix": [
+    "Embora chove",
+    "Embora chova",
+    "Apesar chove"
+   ],
+   "bonne": 1,
+   "explication": "embora + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Malgré la chaleur » =",
+   "choix": [
+    "Apesar do calor",
+    "Embora o calor",
+    "No entanto calor"
+   ],
+   "bonne": 0,
+   "explication": "apesar de + nom."
+  },
+  {
+   "type": "ordre",
+   "en": "Apesar da chuva fomos ao mercado",
+   "fr": "Malgré la pluie nous sommes allés au marché"
+  },
+  {
+   "type": "traduire",
+   "fr": "Cependant, je ne suis pas d'accord.",
+   "reponses": [
+    "No entanto, não concordo.",
+    "Porém, não concordo.",
+    "Contudo, não concordo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Embora seja tarde, continuamos trabalhando.",
+   "choix": [
+    "Bien qu'il soit tard, nous continuons à travailler.",
+    "Il est tôt, travaillons.",
+    "Nous avons arrêté."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Mesmo que seja difícil, não vou desistir.",
+   "fr": "Même si c'est difficile, je ne vais pas abandonner."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "pt-n3-l08",
+ "langue": "pt",
+ "niveau": 3,
+ "lecon": 8,
+ "cecrl": "B1",
+ "titre": "Cuidar do planeta",
+ "objectifs": [
+  "Parler de l'environnement",
+  "Donner des consignes"
+ ],
+ "resume": "Não jogue lixo. Vamos reciclar o plástico. Apague a luz, por favor.",
+ "devoir": "Écris 6 consignes pour protéger l'environnement dans ton école.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Impératif (você) = subjonctif : apague (éteins), feche (ferme), não jogue (ne jette pas). Pour « nous » : vamos + infinitif (vamos reciclar).",
+   "en": "Não jogue plástico na rua.",
+   "exemples": [
+    {
+     "en": "Vamos reciclar as garrafas.",
+     "fr": "Recyclons les bouteilles."
+    },
+    {
+     "en": "Feche a torneira, por favor.",
+     "fr": "Ferme le robinet, s'il te plaît."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o meio ambiente",
+     "fr": "l'environnement",
+     "pron": "méï-ou amm-bi-ènn-tchi"
+    },
+    {
+     "en": "o lixo",
+     "fr": "les déchets",
+     "pron": "li-chou"
+    },
+    {
+     "en": "reciclar",
+     "fr": "recycler",
+     "pron": "ré-ssi-klar"
+    },
+    {
+     "en": "o plástico",
+     "fr": "le plastique",
+     "pron": "plash-tchi-kou"
+    },
+    {
+     "en": "jogar",
+     "fr": "jeter",
+     "pron": "jo-gar"
+    },
+    {
+     "en": "economizar",
+     "fr": "économiser",
+     "pron": "é-ko-no-mi-zar"
+    },
+    {
+     "en": "a poluição",
+     "fr": "la pollution",
+     "pron": "po-loui-ssaon"
+    },
+    {
+     "en": "a árvore",
+     "fr": "l'arbre",
+     "pron": "ar-vo-ri"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que a gente pode fazer pelo meio ambiente?",
+     "fr": "Que peut-on faire pour l'environnement ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Vamos reciclar o plástico e plantar árvores.",
+     "fr": "Recyclons le plastique et plantons des arbres."
+    },
+    {
+     "qui": "prof",
+     "en": "E em casa?",
+     "fr": "Et à la maison ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Não deixe a luz acesa e economize água.",
+     "fr": "Ne laisse pas la lumière allumée et économise l'eau."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ne jette pas » =",
+   "choix": [
+    "Não joga.",
+    "Não jogue.",
+    "Não jogar."
+   ],
+   "bonne": 1,
+   "explication": "impératif = subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Recyclons » =",
+   "choix": [
+    "Reciclamos",
+    "Vamos reciclar",
+    "Reciclar"
+   ],
+   "bonne": 1,
+   "explication": "vamos + infinitif."
+  },
+  {
+   "type": "ordre",
+   "en": "Não jogue lixo na praia",
+   "fr": "Ne jette pas de déchets sur la plage"
+  },
+  {
+   "type": "traduire",
+   "fr": "Plantons des arbres.",
+   "reponses": [
+    "Vamos plantar árvores.",
+    "Plantemos árvores."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Apaguem a luz antes de sair.",
+   "choix": [
+    "Éteignez la lumière avant de sortir.",
+    "Allumez la lumière.",
+    "Ne sortez pas."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Vamos cuidar do nosso planeta.",
+   "fr": "Prenons soin de notre planète."
+  }
+ ]
+}

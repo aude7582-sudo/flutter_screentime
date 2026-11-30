@@ -1,0 +1,149 @@
+{
+ "id": "pt-n5-l03",
+ "langue": "pt",
+ "niveau": 5,
+ "lecon": 3,
+ "cecrl": "C1",
+ "titre": "Registros",
+ "objectifs": [
+  "Choisir le bon registre selon la situation"
+ ],
+ "resume": "Familiar: E aí, beleza? — Formal: Como vai o senhor? — Culto: Cumpre salientar que…",
+ "devoir": "Réécris un même message en 3 registres.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un locuteur C1 adapte son portugais : familier (E aí, cara? Tá ligado?), courant, et soutenu à l'écrit (cumpre salientar, no que diz respeito a, não resta dúvida de que).",
+   "en": "Cumpre salientar que a situação melhorou.",
+   "exemples": [
+    {
+     "en": "E aí, beleza?",
+     "fr": "Salut, ça va ? (familier)"
+    },
+    {
+     "en": "No que diz respeito ao seu pedido…",
+     "fr": "En ce qui concerne votre demande… (soutenu)"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "cumpre salientar",
+     "fr": "il convient de souligner",
+     "pron": "koumm-pri sa-li-ènn-tar"
+    },
+    {
+     "en": "não resta dúvida",
+     "fr": "il ne fait aucun doute",
+     "pron": "naon rèsh-ta dou-vi-da"
+    },
+    {
+     "en": "no que diz respeito a",
+     "fr": "en ce qui concerne",
+     "pron": "nou ki djiss résh-péï-tou a"
+    },
+    {
+     "en": "outrossim",
+     "fr": "de même (soutenu)",
+     "pron": "o-trou-ssinn"
+    },
+    {
+     "en": "cara",
+     "fr": "mec",
+     "pron": "ka-ra"
+    },
+    {
+     "en": "tá ligado?",
+     "fr": "tu captes ?",
+     "pron": "ta li-ga-dou"
+    },
+    {
+     "en": "trampo",
+     "fr": "boulot (familier)",
+     "pron": "tramm-pou"
+    },
+    {
+     "en": "a grana",
+     "fr": "le fric",
+     "pron": "gra-na"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Como você diria « estou cansado de trabalhar » a um amigo?",
+     "fr": "Comment dirais-tu « je suis fatigué de travailler » à un ami ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "« Cara, tô morto de tanto trampo ».",
+     "fr": "« Mec, je suis crevé à force de bosser »."
+    },
+    {
+     "qui": "prof",
+     "en": "E num relatório?",
+     "fr": "Et dans un rapport ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "« Cumpre salientar que a carga de trabalho é excessiva ».",
+     "fr": "« Il convient de souligner que la charge de travail est excessive »."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Registre soutenu :",
+   "choix": [
+    "tá ligado",
+    "não resta dúvida de que",
+    "cara"
+   ],
+   "bonne": 1,
+   "explication": "soutenu."
+  },
+  {
+   "type": "qcm",
+   "question": "« a grana » =",
+   "choix": [
+    "le fric",
+    "la graine",
+    "la grand-mère"
+   ],
+   "bonne": 0,
+   "explication": "familier : l'argent."
+  },
+  {
+   "type": "ordre",
+   "en": "Cumpre salientar que o projeto foi um sucesso",
+   "fr": "Il convient de souligner que le projet a été un succès"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il ne fait aucun doute que c'est important.",
+   "reponses": [
+    "Não resta dúvida de que é importante."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "No que diz respeito à sua pergunta, responderemos em breve.",
+   "choix": [
+    "En ce qui concerne votre question, nous répondrons bientôt.",
+    "Votre question est mauvaise.",
+    "Répondez vite."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Não resta dúvida de que o esforço vale a pena.",
+   "fr": "Il ne fait aucun doute que l'effort en vaut la peine."
+  }
+ ]
+}

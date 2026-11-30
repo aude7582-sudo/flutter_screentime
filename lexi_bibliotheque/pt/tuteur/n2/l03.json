@@ -1,0 +1,151 @@
+{
+ "id": "pt-n2-l03",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 3,
+ "cecrl": "A2",
+ "titre": "Vou viajar",
+ "objectifs": [
+  "Parler de ses projets"
+ ],
+ "resume": "Vou viajar. A gente vai visitar Grand-Bassam. O que você vai fazer amanhã?",
+ "devoir": "Écris 5 projets pour les prochaines vacances.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Futur proche : ir (vou, vai, vamos, vão) + infinitif, SANS préposition : Vou estudar = je vais étudier.",
+   "en": "Amanhã vou visitar minha avó.",
+   "exemples": [
+    {
+     "en": "Vamos viajar de avião.",
+     "fr": "Nous allons voyager en avion."
+    },
+    {
+     "en": "O que você vai fazer?",
+     "fr": "Que vas-tu faire ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "viajar",
+     "fr": "voyager",
+     "pron": "via-jar"
+    },
+    {
+     "en": "as férias",
+     "fr": "les vacances",
+     "pron": "fè-riass"
+    },
+    {
+     "en": "a praia",
+     "fr": "la plage",
+     "pron": "praï-a"
+    },
+    {
+     "en": "a passagem",
+     "fr": "le billet",
+     "pron": "pa-ssa-jèïn"
+    },
+    {
+     "en": "o ônibus",
+     "fr": "le bus",
+     "pron": "o-ni-bouss"
+    },
+    {
+     "en": "a mala",
+     "fr": "la valise",
+     "pron": "ma-la"
+    },
+    {
+     "en": "amanhã",
+     "fr": "demain",
+     "pron": "a-ma-gnan"
+    },
+    {
+     "en": "o ano que vem",
+     "fr": "l'année prochaine",
+     "pron": "ou anou ki vèïn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que você vai fazer nas férias?",
+     "fr": "Que vas-tu faire pendant les vacances ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Vou para a praia de Assinie com meus primos.",
+     "fr": "Je vais à la plage d'Assinie avec mes cousins."
+    },
+    {
+     "qui": "prof",
+     "en": "Vocês vão de ônibus?",
+     "fr": "Vous y allez en bus ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Vamos, e vamos levar uma mala grande.",
+     "fr": "Oui, et nous allons prendre une grande valise."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Eles ___ viajar. »",
+   "choix": [
+    "vai",
+    "vão",
+    "vamos"
+   ],
+   "bonne": 1,
+   "explication": "eles → vão."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je vais étudier » =",
+   "choix": [
+    "Vou a estudar.",
+    "Vou estudar.",
+    "Vou de estudar."
+   ],
+   "bonne": 1,
+   "explication": "pas de préposition."
+  },
+  {
+   "type": "ordre",
+   "en": "Vamos visitar Grand-Bassam amanhã",
+   "fr": "Nous allons visiter Grand-Bassam demain"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je vais voyager l'année prochaine.",
+   "reponses": [
+    "Vou viajar no ano que vem.",
+    "No ano que vem vou viajar.",
+    "Vou viajar ano que vem."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Você vai vir amanhã?",
+   "choix": [
+    "Tu vas venir demain ?",
+    "Tu es venu hier ?",
+    "Tu viens maintenant ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "No ano que vem vou viajar para o Brasil.",
+   "fr": "L'année prochaine je vais voyager au Brésil."
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "id": "pt-n4-examen",
+ "langue": "pt",
+ "niveau": 4,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Se eu ___ dinheiro, viajaria. »",
+   "choix": [
+    "teria",
+    "tivesse",
+    "tenho"
+   ],
+   "bonne": 1,
+   "explication": "se + subj. imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« Quando eu ___ grande, serei piloto. »",
+   "choix": [
+    "sou",
+    "for",
+    "seria"
+   ],
+   "bonne": 1,
+   "explication": "futur du subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Se você ___, me ligue. »",
+   "choix": [
+    "pode",
+    "puder",
+    "poderia"
+   ],
+   "bonne": 1,
+   "explication": "futur du subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il était déjà parti » =",
+   "choix": [
+    "já tinha saído",
+    "já saiu",
+    "já saía"
+   ],
+   "bonne": 0,
+   "explication": "plus-que-parfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« Virei » → Disse que…",
+   "choix": [
+    "virá",
+    "viria",
+    "vinha"
+   ],
+   "bonne": 1,
+   "explication": "conditionnel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Embora ___ tarde… »",
+   "choix": [
+    "é",
+    "seja",
+    "será"
+   ],
+   "bonne": 1,
+   "explication": "embora + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« On vend des maisons » =",
+   "choix": [
+    "Vende-se casas.",
+    "Vendem-se casas.",
+    "Vendemos-se casas."
+   ],
+   "bonne": 1,
+   "explication": "accord pluriel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ser moleza » =",
+   "choix": [
+    "être facile",
+    "être mou",
+    "être fatigué"
+   ],
+   "bonne": 0,
+   "explication": "expression."
+  },
+  {
+   "type": "qcm",
+   "question": "« le bus » au Portugal =",
+   "choix": [
+    "o ônibus",
+    "o autocarro",
+    "o comboio"
+   ],
+   "bonne": 1,
+   "explication": "autocarro."
+  },
+  {
+   "type": "qcm",
+   "question": "« Duvido que ___ verdade. »",
+   "choix": [
+    "é",
+    "seja"
+   ],
+   "bonne": 1,
+   "explication": "doute."
+  },
+  {
+   "type": "qcm",
+   "question": "« En somme » =",
+   "choix": [
+    "em suma",
+    "além disso",
+    "em primeiro lugar"
+   ],
+   "bonne": 0,
+   "explication": "conclusion."
+  },
+  {
+   "type": "traduire",
+   "fr": "Si j'étais riche, j'aiderais ma famille.",
+   "reponses": [
+    "Se eu fosse rico, ajudaria minha família.",
+    "Se eu fosse rica, ajudaria minha família."
+   ]
+  }
+ ]
+}

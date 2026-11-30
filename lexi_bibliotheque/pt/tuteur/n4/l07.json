@@ -1,0 +1,150 @@
+{
+ "id": "pt-n4-l07",
+ "langue": "pt",
+ "niveau": 4,
+ "lecon": 7,
+ "cecrl": "B2",
+ "titre": "Expressões brasileiras",
+ "objectifs": [
+  "Comprendre et utiliser des expressions courantes"
+ ],
+ "resume": "Custar os olhos da cara. Ser moleza. Pisar na bola. Dar um jeitinho.",
+ "devoir": "Écris une petite histoire avec 4 expressions.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Custar os olhos da cara » (coûter les yeux de la tête), « ser moleza » (être facile), « pisar na bola » (faire une gaffe), « dar um jeitinho » (trouver une solution, se débrouiller), « estar com a cabeça nas nuvens » (être dans la lune).",
+   "en": "Essa prova é moleza.",
+   "exemples": [
+    {
+     "en": "O celular custa os olhos da cara.",
+     "fr": "Le portable coûte les yeux de la tête."
+    },
+    {
+     "en": "A gente dá um jeitinho.",
+     "fr": "On va se débrouiller."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "moleza",
+     "fr": "facile, du gâteau",
+     "pron": "mo-lé-za"
+    },
+    {
+     "en": "pisar na bola",
+     "fr": "faire une gaffe",
+     "pron": "pi-zar na bo-la"
+    },
+    {
+     "en": "dar um jeitinho",
+     "fr": "se débrouiller",
+     "pron": "dar oun jéï-tchi-gnou"
+    },
+    {
+     "en": "cair a ficha",
+     "fr": "comprendre enfin",
+     "pron": "ka-ir a fi-cha"
+    },
+    {
+     "en": "dar uma mão",
+     "fr": "donner un coup de main",
+     "pron": "dar ouma maon"
+    },
+    {
+     "en": "falar pelos cotovelos",
+     "fr": "parler sans arrêt",
+     "pron": "fa-lar pé-louss ko-to-vè-louss"
+    },
+    {
+     "en": "estar morto de cansaço",
+     "fr": "être mort de fatigue",
+     "pron": "ésh-tar mor-tou dji kann-ssa-ssou"
+    },
+    {
+     "en": "que legal!",
+     "fr": "trop bien !",
+     "pron": "ki lé-gaou"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Por que você está morto de cansaço?",
+     "fr": "Pourquoi es-tu mort de fatigue ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Ontem dei uma mão para meu tio na mudança, o dia todo.",
+     "fr": "Hier j'ai donné un coup de main à mon oncle pour son déménagement, toute la journée."
+    },
+    {
+     "qui": "prof",
+     "en": "Não pise na bola, amanhã tem prova!",
+     "fr": "Ne fais pas de gaffe, demain il y a un examen !"
+    },
+    {
+     "qui": "eleve",
+     "en": "Relaxa, vai ser moleza.",
+     "fr": "Tranquille, ce sera du gâteau."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Pisar na bola » =",
+   "choix": [
+    "faire une gaffe",
+    "jouer au foot",
+    "danser"
+   ],
+   "bonne": 0,
+   "explication": "faire une erreur."
+  },
+  {
+   "type": "qcm",
+   "question": "« Caiu a ficha! » =",
+   "choix": [
+    "J'ai enfin compris !",
+    "J'ai perdu mon jeton !",
+    "Je suis tombé !"
+   ],
+   "bonne": 0,
+   "explication": "comprendre enfin."
+  },
+  {
+   "type": "ordre",
+   "en": "Esse exercício é moleza",
+   "fr": "Cet exercice est très facile"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tu me donnes un coup de main ?",
+   "reponses": [
+    "Você me dá uma mão?",
+    "Me dá uma mão?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ela fala pelos cotovelos.",
+   "choix": [
+    "Elle parle sans arrêt.",
+    "Elle a mal au coude.",
+    "Elle ne parle pas."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "No Brasil, a gente sempre dá um jeitinho.",
+   "fr": "Au Brésil, on se débrouille toujours."
+  }
+ ]
+}

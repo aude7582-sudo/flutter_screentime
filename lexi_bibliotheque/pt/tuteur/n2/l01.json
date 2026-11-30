@@ -1,0 +1,151 @@
+{
+ "id": "pt-n2-l01",
+ "langue": "pt",
+ "niveau": 2,
+ "lecon": 1,
+ "cecrl": "A2",
+ "titre": "Minha rotina",
+ "objectifs": [
+  "Raconter sa routine",
+  "Utiliser les verbes pronominaux"
+ ],
+ "resume": "Eu me levanto às seis. Me arrumo e tomo café. A gente se deita cedo.",
+ "devoir": "Écris ta routine du matin en 6 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Au Brésil, le pronom se place souvent AVANT le verbe : eu me levanto, você se levanta, nós nos levantamos, eles se levantam. Dans la conversation, on dit souvent « a gente » pour « nous » (verbe au singulier) : a gente se levanta.",
+   "en": "Eu me levanto às seis.",
+   "exemples": [
+    {
+     "en": "Eu me arrumo rápido.",
+     "fr": "Je me prépare vite."
+    },
+    {
+     "en": "A gente se deita às dez.",
+     "fr": "On se couche à dix heures."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "levantar-se",
+     "fr": "se lever",
+     "pron": "lé-vann-tar-si"
+    },
+    {
+     "en": "tomar banho",
+     "fr": "se doucher",
+     "pron": "to-mar ba-gnou"
+    },
+    {
+     "en": "vestir-se",
+     "fr": "s'habiller",
+     "pron": "vésh-tchir-si"
+    },
+    {
+     "en": "deitar-se",
+     "fr": "se coucher",
+     "pron": "déï-tar-si"
+    },
+    {
+     "en": "escovar os dentes",
+     "fr": "se brosser les dents",
+     "pron": "ésh-ko-var ouss dénn-tchiss"
+    },
+    {
+     "en": "arrumar-se",
+     "fr": "se préparer",
+     "pron": "a-rrou-mar-si"
+    },
+    {
+     "en": "cedo",
+     "fr": "tôt",
+     "pron": "sé-dou"
+    },
+    {
+     "en": "tarde",
+     "fr": "tard",
+     "pron": "tar-dji"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "A que horas você se levanta?",
+     "fr": "À quelle heure te lèves-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Eu me levanto às seis, tomo banho e me visto.",
+     "fr": "Je me lève à six heures, je me douche et je m'habille."
+    },
+    {
+     "qui": "prof",
+     "en": "E você se deita tarde?",
+     "fr": "Et tu te couches tard ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Não, me deito cedo, às dez.",
+     "fr": "Non, je me couche tôt, à dix heures."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Nous nous levons » =",
+   "choix": [
+    "nós nos levantamos",
+    "nós se levantamos",
+    "nós levantamos-se"
+   ],
+   "bonne": 0,
+   "explication": "nós → nos."
+  },
+  {
+   "type": "qcm",
+   "question": "« a gente » veut dire…",
+   "choix": [
+    "les gens",
+    "on / nous",
+    "la personne"
+   ],
+   "bonne": 1,
+   "explication": "a gente = on."
+  },
+  {
+   "type": "ordre",
+   "en": "Eu escovo os dentes depois do café",
+   "fr": "Je me brosse les dents après le petit-déjeuner"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je me lève tôt.",
+   "reponses": [
+    "Eu me levanto cedo.",
+    "Me levanto cedo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Minha irmã se arruma muito.",
+   "choix": [
+    "Ma sœur se prépare beaucoup.",
+    "Ma sœur dort beaucoup.",
+    "Ma sœur travaille beaucoup."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Eu me levanto, tomo banho e me visto.",
+   "fr": "Je me lève, je me douche et je m'habille."
+  }
+ ]
+}
