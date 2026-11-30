@@ -1,0 +1,754 @@
+{
+ "langue": "en",
+ "niveaux": [
+  {
+   "id": "facile",
+   "nom": "Facile",
+   "scenes": [
+    {
+     "titre": "Nice to meet you",
+     "emoji": "👋",
+     "profs": [
+      "kenza",
+      "kevin"
+     ],
+     "lignes": [
+      {
+       "qui": "kevin",
+       "en": "Hi! My name is Kevin. What's your name?",
+       "fr": "Salut ! Je m'appelle Kevin. Comment tu t'appelles ?"
+      },
+      {
+       "qui": "kenza",
+       "en": "Hello Kevin! I'm Kenza. Nice to meet you.",
+       "fr": "Bonjour Kevin ! Je suis Kenza. Enchantée."
+      },
+      {
+       "qui": "kevin",
+       "en": "Nice to meet you too. Where are you from?",
+       "fr": "Enchanté aussi. Tu viens d'où ?"
+      },
+      {
+       "qui": "kenza",
+       "en": "I'm from Abidjan. And you?",
+       "fr": "Je viens d'Abidjan. Et toi ?"
+      },
+      {
+       "qui": "kevin",
+       "en": "I'm from Bouaké. How old are you?",
+       "fr": "Je viens de Bouaké. Tu as quel âge ?"
+      },
+      {
+       "qui": "kenza",
+       "en": "I'm eighteen. I'm a student.",
+       "fr": "J'ai dix-huit ans. Je suis étudiante."
+      },
+      {
+       "qui": "kevin",
+       "en": "Me too! See you tomorrow, Kenza.",
+       "fr": "Moi aussi ! À demain, Kenza."
+      },
+      {
+       "qui": "kenza",
+       "en": "See you tomorrow!",
+       "fr": "À demain !"
+      }
+     ]
+    },
+    {
+     "titre": "At the market",
+     "emoji": "🛒",
+     "profs": [
+      "kenza",
+      "kevin"
+     ],
+     "lignes": [
+      {
+       "qui": "kenza",
+       "en": "Good morning! How much are the mangoes?",
+       "fr": "Bonjour ! Combien coûtent les mangues ?"
+      },
+      {
+       "qui": "kevin",
+       "en": "They are five hundred francs for three.",
+       "fr": "Elles sont à cinq cents francs les trois."
+      },
+      {
+       "qui": "kenza",
+       "en": "Okay. I'd like six mangoes, please.",
+       "fr": "D'accord. Je voudrais six mangues, s'il vous plaît."
+      },
+      {
+       "qui": "kevin",
+       "en": "Here you are. Anything else?",
+       "fr": "Voilà. Autre chose ?"
+      },
+      {
+       "qui": "kenza",
+       "en": "Yes, some bananas, please.",
+       "fr": "Oui, des bananes, s'il vous plaît."
+      },
+      {
+       "qui": "kevin",
+       "en": "That's one thousand five hundred francs.",
+       "fr": "Ça fait mille cinq cents francs."
+      },
+      {
+       "qui": "kenza",
+       "en": "Here you go. Thank you very much!",
+       "fr": "Tenez. Merci beaucoup !"
+      },
+      {
+       "qui": "kevin",
+       "en": "You're welcome. Have a nice day!",
+       "fr": "De rien. Bonne journée !"
+      }
+     ]
+    },
+    {
+     "titre": "My family",
+     "emoji": "👨‍👩‍👧",
+     "profs": [
+      "lexi",
+      "koko"
+     ],
+     "lignes": [
+      {
+       "qui": "koko",
+       "en": "Léxi, do you have brothers and sisters?",
+       "fr": "Léxi, tu as des frères et sœurs ?"
+      },
+      {
+       "qui": "lexi",
+       "en": "Yes! I have two sisters and one brother.",
+       "fr": "Oui ! J'ai deux sœurs et un frère."
+      },
+      {
+       "qui": "koko",
+       "en": "Wow! What's your brother's name?",
+       "fr": "Waouh ! Comment s'appelle ton frère ?"
+      },
+      {
+       "qui": "lexi",
+       "en": "His name is Max. He is very funny.",
+       "fr": "Il s'appelle Max. Il est très drôle."
+      },
+      {
+       "qui": "koko",
+       "en": "And your mother? What does she do?",
+       "fr": "Et ta mère ? Que fait-elle ?"
+      },
+      {
+       "qui": "lexi",
+       "en": "She is a teacher. She loves books.",
+       "fr": "Elle est enseignante. Elle adore les livres."
+      },
+      {
+       "qui": "koko",
+       "en": "I love books too!",
+       "fr": "J'adore les livres aussi !"
+      }
+     ]
+    },
+    {
+     "titre": "What time is it?",
+     "emoji": "⏰",
+     "profs": [
+      "lexi",
+      "koko"
+     ],
+     "lignes": [
+      {
+       "qui": "lexi",
+       "en": "Koko, what time is it?",
+       "fr": "Koko, quelle heure est-il ?"
+      },
+      {
+       "qui": "koko",
+       "en": "It's seven o'clock.",
+       "fr": "Il est sept heures."
+      },
+      {
+       "qui": "lexi",
+       "en": "Oh no! I'm late for school!",
+       "fr": "Oh non ! Je suis en retard pour l'école !"
+      },
+      {
+       "qui": "koko",
+       "en": "Hurry up! Take your bag.",
+       "fr": "Dépêche-toi ! Prends ton sac."
+      },
+      {
+       "qui": "lexi",
+       "en": "Where is my phone?",
+       "fr": "Où est mon téléphone ?"
+      },
+      {
+       "qui": "koko",
+       "en": "It's on the table.",
+       "fr": "Il est sur la table."
+      },
+      {
+       "qui": "lexi",
+       "en": "Thanks, Koko! Bye!",
+       "fr": "Merci, Koko ! Au revoir !"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intermediaire",
+   "nom": "Intermédiaire",
+   "scenes": [
+    {
+     "titre": "On the phone",
+     "emoji": "📞",
+     "profs": [
+      "zeynab",
+      "abdul"
+     ],
+     "lignes": [
+      {
+       "qui": "abdul",
+       "en": "Hello, can I speak to Zeynab, please?",
+       "fr": "Allô, puis-je parler à Zeynab, s'il vous plaît ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "Speaking! Who's calling?",
+       "fr": "C'est moi ! Qui est à l'appareil ?"
+      },
+      {
+       "qui": "abdul",
+       "en": "It's Abdul. Are you free this Saturday?",
+       "fr": "C'est Abdul. Tu es libre ce samedi ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "I think so. Why?",
+       "fr": "Je crois que oui. Pourquoi ?"
+      },
+      {
+       "qui": "abdul",
+       "en": "We're going to the beach in Grand-Bassam. Would you like to come?",
+       "fr": "On va à la plage à Grand-Bassam. Tu veux venir ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "I'd love to! What time are you leaving?",
+       "fr": "Avec plaisir ! Vous partez à quelle heure ?"
+      },
+      {
+       "qui": "abdul",
+       "en": "At nine in the morning. I'll pick you up.",
+       "fr": "À neuf heures du matin. Je passe te chercher."
+      },
+      {
+       "qui": "zeynab",
+       "en": "Perfect. See you on Saturday!",
+       "fr": "Parfait. À samedi !"
+      }
+     ]
+    },
+    {
+     "titre": "At the restaurant",
+     "emoji": "🍽️",
+     "profs": [
+      "zeynab",
+      "doudou"
+     ],
+     "lignes": [
+      {
+       "qui": "doudou",
+       "en": "Good evening! Are you ready to order?",
+       "fr": "Bonsoir ! Vous êtes prête à commander ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "Yes. I'd like the grilled fish with attiéké, please.",
+       "fr": "Oui. Je voudrais le poisson braisé avec de l'attiéké, s'il vous plaît."
+      },
+      {
+       "qui": "doudou",
+       "en": "Good choice. And to drink?",
+       "fr": "Bon choix. Et comme boisson ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "A glass of bissap juice, please.",
+       "fr": "Un verre de jus de bissap, s'il vous plaît."
+      },
+      {
+       "qui": "doudou",
+       "en": "Would you like a dessert?",
+       "fr": "Vous voulez un dessert ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "No, thank you. Can I have the bill, please?",
+       "fr": "Non, merci. Je peux avoir l'addition, s'il vous plaît ?"
+      },
+      {
+       "qui": "doudou",
+       "en": "Of course. You can pay by mobile money.",
+       "fr": "Bien sûr. Vous pouvez payer par mobile money."
+      }
+     ]
+    },
+    {
+     "titre": "Last weekend",
+     "emoji": "🎉",
+     "profs": [
+      "zeynab",
+      "abdul"
+     ],
+     "lignes": [
+      {
+       "qui": "zeynab",
+       "en": "What did you do last weekend?",
+       "fr": "Qu'est-ce que tu as fait le week-end dernier ?"
+      },
+      {
+       "qui": "abdul",
+       "en": "I went to my cousin's wedding. It was amazing!",
+       "fr": "Je suis allé au mariage de mon cousin. C'était génial !"
+      },
+      {
+       "qui": "zeynab",
+       "en": "Really? Did you dance a lot?",
+       "fr": "Vraiment ? Tu as beaucoup dansé ?"
+      },
+      {
+       "qui": "abdul",
+       "en": "All night! And you?",
+       "fr": "Toute la nuit ! Et toi ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "I stayed at home and watched a series.",
+       "fr": "Je suis restée à la maison et j'ai regardé une série."
+      },
+      {
+       "qui": "abdul",
+       "en": "Was it good?",
+       "fr": "C'était bien ?"
+      },
+      {
+       "qui": "zeynab",
+       "en": "Yes, but I was tired on Monday!",
+       "fr": "Oui, mais j'étais fatiguée lundi !"
+      }
+     ]
+    },
+    {
+     "titre": "Asking the way",
+     "emoji": "🗺️",
+     "profs": [
+      "abdul",
+      "doudou"
+     ],
+     "lignes": [
+      {
+       "qui": "abdul",
+       "en": "Excuse me, how do I get to the post office?",
+       "fr": "Excusez-moi, comment aller à la poste ?"
+      },
+      {
+       "qui": "doudou",
+       "en": "Go straight on and turn left at the roundabout.",
+       "fr": "Allez tout droit et tournez à gauche au rond-point."
+      },
+      {
+       "qui": "abdul",
+       "en": "Is it far from here?",
+       "fr": "C'est loin d'ici ?"
+      },
+      {
+       "qui": "doudou",
+       "en": "No, it's about five minutes on foot.",
+       "fr": "Non, c'est à environ cinq minutes à pied."
+      },
+      {
+       "qui": "abdul",
+       "en": "Is it next to the bank?",
+       "fr": "C'est à côté de la banque ?"
+      },
+      {
+       "qui": "doudou",
+       "en": "Yes, it's opposite the pharmacy.",
+       "fr": "Oui, c'est en face de la pharmacie."
+      },
+      {
+       "qui": "abdul",
+       "en": "Thank you so much!",
+       "fr": "Merci beaucoup !"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "difficile",
+   "nom": "Difficile",
+   "scenes": [
+    {
+     "titre": "Job interview",
+     "emoji": "💼",
+     "profs": [
+      "letty",
+      "narcisse"
+     ],
+     "lignes": [
+      {
+       "qui": "narcisse",
+       "en": "Good morning, Letty. Please, have a seat.",
+       "fr": "Bonjour Letty. Asseyez-vous, je vous en prie."
+      },
+      {
+       "qui": "letty",
+       "en": "Thank you. I'm very happy to be here.",
+       "fr": "Merci. Je suis très heureuse d'être ici."
+      },
+      {
+       "qui": "narcisse",
+       "en": "Could you tell me a little about yourself?",
+       "fr": "Pourriez-vous me parler un peu de vous ?"
+      },
+      {
+       "qui": "letty",
+       "en": "I've been working in marketing for three years.",
+       "fr": "Je travaille dans le marketing depuis trois ans."
+      },
+      {
+       "qui": "narcisse",
+       "en": "Why do you want to join our company?",
+       "fr": "Pourquoi voulez-vous rejoindre notre entreprise ?"
+      },
+      {
+       "qui": "letty",
+       "en": "Because I admire your projects, and I'd like to grow with your team.",
+       "fr": "Parce que j'admire vos projets et j'aimerais évoluer avec votre équipe."
+      },
+      {
+       "qui": "narcisse",
+       "en": "What would you say is your greatest strength?",
+       "fr": "Quelle serait votre plus grande qualité ?"
+      },
+      {
+       "qui": "letty",
+       "en": "I'm organised, and I never give up.",
+       "fr": "Je suis organisée et je n'abandonne jamais."
+      },
+      {
+       "qui": "narcisse",
+       "en": "Great. We'll let you know by Friday.",
+       "fr": "Très bien. Nous vous répondrons d'ici vendredi."
+      }
+     ]
+    },
+    {
+     "titre": "A travel problem",
+     "emoji": "✈️",
+     "profs": [
+      "letty",
+      "narcisse"
+     ],
+     "lignes": [
+      {
+       "qui": "letty",
+       "en": "Excuse me, my flight to Accra has been cancelled.",
+       "fr": "Excusez-moi, mon vol pour Accra a été annulé."
+      },
+      {
+       "qui": "narcisse",
+       "en": "I'm sorry about that. Let me check the next flight.",
+       "fr": "J'en suis désolé. Laissez-moi vérifier le prochain vol."
+      },
+      {
+       "qui": "letty",
+       "en": "I have an important meeting tomorrow morning.",
+       "fr": "J'ai une réunion importante demain matin."
+      },
+      {
+       "qui": "narcisse",
+       "en": "There's a flight at eleven tonight. Would that suit you?",
+       "fr": "Il y a un vol à vingt-trois heures. Cela vous conviendrait ?"
+      },
+      {
+       "qui": "letty",
+       "en": "Yes, that would be perfect. What about my luggage?",
+       "fr": "Oui, ce serait parfait. Et mes bagages ?"
+      },
+      {
+       "qui": "narcisse",
+       "en": "It will be transferred automatically.",
+       "fr": "Ils seront transférés automatiquement."
+      },
+      {
+       "qui": "letty",
+       "en": "Thank you for your help.",
+       "fr": "Merci pour votre aide."
+      }
+     ]
+    },
+    {
+     "titre": "Giving your opinion",
+     "emoji": "💬",
+     "profs": [
+      "letty",
+      "narcisse"
+     ],
+     "lignes": [
+      {
+       "qui": "narcisse",
+       "en": "Do you think students should use phones at school?",
+       "fr": "Tu penses que les élèves devraient utiliser leur téléphone à l'école ?"
+      },
+      {
+       "qui": "letty",
+       "en": "In my opinion, phones can be useful for learning.",
+       "fr": "À mon avis, les téléphones peuvent être utiles pour apprendre."
+      },
+      {
+       "qui": "narcisse",
+       "en": "I see your point, but they can also be a distraction.",
+       "fr": "Je comprends, mais ils peuvent aussi distraire."
+      },
+      {
+       "qui": "letty",
+       "en": "That's true. Maybe we need clear rules.",
+       "fr": "C'est vrai. Il faut peut-être des règles claires."
+      },
+      {
+       "qui": "narcisse",
+       "en": "I agree. For example, no social media during lessons.",
+       "fr": "Je suis d'accord. Par exemple, pas de réseaux sociaux en cours."
+      },
+      {
+       "qui": "letty",
+       "en": "Exactly. Apps like Léxi could help!",
+       "fr": "Exactement. Des applis comme Léxi pourraient aider !"
+      }
+     ]
+    },
+    {
+     "titre": "When I was a child",
+     "emoji": "🧒",
+     "profs": [
+      "letty",
+      "narcisse"
+     ],
+     "lignes": [
+      {
+       "qui": "letty",
+       "en": "When I was a child, I used to climb mango trees.",
+       "fr": "Quand j'étais enfant, je grimpais aux manguiers."
+      },
+      {
+       "qui": "narcisse",
+       "en": "Really? I used to play football in the street every evening.",
+       "fr": "Vraiment ? Moi, je jouais au foot dans la rue tous les soirs."
+      },
+      {
+       "qui": "letty",
+       "en": "Did your parents let you stay out late?",
+       "fr": "Tes parents te laissaient rentrer tard ?"
+      },
+      {
+       "qui": "narcisse",
+       "en": "No! My mother always called me before it got dark.",
+       "fr": "Non ! Ma mère m'appelait toujours avant la nuit."
+      },
+      {
+       "qui": "letty",
+       "en": "Mine too. Those were good times.",
+       "fr": "La mienne aussi. C'était le bon temps."
+      },
+      {
+       "qui": "narcisse",
+       "en": "If I could go back, I would do it all again.",
+       "fr": "Si je pouvais revenir en arrière, je referais tout."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "expert",
+   "nom": "Expert",
+   "scenes": [
+    {
+     "titre": "The negotiation",
+     "emoji": "🤝",
+     "profs": [
+      "malika",
+      "malik"
+     ],
+     "lignes": [
+      {
+       "qui": "malik",
+       "en": "Thank you for coming. Shall we get straight to the point?",
+       "fr": "Merci d'être venue. On va droit au but ?"
+      },
+      {
+       "qui": "malika",
+       "en": "Please. We're interested in your offer, but the price is a little high.",
+       "fr": "Je vous en prie. Votre offre nous intéresse, mais le prix est un peu élevé."
+      },
+      {
+       "qui": "malik",
+       "en": "I understand. What figure did you have in mind?",
+       "fr": "Je comprends. Quel montant aviez-vous en tête ?"
+      },
+      {
+       "qui": "malika",
+       "en": "If you could lower it by ten percent, we would sign today.",
+       "fr": "Si vous pouviez le baisser de dix pour cent, nous signerions aujourd'hui."
+      },
+      {
+       "qui": "malik",
+       "en": "Ten percent is a lot. How about seven, with faster delivery?",
+       "fr": "Dix pour cent, c'est beaucoup. Que diriez-vous de sept, avec une livraison plus rapide ?"
+      },
+      {
+       "qui": "malika",
+       "en": "That sounds reasonable. Let's meet halfway at eight.",
+       "fr": "Cela semble raisonnable. Coupons la poire en deux : huit."
+      },
+      {
+       "qui": "malik",
+       "en": "Deal. I'll have the contract ready by this afternoon.",
+       "fr": "Marché conclu. Le contrat sera prêt cet après-midi."
+      }
+     ]
+    },
+    {
+     "titre": "Public speaking",
+     "emoji": "🎤",
+     "profs": [
+      "karine",
+      "sagesse"
+     ],
+     "lignes": [
+      {
+       "qui": "sagesse",
+       "en": "Karine, you look nervous. Is it your speech?",
+       "fr": "Karine, tu as l'air nerveuse. C'est ton discours ?"
+      },
+      {
+       "qui": "karine",
+       "en": "Yes. Never have I spoken in front of so many people.",
+       "fr": "Oui. Jamais je n'ai parlé devant autant de monde."
+      },
+      {
+       "qui": "sagesse",
+       "en": "Remember: the audience wants you to succeed.",
+       "fr": "Souviens-toi : le public veut que tu réussisses."
+      },
+      {
+       "qui": "karine",
+       "en": "What if I forget what I have to say?",
+       "fr": "Et si j'oublie ce que je dois dire ?"
+      },
+      {
+       "qui": "sagesse",
+       "en": "Then pause, breathe, and look at your notes. Silence is powerful.",
+       "fr": "Alors fais une pause, respire et regarde tes notes. Le silence est puissant."
+      },
+      {
+       "qui": "karine",
+       "en": "You're right. What really matters is the message.",
+       "fr": "Tu as raison. Ce qui compte vraiment, c'est le message."
+      },
+      {
+       "qui": "sagesse",
+       "en": "Exactly. Now go and make them remember you.",
+       "fr": "Exactement. Maintenant va, et marque-les."
+      }
+     ]
+    },
+    {
+     "titre": "A difficult decision",
+     "emoji": "🤔",
+     "profs": [
+      "malika",
+      "malik"
+     ],
+     "lignes": [
+      {
+       "qui": "malika",
+       "en": "I've been offered a job in London, but I'm not sure I should take it.",
+       "fr": "On m'a proposé un poste à Londres, mais je ne sais pas si je dois l'accepter."
+      },
+      {
+       "qui": "malik",
+       "en": "That's a great opportunity. What's holding you back?",
+       "fr": "C'est une belle opportunité. Qu'est-ce qui te retient ?"
+      },
+      {
+       "qui": "malika",
+       "en": "My family. Had I received it five years ago, I wouldn't have hesitated.",
+       "fr": "Ma famille. Si je l'avais reçu il y a cinq ans, je n'aurais pas hésité."
+      },
+      {
+       "qui": "malik",
+       "en": "Granted, it's far. That said, you could come back often.",
+       "fr": "Certes, c'est loin. Cela dit, tu pourrais revenir souvent."
+      },
+      {
+       "qui": "malika",
+       "en": "True. And it would only be for two years.",
+       "fr": "C'est vrai. Et ce ne serait que pour deux ans."
+      },
+      {
+       "qui": "malik",
+       "en": "All things considered, I think you'd regret saying no.",
+       "fr": "Tout bien considéré, je crois que tu regretterais de dire non."
+      }
+     ]
+    },
+    {
+     "titre": "The news",
+     "emoji": "📰",
+     "profs": [
+      "karine",
+      "sagesse"
+     ],
+     "lignes": [
+      {
+       "qui": "karine",
+       "en": "Did you hear? It is said that the new bridge will open next month.",
+       "fr": "Tu as entendu ? On dit que le nouveau pont ouvrira le mois prochain."
+      },
+      {
+       "qui": "sagesse",
+       "en": "I'll believe it when I see it. It was supposed to open last year.",
+       "fr": "J'y croirai quand je le verrai. Il devait ouvrir l'année dernière."
+      },
+      {
+       "qui": "karine",
+       "en": "Apparently, the delays were caused by heavy rains.",
+       "fr": "Apparemment, les retards ont été causés par de fortes pluies."
+      },
+      {
+       "qui": "sagesse",
+       "en": "That makes sense. Still, traffic in the city is a nightmare.",
+       "fr": "Ça se comprend. Mais la circulation en ville est un cauchemar."
+      },
+      {
+       "qui": "karine",
+       "en": "Once it opens, it should cut travel time in half.",
+       "fr": "Une fois ouvert, il devrait diviser le temps de trajet par deux."
+      },
+      {
+       "qui": "sagesse",
+       "en": "Let's hope so. Fingers crossed!",
+       "fr": "Espérons-le. Croisons les doigts !"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
