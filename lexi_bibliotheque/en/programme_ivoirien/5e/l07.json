@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-5e-l07",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 7,
+ "theme": "Health and environment",
+ "titre": "Health — Take care of my body, keep the environment safe",
+ "objectifs": [
+  "Parler de l'hygiène du corps",
+  "Protéger l'environnement",
+  "Donner des conseils avec should"
+ ],
+ "resume": "I take a shower every day. You should brush your teeth twice a day. We shouldn't throw plastic bags in the street.",
+ "devoir": "Écris 5 gestes pour protéger l'environnement de ton quartier.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour donner un conseil : « should » (devrait) / « shouldn't » (ne devrait pas). Après should, le verbe ne change pas : « You should sleep early. »",
+   "en": "You should brush your teeth twice a day.",
+   "exemples": [
+    {
+     "en": "You should drink clean water.",
+     "fr": "Tu devrais boire de l'eau propre."
+    },
+    {
+     "en": "We shouldn't burn rubbish.",
+     "fr": "Nous ne devrions pas brûler les ordures."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "to take a shower",
+     "fr": "prendre une douche",
+     "pron": "tou téïk è chaou-eur"
+    },
+    {
+     "en": "a toothbrush",
+     "fr": "une brosse à dents",
+     "pron": "è touz-brach"
+    },
+    {
+     "en": "twice a day",
+     "fr": "deux fois par jour",
+     "pron": "twaïs è dé"
+    },
+    {
+     "en": "the environment",
+     "fr": "l'environnement",
+     "pron": "ze èn-vaï-reun-mènt"
+    },
+    {
+     "en": "rubbish",
+     "fr": "ordures",
+     "pron": "ra-bich"
+    },
+    {
+     "en": "a plastic bag",
+     "fr": "un sachet plastique",
+     "pron": "è plas-tik bag"
+    },
+    {
+     "en": "to recycle",
+     "fr": "recycler",
+     "pron": "tou ri-saï-keul"
+    },
+    {
+     "en": "a tree",
+     "fr": "un arbre",
+     "pron": "è tri"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le présent simple sert aux habitudes : « I take a shower every morning. » « She washes her hands before eating. »",
+   "en": "I take a shower every morning.",
+   "exemples": [
+    {
+     "en": "He brushes his teeth after meals.",
+     "fr": "Il se brosse les dents après les repas."
+    },
+    {
+     "en": "We clean our yard every Saturday.",
+     "fr": "Nous nettoyons notre cour chaque samedi."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "How do you take care of your body?",
+     "fr": "Comment prends-tu soin de ton corps ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I take a shower every morning and I brush my teeth twice a day.",
+     "fr": "Je me douche chaque matin et je me brosse les dents deux fois par jour."
+    },
+    {
+     "qui": "prof",
+     "en": "Good! And how can we keep our environment safe?",
+     "fr": "Bien ! Et comment garder notre environnement sain ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "We shouldn't throw plastic bags in the street.",
+     "fr": "Nous ne devrions pas jeter de sachets dans la rue."
+    },
+    {
+     "qui": "prof",
+     "en": "What else?",
+     "fr": "Quoi d'autre ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "We should plant trees and use the dustbins.",
+     "fr": "Nous devrions planter des arbres et utiliser les poubelles."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« You should ___ more water. »",
+   "choix": [
+    "drinks",
+    "drink",
+    "drinking"
+   ],
+   "bonne": 1,
+   "explication": "Après should : verbe simple."
+  },
+  {
+   "type": "qcm",
+   "question": "« twice a day » =",
+   "choix": [
+    "deux fois par jour",
+    "une fois par jour",
+    "tous les deux jours"
+   ],
+   "bonne": 0,
+   "explication": "twice = deux fois."
+  },
+  {
+   "type": "ordre",
+   "en": "We should plant more trees",
+   "fr": "Nous devrions planter plus d'arbres"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tu ne devrais pas jeter les ordures dans la rue.",
+   "reponses": [
+    "You shouldn't throw rubbish in the street.",
+    "You should not throw rubbish in the street."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Plastic bags pollute our rivers.",
+   "choix": [
+    "Les sachets plastiques polluent nos rivières.",
+    "Les rivières sont propres.",
+    "Nous recyclons le plastique."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "We should keep our school clean.",
+   "fr": "Nous devrions garder notre école propre."
+  },
+  {
+   "type": "dictee",
+   "en": "Our health depends on our environment. We should not throw plastic bags in the street. We should plant trees and keep our water clean.",
+   "fr": "Notre santé dépend de notre environnement. Nous ne devrions pas jeter de sachets dans la rue. Nous devrions planter des arbres et garder notre eau propre.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A clean neighbourhood",
+   "consignes": "Écris 6 phrases pour expliquer comment garder ton quartier propre et pourquoi c'est important pour la santé.",
+   "mots": [
+    "We should",
+    "We shouldn't",
+    "rubbish",
+    "diseases",
+    "because"
+   ],
+   "modele": "Our neighbourhood should be clean. We shouldn't throw rubbish in the gutters because it causes floods. We should use dustbins. Dirty water brings diseases like malaria and cholera. We should clean our streets every month. A clean neighbourhood is a healthy neighbourhood."
+  }
+ ]
+}

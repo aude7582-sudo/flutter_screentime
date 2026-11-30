@@ -1,0 +1,197 @@
+{
+ "id": "en-ci-5e-l06",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 6,
+ "theme": "Food and drinks",
+ "titre": "Food — The menu, a healthy diet, my favourite meal",
+ "objectifs": [
+  "Lire un menu et commander",
+  "Parler d'une alimentation saine",
+  "Utiliser much / many"
+ ],
+ "resume": "What's on the menu? I'd like grilled chicken, please. Don't eat too much sugar. Eat many fruits and vegetables.",
+ "devoir": "Écris un menu équilibré pour une journée (breakfast, lunch, dinner).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« many » pour ce qu'on compte (many fruits), « much » pour ce qu'on ne compte pas (much sugar, much water). « too much » = trop.",
+   "en": "Don't eat too much sugar.",
+   "exemples": [
+    {
+     "en": "Eat many vegetables.",
+     "fr": "Mange beaucoup de légumes."
+    },
+    {
+     "en": "How much water do you drink?",
+     "fr": "Combien d'eau bois-tu ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a menu",
+     "fr": "une carte (au restaurant)",
+     "pron": "è mè-niou"
+    },
+    {
+     "en": "a starter",
+     "fr": "une entrée",
+     "pron": "è star-teur"
+    },
+    {
+     "en": "a main course",
+     "fr": "un plat principal",
+     "pron": "è méïn kors"
+    },
+    {
+     "en": "a dessert",
+     "fr": "un dessert",
+     "pron": "è di-zeurt"
+    },
+    {
+     "en": "healthy",
+     "fr": "sain, bon pour la santé",
+     "pron": "hèl-zi"
+    },
+    {
+     "en": "a diet",
+     "fr": "une alimentation",
+     "pron": "è daï-èt"
+    },
+    {
+     "en": "fat",
+     "fr": "gras",
+     "pron": "fat"
+    },
+    {
+     "en": "vitamins",
+     "fr": "vitamines",
+     "pron": "vi-ta-minz"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour commander poliment : « I'd like… » (je voudrais). « Could I have the bill, please? » (l'addition, s'il vous plaît).",
+   "en": "I'd like grilled fish, please.",
+   "exemples": [
+    {
+     "en": "I'd like a glass of juice.",
+     "fr": "Je voudrais un verre de jus."
+    },
+    {
+     "en": "Could I have the menu, please?",
+     "fr": "Je peux avoir la carte, s'il vous plaît ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Good afternoon! Here is the menu.",
+     "fr": "Bon après-midi ! Voici la carte."
+    },
+    {
+     "qui": "eleve",
+     "en": "Thank you. What's the special today?",
+     "fr": "Merci. Quel est le plat du jour ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Kedjenou chicken with attiéké.",
+     "fr": "Du kedjenou de poulet avec de l'attiéké."
+    },
+    {
+     "qui": "eleve",
+     "en": "I'd like that, please, and a bottle of water.",
+     "fr": "Je voudrais ça, s'il vous plaît, et une bouteille d'eau."
+    },
+    {
+     "qui": "autre",
+     "en": "Would you like a dessert?",
+     "fr": "Voulez-vous un dessert ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes, some fresh pineapple, please.",
+     "fr": "Oui, de l'ananas frais, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« How ___ fruits do you eat a day? »",
+   "choix": [
+    "much",
+    "many",
+    "any"
+   ],
+   "bonne": 1,
+   "explication": "fruits se comptent → many."
+  },
+  {
+   "type": "qcm",
+   "question": "« Don't drink too ___ soda. »",
+   "choix": [
+    "many",
+    "much",
+    "more"
+   ],
+   "bonne": 1,
+   "explication": "soda ne se compte pas → much."
+  },
+  {
+   "type": "ordre",
+   "en": "I would like grilled chicken please",
+   "fr": "Je voudrais du poulet braisé s'il vous plaît"
+  },
+  {
+   "type": "traduire",
+   "fr": "Mange beaucoup de fruits et de légumes.",
+   "reponses": [
+    "Eat many fruits and vegetables.",
+    "Eat a lot of fruits and vegetables.",
+    "Eat lots of fruit and vegetables."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Too much sugar is bad for your teeth.",
+   "choix": [
+    "Trop de sucre est mauvais pour tes dents.",
+    "Le sucre est bon pour la santé.",
+    "Je n'aime pas le sucre."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "I'd like kedjenou with attiéké, please.",
+   "fr": "Je voudrais du kedjenou avec de l'attiéké, s'il vous plaît."
+  },
+  {
+   "type": "dictee",
+   "en": "To keep fit, eat many fruits and vegetables. Drink much water and don't eat too much fat or sugar.",
+   "fr": "Pour rester en forme, mange beaucoup de fruits et de légumes. Bois beaucoup d'eau et ne mange pas trop de gras ni de sucre.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A healthy diet",
+   "consignes": "Donne 6 conseils pour bien manger et rester en forme.",
+   "mots": [
+    "Eat many",
+    "Drink much",
+    "Don't eat too much",
+    "healthy",
+    "vitamins"
+   ],
+   "modele": "Eat three meals a day. Eat many fruits and vegetables because they have vitamins. Drink much water. Don't eat too much sugar or fat. Eat fish and beans. Do sport to stay healthy."
+  }
+ ]
+}

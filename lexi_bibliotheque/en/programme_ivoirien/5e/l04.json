@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-5e-l04",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 4,
+ "theme": "Jobs and occupations",
+ "titre": "Jobs — My mother's job, tools, workplaces",
+ "objectifs": [
+  "Parler du métier de ses parents",
+  "Dire à quoi sert un outil",
+  "Poser des questions avec does"
+ ],
+ "resume": "What does your mother do? — She is a nurse. A map is used to find places. Where does Aunt Enoh work? — She works in a bank.",
+ "devoir": "Écris 3 métiers et l'outil que chacun utilise : « A carpenter uses a hammer. »",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour poser une question à la 3e personne, on utilise « does » : « What does she do? » (que fait-elle ?), « Where does he work? ». Le verbe perd son -s après does.",
+   "en": "Where does Aunt Enoh work?",
+   "exemples": [
+    {
+     "en": "What does your father do?",
+     "fr": "Que fait ton père ?"
+    },
+    {
+     "en": "She works in a bank.",
+     "fr": "Elle travaille dans une banque."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a carpenter",
+     "fr": "un menuisier",
+     "pron": "è kar-pin-teur"
+    },
+    {
+     "en": "a mechanic",
+     "fr": "un mécanicien",
+     "pron": "è mi-ka-nik"
+    },
+    {
+     "en": "a hairdresser",
+     "fr": "une coiffeuse",
+     "pron": "è hèr-drè-seur"
+    },
+    {
+     "en": "a banker",
+     "fr": "un banquier",
+     "pron": "è ban-keur"
+    },
+    {
+     "en": "a hammer",
+     "fr": "un marteau",
+     "pron": "è ha-meur"
+    },
+    {
+     "en": "a map",
+     "fr": "une carte",
+     "pron": "è map"
+    },
+    {
+     "en": "scissors",
+     "fr": "des ciseaux",
+     "pron": "si-zeurz"
+    },
+    {
+     "en": "a bank",
+     "fr": "une banque",
+     "pron": "è bank"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour dire à quoi sert un outil : « We use a map to find places » ou « A map is used for finding places ».",
+   "en": "We use a hammer to build furniture.",
+   "exemples": [
+    {
+     "en": "A hairdresser uses scissors.",
+     "fr": "Une coiffeuse utilise des ciseaux."
+    },
+    {
+     "en": "We use a map to travel.",
+     "fr": "On utilise une carte pour voyager."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What does your mother do?",
+     "fr": "Que fait ta mère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "She is a hairdresser. She has her own salon.",
+     "fr": "Elle est coiffeuse. Elle a son propre salon."
+    },
+    {
+     "qui": "prof",
+     "en": "What does she use at work?",
+     "fr": "Qu'utilise-t-elle au travail ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "She uses scissors, combs and a hairdryer.",
+     "fr": "Elle utilise des ciseaux, des peignes et un sèche-cheveux."
+    },
+    {
+     "qui": "prof",
+     "en": "And where does your aunt Enoh work?",
+     "fr": "Et où travaille ta tante Enoh ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "She works in a bank in the Plateau.",
+     "fr": "Elle travaille dans une banque au Plateau."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Where ___ your father work? »",
+   "choix": [
+    "do",
+    "does",
+    "is"
+   ],
+   "bonne": 1,
+   "explication": "Avec he / she / your father : does."
+  },
+  {
+   "type": "qcm",
+   "question": "Un mécanicien travaille dans…",
+   "choix": [
+    "a garage",
+    "a library",
+    "a field"
+   ],
+   "bonne": 0,
+   "explication": "mechanic → garage."
+  },
+  {
+   "type": "ordre",
+   "en": "What does your uncle do",
+   "fr": "Que fait ton oncle"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ma mère travaille dans un hôpital.",
+   "reponses": [
+    "My mother works in a hospital.",
+    "My mother works at a hospital."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "A carpenter uses a hammer and a saw.",
+   "choix": [
+    "Un menuisier utilise un marteau et une scie.",
+    "Un mécanicien répare les voitures.",
+    "Une coiffeuse coupe les cheveux."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "What does your mother do?",
+   "fr": "Que fait ta mère ?"
+  },
+  {
+   "type": "dictee",
+   "en": "My aunt Enoh works in a bank. She counts money and helps customers. She starts work at eight o'clock.",
+   "fr": "Ma tante Enoh travaille dans une banque. Elle compte l'argent et aide les clients. Elle commence le travail à huit heures.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My parents' jobs",
+   "consignes": "Présente le métier de tes parents (ou d'un proche) en 6 phrases : le métier, le lieu, les outils, les horaires, ce que tu en penses.",
+   "mots": [
+    "He / She is a",
+    "works in",
+    "uses",
+    "starts work at",
+    "I think"
+   ],
+   "modele": "My father is a mechanic. He works in a garage in Treichville. He uses spanners and a jack to repair cars. He starts work at seven o'clock and finishes at six. He works very hard. I think his job is very useful."
+  }
+ ]
+}

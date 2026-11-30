@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-5e-l05",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 5,
+ "theme": "Clothes and colours",
+ "titre": "Clothes — At the market, my favourite clothes",
+ "objectifs": [
+  "Négocier au marché",
+  "Décrire ses vêtements préférés",
+  "Utiliser some / any, much / many"
+ ],
+ "resume": "How much is this pagne? — Can you reduce the price? I like wearing jeans. Have you got any blue shirts?",
+ "devoir": "Décris ta tenue préférée en 4 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« some » s'emploie dans une phrase affirmative, « any » dans une question ou une négation : « I want some shirts. Have you got any shoes? I haven't got any money. »",
+   "en": "Have you got any blue shirts?",
+   "exemples": [
+    {
+     "en": "I want some new clothes.",
+     "fr": "Je veux de nouveaux vêtements."
+    },
+    {
+     "en": "I haven't got any money.",
+     "fr": "Je n'ai pas d'argent."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a pagne",
+     "fr": "un pagne",
+     "pron": "è pa-nyè"
+    },
+    {
+     "en": "jeans",
+     "fr": "un jean",
+     "pron": "djinz"
+    },
+    {
+     "en": "a T-shirt",
+     "fr": "un t-shirt",
+     "pron": "è ti-cheurt"
+    },
+    {
+     "en": "sandals",
+     "fr": "des sandales",
+     "pron": "san-dalz"
+    },
+    {
+     "en": "a seller",
+     "fr": "un vendeur",
+     "pron": "è sè-leur"
+    },
+    {
+     "en": "cheap",
+     "fr": "pas cher",
+     "pron": "tchip"
+    },
+    {
+     "en": "expensive",
+     "fr": "cher",
+     "pron": "iks-pèn-siv"
+    },
+    {
+     "en": "to reduce",
+     "fr": "baisser (le prix)",
+     "pron": "tou ri-dious"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour dire ce qu'on aime faire : like / love / hate + verbe en -ing. « I like wearing jeans. » « She loves buying clothes. »",
+   "en": "I love wearing traditional clothes.",
+   "exemples": [
+    {
+     "en": "She hates wearing uniforms.",
+     "fr": "Elle déteste porter des uniformes."
+    },
+    {
+     "en": "I like going to the market.",
+     "fr": "J'aime aller au marché."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Welcome! What are you looking for?",
+     "fr": "Bienvenue ! Que cherches-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I want a pagne for my mother. Have you got any blue ones?",
+     "fr": "Je veux un pagne pour ma mère. Vous en avez des bleus ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Yes, this one is beautiful. It's ten thousand francs.",
+     "fr": "Oui, celui-ci est beau. C'est dix mille francs."
+    },
+    {
+     "qui": "eleve",
+     "en": "It's too expensive! Can you reduce the price?",
+     "fr": "C'est trop cher ! Pouvez-vous baisser le prix ?"
+    },
+    {
+     "qui": "autre",
+     "en": "OK, eight thousand for you.",
+     "fr": "D'accord, huit mille pour toi."
+    },
+    {
+     "qui": "eleve",
+     "en": "Deal! Thank you very much.",
+     "fr": "Marché conclu ! Merci beaucoup."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Have you got ___ sandals? »",
+   "choix": [
+    "some",
+    "any",
+    "a"
+   ],
+   "bonne": 1,
+   "explication": "Question → any."
+  },
+  {
+   "type": "qcm",
+   "question": "« I like ___ jeans. »",
+   "choix": [
+    "wear",
+    "wearing",
+    "wears"
+   ],
+   "bonne": 1,
+   "explication": "like + -ing."
+  },
+  {
+   "type": "ordre",
+   "en": "Can you reduce the price please",
+   "fr": "Pouvez-vous baisser le prix s'il vous plaît"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aime porter des pagnes.",
+   "reponses": [
+    "I like wearing pagnes.",
+    "I love wearing pagnes."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "This T-shirt is cheaper than that one.",
+   "choix": [
+    "Ce t-shirt est moins cher que celui-là.",
+    "Ce t-shirt est trop grand.",
+    "Ce t-shirt est rouge."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "It's too expensive! Can you reduce the price?",
+   "fr": "C'est trop cher ! Pouvez-vous baisser le prix ?"
+  },
+  {
+   "type": "dictee",
+   "en": "On Saturday, I went to the market with my mother. She bought some pagnes. I wanted some jeans but I didn't have any money.",
+   "fr": "Samedi, je suis allé au marché avec ma mère. Elle a acheté des pagnes. Je voulais un jean mais je n'avais pas d'argent.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My favourite clothes",
+   "consignes": "Décris tes vêtements préférés en 5 phrases : quoi, quelle couleur, quand tu les portes, pourquoi tu les aimes.",
+   "mots": [
+    "My favourite clothes are",
+    "I like wearing",
+    "colour",
+    "when I",
+    "because"
+   ],
+   "modele": "My favourite clothes are my jeans and my orange T-shirt. I like wearing them at the weekend. On Sundays I wear a traditional pagne for church. I love bright colours because they make me happy. I don't like wearing my uniform!"
+  }
+ ]
+}

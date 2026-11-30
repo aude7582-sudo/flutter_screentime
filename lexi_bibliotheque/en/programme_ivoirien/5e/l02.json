@@ -1,0 +1,210 @@
+{
+ "id": "en-ci-5e-l02",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 2,
+ "theme": "At home",
+ "titre": "At home — My family tree, a Sunday with my family",
+ "objectifs": [
+  "Décrire un arbre généalogique",
+  "Raconter un dimanche passé (prétérit)",
+  "Utiliser le présent continu"
+ ],
+ "resume": "My grandfather is my father's father. Last Sunday we visited my aunt. Right now, my mother is cooking.",
+ "devoir": "Raconte ton dernier dimanche en 5 phrases au passé.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour les liens de famille, on utilise « 's » : « my father's brother » = le frère de mon père (mon oncle). « My mother's mother » = ma grand-mère.",
+   "en": "my father's sister",
+   "exemples": [
+    {
+     "en": "my mother's brother",
+     "fr": "le frère de ma mère"
+    },
+    {
+     "en": "my aunt's children",
+     "fr": "les enfants de ma tante"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "grandparents",
+     "fr": "grands-parents",
+     "pron": "grand-pè-rents"
+    },
+    {
+     "en": "a cousin",
+     "fr": "un(e) cousin(e)",
+     "pron": "è ka-zin"
+    },
+    {
+     "en": "a nephew",
+     "fr": "un neveu",
+     "pron": "è nè-fiou"
+    },
+    {
+     "en": "a niece",
+     "fr": "une nièce",
+     "pron": "è nis"
+    },
+    {
+     "en": "to visit",
+     "fr": "rendre visite",
+     "pron": "tou vi-zit"
+    },
+    {
+     "en": "to cook",
+     "fr": "cuisiner",
+     "pron": "tou kouk"
+    },
+    {
+     "en": "last Sunday",
+     "fr": "dimanche dernier",
+     "pron": "last san-dé"
+    },
+    {
+     "en": "a soup",
+     "fr": "une sauce / soupe",
+     "pron": "è soup"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour raconter le passé, les verbes réguliers prennent -ed : visit → visited, cook → cooked, play → played. Le verbe « be » devient was / were.",
+   "en": "Last Sunday, we visited my grandmother.",
+   "exemples": [
+    {
+     "en": "My mother cooked tchonron soup.",
+     "fr": "Ma mère a cuisiné la sauce tchonron."
+    },
+    {
+     "en": "We were very happy.",
+     "fr": "Nous étions très contents."
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour une action en cours MAINTENANT : am / is / are + verbe en -ing. « My mother is cooking » = ma mère est en train de cuisiner.",
+   "en": "My mother is cooking.",
+   "exemples": [
+    {
+     "en": "I am helping my father.",
+     "fr": "J'aide mon père (en ce moment)."
+    },
+    {
+     "en": "They are watching TV.",
+     "fr": "Ils regardent la télé."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What did you do last Sunday?",
+     "fr": "Qu'as-tu fait dimanche dernier ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "We visited my grandparents in the village.",
+     "fr": "Nous avons rendu visite à mes grands-parents au village."
+    },
+    {
+     "qui": "prof",
+     "en": "Did you eat something special?",
+     "fr": "Avez-vous mangé quelque chose de spécial ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes! My grandmother cooked tchonron soup. It was delicious.",
+     "fr": "Oui ! Ma grand-mère a cuisiné la sauce tchonron. C'était délicieux."
+    },
+    {
+     "qui": "prof",
+     "en": "And what is your family doing now?",
+     "fr": "Et que fait ta famille maintenant ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "My father is working and my sisters are studying.",
+     "fr": "Mon père travaille et mes sœurs étudient."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Yesterday, we ___ football. »",
+   "choix": [
+    "play",
+    "played",
+    "are playing"
+   ],
+   "bonne": 1,
+   "explication": "Yesterday = passé → played."
+  },
+  {
+   "type": "qcm",
+   "question": "« Look! The baby ___ . »",
+   "choix": [
+    "sleeps",
+    "slept",
+    "is sleeping"
+   ],
+   "bonne": 2,
+   "explication": "Look! = maintenant → présent continu."
+  },
+  {
+   "type": "ordre",
+   "en": "My aunt is my mother's sister",
+   "fr": "Ma tante est la sœur de ma mère"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nous avons rendu visite à mon oncle.",
+   "reponses": [
+    "We visited my uncle."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Right now, my brothers are playing in the yard.",
+   "choix": [
+    "En ce moment, mes frères jouent dans la cour.",
+    "Hier, mes frères ont joué.",
+    "Mes frères jouent toujours."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Last Sunday, we visited my grandparents.",
+   "fr": "Dimanche dernier, nous avons rendu visite à mes grands-parents."
+  },
+  {
+   "type": "dictee",
+   "en": "Last Sunday, my family visited my uncle in Abengourou. His wife cooked a delicious soup. We stayed there all day.",
+   "fr": "Dimanche dernier, ma famille a rendu visite à mon oncle à Abengourou. Sa femme a cuisiné une délicieuse sauce. Nous y sommes restés toute la journée.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A Sunday with my family",
+   "consignes": "Raconte un dimanche avec ta famille en 6 phrases au passé : où vous êtes allés, ce que vous avez mangé, ce que vous avez fait.",
+   "mots": [
+    "Last Sunday",
+    "we visited",
+    "cooked",
+    "played",
+    "was / were"
+   ],
+   "modele": "Last Sunday was a great day. We visited my grandparents in Bondoukou. My grandmother cooked rice with tchonron soup. After lunch, I played with my cousins. In the evening, we watched TV together. We were very happy."
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-5e-l01",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 1,
+ "theme": "At school",
+ "titre": "At school — Discover my school, what we learn",
+ "objectifs": [
+  "Décrire son collège",
+  "Parler des matières",
+  "Utiliser les adverbes de fréquence"
+ ],
+ "resume": "My school is bigger than my old school. We always salute the flag on Monday. We usually have English three times a week.",
+ "devoir": "Écris 5 phrases sur ton collège avec always, usually, sometimes, never.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les adverbes de fréquence disent « combien de fois » : always (toujours), usually (d'habitude), often (souvent), sometimes (parfois), never (jamais). Ils se placent AVANT le verbe : « I always walk to school ».",
+   "en": "I always walk to school.",
+   "exemples": [
+    {
+     "en": "We usually have English on Monday.",
+     "fr": "Nous avons d'habitude anglais le lundi."
+    },
+    {
+     "en": "I never arrive late.",
+     "fr": "Je n'arrive jamais en retard."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a subject",
+     "fr": "une matière",
+     "pron": "è sab-djèkt"
+    },
+    {
+     "en": "History and Geography",
+     "fr": "histoire-géographie",
+     "pron": "his-to-ri ènd dji-o-gra-fi"
+    },
+    {
+     "en": "Physics",
+     "fr": "physique-chimie",
+     "pron": "fi-ziks"
+    },
+    {
+     "en": "the library",
+     "fr": "la bibliothèque",
+     "pron": "ze laï-bra-ri"
+    },
+    {
+     "en": "the playground",
+     "fr": "la cour de récréation",
+     "pron": "ze pléï-graound"
+    },
+    {
+     "en": "the headmaster",
+     "fr": "le directeur",
+     "pron": "ze hèd-mas-teur"
+    },
+    {
+     "en": "a timetable",
+     "fr": "un emploi du temps",
+     "pron": "è taïm-téï-beul"
+    },
+    {
+     "en": "to learn",
+     "fr": "apprendre",
+     "pron": "tou leurn"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Après « be », l'adverbe se place APRÈS : « He is always on time ». Avec les autres verbes, AVANT : « He always comes on time ».",
+   "en": "She is never late.",
+   "exemples": [
+    {
+     "en": "They are often noisy.",
+     "fr": "Ils sont souvent bruyants."
+    },
+    {
+     "en": "She sometimes reads in the library.",
+     "fr": "Elle lit parfois à la bibliothèque."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Welcome to Collège Kassere! What do you think of your new school?",
+     "fr": "Bienvenue au collège Kassere ! Que penses-tu de ta nouvelle école ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's great! It's bigger than my primary school.",
+     "fr": "Elle est super ! Elle est plus grande que mon école primaire."
+    },
+    {
+     "qui": "prof",
+     "en": "What is your favourite subject?",
+     "fr": "Quelle est ta matière préférée ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I love English. We usually have it three times a week.",
+     "fr": "J'adore l'anglais. Nous en avons d'habitude trois fois par semaine."
+    },
+    {
+     "qui": "prof",
+     "en": "And what do you do at break time?",
+     "fr": "Et que fais-tu à la récréation ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I often play in the playground with my friends.",
+     "fr": "Je joue souvent dans la cour avec mes amis."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« I ___ late for school. » (jamais)",
+   "choix": [
+    "never am",
+    "am never",
+    "never be"
+   ],
+   "bonne": 1,
+   "explication": "Avec be, l'adverbe se met après : I am never late."
+  },
+  {
+   "type": "qcm",
+   "question": "Où place-t-on « always » ? « She ___ her homework. »",
+   "choix": [
+    "always does",
+    "does always",
+    "always do"
+   ],
+   "bonne": 0,
+   "explication": "Avant le verbe, et -s à la 3e personne : she always does."
+  },
+  {
+   "type": "ordre",
+   "en": "We sometimes read in the library",
+   "fr": "Nous lisons parfois à la bibliothèque"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je vais toujours à l'école à pied.",
+   "reponses": [
+    "I always walk to school.",
+    "I always go to school on foot."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "My school is bigger than my old school.",
+   "choix": [
+    "Mon école est plus grande que mon ancienne école.",
+    "Mon école est petite.",
+    "J'aime mon ancienne école."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "I usually have English three times a week.",
+   "fr": "J'ai d'habitude anglais trois fois par semaine."
+  },
+  {
+   "type": "dictee",
+   "en": "My school is big and beautiful. We usually start at half past seven. I always do my homework in the library.",
+   "fr": "Mon école est grande et belle. Nous commençons d'habitude à sept heures et demie. Je fais toujours mes devoirs à la bibliothèque.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My new school",
+   "consignes": "Présente ton collège en 6 phrases : son nom, sa taille, les lieux, tes matières, ce que tu fais souvent ou jamais.",
+   "mots": [
+    "My school is called",
+    "There is / There are",
+    "always / usually / never",
+    "my favourite subject",
+    "bigger than"
+   ],
+   "modele": "My school is called Collège Moderne of Daloa. It is bigger than my primary school. There are twenty classrooms, a library and a big playground. My favourite subject is English. I always do my homework and I am never late."
+  }
+ ]
+}

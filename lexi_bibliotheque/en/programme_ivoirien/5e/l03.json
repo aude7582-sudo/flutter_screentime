@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-5e-l03",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 3,
+ "theme": "Time and date",
+ "titre": "Time — The weather, time is money, a schedule",
+ "objectifs": [
+  "Parler du temps qu'il fait",
+  "Parler des saisons en Côte d'Ivoire",
+  "Lire un emploi du temps"
+ ],
+ "resume": "What's the weather like? — It's hot and sunny. In December the Harmattan blows. Time is money!",
+ "devoir": "Écris le temps qu'il fait chaque jour de cette semaine (sunny, rainy, cloudy…).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour demander le temps : « What's the weather like? ». Réponses : « It's sunny » (ensoleillé), « It's rainy » (pluvieux), « It's hot » (chaud).",
+   "en": "What's the weather like today?",
+   "exemples": [
+    {
+     "en": "It's hot and sunny.",
+     "fr": "Il fait chaud et beau."
+    },
+    {
+     "en": "It's raining.",
+     "fr": "Il pleut."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "sunny",
+     "fr": "ensoleillé",
+     "pron": "sa-ni"
+    },
+    {
+     "en": "rainy",
+     "fr": "pluvieux",
+     "pron": "réï-ni"
+    },
+    {
+     "en": "cloudy",
+     "fr": "nuageux",
+     "pron": "klaou-di"
+    },
+    {
+     "en": "windy",
+     "fr": "venteux",
+     "pron": "win-di"
+    },
+    {
+     "en": "the dry season",
+     "fr": "la saison sèche",
+     "pron": "ze draï si-zeun"
+    },
+    {
+     "en": "the rainy season",
+     "fr": "la saison des pluies",
+     "pron": "ze réï-ni si-zeun"
+    },
+    {
+     "en": "the Harmattan",
+     "fr": "l'harmattan",
+     "pron": "ze har-ma-tan"
+    },
+    {
+     "en": "a schedule",
+     "fr": "un programme",
+     "pron": "è ské-djoul"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour comparer : adjectif court + -er + than. « June is rainier than December. » « December is drier than June. »",
+   "en": "December is drier than June.",
+   "exemples": [
+    {
+     "en": "Today is hotter than yesterday.",
+     "fr": "Aujourd'hui il fait plus chaud qu'hier."
+    },
+    {
+     "en": "The north is drier than the south.",
+     "fr": "Le nord est plus sec que le sud."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What's the weather like in December?",
+     "fr": "Quel temps fait-il en décembre ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's dry and dusty. The Harmattan blows.",
+     "fr": "Il fait sec et poussiéreux. L'harmattan souffle."
+    },
+    {
+     "qui": "prof",
+     "en": "And in June?",
+     "fr": "Et en juin ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's the rainy season. It rains a lot.",
+     "fr": "C'est la saison des pluies. Il pleut beaucoup."
+    },
+    {
+     "qui": "prof",
+     "en": "Which season do you prefer?",
+     "fr": "Quelle saison préfères-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I prefer the dry season because it's sunnier.",
+     "fr": "Je préfère la saison sèche parce qu'il y a plus de soleil."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« It's ___ today. » (il pleut)",
+   "choix": [
+    "rain",
+    "raining",
+    "rains"
+   ],
+   "bonne": 1,
+   "explication": "It's raining = il pleut (en ce moment)."
+  },
+  {
+   "type": "qcm",
+   "question": "Le comparatif de « hot » est…",
+   "choix": [
+    "hoter",
+    "hotter",
+    "more hot"
+   ],
+   "bonne": 1,
+   "explication": "On double le t : hot → hotter."
+  },
+  {
+   "type": "ordre",
+   "en": "The rainy season starts in April",
+   "fr": "La saison des pluies commence en avril"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il fait chaud et ensoleillé.",
+   "reponses": [
+    "It's hot and sunny.",
+    "It is hot and sunny."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Time is money, so don't be late!",
+   "choix": [
+    "Le temps, c'est de l'argent, alors ne sois pas en retard !",
+    "Il est temps de payer.",
+    "L'argent ne fait pas le bonheur."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "What's the weather like today?",
+   "fr": "Quel temps fait-il aujourd'hui ?"
+  },
+  {
+   "type": "dictee",
+   "en": "In Côte d'Ivoire, there are two main seasons. The rainy season is wetter than the dry season. In December, the Harmattan blows.",
+   "fr": "En Côte d'Ivoire, il y a deux grandes saisons. La saison des pluies est plus humide que la saison sèche. En décembre, l'harmattan souffle.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My favourite season",
+   "consignes": "Écris 5 phrases sur ta saison préférée : le temps qu'il fait, ce que tu fais, et compare-la avec une autre saison.",
+   "mots": [
+    "My favourite season is",
+    "It is",
+    "sunny / rainy",
+    "-er than",
+    "because"
+   ],
+   "modele": "My favourite season is the dry season. It is hot and sunny. I play football with my friends every evening. It is better than the rainy season because the roads are not muddy. But the Harmattan is sometimes very cold in the morning."
+  }
+ ]
+}

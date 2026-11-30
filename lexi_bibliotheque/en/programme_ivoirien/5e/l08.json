@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-5e-l08",
+ "langue": "en",
+ "classe": "5e",
+ "lecon": 8,
+ "theme": "Sports and games",
+ "titre": "Sports — Basketball, a football star, an active learner",
+ "objectifs": [
+  "Expliquer les règles d'un sport",
+  "Présenter un sportif célèbre",
+  "Raconter au prétérit"
+ ],
+ "resume": "In basketball, there are five players in each team. Didier Drogba was a great football star. He scored many goals.",
+ "devoir": "Présente ton sportif préféré en 5 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour expliquer des règles : « You must… » (on doit), « You can't… » (on ne peut pas). « In basketball, you must bounce the ball. You can't walk with the ball in your hands. »",
+   "en": "You must bounce the ball.",
+   "exemples": [
+    {
+     "en": "Each team has five players.",
+     "fr": "Chaque équipe a cinq joueurs."
+    },
+    {
+     "en": "You can't touch the ball with your feet.",
+     "fr": "On ne peut pas toucher le ballon avec les pieds."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a basket",
+     "fr": "un panier",
+     "pron": "è bas-kèt"
+    },
+    {
+     "en": "to score",
+     "fr": "marquer",
+     "pron": "tou skor"
+    },
+    {
+     "en": "a goal",
+     "fr": "un but",
+     "pron": "è gôl"
+    },
+    {
+     "en": "a coach",
+     "fr": "un entraîneur",
+     "pron": "è kôtch"
+    },
+    {
+     "en": "a fan",
+     "fr": "un supporter",
+     "pron": "è fan"
+    },
+    {
+     "en": "a champion",
+     "fr": "un champion",
+     "pron": "è tcham-pi-eun"
+    },
+    {
+     "en": "famous",
+     "fr": "célèbre",
+     "pron": "féï-meus"
+    },
+    {
+     "en": "to train",
+     "fr": "s'entraîner",
+     "pron": "tou tréïn"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour raconter la vie d'un sportif, on utilise le prétérit. Verbes irréguliers fréquents : be → was, win → won, become → became, play → played.",
+   "en": "He became a famous player.",
+   "exemples": [
+    {
+     "en": "Didier Drogba was born in Abidjan.",
+     "fr": "Didier Drogba est né à Abidjan."
+    },
+    {
+     "en": "He scored many goals.",
+     "fr": "Il a marqué beaucoup de buts."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Who is your favourite sports star?",
+     "fr": "Qui est ta star du sport préférée ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Didier Drogba! He was a great striker.",
+     "fr": "Didier Drogba ! C'était un grand attaquant."
+    },
+    {
+     "qui": "prof",
+     "en": "Where did he play?",
+     "fr": "Où a-t-il joué ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "He played for Chelsea in England and for the Elephants.",
+     "fr": "Il a joué à Chelsea en Angleterre et pour les Éléphants."
+    },
+    {
+     "qui": "prof",
+     "en": "Why do you admire him?",
+     "fr": "Pourquoi l'admires-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Because he scored many goals and he called for peace.",
+     "fr": "Parce qu'il a marqué beaucoup de buts et qu'il a appelé à la paix."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Le prétérit de « become » est…",
+   "choix": [
+    "becomed",
+    "became",
+    "become"
+   ],
+   "bonne": 1,
+   "explication": "become → became."
+  },
+  {
+   "type": "qcm",
+   "question": "« In basketball, you ___ walk with the ball. »",
+   "choix": [
+    "must",
+    "can't",
+    "should"
+   ],
+   "bonne": 1,
+   "explication": "C'est interdit → can't."
+  },
+  {
+   "type": "ordre",
+   "en": "He scored many goals for his team",
+   "fr": "Il a marqué beaucoup de buts pour son équipe"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle s'entraîne tous les jours.",
+   "reponses": [
+    "She trains every day.",
+    "She trains every day."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "An active learner asks many questions.",
+   "choix": [
+    "Un élève actif pose beaucoup de questions.",
+    "Un élève dort en classe.",
+    "Le professeur pose des questions."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Didier Drogba was a great football star.",
+   "fr": "Didier Drogba était une grande star du football."
+  },
+  {
+   "type": "dictee",
+   "en": "Basketball is a team sport. There are five players in each team. You must bounce the ball and throw it into the basket.",
+   "fr": "Le basket est un sport d'équipe. Il y a cinq joueurs dans chaque équipe. Il faut faire rebondir le ballon et le lancer dans le panier.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My favourite sports star",
+   "consignes": "Présente un sportif ou une sportive que tu admires en 6 phrases (au prétérit pour sa carrière).",
+   "mots": [
+    "was born in",
+    "played for",
+    "won",
+    "became",
+    "I admire him / her because"
+   ],
+   "modele": "My favourite sports star is Murielle Ahouré. She was born in Abidjan. She became a great sprinter. She won medals at the World Championships. She trained very hard every day. I admire her because she never gave up."
+  }
+ ]
+}

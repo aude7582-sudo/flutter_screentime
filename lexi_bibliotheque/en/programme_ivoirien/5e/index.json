@@ -1,0 +1,45 @@
+{
+ "classe": "5e",
+ "lecons": [
+  {
+   "n": 1,
+   "theme": "At school",
+   "titre": "At school — Discover my school, what we learn"
+  },
+  {
+   "n": 2,
+   "theme": "At home",
+   "titre": "At home — My family tree, a Sunday with my family"
+  },
+  {
+   "n": 3,
+   "theme": "Time and date",
+   "titre": "Time — The weather, time is money, a schedule"
+  },
+  {
+   "n": 4,
+   "theme": "Jobs and occupations",
+   "titre": "Jobs — My mother's job, tools, workplaces"
+  },
+  {
+   "n": 5,
+   "theme": "Clothes and colours",
+   "titre": "Clothes — At the market, my favourite clothes"
+  },
+  {
+   "n": 6,
+   "theme": "Food and drinks",
+   "titre": "Food — The menu, a healthy diet, my favourite meal"
+  },
+  {
+   "n": 7,
+   "theme": "Health and environment",
+   "titre": "Health — Take care of my body, keep the environment safe"
+  },
+  {
+   "n": 8,
+   "theme": "Sports and games",
+   "titre": "Sports — Basketball, a football star, an active learner"
+  }
+ ]
+}
