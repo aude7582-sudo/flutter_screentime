@@ -1,0 +1,158 @@
+{
+ "id": "zh-n2-l07",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 7,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "看医生",
+ "objectifs": [
+  "Dire où on a mal",
+  "Comprendre des conseils"
+ ],
+ "resume": "我头疼。我发烧了。你得多喝水。你应该休息。",
+ "devoir": "Écris un petit dialogue chez le médecin.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour la douleur : partie du corps + 疼 (téng) : 头疼 (mal à la tête), 肚子疼 (mal au ventre). Conseils : 应该 (yīnggāi, devrais), 得 (děi, dois), 多 + verbe (faire plus de) : 多喝水 = boire beaucoup d'eau.",
+   "en": "我头疼，还发烧。",
+   "exemples": [
+    {
+     "en": "你应该休息。",
+     "fr": "Tu devrais te reposer."
+    },
+    {
+     "en": "你得多喝水。",
+     "fr": "Tu dois boire beaucoup d'eau."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "医生",
+     "fr": "médecin",
+     "pron": "yī shēng"
+    },
+    {
+     "en": "头",
+     "fr": "tête",
+     "pron": "tóu"
+    },
+    {
+     "en": "肚子",
+     "fr": "ventre",
+     "pron": "dù zi"
+    },
+    {
+     "en": "疼",
+     "fr": "avoir mal",
+     "pron": "téng"
+    },
+    {
+     "en": "发烧",
+     "fr": "avoir de la fièvre",
+     "pron": "fā shāo"
+    },
+    {
+     "en": "药",
+     "fr": "médicament",
+     "pron": "yào"
+    },
+    {
+     "en": "休息",
+     "fr": "se reposer",
+     "pron": "xiū xi"
+    },
+    {
+     "en": "应该",
+     "fr": "devoir (conseil)",
+     "pron": "yīng gāi"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "你哪儿不舒服？",
+     "fr": "Où avez-vous mal ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我头疼，还发烧。",
+     "fr": "J'ai mal à la tête et de la fièvre."
+    },
+    {
+     "qui": "autre",
+     "en": "你应该做疟疾检查。",
+     "fr": "Vous devriez faire un test de paludisme."
+    },
+    {
+     "qui": "eleve",
+     "en": "好的。我得吃药吗？",
+     "fr": "D'accord. Je dois prendre des médicaments ?"
+    },
+    {
+     "qui": "autre",
+     "en": "对，还要多喝水，多休息。",
+     "fr": "Oui, et boire beaucoup d'eau et bien vous reposer."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai mal au ventre » =",
+   "choix": [
+    "我肚子疼",
+    "我疼肚子",
+    "肚子我疼了"
+   ],
+   "bonne": 0,
+   "explication": "partie + 疼."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tu devrais te reposer » =",
+   "choix": [
+    "你应该休息",
+    "你休息应该",
+    "你会休息"
+   ],
+   "bonne": 0,
+   "explication": "应该 + verbe."
+  },
+  {
+   "type": "ordre",
+   "en": "你 应该 多 喝 水",
+   "fr": "Tu devrais boire beaucoup d'eau"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai de la fièvre.",
+   "reponses": [
+    "我发烧了",
+    "我发烧",
+    "wo fashao le",
+    "wo fashao"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "你得吃药。",
+   "choix": [
+    "Tu dois prendre le médicament.",
+    "Tu as mangé.",
+    "Tu es malade."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "医生，我头疼。",
+   "fr": "Docteur, j'ai mal à la tête."
+  }
+ ]
+}

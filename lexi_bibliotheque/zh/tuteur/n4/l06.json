@@ -1,0 +1,150 @@
+{
+ "id": "zh-n4-l06",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 6,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "成语",
+ "objectifs": [
+  "Comprendre et utiliser des chengyu"
+ ],
+ "resume": "一举两得 = faire d'une pierre deux coups. 马马虎虎 = comme ci comme ça. 入乡随俗 = à Rome, fais comme les Romains.",
+ "devoir": "Écris une petite histoire avec 3 chengyu.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les 成语 (chéngyǔ) sont des expressions de 4 caractères, souvent issues d'histoires anciennes. Elles rendent le chinois élégant. 一举两得 (une action, deux gains), 马马虎虎 (cheval cheval tigre tigre = comme ci comme ça), 入乡随俗 (en entrant au village, suivre les coutumes).",
+   "en": "学中文、交朋友，真是一举两得！",
+   "exemples": [
+    {
+     "en": "我的中文马马虎虎。",
+     "fr": "Mon chinois est comme ci comme ça."
+    },
+    {
+     "en": "在中国要入乡随俗。",
+     "fr": "En Chine, il faut suivre les coutumes locales."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "成语",
+     "fr": "expression idiomatique",
+     "pron": "chéng yǔ"
+    },
+    {
+     "en": "一举两得",
+     "fr": "d'une pierre deux coups",
+     "pron": "yì jǔ liǎng dé"
+    },
+    {
+     "en": "马马虎虎",
+     "fr": "comme ci comme ça",
+     "pron": "mǎ ma hū hū"
+    },
+    {
+     "en": "入乡随俗",
+     "fr": "suivre les coutumes locales",
+     "pron": "rù xiāng suí sú"
+    },
+    {
+     "en": "一路平安",
+     "fr": "bon voyage",
+     "pron": "yí lù píng ān"
+    },
+    {
+     "en": "半途而废",
+     "fr": "abandonner à mi-chemin",
+     "pron": "bàn tú ér fèi"
+    },
+    {
+     "en": "自言自语",
+     "fr": "parler tout seul",
+     "pron": "zì yán zì yǔ"
+    },
+    {
+     "en": "三心二意",
+     "fr": "hésiter, être indécis",
+     "pron": "sān xīn èr yì"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你的中文怎么样？",
+     "fr": "Comment est ton chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "马马虎虎！不过我不会半途而废。",
+     "fr": "Comme ci comme ça ! Mais je n'abandonnerai pas à mi-chemin."
+    },
+    {
+     "qui": "prof",
+     "en": "很好。在中国工作的话，要入乡随俗。",
+     "fr": "Très bien. Si tu travailles en Chine, il faut suivre les coutumes."
+    },
+    {
+     "qui": "eleve",
+     "en": "明白了。祝您一路平安！",
+     "fr": "Compris. Je vous souhaite bon voyage !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 一举两得 » =",
+   "choix": [
+    "d'une pierre deux coups",
+    "deux pas en avant",
+    "un seul gain"
+   ],
+   "bonne": 0,
+   "explication": "une action, deux gains."
+  },
+  {
+   "type": "qcm",
+   "question": "« Bon voyage ! » =",
+   "choix": [
+    "一路平安！",
+    "马马虎虎！",
+    "入乡随俗！"
+   ],
+   "bonne": 0,
+   "explication": "yí lù píng ān."
+  },
+  {
+   "type": "ordre",
+   "en": "学 中文 交 朋友 真是 一举两得",
+   "fr": "Apprendre le chinois et se faire des amis, c'est faire d'une pierre deux coups"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bon voyage !",
+   "reponses": [
+    "一路平安",
+    "yilu pingan"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "做事不要三心二意。",
+   "choix": [
+    "Ne sois pas indécis dans ce que tu fais.",
+    "Fais trois choses à la fois.",
+    "Tu as deux idées."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "学习不能半途而废。",
+   "fr": "On ne doit pas abandonner ses études à mi-chemin."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "zh-n4-l02",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 2,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "即使…也…",
+ "objectifs": [
+  "Dire « même si » et « même… »"
+ ],
+ "resume": "即使下雨，我也要去。他连一个汉字都不认识。",
+ "devoir": "Écris 3 phrases avec 即使…也 et 2 avec 连…都.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "即使 (jíshǐ) A，也 B = même si A, B. 连 (lián) X 都 / 也 + verbe = même X : 他连饭都没吃 (il n'a même pas mangé). Ces structures expriment l'insistance.",
+   "en": "即使很累，我也要学习。",
+   "exemples": [
+    {
+     "en": "他连一个汉字都不认识。",
+     "fr": "Il ne connaît même pas un seul caractère."
+    },
+    {
+     "en": "即使明天下雨，比赛也不会取消。",
+     "fr": "Même s'il pleut demain, le match ne sera pas annulé."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "即使",
+     "fr": "même si",
+     "pron": "jí shǐ"
+    },
+    {
+     "en": "连…都",
+     "fr": "même…",
+     "pron": "lián… dōu"
+    },
+    {
+     "en": "认识",
+     "fr": "connaître, reconnaître",
+     "pron": "rèn shi"
+    },
+    {
+     "en": "取消",
+     "fr": "annuler",
+     "pron": "qǔ xiāo"
+    },
+    {
+     "en": "比赛",
+     "fr": "match, compétition",
+     "pron": "bǐ sài"
+    },
+    {
+     "en": "放弃",
+     "fr": "abandonner",
+     "pron": "fàng qì"
+    },
+    {
+     "en": "坚持",
+     "fr": "persévérer",
+     "pron": "jiān chí"
+    },
+    {
+     "en": "困难",
+     "fr": "difficulté",
+     "pron": "kùn nan"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "学中文的时候，你想过放弃吗？",
+     "fr": "En apprenant le chinois, as-tu déjà pensé abandonner ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "开始的时候，我连拼音都不会。",
+     "fr": "Au début, je ne savais même pas le pinyin."
+    },
+    {
+     "qui": "prof",
+     "en": "现在呢？",
+     "fr": "Et maintenant ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "即使有困难，我也会坚持！",
+     "fr": "Même s'il y a des difficultés, je persévérerai !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Même s'il pleut, j'irai » =",
+   "choix": [
+    "即使下雨，我也要去",
+    "虽然下雨，所以我去",
+    "如果下雨，我就去"
+   ],
+   "bonne": 0,
+   "explication": "即使…也."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il n'a même pas mangé » =",
+   "choix": [
+    "他连饭都没吃",
+    "他饭连没吃",
+    "他都没连吃饭"
+   ],
+   "bonne": 0,
+   "explication": "连…都."
+  },
+  {
+   "type": "ordre",
+   "en": "即使 很 累 我 也 要 学习",
+   "fr": "Même si je suis fatigué, je veux étudier"
+  },
+  {
+   "type": "traduire",
+   "fr": "Même s'il y a des difficultés, je persévérerai.",
+   "reponses": [
+    "即使有困难，我也会坚持",
+    "即使有困难我也要坚持",
+    "jishi you kunnan wo ye hui jianchi"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "他连一句中文都不会说。",
+   "choix": [
+    "Il ne sait même pas dire une phrase en chinois.",
+    "Il parle bien chinois.",
+    "Il apprend le chinois."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "即使很难，我也不会放弃。",
+   "fr": "Même si c'est difficile, je n'abandonnerai pas."
+  }
+ ]
+}

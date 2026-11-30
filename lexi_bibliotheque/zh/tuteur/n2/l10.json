@@ -1,0 +1,154 @@
+{
+ "id": "zh-n2-l10",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 10,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "写一封信",
+ "objectifs": [
+  "Écrire une petite lettre en chinois"
+ ],
+ "resume": "亲爱的小明：你好！我在阿比让学中文…祝你快乐！",
+ "devoir": "Écris une lettre de 60 caractères à un ami chinois.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Une lettre chinoise commence par 亲爱的… (qīn'ài de, cher / chère) suivi de deux-points, puis 你好！ À la fin : 祝你… (je te souhaite…) : 祝你快乐 (sois heureux), 祝你身体健康 (bonne santé).",
+   "en": "亲爱的小明：你好！",
+   "exemples": [
+    {
+     "en": "我在阿比让学中文。",
+     "fr": "J'apprends le chinois à Abidjan."
+    },
+    {
+     "en": "祝你快乐！",
+     "fr": "Je te souhaite d'être heureux !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "亲爱的",
+     "fr": "cher / chère",
+     "pron": "qīn ài de"
+    },
+    {
+     "en": "信",
+     "fr": "lettre",
+     "pron": "xìn"
+    },
+    {
+     "en": "祝",
+     "fr": "souhaiter",
+     "pron": "zhù"
+    },
+    {
+     "en": "快乐",
+     "fr": "heureux, joyeux",
+     "pron": "kuài lè"
+    },
+    {
+     "en": "健康",
+     "fr": "santé",
+     "pron": "jiàn kāng"
+    },
+    {
+     "en": "想",
+     "fr": "penser à, manquer",
+     "pron": "xiǎng"
+    },
+    {
+     "en": "最近",
+     "fr": "ces derniers temps",
+     "pron": "zuì jìn"
+    },
+    {
+     "en": "朋友",
+     "fr": "ami",
+     "pron": "péng you"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "中文信怎么开始？",
+     "fr": "Comment commence une lettre en chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "亲爱的，然后写名字。",
+     "fr": "Avec 亲爱的, puis le prénom."
+    },
+    {
+     "qui": "prof",
+     "en": "怎么结束？",
+     "fr": "Et comment termine-t-on ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "祝你快乐！",
+     "fr": "Je te souhaite d'être heureux !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Cher Xiaoming » =",
+   "choix": [
+    "亲爱的小明",
+    "小明亲爱",
+    "你好小明的"
+   ],
+   "bonne": 0,
+   "explication": "亲爱的 + prénom."
+  },
+  {
+   "type": "qcm",
+   "question": "« 我很想你 » =",
+   "choix": [
+    "Tu me manques beaucoup",
+    "Je pense beaucoup",
+    "Je te veux"
+   ],
+   "bonne": 0,
+   "explication": "想 = penser à / manquer."
+  },
+  {
+   "type": "ordre",
+   "en": "我 在 阿比让 学 中文",
+   "fr": "J'apprends le chinois à Abidjan"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je te souhaite une bonne santé.",
+   "reponses": [
+    "祝你身体健康",
+    "zhu ni shenti jiankang"
+   ]
+  },
+  {
+   "type": "redaction",
+   "sujet": "Écris une lettre à un ami chinois (50 à 80 caractères).",
+   "consignes": [
+    "Commence par 亲爱的… ：你好！",
+    "Dis où tu es et ce que tu fais (我在…学…)",
+    "Raconte une chose d'hier avec 了",
+    "Parle d'un projet avec 打算",
+    "Termine par 祝你…"
+   ],
+   "mots": [
+    "亲爱的",
+    "最近",
+    "昨天…了",
+    "打算",
+    "祝你快乐"
+   ],
+   "modele": "亲爱的小明：你好！最近怎么样？我在阿比让学中文，每天学习半个小时。昨天我和妈妈去了市场，买了很多芒果。放假的时候我打算去海边。我很想你！祝你快乐！你的朋友 Awa"
+  }
+ ]
+}

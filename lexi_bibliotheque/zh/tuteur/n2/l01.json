@@ -1,0 +1,150 @@
+{
+ "id": "zh-n2-l01",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 1,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "我去过北京",
+ "objectifs": [
+  "Dire ce qu'on a déjà fait une fois dans sa vie"
+ ],
+ "resume": "我去过北京 = je suis déjà allé à Pékin. 我没去过 = je n'y suis jamais allé. 你吃过…吗？",
+ "devoir": "Écris 3 choses que tu as déjà faites et 2 jamais faites avec 过.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "过 (guo) après le verbe = « avoir déjà fait (une fois dans sa vie) ». 我吃过中国菜 = j'ai déjà mangé chinois. Négation : 没 + verbe + 过 : 我没去过中国.",
+   "en": "我去过北京。",
+   "exemples": [
+    {
+     "en": "你吃过饺子吗？",
+     "fr": "As-tu déjà mangé des raviolis chinois ?"
+    },
+    {
+     "en": "我没坐过飞机。",
+     "fr": "Je n'ai jamais pris l'avion."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "过",
+     "fr": "(expérience)",
+     "pron": "guo"
+    },
+    {
+     "en": "北京",
+     "fr": "Pékin",
+     "pron": "Běi jīng"
+    },
+    {
+     "en": "饺子",
+     "fr": "raviolis chinois",
+     "pron": "jiǎo zi"
+    },
+    {
+     "en": "飞机",
+     "fr": "avion",
+     "pron": "fēi jī"
+    },
+    {
+     "en": "坐",
+     "fr": "s'asseoir, prendre (transport)",
+     "pron": "zuò"
+    },
+    {
+     "en": "次",
+     "fr": "fois",
+     "pron": "cì"
+    },
+    {
+     "en": "从来没",
+     "fr": "jamais",
+     "pron": "cóng lái méi"
+    },
+    {
+     "en": "非洲",
+     "fr": "Afrique",
+     "pron": "Fēi zhōu"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你去过中国吗？",
+     "fr": "Es-tu déjà allé en Chine ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "没去过。你呢？",
+     "fr": "Jamais. Et toi ?"
+    },
+    {
+     "qui": "prof",
+     "en": "我去过两次。你吃过饺子吗？",
+     "fr": "J'y suis allée deux fois. As-tu déjà mangé des raviolis ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "吃过！很好吃。",
+     "fr": "Oui ! C'est très bon."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je ne suis jamais allé » =",
+   "choix": [
+    "我不去过",
+    "我没去过",
+    "我去没过"
+   ],
+   "bonne": 1,
+   "explication": "没 + verbe + 过."
+  },
+  {
+   "type": "qcm",
+   "question": "« 两次 » =",
+   "choix": [
+    "deux fois",
+    "deux jours",
+    "deux personnes"
+   ],
+   "bonne": 0,
+   "explication": "次 = fois."
+  },
+  {
+   "type": "ordre",
+   "en": "我 坐 过 飞机",
+   "fr": "J'ai déjà pris l'avion"
+  },
+  {
+   "type": "traduire",
+   "fr": "As-tu déjà mangé des raviolis ?",
+   "reponses": [
+    "你吃过饺子吗",
+    "ni chi guo jiaozi ma"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我从来没去过非洲以外的地方。",
+   "choix": [
+    "Je ne suis jamais allé hors d'Afrique.",
+    "Je vais souvent en Afrique.",
+    "L'Afrique est grande."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我去过北京两次。",
+   "fr": "Je suis allé à Pékin deux fois."
+  }
+ ]
+}

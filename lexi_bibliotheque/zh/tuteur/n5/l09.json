@@ -1,0 +1,151 @@
+{
+ "id": "zh-n5-l09",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 9,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "翻译技巧",
+ "objectifs": [
+  "Traduire en respectant l'ordre chinois"
+ ],
+ "resume": "Ordre chinois : quand + où + comment + verbe. « depuis » → 已经…了. « en train de » → 正在.",
+ "devoir": "Traduis un petit paragraphe du français vers le chinois.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour bien traduire : en chinois le temps et le lieu viennent AVANT le verbe (« Je travaille à Abidjan depuis 2 ans » → 我在阿比让已经工作两年了). Pas d'articles, pas de conjugaison. Les longues phrases françaises se découpent en plusieurs phrases courtes.",
+   "en": "我在阿比让已经工作两年了。",
+   "exemples": [
+    {
+     "en": "他正在开会。",
+     "fr": "Il est en réunion en ce moment."
+    },
+    {
+     "en": "我刚到。",
+     "fr": "Je viens d'arriver."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "翻译",
+     "fr": "traduire",
+     "pron": "fān yì"
+    },
+    {
+     "en": "已经…了",
+     "fr": "déjà… (depuis)",
+     "pron": "yǐ jīng… le"
+    },
+    {
+     "en": "正在",
+     "fr": "en train de",
+     "pron": "zhèng zài"
+    },
+    {
+     "en": "刚",
+     "fr": "venir de",
+     "pron": "gāng"
+    },
+    {
+     "en": "意思",
+     "fr": "sens",
+     "pron": "yì si"
+    },
+    {
+     "en": "顺序",
+     "fr": "ordre",
+     "pron": "shùn xù"
+    },
+    {
+     "en": "句子",
+     "fr": "phrase",
+     "pron": "jù zi"
+    },
+    {
+     "en": "准确",
+     "fr": "précis",
+     "pron": "zhǔn què"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "「Je viens d'arriver」怎么翻译？",
+     "fr": "Comment traduis-tu « Je viens d'arriver » ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我刚到。",
+     "fr": "Je viens d'arriver."
+    },
+    {
+     "qui": "prof",
+     "en": "「J'apprends le chinois depuis un an」呢？",
+     "fr": "Et « J'apprends le chinois depuis un an » ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我已经学了一年中文了。",
+     "fr": "J'apprends le chinois depuis un an."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je viens d'arriver » =",
+   "choix": [
+    "我刚到",
+    "我来到了刚",
+    "我到刚刚来"
+   ],
+   "bonne": 0,
+   "explication": "刚 + verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "En chinois, le lieu se place…",
+   "choix": [
+    "avant le verbe",
+    "à la fin",
+    "n'importe où"
+   ],
+   "bonne": 0,
+   "explication": "qui + quand + où + verbe."
+  },
+  {
+   "type": "ordre",
+   "en": "我 在 阿比让 已经 工作 两 年 了",
+   "fr": "Je travaille à Abidjan depuis deux ans"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il est en train de manger.",
+   "reponses": [
+    "他正在吃饭",
+    "他在吃饭",
+    "ta zhengzai chifan"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "翻译要准确。",
+   "choix": [
+    "La traduction doit être précise.",
+    "La traduction est facile.",
+    "Je ne traduis pas."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我已经学了一年中文了。",
+   "fr": "J'apprends le chinois depuis un an."
+  }
+ ]
+}

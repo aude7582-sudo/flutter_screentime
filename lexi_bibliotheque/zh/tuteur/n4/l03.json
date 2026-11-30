@@ -1,0 +1,151 @@
+{
+ "id": "zh-n4-l03",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 3,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "只要…就… / 只有…才…",
+ "objectifs": [
+  "Distinguer « il suffit que » et « seulement si »"
+ ],
+ "resume": "只要努力，就能成功。只有努力，才能成功。",
+ "devoir": "Écris 3 phrases avec chaque structure.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "只要 A，就 B = il suffit de A pour B (condition suffisante). 只有 A，才 B = c'est seulement si A que B (condition nécessaire, plus stricte).",
+   "en": "只要你每天练习，就能说好中文。",
+   "exemples": [
+    {
+     "en": "只有通过考试，才能上大学。",
+     "fr": "C'est seulement en réussissant l'examen qu'on peut aller à l'université."
+    },
+    {
+     "en": "只要有网，就能用 Léxi。",
+     "fr": "Il suffit d'avoir internet pour utiliser Léxi."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "只要",
+     "fr": "il suffit que",
+     "pron": "zhǐ yào"
+    },
+    {
+     "en": "只有",
+     "fr": "seulement si",
+     "pron": "zhǐ yǒu"
+    },
+    {
+     "en": "才",
+     "fr": "seulement alors",
+     "pron": "cái"
+    },
+    {
+     "en": "练习",
+     "fr": "s'exercer",
+     "pron": "liàn xí"
+    },
+    {
+     "en": "通过",
+     "fr": "réussir, passer",
+     "pron": "tōng guò"
+    },
+    {
+     "en": "上大学",
+     "fr": "aller à l'université",
+     "pron": "shàng dà xué"
+    },
+    {
+     "en": "网",
+     "fr": "internet",
+     "pron": "wǎng"
+    },
+    {
+     "en": "条件",
+     "fr": "condition",
+     "pron": "tiáo jiàn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "怎样才能说好中文？",
+     "fr": "Comment arriver à bien parler chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "只要每天练习，就能进步。",
+     "fr": "Il suffit de s'exercer chaque jour pour progresser."
+    },
+    {
+     "qui": "prof",
+     "en": "对。但只有多说，才能说得流利。",
+     "fr": "Oui. Mais c'est seulement en parlant beaucoup qu'on devient fluide."
+    },
+    {
+     "qui": "eleve",
+     "en": "明白了，我会多说！",
+     "fr": "Compris, je vais parler beaucoup !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« il suffit que… alors » =",
+   "choix": [
+    "只要…就",
+    "只有…才",
+    "虽然…但是"
+   ],
+   "bonne": 0,
+   "explication": "suffisant."
+  },
+  {
+   "type": "qcm",
+   "question": "« seulement si… » =",
+   "choix": [
+    "只要…就",
+    "只有…才",
+    "如果…就"
+   ],
+   "bonne": 1,
+   "explication": "nécessaire."
+  },
+  {
+   "type": "ordre",
+   "en": "只要 你 努力 就 能 成功",
+   "fr": "Il suffit que tu fasses des efforts pour réussir"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il suffit d'avoir internet.",
+   "reponses": [
+    "只要有网就行",
+    "只要有网",
+    "zhiyao you wang"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "只有通过考试，才能毕业。",
+   "choix": [
+    "C'est seulement en réussissant l'examen qu'on obtient son diplôme.",
+    "On peut avoir le diplôme sans examen.",
+    "L'examen est facile."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "只要每天练习，就能进步。",
+   "fr": "Il suffit de s'exercer chaque jour pour progresser."
+  }
+ ]
+}

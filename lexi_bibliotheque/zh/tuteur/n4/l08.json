@@ -1,0 +1,151 @@
+{
+ "id": "zh-n4-l08",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 8,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "新闻",
+ "objectifs": [
+  "Comprendre une brève d'actualité"
+ ],
+ "resume": "据报道… = selon les médias… 记者 = journaliste. 发生了… = il s'est produit…",
+ "devoir": "Résume une nouvelle en 5 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le chinois des médias est plus formel : 据报道 (jù bàodào, selon les informations), 发生 (se produire), 表示 (déclarer), 增加 / 减少 (augmenter / diminuer), 百分之 (pour cent).",
+   "en": "据报道，阿比让地铁将在明年开通。",
+   "exemples": [
+    {
+     "en": "价格增加了百分之十。",
+     "fr": "Le prix a augmenté de 10 %."
+    },
+    {
+     "en": "部长表示…",
+     "fr": "Le ministre a déclaré…"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "新闻",
+     "fr": "informations",
+     "pron": "xīn wén"
+    },
+    {
+     "en": "据报道",
+     "fr": "selon les médias",
+     "pron": "jù bào dào"
+    },
+    {
+     "en": "记者",
+     "fr": "journaliste",
+     "pron": "jì zhě"
+    },
+    {
+     "en": "发生",
+     "fr": "se produire",
+     "pron": "fā shēng"
+    },
+    {
+     "en": "表示",
+     "fr": "déclarer",
+     "pron": "biǎo shì"
+    },
+    {
+     "en": "增加",
+     "fr": "augmenter",
+     "pron": "zēng jiā"
+    },
+    {
+     "en": "减少",
+     "fr": "diminuer",
+     "pron": "jiǎn shǎo"
+    },
+    {
+     "en": "百分之",
+     "fr": "pour cent",
+     "pron": "bǎi fēn zhī"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "今天有什么新闻？",
+     "fr": "Quelles sont les nouvelles aujourd'hui ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "据报道，可可的价格增加了百分之二十。",
+     "fr": "Selon les médias, le prix du cacao a augmenté de 20 %."
+    },
+    {
+     "qui": "prof",
+     "en": "对农民来说是好消息。",
+     "fr": "Pour les agriculteurs, c'est une bonne nouvelle."
+    },
+    {
+     "qui": "eleve",
+     "en": "部长表示还会继续支持农民。",
+     "fr": "Le ministre a déclaré qu'il continuerait à soutenir les agriculteurs."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« selon les médias » =",
+   "choix": [
+    "据报道",
+    "对我来说",
+    "新闻说了"
+   ],
+   "bonne": 0,
+   "explication": "jù bàodào."
+  },
+  {
+   "type": "qcm",
+   "question": "« 百分之十 » =",
+   "choix": [
+    "10 %",
+    "100",
+    "1/10 000"
+   ],
+   "bonne": 0,
+   "explication": "pour cent."
+  },
+  {
+   "type": "ordre",
+   "en": "价格 增加 了 百分之 十",
+   "fr": "Le prix a augmenté de 10 %"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le prix a diminué.",
+   "reponses": [
+    "价格减少了",
+    "价格下降了",
+    "jiage jianshao le"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "据报道，明天会下大雨。",
+   "choix": [
+    "Selon les informations, il pleuvra fort demain.",
+    "Il a plu hier.",
+    "Il fait beau demain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "据报道，阿比让的人口越来越多。",
+   "fr": "Selon les médias, la population d'Abidjan augmente."
+  }
+ ]
+}

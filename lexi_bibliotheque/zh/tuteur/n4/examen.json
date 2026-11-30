@@ -1,0 +1,138 @@
+{
+ "id": "zh-n4-examen",
+ "langue": "zh",
+ "niveau": 4,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« non seulement… mais aussi » =",
+   "choix": [
+    "不但…而且",
+    "虽然…但是",
+    "只要…就"
+   ],
+   "bonne": 0,
+   "explication": "addition."
+  },
+  {
+   "type": "qcm",
+   "question": "« même si » =",
+   "choix": [
+    "即使…也",
+    "如果…就",
+    "因为…所以"
+   ],
+   "bonne": 0,
+   "explication": "concession forte."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il ne connaît même pas un caractère » =",
+   "choix": [
+    "他连一个汉字都不认识",
+    "他一个汉字连不认识",
+    "他都连汉字"
+   ],
+   "bonne": 0,
+   "explication": "连…都."
+  },
+  {
+   "type": "qcm",
+   "question": "« il suffit que… » =",
+   "choix": [
+    "只要…就",
+    "只有…才",
+    "既然…就"
+   ],
+   "bonne": 0,
+   "explication": "suffisant."
+  },
+  {
+   "type": "qcm",
+   "question": "« seulement si… » =",
+   "choix": [
+    "只有…才",
+    "只要…就",
+    "不管…都"
+   ],
+   "bonne": 0,
+   "explication": "nécessaire."
+  },
+  {
+   "type": "qcm",
+   "question": "« Pour moi » =",
+   "choix": [
+    "对我来说",
+    "我来对说",
+    "来说对我"
+   ],
+   "bonne": 0,
+   "explication": "point de vue."
+  },
+  {
+   "type": "qcm",
+   "question": "« puisque » =",
+   "choix": [
+    "既然",
+    "即使",
+    "虽然"
+   ],
+   "bonne": 0,
+   "explication": "jìrán."
+  },
+  {
+   "type": "qcm",
+   "question": "« 马马虎虎 » =",
+   "choix": [
+    "comme ci comme ça",
+    "cheval et tigre",
+    "très rapide"
+   ],
+   "bonne": 0,
+   "explication": "chengyu."
+  },
+  {
+   "type": "qcm",
+   "question": "« 万 » =",
+   "choix": [
+    "10 000",
+    "1 000",
+    "100"
+   ],
+   "bonne": 0,
+   "explication": "wàn."
+  },
+  {
+   "type": "qcm",
+   "question": "« selon les médias » =",
+   "choix": [
+    "据报道",
+    "对来说",
+    "另外"
+   ],
+   "bonne": 0,
+   "explication": "jù bàodào."
+  },
+  {
+   "type": "qcm",
+   "question": "« en somme » =",
+   "choix": [
+    "总之",
+    "首先",
+    "其次"
+   ],
+   "bonne": 0,
+   "explication": "zǒngzhī."
+  },
+  {
+   "type": "traduire",
+   "fr": "Même si c'est difficile, je n'abandonnerai pas.",
+   "reponses": [
+    "即使很难，我也不会放弃",
+    "即使很难我也不放弃",
+    "jishi hen nan wo ye bu hui fangqi"
+   ]
+  }
+ ]
+}

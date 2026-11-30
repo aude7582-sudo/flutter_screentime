@@ -1,0 +1,154 @@
+{
+ "id": "zh-n4-l10",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 10,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "议论文",
+ "objectifs": [
+  "Écrire un court texte argumentatif"
+ ],
+ "resume": "提出问题 → 首先 / 其次 / 另外 → 然而 → 总之",
+ "devoir": "Écris un texte argumentatif de 200 caractères.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un 议论文 (yìlùnwén, texte argumentatif) : poser la question, donner des arguments avec 首先 / 其次 / 另外, une objection avec 然而, et conclure avec 总之 ou 因此 (c'est pourquoi).",
+   "en": "总之，手机有好处也有坏处，关键是怎么用。",
+   "exemples": [
+    {
+     "en": "现在，很多学生都有手机。",
+     "fr": "Aujourd'hui, beaucoup d'élèves ont un téléphone."
+    },
+    {
+     "en": "因此，我认为…",
+     "fr": "C'est pourquoi je pense que…"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "议论文",
+     "fr": "texte argumentatif",
+     "pron": "yì lùn wén"
+    },
+    {
+     "en": "提出",
+     "fr": "soulever, poser",
+     "pron": "tí chū"
+    },
+    {
+     "en": "问题",
+     "fr": "question, problème",
+     "pron": "wèn tí"
+    },
+    {
+     "en": "因此",
+     "fr": "c'est pourquoi",
+     "pron": "yīn cǐ"
+    },
+    {
+     "en": "关键",
+     "fr": "la clé, l'essentiel",
+     "pron": "guān jiàn"
+    },
+    {
+     "en": "影响",
+     "fr": "influence, influencer",
+     "pron": "yǐng xiǎng"
+    },
+    {
+     "en": "学习",
+     "fr": "études",
+     "pron": "xué xí"
+    },
+    {
+     "en": "合理",
+     "fr": "raisonnable",
+     "pron": "hé lǐ"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "议论文怎么写？",
+     "fr": "Comment écrire un texte argumentatif ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "先提出问题，然后写理由，最后总结。",
+     "fr": "D'abord poser la question, puis les raisons, enfin conclure."
+    },
+    {
+     "qui": "prof",
+     "en": "用什么词？",
+     "fr": "Avec quels mots ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "首先、其次、另外、然而、总之。",
+     "fr": "D'abord, ensuite, de plus, cependant, en somme."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« c'est pourquoi » =",
+   "choix": [
+    "因此",
+    "然而",
+    "首先"
+   ],
+   "bonne": 0,
+   "explication": "yīncǐ."
+  },
+  {
+   "type": "qcm",
+   "question": "« l'essentiel » =",
+   "choix": [
+    "关键",
+    "问题",
+    "影响"
+   ],
+   "bonne": 0,
+   "explication": "guānjiàn."
+  },
+  {
+   "type": "ordre",
+   "en": "总之 关键 是 怎么 用",
+   "fr": "En somme l'essentiel est la manière de l'utiliser"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le téléphone influence les études.",
+   "reponses": [
+    "手机影响学习",
+    "shouji yingxiang xuexi"
+   ]
+  },
+  {
+   "type": "redaction",
+   "sujet": "« 学生应该带手机去学校吗？» — Écris un texte argumentatif (150 à 200 caractères).",
+   "consignes": [
+    "Pose la question",
+    "Donne 2 arguments avec 首先 / 其次",
+    "Donne une objection avec 然而",
+    "Conclus avec 总之",
+    "Utilise 不但…而且 ou 即使…也"
+   ],
+   "mots": [
+    "首先",
+    "其次",
+    "然而",
+    "不但…而且",
+    "总之"
+   ],
+   "modele": "现在，很多学生都有手机。学生应该带手机去学校吗？首先，手机不但可以查词典，而且可以用 Léxi 学习语言。其次，有急事的时候，可以给父母打电话。然而，很多学生上课的时候玩儿手机，这会影响学习。总之，我认为学生可以带手机，但是上课的时候应该关机。关键是怎么合理地使用。"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "zh-n2-l03",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 3,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "天气和衣服",
+ "objectifs": [
+  "Parler du temps",
+  "Décrire ses vêtements"
+ ],
+ "resume": "今天天气怎么样？— 很热。下雨了。我穿红色的裙子。",
+ "devoir": "Décris le temps d'aujourd'hui et tes vêtements.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Quel temps fait-il ? » = 天气怎么样？(tiānqì zěnmeyàng ?). 很热 (chaud), 很冷 (froid), 下雨 (il pleut), 晴天 (beau temps). Pour les vêtements : 穿 (chuān) = porter.",
+   "en": "今天下雨了。",
+   "exemples": [
+    {
+     "en": "阿比让很热。",
+     "fr": "À Abidjan il fait très chaud."
+    },
+    {
+     "en": "我穿白色的衬衫。",
+     "fr": "Je porte une chemise blanche."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "天气",
+     "fr": "le temps (météo)",
+     "pron": "tiān qì"
+    },
+    {
+     "en": "下雨",
+     "fr": "pleuvoir",
+     "pron": "xià yǔ"
+    },
+    {
+     "en": "晴天",
+     "fr": "beau temps",
+     "pron": "qíng tiān"
+    },
+    {
+     "en": "穿",
+     "fr": "porter (vêtement)",
+     "pron": "chuān"
+    },
+    {
+     "en": "衣服",
+     "fr": "vêtements",
+     "pron": "yī fu"
+    },
+    {
+     "en": "裙子",
+     "fr": "jupe, robe",
+     "pron": "qún zi"
+    },
+    {
+     "en": "红色",
+     "fr": "rouge",
+     "pron": "hóng sè"
+    },
+    {
+     "en": "雨伞",
+     "fr": "parapluie",
+     "pron": "yǔ sǎn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "今天天气怎么样？",
+     "fr": "Quel temps fait-il aujourd'hui ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "下雨了。我要带雨伞。",
+     "fr": "Il pleut. Je vais prendre un parapluie."
+    },
+    {
+     "qui": "prof",
+     "en": "你今天穿什么衣服？",
+     "fr": "Que portes-tu aujourd'hui ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我穿黄色的裙子。",
+     "fr": "Je porte une robe jaune."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« porter (un vêtement) » =",
+   "choix": [
+    "穿",
+    "带",
+    "做"
+   ],
+   "bonne": 0,
+   "explication": "穿 chuān."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il pleut » =",
+   "choix": [
+    "下雨了",
+    "上雨了",
+    "有雨了"
+   ],
+   "bonne": 0,
+   "explication": "下雨 = la pluie descend."
+  },
+  {
+   "type": "ordre",
+   "en": "我 穿 红色 的 裙子",
+   "fr": "Je porte une robe rouge"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il fait très chaud aujourd'hui.",
+   "reponses": [
+    "今天很热",
+    "jintian hen re"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "天气很冷，我穿外套。",
+   "choix": [
+    "Il fait froid, je porte un manteau.",
+    "Il fait chaud, je porte une robe.",
+    "Il pleut beaucoup."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "今天天气怎么样？",
+   "fr": "Quel temps fait-il aujourd'hui ?"
+  }
+ ]
+}

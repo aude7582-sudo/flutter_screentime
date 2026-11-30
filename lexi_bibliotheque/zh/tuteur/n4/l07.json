@@ -1,0 +1,151 @@
+{
+ "id": "zh-n4-l07",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 7,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "中国和非洲",
+ "objectifs": [
+  "Parler des relations Chine-Afrique"
+ ],
+ "resume": "中国是非洲最大的贸易伙伴。很多中国公司在非洲修路、建桥。",
+ "devoir": "Écris 5 phrases sur la présence chinoise en Côte d'Ivoire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Depuis 2009, la Chine est le premier partenaire commercial de l'Afrique. Vocabulaire utile : 贸易 (commerce), 合作 (coopération), 投资 (investir), 修路 (construire des routes). Les grands nombres : 万 (wàn) = 10 000, 亿 (yì) = 100 millions.",
+   "en": "中国是非洲最大的贸易伙伴。",
+   "exemples": [
+    {
+     "en": "很多中国公司在科特迪瓦修路。",
+     "fr": "Beaucoup d'entreprises chinoises construisent des routes en Côte d'Ivoire."
+    },
+    {
+     "en": "中非合作越来越多。",
+     "fr": "La coopération sino-africaine se développe."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "贸易",
+     "fr": "commerce",
+     "pron": "mào yì"
+    },
+    {
+     "en": "合作",
+     "fr": "coopération",
+     "pron": "hé zuò"
+    },
+    {
+     "en": "投资",
+     "fr": "investir",
+     "pron": "tóu zī"
+    },
+    {
+     "en": "伙伴",
+     "fr": "partenaire",
+     "pron": "huǒ bàn"
+    },
+    {
+     "en": "修路",
+     "fr": "construire des routes",
+     "pron": "xiū lù"
+    },
+    {
+     "en": "桥",
+     "fr": "pont",
+     "pron": "qiáo"
+    },
+    {
+     "en": "万",
+     "fr": "dix mille",
+     "pron": "wàn"
+    },
+    {
+     "en": "发展",
+     "fr": "développement",
+     "pron": "fā zhǎn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你知道中国在科特迪瓦做什么吗？",
+     "fr": "Sais-tu ce que fait la Chine en Côte d'Ivoire ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "中国公司修了路、水电站，还有体育场。",
+     "fr": "Des entreprises chinoises ont construit des routes, un barrage hydroélectrique et un stade."
+    },
+    {
+     "qui": "prof",
+     "en": "对。所以会说中文的人很受欢迎。",
+     "fr": "Oui. C'est pourquoi les gens qui parlent chinois sont très recherchés."
+    },
+    {
+     "qui": "eleve",
+     "en": "这就是我学中文的原因！",
+     "fr": "C'est la raison pour laquelle j'apprends le chinois !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 万 » =",
+   "choix": [
+    "10 000",
+    "1 000",
+    "1 000 000"
+   ],
+   "bonne": 0,
+   "explication": "wàn = 10 000."
+  },
+  {
+   "type": "qcm",
+   "question": "« coopération » =",
+   "choix": [
+    "合作",
+    "贸易",
+    "发展"
+   ],
+   "bonne": 0,
+   "explication": "hézuò."
+  },
+  {
+   "type": "ordre",
+   "en": "中国 是 非洲 最大 的 贸易 伙伴",
+   "fr": "La Chine est le plus grand partenaire commercial de l'Afrique"
+  },
+  {
+   "type": "traduire",
+   "fr": "La coopération se développe.",
+   "reponses": [
+    "合作越来越多",
+    "合作在发展",
+    "hezuo yuelaiyue duo"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "会说中文的人很受欢迎。",
+   "choix": [
+    "Les gens qui parlent chinois sont très recherchés.",
+    "Personne ne parle chinois.",
+    "Le chinois est difficile."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "中非合作越来越重要。",
+   "fr": "La coopération sino-africaine est de plus en plus importante."
+  }
+ ]
+}

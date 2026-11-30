@@ -1,0 +1,150 @@
+{
+ "id": "zh-n2-l06",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 6,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "因为…所以…",
+ "objectifs": [
+  "Expliquer une cause et une conséquence"
+ ],
+ "resume": "因为下雨，所以我没去。为什么？— 因为我很累。",
+ "devoir": "Écris 5 phrases avec 因为…所以….",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Pourquoi ? » = 为什么？(wèishénme ?). Réponse : 因为 (parce que)… Pour la conséquence : 所以 (donc). En chinois on utilise souvent les deux ensemble : 因为…，所以….",
+   "en": "因为下雨，所以我没去学校。",
+   "exemples": [
+    {
+     "en": "你为什么不吃饭？",
+     "fr": "Pourquoi ne manges-tu pas ?"
+    },
+    {
+     "en": "因为我不饿。",
+     "fr": "Parce que je n'ai pas faim."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "为什么",
+     "fr": "pourquoi",
+     "pron": "wèi shén me"
+    },
+    {
+     "en": "因为",
+     "fr": "parce que",
+     "pron": "yīn wèi"
+    },
+    {
+     "en": "所以",
+     "fr": "donc",
+     "pron": "suǒ yǐ"
+    },
+    {
+     "en": "累",
+     "fr": "fatigué",
+     "pron": "lèi"
+    },
+    {
+     "en": "饿",
+     "fr": "avoir faim",
+     "pron": "è"
+    },
+    {
+     "en": "迟到",
+     "fr": "être en retard",
+     "pron": "chí dào"
+    },
+    {
+     "en": "忙",
+     "fr": "occupé",
+     "pron": "máng"
+    },
+    {
+     "en": "考试",
+     "fr": "examen",
+     "pron": "kǎo shì"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你为什么迟到了？",
+     "fr": "Pourquoi es-tu en retard ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "因为下大雨，所以车很少。",
+     "fr": "Parce qu'il pleuvait fort, donc il y avait peu de voitures."
+    },
+    {
+     "qui": "prof",
+     "en": "好的。你明天有考试，所以早点儿睡觉！",
+     "fr": "D'accord. Tu as un examen demain, donc couche-toi tôt !"
+    },
+    {
+     "qui": "eleve",
+     "en": "好，谢谢老师。",
+     "fr": "D'accord, merci professeur."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« pourquoi » =",
+   "choix": [
+    "为什么",
+    "什么",
+    "怎么样"
+   ],
+   "bonne": 0,
+   "explication": "为什么."
+  },
+  {
+   "type": "qcm",
+   "question": "« donc » =",
+   "choix": [
+    "因为",
+    "所以",
+    "但是"
+   ],
+   "bonne": 1,
+   "explication": "所以."
+  },
+  {
+   "type": "ordre",
+   "en": "因为 我 很 累 所以 我 睡觉",
+   "fr": "Comme je suis fatigué, je dors"
+  },
+  {
+   "type": "traduire",
+   "fr": "Parce que je suis occupé.",
+   "reponses": [
+    "因为我很忙",
+    "yinwei wo hen mang"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "因为他病了，所以没来。",
+   "choix": [
+    "Comme il est malade, il n'est pas venu.",
+    "Il est venu malgré tout.",
+    "Il est en retard."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "因为下雨，所以我没出去。",
+   "fr": "Comme il pleuvait, je ne suis pas sorti."
+  }
+ ]
+}

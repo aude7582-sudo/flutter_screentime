@@ -1,0 +1,151 @@
+{
+ "id": "zh-n3-l06",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 6,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "如果…就…",
+ "objectifs": [
+  "Exprimer une condition"
+ ],
+ "resume": "如果明天下雨，我就不去。如果你有时间，就来我家吧。",
+ "devoir": "Écris 5 phrases avec 如果…就….",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "如果 (rúguǒ) … 就 (jiù) … = si…, alors… 就 se place juste avant le verbe de la 2e partie. 吧 (ba) à la fin = proposition polie (« …, d'accord ? »).",
+   "en": "如果你有时间，就来我家吧。",
+   "exemples": [
+    {
+     "en": "如果明天下雨，我就不去。",
+     "fr": "S'il pleut demain, je n'irai pas."
+    },
+    {
+     "en": "如果你累了，就休息吧。",
+     "fr": "Si tu es fatigué, repose-toi."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "如果",
+     "fr": "si",
+     "pron": "rú guǒ"
+    },
+    {
+     "en": "就",
+     "fr": "alors",
+     "pron": "jiù"
+    },
+    {
+     "en": "吧",
+     "fr": "(proposition)",
+     "pron": "ba"
+    },
+    {
+     "en": "有时间",
+     "fr": "avoir le temps",
+     "pron": "yǒu shí jiān"
+    },
+    {
+     "en": "机会",
+     "fr": "occasion",
+     "pron": "jī huì"
+    },
+    {
+     "en": "成功",
+     "fr": "réussir",
+     "pron": "chéng gōng"
+    },
+    {
+     "en": "努力",
+     "fr": "s'efforcer",
+     "pron": "nǔ lì"
+    },
+    {
+     "en": "一定",
+     "fr": "certainement",
+     "pron": "yí dìng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "如果你有机会去中国，你想做什么？",
+     "fr": "Si tu avais l'occasion d'aller en Chine, que voudrais-tu faire ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "如果我去中国，就去看长城。",
+     "fr": "Si je vais en Chine, j'irai voir la Grande Muraille."
+    },
+    {
+     "qui": "prof",
+     "en": "如果你努力学习，就一定能去！",
+     "fr": "Si tu étudies avec effort, tu pourras certainement y aller !"
+    },
+    {
+     "qui": "eleve",
+     "en": "谢谢老师！",
+     "fr": "Merci professeur !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Où va 就 ?",
+   "choix": [
+    "au début de la phrase",
+    "juste avant le verbe de la 2e partie",
+    "à la fin"
+   ],
+   "bonne": 1,
+   "explication": "avant le verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "« 努力 » =",
+   "choix": [
+    "s'efforcer",
+    "se reposer",
+    "réussir"
+   ],
+   "bonne": 0,
+   "explication": "nǔlì."
+  },
+  {
+   "type": "ordre",
+   "en": "如果 明天 下雨 我 就 不 去",
+   "fr": "S'il pleut demain je n'irai pas"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si tu es fatigué, repose-toi.",
+   "reponses": [
+    "如果你累了，就休息吧",
+    "如果你累，就休息吧",
+    "ruguo ni lei le jiu xiuxi ba"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "如果你努力，就一定会成功。",
+   "choix": [
+    "Si tu fais des efforts, tu réussiras certainement.",
+    "Tu as réussi sans effort.",
+    "Fais un effort demain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "如果你有时间，就来我家吧。",
+   "fr": "Si tu as le temps, viens chez moi."
+  }
+ ]
+}

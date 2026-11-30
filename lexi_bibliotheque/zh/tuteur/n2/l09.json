@@ -1,0 +1,152 @@
+{
+ "id": "zh-n2-l09",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 9,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "打电话",
+ "objectifs": [
+  "Téléphoner",
+  "Utiliser 给"
+ ],
+ "resume": "我给妈妈打电话。喂，你好！请他给我回电话。",
+ "devoir": "Écris un message (微信) à un ami pour lui fixer un rendez-vous.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "给 (gěi) = « à, pour » une personne, placé AVANT le verbe : 我给妈妈打电话 (je téléphone à maman). Au téléphone on dit 喂 (wéi) = allô. 微信 (Wēixìn) = WeChat, l'appli de messages des Chinois.",
+   "en": "我给你发微信。",
+   "exemples": [
+    {
+     "en": "喂，你好！",
+     "fr": "Allô, bonjour !"
+    },
+    {
+     "en": "请你给我回电话。",
+     "fr": "Rappelle-moi, s'il te plaît."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "打电话",
+     "fr": "téléphoner",
+     "pron": "dǎ diàn huà"
+    },
+    {
+     "en": "喂",
+     "fr": "allô",
+     "pron": "wéi"
+    },
+    {
+     "en": "给",
+     "fr": "à, pour ; donner",
+     "pron": "gěi"
+    },
+    {
+     "en": "回电话",
+     "fr": "rappeler",
+     "pron": "huí diàn huà"
+    },
+    {
+     "en": "发",
+     "fr": "envoyer",
+     "pron": "fā"
+    },
+    {
+     "en": "微信",
+     "fr": "WeChat",
+     "pron": "Wēi xìn"
+    },
+    {
+     "en": "号码",
+     "fr": "numéro",
+     "pron": "hào mǎ"
+    },
+    {
+     "en": "见面",
+     "fr": "se rencontrer",
+     "pron": "jiàn miàn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "eleve",
+     "en": "喂，是 Kevin 吗？",
+     "fr": "Allô, c'est Kevin ?"
+    },
+    {
+     "qui": "autre",
+     "en": "是我。什么事？",
+     "fr": "C'est moi. Qu'est-ce qu'il y a ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "明天下午我们见面，好吗？",
+     "fr": "Demain après-midi on se voit, d'accord ?"
+    },
+    {
+     "qui": "autre",
+     "en": "好啊！我给你发微信。",
+     "fr": "D'accord ! Je t'envoie un message WeChat."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je téléphone à maman » =",
+   "choix": [
+    "我打电话给妈妈了在",
+    "我给妈妈打电话",
+    "我妈妈给打电话"
+   ],
+   "bonne": 1,
+   "explication": "给 + personne + verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "« allô » =",
+   "choix": [
+    "喂",
+    "好",
+    "吗"
+   ],
+   "bonne": 0,
+   "explication": "喂 wéi."
+  },
+  {
+   "type": "ordre",
+   "en": "我 给 妈妈 打 电话",
+   "fr": "Je téléphone à maman"
+  },
+  {
+   "type": "traduire",
+   "fr": "Rappelle-moi.",
+   "reponses": [
+    "给我回电话",
+    "你给我回电话",
+    "gei wo hui dianhua"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "你的电话号码是多少？",
+   "choix": [
+    "Quel est ton numéro de téléphone ?",
+    "Où est ton téléphone ?",
+    "Tu as un téléphone ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "喂，你好！我是 Léxi。",
+   "fr": "Allô, bonjour ! C'est Léxi."
+  }
+ ]
+}

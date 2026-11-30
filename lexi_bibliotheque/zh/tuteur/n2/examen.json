@@ -1,0 +1,137 @@
+{
+ "id": "zh-n2-examen",
+ "langue": "zh",
+ "niveau": 2,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Je n'ai jamais pris l'avion » =",
+   "choix": [
+    "我没坐过飞机",
+    "我不坐飞机过",
+    "我坐没过飞机"
+   ],
+   "bonne": 0,
+   "explication": "没 + V + 过."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il est plus grand que moi » =",
+   "choix": [
+    "他比我很高",
+    "他比我高",
+    "他高我比"
+   ],
+   "bonne": 1,
+   "explication": "pas de 很."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il pleut » =",
+   "choix": [
+    "下雨了",
+    "上雨了",
+    "有雨"
+   ],
+   "bonne": 0,
+   "explication": "下雨."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tournez à droite » =",
+   "choix": [
+    "往右拐",
+    "往左拐",
+    "一直走"
+   ],
+   "bonne": 0,
+   "explication": "右."
+  },
+  {
+   "type": "qcm",
+   "question": "« Y aller en bus » =",
+   "choix": [
+    "坐公共汽车去",
+    "去公共汽车坐",
+    "公共汽车去"
+   ],
+   "bonne": 0,
+   "explication": "坐 + transport + 去."
+  },
+  {
+   "type": "qcm",
+   "question": "« pourquoi » =",
+   "choix": [
+    "为什么",
+    "怎么",
+    "哪儿"
+   ],
+   "bonne": 0,
+   "explication": "为什么."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai mal à la tête » =",
+   "choix": [
+    "我头疼",
+    "我疼头",
+    "头我疼"
+   ],
+   "bonne": 0,
+   "explication": "partie + 疼."
+  },
+  {
+   "type": "qcm",
+   "question": "« Puis-je entrer ? » =",
+   "choix": [
+    "我可以进来吗？",
+    "我会进来吗？",
+    "我进来会吗？"
+   ],
+   "bonne": 0,
+   "explication": "permission."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je sais conduire » =",
+   "choix": [
+    "我会开车",
+    "我可以开车了",
+    "我开车会"
+   ],
+   "bonne": 0,
+   "explication": "appris → 会."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je téléphone à maman » =",
+   "choix": [
+    "我给妈妈打电话",
+    "我打电话妈妈给",
+    "妈妈给我打"
+   ],
+   "bonne": 0,
+   "explication": "给."
+  },
+  {
+   "type": "qcm",
+   "question": "« Cher… » (lettre) =",
+   "choix": [
+    "亲爱的",
+    "谢谢",
+    "祝"
+   ],
+   "bonne": 0,
+   "explication": "亲爱的."
+  },
+  {
+   "type": "traduire",
+   "fr": "Aujourd'hui il fait plus chaud qu'hier.",
+   "reponses": [
+    "今天比昨天热",
+    "jintian bi zuotian re"
+   ]
+  }
+ ]
+}

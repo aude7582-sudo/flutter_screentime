@@ -1,0 +1,150 @@
+{
+ "id": "zh-n5-l06",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 6,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "演讲",
+ "objectifs": [
+  "Structurer un discours"
+ ],
+ "resume": "尊敬的各位来宾 · 今天我想谈谈… · 第一… 第二… · 最后 · 谢谢大家！",
+ "devoir": "Prépare un discours de 2 minutes sur ta ville.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un discours chinois commence souvent par 尊敬的各位来宾 / 老师们、同学们 (chers invités / professeurs, élèves), puis 今天我想谈谈… (aujourd'hui je voudrais parler de…), 第一、第二… (premièrement, deuxièmement), 最后 (enfin), 谢谢大家！",
+   "en": "大家好！今天我想谈谈科特迪瓦的可可。",
+   "exemples": [
+    {
+     "en": "第一，科特迪瓦是世界上最大的可可生产国。",
+     "fr": "Premièrement, la Côte d'Ivoire est le premier producteur mondial de cacao."
+    },
+    {
+     "en": "谢谢大家！",
+     "fr": "Merci à tous !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "演讲",
+     "fr": "discours",
+     "pron": "yǎn jiǎng"
+    },
+    {
+     "en": "来宾",
+     "fr": "invités",
+     "pron": "lái bīn"
+    },
+    {
+     "en": "谈谈",
+     "fr": "parler de",
+     "pron": "tán tan"
+    },
+    {
+     "en": "第一",
+     "fr": "premièrement",
+     "pron": "dì yī"
+    },
+    {
+     "en": "最后",
+     "fr": "enfin",
+     "pron": "zuì hòu"
+    },
+    {
+     "en": "生产国",
+     "fr": "pays producteur",
+     "pron": "shēng chǎn guó"
+    },
+    {
+     "en": "可可",
+     "fr": "cacao",
+     "pron": "kě kě"
+    },
+    {
+     "en": "提问",
+     "fr": "poser des questions",
+     "pron": "tí wèn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你的演讲怎么开始？",
+     "fr": "Comment commences-tu ton discours ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "尊敬的老师们、同学们，大家好！今天我想谈谈可可。",
+     "fr": "Chers professeurs, chers camarades, bonjour ! Aujourd'hui je voudrais parler du cacao."
+    },
+    {
+     "qui": "prof",
+     "en": "怎么结束？",
+     "fr": "Comment termines-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "最后，谢谢大家！欢迎提问。",
+     "fr": "Enfin, merci à tous ! Vos questions sont les bienvenues."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« premièrement » =",
+   "choix": [
+    "第一",
+    "最后",
+    "首先的"
+   ],
+   "bonne": 0,
+   "explication": "dì yī."
+  },
+  {
+   "type": "qcm",
+   "question": "« Merci à tous ! » =",
+   "choix": [
+    "谢谢大家！",
+    "大家谢谢你！",
+    "谢谢您们大家的"
+   ],
+   "bonne": 0,
+   "explication": "xièxie dàjiā."
+  },
+  {
+   "type": "ordre",
+   "en": "今天 我 想 谈谈 可可",
+   "fr": "Aujourd'hui je voudrais parler du cacao"
+  },
+  {
+   "type": "traduire",
+   "fr": "Merci à tous !",
+   "reponses": [
+    "谢谢大家",
+    "xiexie dajia"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "科特迪瓦是世界上最大的可可生产国。",
+   "choix": [
+    "La Côte d'Ivoire est le premier producteur mondial de cacao.",
+    "La Côte d'Ivoire importe du cacao.",
+    "Le cacao est cher."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "尊敬的各位来宾，大家好！",
+   "fr": "Chers invités, bonjour à tous !"
+  }
+ ]
+}

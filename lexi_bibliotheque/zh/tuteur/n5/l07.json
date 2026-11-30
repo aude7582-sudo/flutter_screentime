@@ -1,0 +1,151 @@
+{
+ "id": "zh-n5-l07",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 7,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "商务谈判",
+ "objectifs": [
+  "Négocier un prix et un délai"
+ ],
+ "resume": "我们可以考虑… · 如果你们…，我们就… · 价格能不能再低一点？· 合同",
+ "devoir": "Écris un dialogue de négociation (prix, délai).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En négociation : 价格能不能再低一点？(le prix peut-il baisser un peu ?), 我们可以考虑 (nous pouvons envisager), 如果…，我们就… (si…, alors nous…), 签合同 (signer le contrat), 交货 (livrer), 打折 (faire une remise : 打九折 = −10 %).",
+   "en": "如果你们订一千箱，我们就打九折。",
+   "exemples": [
+    {
+     "en": "价格能不能再低一点？",
+     "fr": "Le prix peut-il baisser un peu ?"
+    },
+    {
+     "en": "我们下周签合同吧。",
+     "fr": "Signons le contrat la semaine prochaine."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "谈判",
+     "fr": "négociation",
+     "pron": "tán pàn"
+    },
+    {
+     "en": "价格",
+     "fr": "prix",
+     "pron": "jià gé"
+    },
+    {
+     "en": "打折",
+     "fr": "faire une remise",
+     "pron": "dǎ zhé"
+    },
+    {
+     "en": "打九折",
+     "fr": "remise de 10 %",
+     "pron": "dǎ jiǔ zhé"
+    },
+    {
+     "en": "合同",
+     "fr": "contrat",
+     "pron": "hé tong"
+    },
+    {
+     "en": "签",
+     "fr": "signer",
+     "pron": "qiān"
+    },
+    {
+     "en": "交货",
+     "fr": "livrer",
+     "pron": "jiāo huò"
+    },
+    {
+     "en": "订",
+     "fr": "commander",
+     "pron": "dìng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "这批腰果一共两百万西非法郎。",
+     "fr": "Ce lot de noix de cajou fait deux millions de francs CFA au total."
+    },
+    {
+     "qui": "eleve",
+     "en": "价格能不能再低一点？",
+     "fr": "Le prix peut-il baisser un peu ?"
+    },
+    {
+     "qui": "autre",
+     "en": "如果你们多订一些，我们就打九折。",
+     "fr": "Si vous commandez davantage, nous ferons une remise de 10 %."
+    },
+    {
+     "qui": "eleve",
+     "en": "可以。你们什么时候能交货？我们下周签合同吧。",
+     "fr": "D'accord. Quand pouvez-vous livrer ? Signons le contrat la semaine prochaine."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 打八折 » =",
+   "choix": [
+    "−20 %",
+    "−80 %",
+    "−8 %"
+   ],
+   "bonne": 0,
+   "explication": "on paie 80 % du prix."
+  },
+  {
+   "type": "qcm",
+   "question": "« signer le contrat » =",
+   "choix": [
+    "签合同",
+    "打合同",
+    "写合同了"
+   ],
+   "bonne": 0,
+   "explication": "qiān hétong."
+  },
+  {
+   "type": "ordre",
+   "en": "价格 能 不能 再 低 一点",
+   "fr": "Le prix peut-il baisser un peu ?"
+  },
+  {
+   "type": "traduire",
+   "fr": "Quand pouvez-vous livrer ?",
+   "reponses": [
+    "你们什么时候能交货",
+    "什么时候能交货",
+    "nimen shenme shihou neng jiaohuo"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "如果你们多订一些，我们就打折。",
+   "choix": [
+    "Si vous commandez plus, nous ferons une remise.",
+    "Nous ne faisons pas de remise.",
+    "Commandez moins."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我们下个星期签合同吧。",
+   "fr": "Signons le contrat la semaine prochaine."
+  }
+ ]
+}

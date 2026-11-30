@@ -1,0 +1,152 @@
+{
+ "id": "zh-n3-l05",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 5,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "虽然…但是…",
+ "objectifs": [
+  "Exprimer une opposition",
+  "Faire deux choses en même temps"
+ ],
+ "resume": "虽然很累，但是我很高兴。我一边听音乐，一边做作业。",
+ "devoir": "Écris 3 phrases avec 虽然…但是 et 2 avec 一边…一边.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "虽然 (suīrán)… 但是 (dànshì)… = bien que…, (mais)… On met les deux en chinois ! 一边 A 一边 B = faire A en faisant B.",
+   "en": "虽然下雨，但是我们还是去了。",
+   "exemples": [
+    {
+     "en": "虽然中文很难，但是很有意思。",
+     "fr": "Bien que le chinois soit difficile, c'est très intéressant."
+    },
+    {
+     "en": "我一边吃饭一边看电视。",
+     "fr": "Je mange en regardant la télé."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "虽然",
+     "fr": "bien que",
+     "pron": "suī rán"
+    },
+    {
+     "en": "但是",
+     "fr": "mais",
+     "pron": "dàn shì"
+    },
+    {
+     "en": "还是",
+     "fr": "quand même",
+     "pron": "hái shi"
+    },
+    {
+     "en": "一边",
+     "fr": "en même temps que",
+     "pron": "yì biān"
+    },
+    {
+     "en": "难",
+     "fr": "difficile",
+     "pron": "nán"
+    },
+    {
+     "en": "有意思",
+     "fr": "intéressant",
+     "pron": "yǒu yì si"
+    },
+    {
+     "en": "容易",
+     "fr": "facile",
+     "pron": "róng yì"
+    },
+    {
+     "en": "辛苦",
+     "fr": "pénible, dur",
+     "pron": "xīn kǔ"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "学中文难吗？",
+     "fr": "Apprendre le chinois, c'est difficile ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "虽然汉字很难，但是发音很有意思。",
+     "fr": "Bien que les caractères soient difficiles, la prononciation est intéressante."
+    },
+    {
+     "qui": "prof",
+     "en": "你怎么学习？",
+     "fr": "Comment étudies-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我一边听 Léxi，一边写汉字。",
+     "fr": "J'écoute Léxi tout en écrivant des caractères."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Avec 虽然, on ajoute souvent…",
+   "choix": [
+    "但是",
+    "因为",
+    "所以"
+   ],
+   "bonne": 0,
+   "explication": "虽然…但是."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je mange en regardant la télé » =",
+   "choix": [
+    "我一边吃饭一边看电视",
+    "我吃饭一边看电视一边",
+    "一边我吃饭看电视"
+   ],
+   "bonne": 0,
+   "explication": "一边 A 一边 B."
+  },
+  {
+   "type": "ordre",
+   "en": "虽然 很 累 但是 我 很 高兴",
+   "fr": "Bien que je sois fatigué, je suis content"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le chinois est difficile mais intéressant.",
+   "reponses": [
+    "中文很难但是很有意思",
+    "虽然中文很难，但是很有意思",
+    "zhongwen hen nan danshi hen youyisi"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "虽然下雨，我们还是去了。",
+   "choix": [
+    "Bien qu'il pleuve, nous y sommes quand même allés.",
+    "Il pleuvait, nous ne sommes pas allés.",
+    "Nous irons quand il pleuvra."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我一边听音乐，一边做作业。",
+   "fr": "J'écoute de la musique en faisant mes devoirs."
+  }
+ ]
+}

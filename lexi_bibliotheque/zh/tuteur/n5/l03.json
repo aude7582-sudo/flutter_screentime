@@ -1,0 +1,151 @@
+{
+ "id": "zh-n5-l03",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 3,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "语气和委婉",
+ "objectifs": [
+  "Refuser et critiquer avec tact"
+ ],
+ "resume": "恐怕… 不太方便 · 能不能… · 您看…怎么样？· 我考虑一下",
+ "devoir": "Écris 4 refus polis en chinois.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En chinois, on refuse rarement directement. On atténue : 恐怕 (kǒngpà, je crains que), 不太方便 (ce n'est pas très pratique), 我考虑一下 (je vais y réfléchir = souvent non), 您看…怎么样？(que pensez-vous de…?).",
+   "en": "恐怕我明天不太方便。",
+   "exemples": [
+    {
+     "en": "我考虑一下吧。",
+     "fr": "Je vais y réfléchir."
+    },
+    {
+     "en": "您看下周怎么样？",
+     "fr": "Que pensez-vous de la semaine prochaine ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "恐怕",
+     "fr": "je crains que",
+     "pron": "kǒng pà"
+    },
+    {
+     "en": "不太方便",
+     "fr": "pas très pratique",
+     "pron": "bú tài fāng biàn"
+    },
+    {
+     "en": "考虑",
+     "fr": "réfléchir",
+     "pron": "kǎo lǜ"
+    },
+    {
+     "en": "委婉",
+     "fr": "avec tact",
+     "pron": "wěi wǎn"
+    },
+    {
+     "en": "麻烦您",
+     "fr": "désolé de vous déranger",
+     "pron": "má fan nín"
+    },
+    {
+     "en": "不好意思",
+     "fr": "désolé, gêné",
+     "pron": "bù hǎo yì si"
+    },
+    {
+     "en": "建议",
+     "fr": "suggérer",
+     "pron": "jiàn yì"
+    },
+    {
+     "en": "改天",
+     "fr": "un autre jour",
+     "pron": "gǎi tiān"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "明天晚上一起吃饭吧！",
+     "fr": "Dînons ensemble demain soir !"
+    },
+    {
+     "qui": "eleve",
+     "en": "不好意思，恐怕明天不太方便。改天怎么样？",
+     "fr": "Désolé, je crains que demain ne soit pas très pratique. Un autre jour ?"
+    },
+    {
+     "qui": "autre",
+     "en": "好啊，您看星期六怎么样？",
+     "fr": "D'accord, que pensez-vous de samedi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "星期六可以。麻烦您订个位子。",
+     "fr": "Samedi, c'est possible. Désolé de vous déranger, pourriez-vous réserver une table ?"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 我考虑一下 » veut souvent dire…",
+   "choix": [
+    "oui tout de suite",
+    "peut-être non",
+    "je suis d'accord"
+   ],
+   "bonne": 1,
+   "explication": "refus poli."
+  },
+  {
+   "type": "qcm",
+   "question": "« je crains que » =",
+   "choix": [
+    "恐怕",
+    "害怕死",
+    "考虑"
+   ],
+   "bonne": 0,
+   "explication": "kǒngpà."
+  },
+  {
+   "type": "ordre",
+   "en": "恐怕 明天 不 太 方便",
+   "fr": "Je crains que demain ne soit pas très pratique"
+  },
+  {
+   "type": "traduire",
+   "fr": "Un autre jour ?",
+   "reponses": [
+    "改天怎么样",
+    "改天吧",
+    "gaitian zenmeyang"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "不好意思，麻烦您再说一遍。",
+   "choix": [
+    "Désolé de vous déranger, pourriez-vous répéter ?",
+    "Je ne veux pas parler.",
+    "Parlez plus fort !"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "您看下个星期怎么样？",
+   "fr": "Que pensez-vous de la semaine prochaine ?"
+  }
+ ]
+}

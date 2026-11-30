@@ -1,0 +1,150 @@
+{
+ "id": "zh-n3-l07",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 7,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "除了…以外",
+ "objectifs": [
+  "Dire « à part… » et « en plus de… »"
+ ],
+ "resume": "除了中文以外，我还学英语。除了他以外，大家都来了。",
+ "devoir": "Écris 4 phrases avec 除了…以外.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "除了 A 以外，还… = en plus de A, … aussi. 除了 A 以外，都… = à part A, tous… : 除了他以外，大家都来了 (à part lui, tout le monde est venu).",
+   "en": "除了中文以外，我还会说英语。",
+   "exemples": [
+    {
+     "en": "除了星期天以外，我每天都上课。",
+     "fr": "À part le dimanche, j'ai cours tous les jours."
+    },
+    {
+     "en": "除了芒果，我还喜欢菠萝。",
+     "fr": "En plus des mangues, j'aime aussi l'ananas."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "除了",
+     "fr": "à part, en plus de",
+     "pron": "chú le"
+    },
+    {
+     "en": "以外",
+     "fr": "(à part)",
+     "pron": "yǐ wài"
+    },
+    {
+     "en": "还",
+     "fr": "aussi, encore",
+     "pron": "hái"
+    },
+    {
+     "en": "都",
+     "fr": "tous",
+     "pron": "dōu"
+    },
+    {
+     "en": "大家",
+     "fr": "tout le monde",
+     "pron": "dà jiā"
+    },
+    {
+     "en": "每天",
+     "fr": "chaque jour",
+     "pron": "měi tiān"
+    },
+    {
+     "en": "菠萝",
+     "fr": "ananas",
+     "pron": "bō luó"
+    },
+    {
+     "en": "语言",
+     "fr": "langue",
+     "pron": "yǔ yán"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你会说几种语言？",
+     "fr": "Combien de langues parles-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "除了法语以外，我还会说迪尤拉语和一点儿中文。",
+     "fr": "En plus du français, je parle dioula et un peu de chinois."
+    },
+    {
+     "qui": "prof",
+     "en": "太棒了！你每天学习吗？",
+     "fr": "Génial ! Tu étudies tous les jours ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "除了星期天以外，我每天都学习。",
+     "fr": "À part le dimanche, j'étudie tous les jours."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« À part lui, tout le monde est venu » =",
+   "choix": [
+    "除了他以外，大家都来了",
+    "除了他以外，大家还来了",
+    "他除了，大家来"
+   ],
+   "bonne": 0,
+   "explication": "exception → 都."
+  },
+  {
+   "type": "qcm",
+   "question": "« En plus du chinois, j'apprends aussi l'anglais » utilise…",
+   "choix": [
+    "还",
+    "都",
+    "不"
+   ],
+   "bonne": 0,
+   "explication": "addition → 还."
+  },
+  {
+   "type": "ordre",
+   "en": "除了 星期天 以外 我 每天 都 学习",
+   "fr": "À part le dimanche j'étudie tous les jours"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tout le monde est venu.",
+   "reponses": [
+    "大家都来了",
+    "dajia dou lai le"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "除了米饭，我还喜欢面条。",
+   "choix": [
+    "En plus du riz, j'aime aussi les nouilles.",
+    "Je n'aime que le riz.",
+    "Je n'aime pas les nouilles."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "除了法语以外，我还会说中文。",
+   "fr": "En plus du français, je parle aussi chinois."
+  }
+ ]
+}

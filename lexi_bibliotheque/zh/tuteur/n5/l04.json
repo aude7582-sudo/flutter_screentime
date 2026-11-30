@@ -1,0 +1,151 @@
+{
+ "id": "zh-n5-l04",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 4,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "新闻评论",
+ "objectifs": [
+  "Comprendre un commentaire de presse"
+ ],
+ "resume": "随着…的发展 · 引起了…关注 · 值得注意的是 · 由此可见",
+ "devoir": "Résume un article en 100 caractères.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Expressions de presse : 随着… (avec le développement de…), 引起…关注 (attirer l'attention), 值得注意的是 (il est à noter que), 由此可见 (on voit donc que), 一方面…另一方面 (d'une part… d'autre part).",
+   "en": "随着经济的发展，城市越来越大。",
+   "exemples": [
+    {
+     "en": "这个问题引起了社会的关注。",
+     "fr": "Ce problème a attiré l'attention de la société."
+    },
+    {
+     "en": "由此可见，教育非常重要。",
+     "fr": "On voit donc que l'éducation est très importante."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "随着",
+     "fr": "avec, à mesure que",
+     "pron": "suí zhe"
+    },
+    {
+     "en": "经济",
+     "fr": "économie",
+     "pron": "jīng jì"
+    },
+    {
+     "en": "引起",
+     "fr": "provoquer",
+     "pron": "yǐn qǐ"
+    },
+    {
+     "en": "关注",
+     "fr": "attention",
+     "pron": "guān zhù"
+    },
+    {
+     "en": "值得",
+     "fr": "valoir la peine",
+     "pron": "zhí de"
+    },
+    {
+     "en": "由此可见",
+     "fr": "on voit donc que",
+     "pron": "yóu cǐ kě jiàn"
+    },
+    {
+     "en": "社会",
+     "fr": "société",
+     "pron": "shè huì"
+    },
+    {
+     "en": "教育",
+     "fr": "éducation",
+     "pron": "jiào yù"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "这篇文章说什么？",
+     "fr": "Que dit cet article ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "随着手机的普及，年轻人看书越来越少。",
+     "fr": "Avec la généralisation des téléphones, les jeunes lisent de moins en moins."
+    },
+    {
+     "qui": "prof",
+     "en": "作者怎么看？",
+     "fr": "Qu'en pense l'auteur ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "值得注意的是，他认为问题不是手机，而是怎么用。",
+     "fr": "Il est à noter qu'il pense que le problème n'est pas le téléphone, mais son usage."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« avec le développement de » =",
+   "choix": [
+    "随着…的发展",
+    "对…来说",
+    "除了…以外"
+   ],
+   "bonne": 0,
+   "explication": "suízhe."
+  },
+  {
+   "type": "qcm",
+   "question": "« on voit donc que » =",
+   "choix": [
+    "由此可见",
+    "值得注意",
+    "一方面"
+   ],
+   "bonne": 0,
+   "explication": "yóucǐ kějiàn."
+  },
+  {
+   "type": "ordre",
+   "en": "随着 经济 的 发展 城市 越来越 大",
+   "fr": "Avec le développement économique, les villes grandissent"
+  },
+  {
+   "type": "traduire",
+   "fr": "L'éducation est très importante.",
+   "reponses": [
+    "教育非常重要",
+    "教育很重要",
+    "jiaoyu feichang zhongyao"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "这个问题引起了大家的关注。",
+   "choix": [
+    "Ce problème a attiré l'attention de tous.",
+    "Personne ne s'intéresse à ce problème.",
+    "Le problème est résolu."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "由此可见，教育非常重要。",
+   "fr": "On voit donc que l'éducation est très importante."
+  }
+ ]
+}

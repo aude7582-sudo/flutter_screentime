@@ -1,0 +1,151 @@
+{
+ "id": "zh-n5-l01",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 1,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "书面语",
+ "objectifs": [
+  "Reconnaître et utiliser le chinois écrit formel"
+ ],
+ "resume": "之 = 的 (écrit). 于 = 在 / 到 (écrit). 以 = 用 (au moyen de). 其 = 他的 / 它的.",
+ "devoir": "Réécris 5 phrases orales en style écrit.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le chinois écrit (书面语) utilise des mots courts venus du chinois classique : 之 (= 的), 于 (= 在, à / en), 以 (= 用, au moyen de), 其 (= 他的 / 它的, son / sa), 为 (= 是, être). Exemple : 中国最大的城市 → 中国最大之城市 (style très écrit).",
+   "en": "阿比让位于科特迪瓦南部。",
+   "exemples": [
+    {
+     "en": "该公司成立于2010年。",
+     "fr": "Cette entreprise a été fondée en 2010."
+    },
+    {
+     "en": "以学生为中心。",
+     "fr": "Centré sur l'élève."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "书面语",
+     "fr": "langue écrite",
+     "pron": "shū miàn yǔ"
+    },
+    {
+     "en": "之",
+     "fr": "de (écrit)",
+     "pron": "zhī"
+    },
+    {
+     "en": "于",
+     "fr": "à, en (écrit)",
+     "pron": "yú"
+    },
+    {
+     "en": "以",
+     "fr": "au moyen de",
+     "pron": "yǐ"
+    },
+    {
+     "en": "其",
+     "fr": "son, sa (écrit)",
+     "pron": "qí"
+    },
+    {
+     "en": "该",
+     "fr": "ce, ledit",
+     "pron": "gāi"
+    },
+    {
+     "en": "位于",
+     "fr": "être situé à",
+     "pron": "wèi yú"
+    },
+    {
+     "en": "成立",
+     "fr": "fonder",
+     "pron": "chéng lì"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "「阿比让在科特迪瓦南部」，书面语怎么说？",
+     "fr": "Comment dit-on « Abidjan est au sud de la Côte d'Ivoire » en style écrit ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "阿比让位于科特迪瓦南部。",
+     "fr": "Abidjan est située au sud de la Côte d'Ivoire."
+    },
+    {
+     "qui": "prof",
+     "en": "很好。「这个公司是2010年成立的」呢？",
+     "fr": "Très bien. Et « cette entreprise a été fondée en 2010 » ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "该公司成立于2010年。",
+     "fr": "Ladite entreprise a été fondée en 2010."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Style écrit de 在 (lieu) :",
+   "choix": [
+    "于",
+    "之",
+    "其"
+   ],
+   "bonne": 0,
+   "explication": "于."
+  },
+  {
+   "type": "qcm",
+   "question": "« 该公司 » =",
+   "choix": [
+    "cette entreprise (formel)",
+    "il faut une entreprise",
+    "son entreprise"
+   ],
+   "bonne": 0,
+   "explication": "该 = ce, ledit."
+  },
+  {
+   "type": "ordre",
+   "en": "阿比让 位于 科特迪瓦 南部",
+   "fr": "Abidjan est située au sud de la Côte d'Ivoire"
+  },
+  {
+   "type": "traduire",
+   "fr": "L'entreprise a été fondée en 2010.",
+   "reponses": [
+    "该公司成立于2010年",
+    "公司成立于2010年",
+    "gai gongsi chengli yu 2010 nian"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "本校以学生为中心。",
+   "choix": [
+    "Notre école est centrée sur l'élève.",
+    "L'école est au centre-ville.",
+    "Les élèves sont nombreux."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "科特迪瓦位于西非。",
+   "fr": "La Côte d'Ivoire est située en Afrique de l'Ouest."
+  }
+ ]
+}

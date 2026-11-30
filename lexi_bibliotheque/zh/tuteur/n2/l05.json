@@ -1,0 +1,152 @@
+{
+ "id": "zh-n2-l05",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 5,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "我打算去旅行",
+ "objectifs": [
+  "Parler de ses projets",
+  "Dire comment on voyage"
+ ],
+ "resume": "我打算去旅行。我们坐飞机去。明年我要去中国。",
+ "devoir": "Écris 5 projets pour les prochaines vacances.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour un projet : 打算 (dǎsuàn, prévoir de) ou 要 (yào, aller faire). Transport : 坐 + moyen + 去 : 坐飞机去 (y aller en avion), 坐公共汽车 (en bus).",
+   "en": "明年我打算去中国。",
+   "exemples": [
+    {
+     "en": "我们坐公共汽车去海边。",
+     "fr": "Nous allons à la plage en bus."
+    },
+    {
+     "en": "放假的时候你要做什么？",
+     "fr": "Que vas-tu faire pendant les vacances ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "打算",
+     "fr": "prévoir de",
+     "pron": "dǎ suàn"
+    },
+    {
+     "en": "旅行",
+     "fr": "voyager",
+     "pron": "lǚ xíng"
+    },
+    {
+     "en": "放假",
+     "fr": "être en vacances",
+     "pron": "fàng jià"
+    },
+    {
+     "en": "海边",
+     "fr": "la plage",
+     "pron": "hǎi biān"
+    },
+    {
+     "en": "公共汽车",
+     "fr": "bus",
+     "pron": "gōng gòng qì chē"
+    },
+    {
+     "en": "火车",
+     "fr": "train",
+     "pron": "huǒ chē"
+    },
+    {
+     "en": "明年",
+     "fr": "l'année prochaine",
+     "pron": "míng nián"
+    },
+    {
+     "en": "行李",
+     "fr": "bagages",
+     "pron": "xíng li"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "放假的时候你打算做什么？",
+     "fr": "Que prévois-tu de faire pendant les vacances ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我打算和表哥去 Assinie 海边。",
+     "fr": "Je prévois d'aller à la plage d'Assinie avec mon cousin."
+    },
+    {
+     "qui": "prof",
+     "en": "你们怎么去？",
+     "fr": "Comment y allez-vous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我们坐公共汽车去。",
+     "fr": "Nous y allons en bus."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Y aller en avion » =",
+   "choix": [
+    "坐飞机去",
+    "去飞机坐",
+    "飞机去坐"
+   ],
+   "bonne": 0,
+   "explication": "坐 + transport + 去."
+  },
+  {
+   "type": "qcm",
+   "question": "« 明年 » =",
+   "choix": [
+    "l'année prochaine",
+    "demain",
+    "l'année dernière"
+   ],
+   "bonne": 0,
+   "explication": "明 = prochain."
+  },
+  {
+   "type": "ordre",
+   "en": "我们 坐 火车 去",
+   "fr": "Nous y allons en train"
+  },
+  {
+   "type": "traduire",
+   "fr": "L'année prochaine je vais en Chine.",
+   "reponses": [
+    "明年我要去中国",
+    "明年我去中国",
+    "mingnian wo yao qu zhongguo"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "你打算什么时候去？",
+   "choix": [
+    "Quand prévois-tu d'y aller ?",
+    "Où vas-tu ?",
+    "Avec qui y vas-tu ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "明年我打算去中国旅行。",
+   "fr": "L'année prochaine je prévois de voyager en Chine."
+  }
+ ]
+}

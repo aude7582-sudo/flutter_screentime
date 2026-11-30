@@ -1,0 +1,150 @@
+{
+ "id": "zh-n3-l08",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 8,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "中国的节日",
+ "objectifs": [
+  "Parler des fêtes chinoises et ivoiriennes"
+ ],
+ "resume": "春节 = la fête du Printemps (Nouvel An chinois). 红包 = enveloppe rouge. 新年快乐！",
+ "devoir": "Compare une fête chinoise et une fête ivoirienne en 5 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "La plus grande fête chinoise est 春节 (Chūn Jié), le Nouvel An lunaire. Les familles se réunissent, mangent des 饺子 et les enfants reçoivent des 红包 (hóngbāo), des enveloppes rouges avec de l'argent. On se dit 新年快乐 ! Le rouge porte bonheur.",
+   "en": "春节的时候，全家人一起吃饺子。",
+   "exemples": [
+    {
+     "en": "新年快乐！",
+     "fr": "Bonne année !"
+    },
+    {
+     "en": "孩子们收到红包。",
+     "fr": "Les enfants reçoivent des enveloppes rouges."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "春节",
+     "fr": "Nouvel An chinois",
+     "pron": "Chūn Jié"
+    },
+    {
+     "en": "节日",
+     "fr": "fête",
+     "pron": "jié rì"
+    },
+    {
+     "en": "红包",
+     "fr": "enveloppe rouge",
+     "pron": "hóng bāo"
+    },
+    {
+     "en": "新年快乐",
+     "fr": "bonne année",
+     "pron": "xīn nián kuài lè"
+    },
+    {
+     "en": "全家",
+     "fr": "toute la famille",
+     "pron": "quán jiā"
+    },
+    {
+     "en": "放鞭炮",
+     "fr": "lancer des pétards",
+     "pron": "fàng biān pào"
+    },
+    {
+     "en": "庆祝",
+     "fr": "fêter",
+     "pron": "qìng zhù"
+    },
+    {
+     "en": "传统",
+     "fr": "tradition",
+     "pron": "chuán tǒng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你知道春节吗？",
+     "fr": "Connais-tu la fête du Printemps ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "知道！大家吃饺子，孩子们收到红包。",
+     "fr": "Oui ! Tout le monde mange des raviolis et les enfants reçoivent des enveloppes rouges."
+    },
+    {
+     "qui": "prof",
+     "en": "科特迪瓦有什么节日？",
+     "fr": "Quelles fêtes y a-t-il en Côte d'Ivoire ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我们有独立日，还有很多传统节日，比如 Abissa。",
+     "fr": "Nous avons la fête de l'Indépendance et beaucoup de fêtes traditionnelles, comme l'Abissa."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 红包 » contient…",
+   "choix": [
+    "de l'argent",
+    "des bonbons",
+    "une lettre"
+   ],
+   "bonne": 0,
+   "explication": "enveloppe rouge avec de l'argent."
+  },
+  {
+   "type": "qcm",
+   "question": "« Bonne année ! » =",
+   "choix": [
+    "新年快乐！",
+    "生日快乐！",
+    "春节好吃！"
+   ],
+   "bonne": 0,
+   "explication": "新年快乐."
+  },
+  {
+   "type": "ordre",
+   "en": "全家人 一起 吃 饺子",
+   "fr": "Toute la famille mange des raviolis ensemble"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bonne année !",
+   "reponses": [
+    "新年快乐",
+    "xinnian kuaile"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "春节是中国最重要的节日。",
+   "choix": [
+    "Le Nouvel An est la fête la plus importante de Chine.",
+    "Le printemps est chaud en Chine.",
+    "La Chine a peu de fêtes."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "祝你新年快乐！",
+   "fr": "Je te souhaite une bonne année !"
+  }
+ ]
+}

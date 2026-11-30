@@ -1,0 +1,151 @@
+{
+ "id": "zh-n4-l04",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 4,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "对…来说",
+ "objectifs": [
+  "Exprimer un point de vue",
+  "Poser une question rhétorique"
+ ],
+ "resume": "对我来说，家庭最重要。难道你不知道吗？我认为…",
+ "devoir": "Donne ton avis sur 3 sujets avec 对我来说 et 我认为.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "对 X 来说 = pour X, selon X. 我认为 / 我觉得 = je pense. 难道…吗？= question rhétorique : « ne… quand même pas ? » : 难道你不知道吗？= Tu ne le savais quand même pas ?!",
+   "en": "对我来说，学习比玩儿重要。",
+   "exemples": [
+    {
+     "en": "我认为网络有好处也有坏处。",
+     "fr": "Je pense qu'internet a des avantages et des inconvénients."
+    },
+    {
+     "en": "难道你忘了吗？",
+     "fr": "Tu n'as quand même pas oublié ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "对…来说",
+     "fr": "pour…, selon…",
+     "pron": "duì… lái shuō"
+    },
+    {
+     "en": "认为",
+     "fr": "considérer, penser",
+     "pron": "rèn wéi"
+    },
+    {
+     "en": "难道",
+     "fr": "(question rhétorique)",
+     "pron": "nán dào"
+    },
+    {
+     "en": "重要",
+     "fr": "important",
+     "pron": "zhòng yào"
+    },
+    {
+     "en": "好处",
+     "fr": "avantage",
+     "pron": "hǎo chù"
+    },
+    {
+     "en": "坏处",
+     "fr": "inconvénient",
+     "pron": "huài chù"
+    },
+    {
+     "en": "同意",
+     "fr": "être d'accord",
+     "pron": "tóng yì"
+    },
+    {
+     "en": "观点",
+     "fr": "point de vue",
+     "pron": "guān diǎn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "对你来说，什么最重要？",
+     "fr": "Pour toi, qu'est-ce qui est le plus important ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "对我来说，家庭最重要。",
+     "fr": "Pour moi, la famille est le plus important."
+    },
+    {
+     "qui": "prof",
+     "en": "我同意。那手机呢？",
+     "fr": "Je suis d'accord. Et le téléphone ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我认为手机有好处，也有坏处。难道不是吗？",
+     "fr": "Je pense que le téléphone a des avantages et des inconvénients. N'est-ce pas ?"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Pour moi » =",
+   "choix": [
+    "对我来说",
+    "我对来说",
+    "来说我对"
+   ],
+   "bonne": 0,
+   "explication": "对…来说."
+  },
+  {
+   "type": "qcm",
+   "question": "« 难道你不知道吗？ » exprime…",
+   "choix": [
+    "l'étonnement",
+    "une simple question",
+    "un ordre"
+   ],
+   "bonne": 0,
+   "explication": "question rhétorique."
+  },
+  {
+   "type": "ordre",
+   "en": "对 我 来说 家庭 最 重要",
+   "fr": "Pour moi la famille est le plus important"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis d'accord.",
+   "reponses": [
+    "我同意",
+    "wo tongyi"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我认为这个观点不对。",
+   "choix": [
+    "Je pense que ce point de vue est faux.",
+    "Je suis d'accord avec ce point de vue.",
+    "Je n'ai pas d'avis."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "对我来说，学中文很重要。",
+   "fr": "Pour moi, apprendre le chinois est très important."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "zh-n3-l03",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 3,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "被",
+ "objectifs": [
+  "Raconter une mésaventure avec 被"
+ ],
+ "resume": "我的手机被偷了。蛋糕被弟弟吃了。",
+ "devoir": "Raconte 3 mésaventures avec 被.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "被 (bèi) = passif, souvent pour quelque chose de désagréable : Objet + 被 + (qui) + verbe + 了. 我的手机被偷了 = mon téléphone a été volé. 蛋糕被弟弟吃了 = le gâteau a été mangé par mon petit frère.",
+   "en": "我的自行车被偷了。",
+   "exemples": [
+    {
+     "en": "衣服被雨淋湿了。",
+     "fr": "Les vêtements ont été mouillés par la pluie."
+    },
+    {
+     "en": "他被老师批评了。",
+     "fr": "Il a été réprimandé par le professeur."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "被",
+     "fr": "(passif)",
+     "pron": "bèi"
+    },
+    {
+     "en": "偷",
+     "fr": "voler",
+     "pron": "tōu"
+    },
+    {
+     "en": "蛋糕",
+     "fr": "gâteau",
+     "pron": "dàn gāo"
+    },
+    {
+     "en": "自行车",
+     "fr": "vélo",
+     "pron": "zì xíng chē"
+    },
+    {
+     "en": "批评",
+     "fr": "critiquer, réprimander",
+     "pron": "pī píng"
+    },
+    {
+     "en": "淋湿",
+     "fr": "mouillé (pluie)",
+     "pron": "lín shī"
+    },
+    {
+     "en": "弄坏",
+     "fr": "casser, abîmer",
+     "pron": "nòng huài"
+    },
+    {
+     "en": "倒霉",
+     "fr": "malchanceux",
+     "pron": "dǎo méi"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你怎么了？",
+     "fr": "Qu'est-ce qui t'arrive ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "真倒霉！我的手机被偷了。",
+     "fr": "Quelle malchance ! Mon téléphone a été volé."
+    },
+    {
+     "qui": "prof",
+     "en": "在哪儿？",
+     "fr": "Où ça ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "在市场。我的衣服也被雨淋湿了。",
+     "fr": "Au marché. Et mes vêtements ont été trempés par la pluie."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Mon téléphone a été volé » =",
+   "choix": [
+    "我的手机被偷了",
+    "我被手机偷了",
+    "偷了我的被手机"
+   ],
+   "bonne": 0,
+   "explication": "objet + 被 + verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "« 倒霉 » =",
+   "choix": [
+    "malchanceux",
+    "fatigué",
+    "heureux"
+   ],
+   "bonne": 0,
+   "explication": "dǎoméi."
+  },
+  {
+   "type": "ordre",
+   "en": "蛋糕 被 弟弟 吃 了",
+   "fr": "Le gâteau a été mangé par mon petit frère"
+  },
+  {
+   "type": "traduire",
+   "fr": "Mon vélo a été volé.",
+   "reponses": [
+    "我的自行车被偷了",
+    "wo de zixingche bei tou le"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "杯子被我弄坏了。",
+   "choix": [
+    "J'ai cassé le verre.",
+    "Le verre est neuf.",
+    "Je veux un verre."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "真倒霉，我的手机被偷了！",
+   "fr": "Quelle malchance, mon téléphone a été volé !"
+  }
+ ]
+}

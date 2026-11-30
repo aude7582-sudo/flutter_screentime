@@ -1,0 +1,151 @@
+{
+ "id": "zh-n5-l02",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 2,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "成语故事",
+ "objectifs": [
+  "Comprendre l'origine de quelques chengyu",
+  "Comparer avec les proverbes africains"
+ ],
+ "resume": "守株待兔 · 画蛇添足 · 对牛弹琴 · 塞翁失马",
+ "devoir": "Raconte un chengyu et un proverbe ivoirien qui lui ressemble.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Beaucoup de 成语 viennent d'histoires : 守株待兔 (attendre le lièvre près de la souche = attendre la chance sans agir), 画蛇添足 (ajouter des pattes au serpent = en faire trop), 对牛弹琴 (jouer du luth pour une vache = parler à quelqu'un qui ne comprend pas), 塞翁失马 (un malheur peut être une chance).",
+   "en": "学习不能守株待兔。",
+   "exemples": [
+    {
+     "en": "你的文章已经很好了，别画蛇添足。",
+     "fr": "Ton texte est déjà bon, n'en rajoute pas."
+    },
+    {
+     "en": "塞翁失马，焉知非福。",
+     "fr": "Un malheur n'est peut-être pas un malheur."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "守株待兔",
+     "fr": "attendre la chance sans agir",
+     "pron": "shǒu zhū dài tù"
+    },
+    {
+     "en": "画蛇添足",
+     "fr": "en faire trop, gâcher",
+     "pron": "huà shé tiān zú"
+    },
+    {
+     "en": "对牛弹琴",
+     "fr": "parler dans le vide",
+     "pron": "duì niú tán qín"
+    },
+    {
+     "en": "塞翁失马",
+     "fr": "à quelque chose malheur est bon",
+     "pron": "sài wēng shī mǎ"
+    },
+    {
+     "en": "故事",
+     "fr": "histoire",
+     "pron": "gù shi"
+    },
+    {
+     "en": "谚语",
+     "fr": "proverbe",
+     "pron": "yàn yǔ"
+    },
+    {
+     "en": "道理",
+     "fr": "leçon, sens",
+     "pron": "dào li"
+    },
+    {
+     "en": "智慧",
+     "fr": "sagesse",
+     "pron": "zhì huì"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你知道「守株待兔」的故事吗？",
+     "fr": "Connais-tu l'histoire de « attendre le lièvre près de la souche » ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "知道。一个农民等兔子撞树，不再工作了。",
+     "fr": "Oui. Un paysan attendait qu'un lièvre se cogne contre l'arbre, et il a arrêté de travailler."
+    },
+    {
+     "qui": "prof",
+     "en": "科特迪瓦有类似的谚语吗？",
+     "fr": "Y a-t-il un proverbe ivoirien semblable ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "有！「坐着等，饭不会自己来。」",
+     "fr": "Oui ! « Si tu restes assis, le repas ne viendra pas tout seul. »"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 对牛弹琴 » signifie…",
+   "choix": [
+    "parler à quelqu'un qui ne comprend pas",
+    "jouer de la musique",
+    "aimer les animaux"
+   ],
+   "bonne": 0,
+   "explication": "jouer pour une vache."
+  },
+  {
+   "type": "qcm",
+   "question": "« N'en rajoute pas » =",
+   "choix": [
+    "别画蛇添足",
+    "别守株待兔",
+    "别对牛弹琴"
+   ],
+   "bonne": 0,
+   "explication": "ajouter des pattes au serpent."
+  },
+  {
+   "type": "ordre",
+   "en": "学习 不能 守株待兔",
+   "fr": "On ne peut pas étudier en attendant la chance"
+  },
+  {
+   "type": "traduire",
+   "fr": "proverbe",
+   "reponses": [
+    "谚语",
+    "yanyu"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "塞翁失马，焉知非福。",
+   "choix": [
+    "Un malheur peut cacher une chance.",
+    "Le vieil homme a perdu son cheval pour toujours.",
+    "Les chevaux sont rapides."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "这个成语很有智慧。",
+   "fr": "Ce chengyu est plein de sagesse."
+  }
+ ]
+}

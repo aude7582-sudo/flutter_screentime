@@ -76,12 +76,304 @@
      "theme": "raconter sa journée"
     }
    ]
+  },
+  {
+   "niveau": 2,
+   "nom": "Intermédiaire",
+   "cecrl": "A2 (HSK 2)",
+   "profs": [
+    "zeynab",
+    "abdul",
+    "doudou"
+   ],
+   "langue_prof": "En français, avec chaque phrase en chinois, son pinyin et sa traduction.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "我去过北京",
+     "grammaire": "过 (expérience)",
+     "theme": "expériences"
+    },
+    {
+     "n": 2,
+     "titre": "比",
+     "grammaire": "comparaison avec 比",
+     "theme": "comparer"
+    },
+    {
+     "n": 3,
+     "titre": "天气和衣服",
+     "grammaire": "météo, 穿, couleurs",
+     "theme": "météo et vêtements"
+    },
+    {
+     "n": 4,
+     "titre": "怎么走？",
+     "grammaire": "directions, 往 + direction",
+     "theme": "demander son chemin"
+    },
+    {
+     "n": 5,
+     "titre": "我打算去旅行",
+     "grammaire": "打算, 要, transports avec 坐",
+     "theme": "projets et vacances"
+    },
+    {
+     "n": 6,
+     "titre": "因为…所以…",
+     "grammaire": "cause et conséquence",
+     "theme": "expliquer pourquoi"
+    },
+    {
+     "n": 7,
+     "titre": "看医生",
+     "grammaire": "santé, 疼, 得 (devoir)",
+     "theme": "la santé"
+    },
+    {
+     "n": 8,
+     "titre": "能、可以、会",
+     "grammaire": "trois façons de dire « pouvoir »",
+     "theme": "permissions et capacités"
+    },
+    {
+     "n": 9,
+     "titre": "打电话",
+     "grammaire": "téléphone, 给 (à, pour)",
+     "theme": "téléphoner, écrire un message"
+    },
+    {
+     "n": 10,
+     "titre": "写一封信",
+     "grammaire": "révision niveau 2",
+     "theme": "écrire à un ami"
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nom": "Difficile",
+   "cecrl": "B1 (HSK 3)",
+   "profs": [
+    "letty",
+    "narcisse"
+   ],
+   "langue_prof": "En français pour la grammaire ; dialogues en chinois avec traduction.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "听懂了吗？",
+     "grammaire": "compléments de résultat (懂, 完, 到, 好)",
+     "theme": "réussir une action"
+    },
+    {
+     "n": 2,
+     "titre": "把",
+     "grammaire": "la phrase avec 把",
+     "theme": "faire quelque chose à un objet"
+    },
+    {
+     "n": 3,
+     "titre": "被",
+     "grammaire": "le passif avec 被",
+     "theme": "il m'est arrivé quelque chose"
+    },
+    {
+     "n": 4,
+     "titre": "越来越…",
+     "grammaire": "越来越, 了 (changement)",
+     "theme": "les changements"
+    },
+    {
+     "n": 5,
+     "titre": "虽然…但是…",
+     "grammaire": "concession, 一边…一边",
+     "theme": "nuancer"
+    },
+    {
+     "n": 6,
+     "titre": "如果…就…",
+     "grammaire": "condition",
+     "theme": "si…"
+    },
+    {
+     "n": 7,
+     "titre": "除了…以外",
+     "grammaire": "addition et exception",
+     "theme": "goûts et activités"
+    },
+    {
+     "n": 8,
+     "titre": "中国的节日",
+     "grammaire": "culture : fêtes chinoises",
+     "theme": "le Nouvel An chinois"
+    },
+    {
+     "n": 9,
+     "titre": "找工作",
+     "grammaire": "entretien, 对…感兴趣",
+     "theme": "le monde du travail"
+    },
+    {
+     "n": 10,
+     "titre": "写一封电子邮件",
+     "grammaire": "révision niveau 3",
+     "theme": "écrire un e-mail"
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nom": "Avancé",
+   "cecrl": "B2 (HSK 4)",
+   "profs": [
+    "karine",
+    "sagesse"
+   ],
+   "langue_prof": "En français pour les pièges ; tout le reste en chinois avec traduction.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "不但…而且…",
+     "grammaire": "addition renforcée",
+     "theme": "décrire avec précision"
+    },
+    {
+     "n": 2,
+     "titre": "即使…也…",
+     "grammaire": "concession forte, 连…都",
+     "theme": "même si…"
+    },
+    {
+     "n": 3,
+     "titre": "只要…就… / 只有…才…",
+     "grammaire": "conditions suffisantes et nécessaires",
+     "theme": "conditions"
+    },
+    {
+     "n": 4,
+     "titre": "对…来说",
+     "grammaire": "point de vue, 难道",
+     "theme": "donner son avis"
+    },
+    {
+     "n": 5,
+     "titre": "既然…就…",
+     "grammaire": "déduction, 不管…都",
+     "theme": "raisonner"
+    },
+    {
+     "n": 6,
+     "titre": "成语",
+     "grammaire": "expressions en 4 caractères",
+     "theme": "parler avec élégance"
+    },
+    {
+     "n": 7,
+     "titre": "中国和非洲",
+     "grammaire": "chiffres, comparaisons formelles",
+     "theme": "la Chine et l'Afrique"
+    },
+    {
+     "n": 8,
+     "titre": "新闻",
+     "grammaire": "lire les informations, 据…",
+     "theme": "les médias"
+    },
+    {
+     "n": 9,
+     "titre": "辩论",
+     "grammaire": "argumenter : 首先, 其次, 另外, 总之",
+     "theme": "débat"
+    },
+    {
+     "n": 10,
+     "titre": "议论文",
+     "grammaire": "révision niveau 4 : texte argumentatif",
+     "theme": "écrire un essai"
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nom": "Expert",
+   "cecrl": "C1 (HSK 5)",
+   "profs": [
+    "malika",
+    "malik"
+   ],
+   "langue_prof": "Explications courtes en français ; tout le reste en chinois.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "书面语",
+     "grammaire": "chinois écrit : 之, 于, 以, 其",
+     "theme": "le style écrit"
+    },
+    {
+     "n": 2,
+     "titre": "成语故事",
+     "grammaire": "chengyu et leurs histoires",
+     "theme": "sagesse chinoise et africaine"
+    },
+    {
+     "n": 3,
+     "titre": "语气和委婉",
+     "grammaire": "politesse et atténuation",
+     "theme": "parler avec tact"
+    },
+    {
+     "n": 4,
+     "titre": "新闻评论",
+     "grammaire": "lire un éditorial",
+     "theme": "économie et société"
+    },
+    {
+     "n": 5,
+     "titre": "鲁迅和中国文学",
+     "grammaire": "littérature chinoise",
+     "theme": "Lu Xun, Mo Yan…"
+    },
+    {
+     "n": 6,
+     "titre": "演讲",
+     "grammaire": "discours formel",
+     "theme": "parler en public"
+    },
+    {
+     "n": 7,
+     "titre": "商务谈判",
+     "grammaire": "négociation commerciale",
+     "theme": "affaires sino-africaines"
+    },
+    {
+     "n": 8,
+     "titre": "普通话和方言",
+     "grammaire": "langue standard et dialectes",
+     "theme": "les langues de Chine"
+    },
+    {
+     "n": 9,
+     "titre": "翻译技巧",
+     "grammaire": "traduire français → chinois",
+     "theme": "traduire avec sens"
+    },
+    {
+     "n": 10,
+     "titre": "作文",
+     "grammaire": "révision niveau 5 : essai",
+     "theme": "l'Afrique et la Chine"
+    }
+   ]
   }
  ],
  "placement": {
   "regle": "Pour commencer au niveau N (N>1), il faut réussir l'examen du niveau N-1 (9/12).",
   "fichiers": {
-   "2": "n1/examen.json"
+   "2": "n1/examen.json",
+   "3": "n2/examen.json",
+   "4": "n3/examen.json",
+   "5": "n4/examen.json"
   }
  }
 }

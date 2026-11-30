@@ -1,0 +1,137 @@
+{
+ "id": "zh-n3-examen",
+ "langue": "zh",
+ "niveau": 3,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Je n'ai pas compris » (à l'oral) =",
+   "choix": [
+    "我没听懂",
+    "我不听懂",
+    "我听不了"
+   ],
+   "bonne": 0,
+   "explication": "没 + 听懂."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ferme la porte » =",
+   "choix": [
+    "请把门关上",
+    "请关上把门",
+    "请门关上把"
+   ],
+   "bonne": 0,
+   "explication": "把."
+  },
+  {
+   "type": "qcm",
+   "question": "« Mon téléphone a été volé » =",
+   "choix": [
+    "我的手机被偷了",
+    "我被手机偷了",
+    "我偷了手机"
+   ],
+   "bonne": 0,
+   "explication": "被."
+  },
+  {
+   "type": "qcm",
+   "question": "« de plus en plus cher » =",
+   "choix": [
+    "越来越贵",
+    "越贵越来",
+    "更贵来"
+   ],
+   "bonne": 0,
+   "explication": "越来越."
+  },
+  {
+   "type": "qcm",
+   "question": "Avec 虽然 on utilise…",
+   "choix": [
+    "但是",
+    "所以",
+    "就"
+   ],
+   "bonne": 0,
+   "explication": "concession."
+  },
+  {
+   "type": "qcm",
+   "question": "« Si tu as le temps, viens » =",
+   "choix": [
+    "如果你有时间，就来吧",
+    "如果你有时间，所以来吧",
+    "因为你有时间，就来"
+   ],
+   "bonne": 0,
+   "explication": "如果…就."
+  },
+  {
+   "type": "qcm",
+   "question": "« À part lui, tous sont venus » =",
+   "choix": [
+    "除了他以外，大家都来了",
+    "除了他以外，大家还来了",
+    "他以外，都来"
+   ],
+   "bonne": 0,
+   "explication": "都."
+  },
+  {
+   "type": "qcm",
+   "question": "« 红包 » =",
+   "choix": [
+    "enveloppe rouge",
+    "sac rouge",
+    "pain rouge"
+   ],
+   "bonne": 0,
+   "explication": "hóngbāo."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je suis intéressé par… » =",
+   "choix": [
+    "对…感兴趣",
+    "感兴趣…对",
+    "有…兴趣对"
+   ],
+   "bonne": 0,
+   "explication": "structure."
+  },
+  {
+   "type": "qcm",
+   "question": "« vous » (politesse) =",
+   "choix": [
+    "您",
+    "你",
+    "他"
+   ],
+   "bonne": 0,
+   "explication": "nín."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je mange en regardant la télé » =",
+   "choix": [
+    "我一边吃饭一边看电视",
+    "我吃饭看电视一边",
+    "我一边吃饭看电视一边"
+   ],
+   "bonne": 0,
+   "explication": "一边…一边."
+  },
+  {
+   "type": "traduire",
+   "fr": "Mon chinois est de mieux en mieux.",
+   "reponses": [
+    "我的中文越来越好",
+    "wo de zhongwen yuelaiyue hao"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "zh-n2-l02",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 2,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "比",
+ "objectifs": [
+  "Comparer deux choses"
+ ],
+ "resume": "阿比让比布瓦凯大 = Abidjan est plus grande que Bouaké. 我没有他高 = je ne suis pas aussi grand que lui.",
+ "devoir": "Compare 4 choses avec 比.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "A 比 B + adjectif : 阿比让比布瓦凯大 (Abidjan est plus grande que Bouaké). Pas de 很 dans cette phrase ! Pour « moins… que » : A 没有 B + adjectif.",
+   "en": "芒果比柠檬甜。",
+   "exemples": [
+    {
+     "en": "我哥哥比我高。",
+     "fr": "Mon grand frère est plus grand que moi."
+    },
+    {
+     "en": "今天没有昨天热。",
+     "fr": "Aujourd'hui il fait moins chaud qu'hier."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "比",
+     "fr": "comparé à, plus que",
+     "pron": "bǐ"
+    },
+    {
+     "en": "大",
+     "fr": "grand",
+     "pron": "dà"
+    },
+    {
+     "en": "小",
+     "fr": "petit",
+     "pron": "xiǎo"
+    },
+    {
+     "en": "高",
+     "fr": "grand (taille)",
+     "pron": "gāo"
+    },
+    {
+     "en": "甜",
+     "fr": "sucré",
+     "pron": "tián"
+    },
+    {
+     "en": "热",
+     "fr": "chaud",
+     "pron": "rè"
+    },
+    {
+     "en": "冷",
+     "fr": "froid",
+     "pron": "lěng"
+    },
+    {
+     "en": "一点儿",
+     "fr": "un peu",
+     "pron": "yì diǎnr"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "阿比让和亚穆苏克罗，哪个大？",
+     "fr": "Abidjan et Yamoussoukro, laquelle est la plus grande ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "阿比让比亚穆苏克罗大。",
+     "fr": "Abidjan est plus grande que Yamoussoukro."
+    },
+    {
+     "qui": "prof",
+     "en": "哪个城市更安静？",
+     "fr": "Quelle ville est plus calme ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "亚穆苏克罗比阿比让安静一点儿。",
+     "fr": "Yamoussoukro est un peu plus calme qu'Abidjan."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Il est plus grand que moi » =",
+   "choix": [
+    "他比我很高",
+    "他比我高",
+    "他高比我"
+   ],
+   "bonne": 1,
+   "explication": "pas de 很 avec 比."
+  },
+  {
+   "type": "qcm",
+   "question": "« moins chaud qu'hier » =",
+   "choix": [
+    "没有昨天热",
+    "比昨天不热",
+    "不比昨天热了"
+   ],
+   "bonne": 0,
+   "explication": "A 没有 B + adj."
+  },
+  {
+   "type": "ordre",
+   "en": "我 哥哥 比 我 高",
+   "fr": "Mon grand frère est plus grand que moi"
+  },
+  {
+   "type": "traduire",
+   "fr": "La mangue est plus sucrée que le citron.",
+   "reponses": [
+    "芒果比柠檬甜",
+    "mangguo bi ningmeng tian"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "今天比昨天冷。",
+   "choix": [
+    "Aujourd'hui il fait plus froid qu'hier.",
+    "Hier il faisait froid.",
+    "Il fait chaud aujourd'hui."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "阿比让比布瓦凯大。",
+   "fr": "Abidjan est plus grande que Bouaké."
+  }
+ ]
+}

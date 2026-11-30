@@ -1,0 +1,150 @@
+{
+ "id": "zh-n5-l05",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 5,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "鲁迅和中国文学",
+ "objectifs": [
+  "Découvrir des auteurs chinois"
+ ],
+ "resume": "鲁迅 (Lu Xun) · 《阿Q正传》· 莫言 (Mo Yan, prix Nobel 2012) · 李白 (poète des Tang)",
+ "devoir": "Présente un auteur chinois en 100 caractères.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "鲁迅 (Lǔ Xùn, 1881-1936) est le père de la littérature chinoise moderne (《阿Q正传》, La véritable histoire d'Ah Q). 李白 (Lǐ Bái) est le grand poète de la dynastie Tang. 莫言 (Mò Yán) a reçu le prix Nobel de littérature en 2012.",
+   "en": "鲁迅是中国现代文学之父。",
+   "exemples": [
+    {
+     "en": "莫言获得了诺贝尔文学奖。",
+     "fr": "Mo Yan a reçu le prix Nobel de littérature."
+    },
+    {
+     "en": "李白是唐朝的诗人。",
+     "fr": "Li Bai est un poète de la dynastie Tang."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "文学",
+     "fr": "littérature",
+     "pron": "wén xué"
+    },
+    {
+     "en": "小说",
+     "fr": "roman",
+     "pron": "xiǎo shuō"
+    },
+    {
+     "en": "诗",
+     "fr": "poème",
+     "pron": "shī"
+    },
+    {
+     "en": "诗人",
+     "fr": "poète",
+     "pron": "shī rén"
+    },
+    {
+     "en": "作家",
+     "fr": "écrivain",
+     "pron": "zuò jiā"
+    },
+    {
+     "en": "主人公",
+     "fr": "personnage principal",
+     "pron": "zhǔ rén gōng"
+    },
+    {
+     "en": "唐朝",
+     "fr": "dynastie Tang",
+     "pron": "Táng cháo"
+    },
+    {
+     "en": "获得",
+     "fr": "obtenir",
+     "pron": "huò dé"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你读过鲁迅的小说吗？",
+     "fr": "As-tu déjà lu un roman de Lu Xun ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "读过《阿Q正传》的法语版。主人公很可怜。",
+     "fr": "J'ai lu La véritable histoire d'Ah Q en français. Le personnage principal est pitoyable."
+    },
+    {
+     "qui": "prof",
+     "en": "对，鲁迅用阿Q批评当时的社会。",
+     "fr": "Oui, Lu Xun utilise Ah Q pour critiquer la société de son époque."
+    },
+    {
+     "qui": "eleve",
+     "en": "就像我们的作家用故事批评社会一样。",
+     "fr": "Comme nos écrivains qui critiquent la société à travers leurs histoires."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Père de la littérature chinoise moderne :",
+   "choix": [
+    "鲁迅",
+    "李白",
+    "孔子"
+   ],
+   "bonne": 0,
+   "explication": "Lǔ Xùn."
+  },
+  {
+   "type": "qcm",
+   "question": "Prix Nobel 2012 :",
+   "choix": [
+    "莫言",
+    "鲁迅",
+    "李白"
+   ],
+   "bonne": 0,
+   "explication": "Mò Yán."
+  },
+  {
+   "type": "ordre",
+   "en": "李白 是 唐朝 的 诗人",
+   "fr": "Li Bai est un poète de la dynastie Tang"
+  },
+  {
+   "type": "traduire",
+   "fr": "C'est mon roman préféré.",
+   "reponses": [
+    "这是我最喜欢的小说",
+    "zhe shi wo zui xihuan de xiaoshuo"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "这个作家获得了很多奖。",
+   "choix": [
+    "Cet écrivain a reçu beaucoup de prix.",
+    "Cet écrivain est jeune.",
+    "J'aime cet écrivain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "文学让我们了解别人的生活。",
+   "fr": "La littérature nous fait comprendre la vie des autres."
+  }
+ ]
+}

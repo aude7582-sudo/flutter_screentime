@@ -1,0 +1,151 @@
+{
+ "id": "zh-n3-l02",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 2,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "把",
+ "objectifs": [
+  "Utiliser 把 pour dire ce qu'on fait d'un objet"
+ ],
+ "resume": "我把作业做完了。请把门关上。把书放在桌子上。",
+ "devoir": "Écris 5 consignes avec 把 (ranger, fermer, mettre…).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "把 (bǎ) met l'objet AVANT le verbe pour dire ce qu'on en fait : Sujet + 把 + objet + verbe + résultat. 请把门关上 = ferme la porte. Le verbe ne reste jamais seul : il faut un résultat ou un lieu (放在桌子上).",
+   "en": "请把书放在桌子上。",
+   "exemples": [
+    {
+     "en": "我把手机忘在家里了。",
+     "fr": "J'ai oublié mon téléphone à la maison."
+    },
+    {
+     "en": "把窗户打开。",
+     "fr": "Ouvre la fenêtre."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "把",
+     "fr": "(objet mis avant)",
+     "pron": "bǎ"
+    },
+    {
+     "en": "关上",
+     "fr": "fermer",
+     "pron": "guān shang"
+    },
+    {
+     "en": "打开",
+     "fr": "ouvrir",
+     "pron": "dǎ kāi"
+    },
+    {
+     "en": "放",
+     "fr": "poser, mettre",
+     "pron": "fàng"
+    },
+    {
+     "en": "桌子",
+     "fr": "table",
+     "pron": "zhuō zi"
+    },
+    {
+     "en": "门",
+     "fr": "porte",
+     "pron": "mén"
+    },
+    {
+     "en": "窗户",
+     "fr": "fenêtre",
+     "pron": "chuāng hu"
+    },
+    {
+     "en": "忘",
+     "fr": "oublier",
+     "pron": "wàng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "请把手机放在桌子上。",
+     "fr": "Posez vos téléphones sur la table, s'il vous plaît."
+    },
+    {
+     "qui": "eleve",
+     "en": "老师，我把手机忘在家里了。",
+     "fr": "Professeur, j'ai oublié mon téléphone à la maison."
+    },
+    {
+     "qui": "prof",
+     "en": "没关系。请把窗户打开，太热了！",
+     "fr": "Ce n'est pas grave. Ouvre la fenêtre, il fait trop chaud !"
+    },
+    {
+     "qui": "eleve",
+     "en": "好的，我把窗户打开了。",
+     "fr": "D'accord, j'ai ouvert la fenêtre."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ferme la porte » =",
+   "choix": [
+    "请把门关上",
+    "请关上把门",
+    "请门把关上"
+   ],
+   "bonne": 0,
+   "explication": "把 + objet + verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "Avec 把, le verbe…",
+   "choix": [
+    "peut rester seul",
+    "doit avoir un complément",
+    "va à la fin avec 吗"
+   ],
+   "bonne": 1,
+   "explication": "jamais seul."
+  },
+  {
+   "type": "ordre",
+   "en": "请 把 书 放 在 桌子 上",
+   "fr": "Pose le livre sur la table"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ouvre la fenêtre.",
+   "reponses": [
+    "把窗户打开",
+    "请把窗户打开",
+    "ba chuanghu dakai"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我把作业做完了。",
+   "choix": [
+    "J'ai fini mes devoirs.",
+    "Je n'ai pas fait mes devoirs.",
+    "Je vais faire mes devoirs."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "请把门关上。",
+   "fr": "Ferme la porte, s'il te plaît."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "zh-n2-l08",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 8,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "能、可以、会",
+ "objectifs": [
+  "Choisir entre 能, 可以 et 会"
+ ],
+ "resume": "我会说中文 (j'ai appris). 我能来 (je suis en mesure). 我可以进来吗？(permission).",
+ "devoir": "Écris 2 phrases avec chaque verbe.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "会 (huì) = savoir faire (appris) : 我会游泳. 能 (néng) = pouvoir (capacité, circonstances) : 今天我不能来. 可以 (kěyǐ) = avoir la permission : 我可以进来吗？",
+   "en": "我可以用你的手机吗？",
+   "exemples": [
+    {
+     "en": "我会开车。",
+     "fr": "Je sais conduire."
+    },
+    {
+     "en": "今天我不能去，我很忙。",
+     "fr": "Aujourd'hui je ne peux pas y aller, je suis occupé."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "会",
+     "fr": "savoir (appris)",
+     "pron": "huì"
+    },
+    {
+     "en": "能",
+     "fr": "pouvoir (capacité)",
+     "pron": "néng"
+    },
+    {
+     "en": "可以",
+     "fr": "avoir le droit",
+     "pron": "kě yǐ"
+    },
+    {
+     "en": "开车",
+     "fr": "conduire",
+     "pron": "kāi chē"
+    },
+    {
+     "en": "进来",
+     "fr": "entrer",
+     "pron": "jìn lái"
+    },
+    {
+     "en": "用",
+     "fr": "utiliser",
+     "pron": "yòng"
+    },
+    {
+     "en": "手机",
+     "fr": "téléphone portable",
+     "pron": "shǒu jī"
+    },
+    {
+     "en": "帮",
+     "fr": "aider",
+     "pron": "bāng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "eleve",
+     "en": "老师，我可以进来吗？",
+     "fr": "Professeur, puis-je entrer ?"
+    },
+    {
+     "qui": "prof",
+     "en": "可以。你会写汉字吗？",
+     "fr": "Oui. Sais-tu écrire les caractères chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "会一点儿。",
+     "fr": "Un petit peu."
+    },
+    {
+     "qui": "prof",
+     "en": "很好！明天你能来上课吗？",
+     "fr": "Très bien ! Demain, tu peux venir en cours ?"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Puis-je entrer ? » (permission) =",
+   "choix": [
+    "我会进来吗？",
+    "我可以进来吗？",
+    "我要进来吗？"
+   ],
+   "bonne": 1,
+   "explication": "permission → 可以."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je sais nager » (appris) =",
+   "choix": [
+    "我能游泳",
+    "我会游泳",
+    "我可以游泳"
+   ],
+   "bonne": 1,
+   "explication": "appris → 会."
+  },
+  {
+   "type": "ordre",
+   "en": "我 可以 用 你的 手机 吗",
+   "fr": "Puis-je utiliser ton téléphone ?"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je sais conduire.",
+   "reponses": [
+    "我会开车",
+    "wo hui kaiche"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "今天我不能来。",
+   "choix": [
+    "Aujourd'hui je ne peux pas venir.",
+    "Je viens aujourd'hui.",
+    "Je ne sais pas venir."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "你能帮我吗？",
+   "fr": "Peux-tu m'aider ?"
+  }
+ ]
+}

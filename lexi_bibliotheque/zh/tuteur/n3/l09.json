@@ -1,0 +1,150 @@
+{
+ "id": "zh-n3-l09",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 9,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "找工作",
+ "objectifs": [
+  "Se présenter dans un entretien"
+ ],
+ "resume": "我对这个工作很感兴趣。我有两年的工作经验。我很认真。",
+ "devoir": "Prépare 5 réponses pour un entretien d'embauche.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Être intéressé par » = 对 … 感兴趣 (duì… gǎn xìngqù). Expérience : 我有…年的工作经验. Qualités : 认真 (sérieux), 负责 (responsable), 准时 (ponctuel). Durée : verbe + 了 + durée : 我工作了两年.",
+   "en": "我对这个工作很感兴趣。",
+   "exemples": [
+    {
+     "en": "我有两年的工作经验。",
+     "fr": "J'ai deux ans d'expérience."
+    },
+    {
+     "en": "我很认真，也很准时。",
+     "fr": "Je suis sérieux et ponctuel."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "工作",
+     "fr": "travail",
+     "pron": "gōng zuò"
+    },
+    {
+     "en": "面试",
+     "fr": "entretien",
+     "pron": "miàn shì"
+    },
+    {
+     "en": "经验",
+     "fr": "expérience",
+     "pron": "jīng yàn"
+    },
+    {
+     "en": "感兴趣",
+     "fr": "être intéressé",
+     "pron": "gǎn xìng qù"
+    },
+    {
+     "en": "认真",
+     "fr": "sérieux",
+     "pron": "rèn zhēn"
+    },
+    {
+     "en": "负责",
+     "fr": "responsable",
+     "pron": "fù zé"
+    },
+    {
+     "en": "准时",
+     "fr": "ponctuel",
+     "pron": "zhǔn shí"
+    },
+    {
+     "en": "公司",
+     "fr": "entreprise",
+     "pron": "gōng sī"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "你为什么想来我们公司？",
+     "fr": "Pourquoi voulez-vous venir dans notre entreprise ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我对中非贸易很感兴趣。",
+     "fr": "Je suis très intéressé par le commerce entre la Chine et l'Afrique."
+    },
+    {
+     "qui": "autre",
+     "en": "你有工作经验吗？",
+     "fr": "Avez-vous de l'expérience ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "有，我在酒店工作了两年。我很认真，也很负责。",
+     "fr": "Oui, j'ai travaillé deux ans dans un hôtel. Je suis sérieux et responsable."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je suis intéressé par ce travail » =",
+   "choix": [
+    "我对这个工作很感兴趣",
+    "我感兴趣这个工作对",
+    "这个工作我感兴趣对"
+   ],
+   "bonne": 0,
+   "explication": "对 + objet + 感兴趣."
+  },
+  {
+   "type": "qcm",
+   "question": "« 准时 » =",
+   "choix": [
+    "ponctuel",
+    "paresseux",
+    "occupé"
+   ],
+   "bonne": 0,
+   "explication": "zhǔnshí."
+  },
+  {
+   "type": "ordre",
+   "en": "我 有 两 年 的 工作 经验",
+   "fr": "J'ai deux ans d'expérience professionnelle"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis sérieux.",
+   "reponses": [
+    "我很认真",
+    "wo hen renzhen"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我们下个星期给你打电话。",
+   "choix": [
+    "Nous vous appellerons la semaine prochaine.",
+    "Appelez-nous demain.",
+    "Vous êtes embauché."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我对这个工作很感兴趣。",
+   "fr": "Ce travail m'intéresse beaucoup."
+  }
+ ]
+}

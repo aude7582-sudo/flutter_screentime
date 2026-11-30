@@ -1,0 +1,152 @@
+{
+ "id": "zh-n4-l05",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 5,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "既然…就…",
+ "objectifs": [
+  "Tirer une conclusion",
+  "Dire « peu importe… »"
+ ],
+ "resume": "既然你累了，就早点儿休息吧。不管多难，我都要学。",
+ "devoir": "Écris 3 phrases avec 既然 et 3 avec 不管.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "既然 (jìrán) A，就 B = puisque A, alors B. 不管 (bùguǎn) + question，都… = peu importe…, quoi qu'il arrive… : 不管多忙，我都每天学习.",
+   "en": "既然你决定了，就去做吧。",
+   "exemples": [
+    {
+     "en": "不管天气怎么样，我都去跑步。",
+     "fr": "Quel que soit le temps, je vais courir."
+    },
+    {
+     "en": "既然下雨了，我们就在家看电影吧。",
+     "fr": "Puisqu'il pleut, regardons un film à la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "既然",
+     "fr": "puisque",
+     "pron": "jì rán"
+    },
+    {
+     "en": "不管",
+     "fr": "peu importe",
+     "pron": "bù guǎn"
+    },
+    {
+     "en": "决定",
+     "fr": "décider",
+     "pron": "jué dìng"
+    },
+    {
+     "en": "跑步",
+     "fr": "courir",
+     "pron": "pǎo bù"
+    },
+    {
+     "en": "多",
+     "fr": "à quel point",
+     "pron": "duō"
+    },
+    {
+     "en": "怎么样",
+     "fr": "comment",
+     "pron": "zěn me yàng"
+    },
+    {
+     "en": "后悔",
+     "fr": "regretter",
+     "pron": "hòu huǐ"
+    },
+    {
+     "en": "目标",
+     "fr": "objectif",
+     "pron": "mù biāo"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "eleve",
+     "en": "我想学中文，可是太难了。",
+     "fr": "Je veux apprendre le chinois, mais c'est trop difficile."
+    },
+    {
+     "qui": "prof",
+     "en": "既然你想学，就不要怕难。",
+     "fr": "Puisque tu veux apprendre, n'aie pas peur de la difficulté."
+    },
+    {
+     "qui": "eleve",
+     "en": "您说得对。不管多难，我都要坚持。",
+     "fr": "Vous avez raison. Peu importe la difficulté, je persévérerai."
+    },
+    {
+     "qui": "prof",
+     "en": "这才是好学生！",
+     "fr": "Voilà un bon élève !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« puisque » =",
+   "choix": [
+    "既然",
+    "虽然",
+    "如果"
+   ],
+   "bonne": 0,
+   "explication": "jìrán."
+  },
+  {
+   "type": "qcm",
+   "question": "« Peu importe le temps » =",
+   "choix": [
+    "不管天气怎么样",
+    "不管天气",
+    "天气不管"
+   ],
+   "bonne": 0,
+   "explication": "不管 + question."
+  },
+  {
+   "type": "ordre",
+   "en": "不管 多 难 我 都 要 学",
+   "fr": "Peu importe la difficulté, je veux apprendre"
+  },
+  {
+   "type": "traduire",
+   "fr": "Puisqu'il pleut, restons à la maison.",
+   "reponses": [
+    "既然下雨了，我们就在家吧",
+    "既然下雨，我们就待在家里吧",
+    "jiran xiayu le women jiu zai jia ba"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "不管你去哪儿，我都跟你去。",
+   "choix": [
+    "Où que tu ailles, je viens avec toi.",
+    "Je ne vais nulle part.",
+    "Où vas-tu ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "既然决定了，就不要后悔。",
+   "fr": "Puisque c'est décidé, ne regrette pas."
+  }
+ ]
+}

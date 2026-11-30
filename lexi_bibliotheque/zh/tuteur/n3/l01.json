@@ -1,0 +1,151 @@
+{
+ "id": "zh-n3-l01",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 1,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "听懂了吗？",
+ "objectifs": [
+  "Dire si une action a réussi ou est terminée"
+ ],
+ "resume": "听懂 = comprendre (en écoutant). 做完 = finir de faire. 找到 = trouver. 没听懂 = pas compris.",
+ "devoir": "Écris 5 phrases avec 懂, 完, 到.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En chinois, on ajoute souvent un « résultat » après le verbe : 听 (écouter) + 懂 (comprendre) = 听懂 (comprendre à l'oral). 做完 = finir de faire, 找到 = trouver (chercher + atteindre), 看见 = voir. Négation : 没 + verbe + résultat.",
+   "en": "你听懂了吗？",
+   "exemples": [
+    {
+     "en": "我做完作业了。",
+     "fr": "J'ai fini mes devoirs."
+    },
+    {
+     "en": "我没找到我的手机。",
+     "fr": "Je n'ai pas trouvé mon téléphone."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "懂",
+     "fr": "comprendre",
+     "pron": "dǒng"
+    },
+    {
+     "en": "完",
+     "fr": "finir",
+     "pron": "wán"
+    },
+    {
+     "en": "到",
+     "fr": "atteindre",
+     "pron": "dào"
+    },
+    {
+     "en": "好",
+     "fr": "bien (terminé)",
+     "pron": "hǎo"
+    },
+    {
+     "en": "找",
+     "fr": "chercher",
+     "pron": "zhǎo"
+    },
+    {
+     "en": "作业",
+     "fr": "devoirs",
+     "pron": "zuò yè"
+    },
+    {
+     "en": "看见",
+     "fr": "voir",
+     "pron": "kàn jiàn"
+    },
+    {
+     "en": "准备",
+     "fr": "préparer",
+     "pron": "zhǔn bèi"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你听懂了吗？",
+     "fr": "As-tu compris ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "没听懂，请再说一遍。",
+     "fr": "Je n'ai pas compris, répétez s'il vous plaît."
+    },
+    {
+     "qui": "prof",
+     "en": "好。你做完作业了吗？",
+     "fr": "D'accord. As-tu fini tes devoirs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "做完了！我也准备好了考试。",
+     "fr": "Oui, fini ! J'ai aussi bien préparé l'examen."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je n'ai pas compris (à l'oral) » =",
+   "choix": [
+    "我没听懂",
+    "我不听懂了",
+    "我听没懂"
+   ],
+   "bonne": 0,
+   "explication": "没 + 听懂."
+  },
+  {
+   "type": "qcm",
+   "question": "« trouver » (chercher et réussir) =",
+   "choix": [
+    "找到",
+    "找完",
+    "找懂"
+   ],
+   "bonne": 0,
+   "explication": "找到."
+  },
+  {
+   "type": "ordre",
+   "en": "我 做完 作业 了",
+   "fr": "J'ai fini mes devoirs"
+  },
+  {
+   "type": "traduire",
+   "fr": "As-tu compris ?",
+   "reponses": [
+    "你听懂了吗",
+    "你懂了吗",
+    "ni ting dong le ma"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我没找到我的钥匙。",
+   "choix": [
+    "Je n'ai pas trouvé mes clés.",
+    "J'ai trouvé mes clés.",
+    "Je cherche ma clé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "请再说一遍，我没听懂。",
+   "fr": "Répétez s'il vous plaît, je n'ai pas compris."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "id": "zh-n3-l10",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 10,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "写一封电子邮件",
+ "objectifs": [
+  "Écrire un e-mail poli en chinois"
+ ],
+ "resume": "尊敬的王老师：您好！我想问一下… 谢谢！此致敬礼",
+ "devoir": "Écris un e-mail poli pour demander des informations.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "E-mail poli : 尊敬的… (zūnjìng de, respecté) + titre. 您 (nín) = vous de politesse. « Je voudrais demander » = 我想问一下. Fin polie : 谢谢！ou 此致敬礼 (formule officielle).",
+   "en": "尊敬的王老师：您好！",
+   "exemples": [
+    {
+     "en": "我想问一下学费是多少。",
+     "fr": "Je voudrais savoir combien coûtent les frais de scolarité."
+    },
+    {
+     "en": "期待您的回复。",
+     "fr": "Dans l'attente de votre réponse."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "尊敬的",
+     "fr": "respecté (formel)",
+     "pron": "zūn jìng de"
+    },
+    {
+     "en": "您",
+     "fr": "vous (politesse)",
+     "pron": "nín"
+    },
+    {
+     "en": "问一下",
+     "fr": "demander",
+     "pron": "wèn yí xià"
+    },
+    {
+     "en": "学费",
+     "fr": "frais de scolarité",
+     "pron": "xué fèi"
+    },
+    {
+     "en": "报名",
+     "fr": "s'inscrire",
+     "pron": "bào míng"
+    },
+    {
+     "en": "期待",
+     "fr": "attendre avec impatience",
+     "pron": "qī dài"
+    },
+    {
+     "en": "回复",
+     "fr": "réponse",
+     "pron": "huí fù"
+    },
+    {
+     "en": "电子邮件",
+     "fr": "e-mail",
+     "pron": "diàn zǐ yóu jiàn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "给老师写信，怎么开始？",
+     "fr": "Pour écrire à un professeur, comment commencer ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "尊敬的王老师：您好！",
+     "fr": "Respecté professeur Wang : bonjour !"
+    },
+    {
+     "qui": "prof",
+     "en": "怎么结束？",
+     "fr": "Comment termine-t-on ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "期待您的回复。谢谢！",
+     "fr": "Dans l'attente de votre réponse. Merci !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« vous » (politesse) =",
+   "choix": [
+    "你",
+    "您",
+    "你们"
+   ],
+   "bonne": 1,
+   "explication": "您 nín."
+  },
+  {
+   "type": "qcm",
+   "question": "« s'inscrire » =",
+   "choix": [
+    "报名",
+    "回复",
+    "学费"
+   ],
+   "bonne": 0,
+   "explication": "bàomíng."
+  },
+  {
+   "type": "ordre",
+   "en": "我 想 问 一下 学费 是 多少",
+   "fr": "Je voudrais savoir combien coûtent les frais"
+  },
+  {
+   "type": "traduire",
+   "fr": "Dans l'attente de votre réponse.",
+   "reponses": [
+    "期待您的回复",
+    "qidai nin de huifu"
+   ]
+  },
+  {
+   "type": "redaction",
+   "sujet": "Écris un e-mail poli à une école de chinois (60 à 100 caractères).",
+   "consignes": [
+    "Commence par 尊敬的…：您好！",
+    "Présente-toi en une phrase",
+    "Pose 2 questions avec 我想问一下",
+    "Termine par 期待您的回复。谢谢！"
+   ],
+   "mots": [
+    "尊敬的",
+    "您好",
+    "我想问一下",
+    "报名",
+    "期待您的回复"
+   ],
+   "modele": "尊敬的王老师：您好！我叫 Kevin，是科特迪瓦的学生。我对你们的中文课很感兴趣。我想问一下，暑假的中文课学费是多少？什么时候可以报名？期待您的回复。谢谢！Kevin"
+  }
+ ]
+}

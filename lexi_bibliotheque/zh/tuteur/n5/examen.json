@@ -1,0 +1,137 @@
+{
+ "id": "zh-n5-examen",
+ "langue": "zh",
+ "niveau": 5,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "Style écrit de 在 (lieu) :",
+   "choix": [
+    "于",
+    "之",
+    "以"
+   ],
+   "bonne": 0,
+   "explication": "yú."
+  },
+  {
+   "type": "qcm",
+   "question": "« 画蛇添足 » =",
+   "choix": [
+    "en faire trop",
+    "dessiner un serpent",
+    "être rapide"
+   ],
+   "bonne": 0,
+   "explication": "chengyu."
+  },
+  {
+   "type": "qcm",
+   "question": "« 我考虑一下 » =",
+   "choix": [
+    "refus poli probable",
+    "oui immédiat",
+    "colère"
+   ],
+   "bonne": 0,
+   "explication": "atténuation."
+  },
+  {
+   "type": "qcm",
+   "question": "« avec le développement de » =",
+   "choix": [
+    "随着…的发展",
+    "对…来说",
+    "除了…以外"
+   ],
+   "bonne": 0,
+   "explication": "presse."
+  },
+  {
+   "type": "qcm",
+   "question": "Père de la littérature chinoise moderne :",
+   "choix": [
+    "鲁迅",
+    "莫言",
+    "李白"
+   ],
+   "bonne": 0,
+   "explication": "Lǔ Xùn."
+  },
+  {
+   "type": "qcm",
+   "question": "« Merci à tous ! » =",
+   "choix": [
+    "谢谢大家！",
+    "大家谢谢！",
+    "谢谢你们的大家"
+   ],
+   "bonne": 0,
+   "explication": "discours."
+  },
+  {
+   "type": "qcm",
+   "question": "« 打九折 » =",
+   "choix": [
+    "−10 %",
+    "−90 %",
+    "−9 %"
+   ],
+   "bonne": 0,
+   "explication": "on paie 90 %."
+  },
+  {
+   "type": "qcm",
+   "question": "Mandarin standard =",
+   "choix": [
+    "普通话",
+    "粤语",
+    "方言"
+   ],
+   "bonne": 0,
+   "explication": "pǔtōnghuà."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je viens d'arriver » =",
+   "choix": [
+    "我刚到",
+    "我到刚",
+    "刚我到了来"
+   ],
+   "bonne": 0,
+   "explication": "刚."
+  },
+  {
+   "type": "qcm",
+   "question": "« en résumé » =",
+   "choix": [
+    "总而言之",
+    "一方面",
+    "值得注意"
+   ],
+   "bonne": 0,
+   "explication": "conclusion."
+  },
+  {
+   "type": "qcm",
+   "question": "« 繁体字 » sont utilisés…",
+   "choix": [
+    "à Taïwan et Hong Kong",
+    "en Chine continentale",
+    "nulle part"
+   ],
+   "bonne": 0,
+   "explication": "traditionnels."
+  },
+  {
+   "type": "traduire",
+   "fr": "La langue est un pont entre les cultures.",
+   "reponses": [
+    "语言是文化之间的桥梁",
+    "yuyan shi wenhua zhijian de qiaoliang"
+   ]
+  }
+ ]
+}

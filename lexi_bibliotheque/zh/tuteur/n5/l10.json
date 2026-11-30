@@ -1,0 +1,154 @@
+{
+ "id": "zh-n5-l10",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 10,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "作文",
+ "objectifs": [
+  "Écrire un essai nuancé"
+ ],
+ "resume": "随着… · 一方面…另一方面… · 值得注意的是 · 由此可见 · 总而言之",
+ "devoir": "Écris un essai de 250 caractères.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "L'essai de niveau 5 : introduction avec 随着…, développement avec 一方面…另一方面…, une nuance avec 值得注意的是, et une conclusion avec 由此可见 / 总而言之 (en résumé).",
+   "en": "总而言之，学习中文是一个很好的机会。",
+   "exemples": [
+    {
+     "en": "一方面，中文很难；另一方面，它很有用。",
+     "fr": "D'une part le chinois est difficile ; d'autre part, il est très utile."
+    },
+    {
+     "en": "值得注意的是，越来越多的非洲学生去中国留学。",
+     "fr": "Il est à noter que de plus en plus d'étudiants africains partent étudier en Chine."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "作文",
+     "fr": "rédaction",
+     "pron": "zuò wén"
+    },
+    {
+     "en": "一方面",
+     "fr": "d'une part",
+     "pron": "yì fāng miàn"
+    },
+    {
+     "en": "另一方面",
+     "fr": "d'autre part",
+     "pron": "lìng yì fāng miàn"
+    },
+    {
+     "en": "总而言之",
+     "fr": "en résumé",
+     "pron": "zǒng ér yán zhī"
+    },
+    {
+     "en": "留学",
+     "fr": "étudier à l'étranger",
+     "pron": "liú xué"
+    },
+    {
+     "en": "机会",
+     "fr": "occasion, chance",
+     "pron": "jī huì"
+    },
+    {
+     "en": "未来",
+     "fr": "avenir",
+     "pron": "wèi lái"
+    },
+    {
+     "en": "桥梁",
+     "fr": "pont (figuré)",
+     "pron": "qiáo liáng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "为什么非洲年轻人要学中文？",
+     "fr": "Pourquoi les jeunes Africains devraient-ils apprendre le chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "一方面，中非合作越来越多；另一方面，会中文的人不多，所以机会很大。",
+     "fr": "D'une part, la coopération sino-africaine augmente ; d'autre part, peu de gens parlent chinois, donc les opportunités sont grandes."
+    },
+    {
+     "qui": "prof",
+     "en": "很好！结论呢？",
+     "fr": "Très bien ! Et la conclusion ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "总而言之，语言是文化之间的桥梁。",
+     "fr": "En résumé, la langue est un pont entre les cultures."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« d'une part… d'autre part » =",
+   "choix": [
+    "一方面…另一方面",
+    "首先…最后",
+    "虽然…但是"
+   ],
+   "bonne": 0,
+   "explication": "structure."
+  },
+  {
+   "type": "qcm",
+   "question": "« en résumé » =",
+   "choix": [
+    "总而言之",
+    "值得注意",
+    "随着"
+   ],
+   "bonne": 0,
+   "explication": "zǒng ér yán zhī."
+  },
+  {
+   "type": "ordre",
+   "en": "语言 是 文化 之间 的 桥梁",
+   "fr": "La langue est un pont entre les cultures"
+  },
+  {
+   "type": "traduire",
+   "fr": "C'est une très bonne occasion.",
+   "reponses": [
+    "这是一个很好的机会",
+    "zhe shi yi ge hen hao de jihui"
+   ]
+  },
+  {
+   "type": "redaction",
+   "sujet": "« 为什么非洲年轻人应该学习中文？» — Essai de 200 à 250 caractères.",
+   "consignes": [
+    "Commence avec 随着…",
+    "Donne 2 arguments avec 一方面…另一方面",
+    "Ajoute une nuance avec 值得注意的是",
+    "Utilise au moins un 成语",
+    "Conclus avec 总而言之"
+   ],
+   "mots": [
+    "随着",
+    "一方面",
+    "另一方面",
+    "值得注意的是",
+    "总而言之"
+   ],
+   "modele": "随着中非合作的发展，越来越多的中国公司来到非洲。为什么非洲年轻人应该学习中文？一方面，会中文的人可以在中国公司工作，也可以去中国留学，机会很多。另一方面，学习中文可以帮助我们了解中国文化，比如春节和成语故事。值得注意的是，中文虽然很难，但是只要每天练习，就一定能进步，学习绝对不能半途而废。总而言之，我认为语言是文化之间的桥梁，学习中文可以让非洲年轻人有更好的未来。"
+  }
+ ]
+}

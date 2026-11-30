@@ -1,0 +1,150 @@
+{
+ "id": "zh-n4-l09",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 9,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "辩论",
+ "objectifs": [
+  "Organiser ses arguments"
+ ],
+ "resume": "首先… 其次… 另外… 但是… 总之…",
+ "devoir": "Prépare 3 arguments pour ou contre l'uniforme scolaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour organiser ses idées : 首先 (d'abord), 其次 (ensuite), 另外 (de plus), 然而 (cependant, écrit), 总之 (en somme). Pour contredire poliment : 我不太同意，因为…",
+   "en": "首先，校服很方便；其次，大家都一样。",
+   "exemples": [
+    {
+     "en": "另外，校服不贵。",
+     "fr": "De plus, l'uniforme n'est pas cher."
+    },
+    {
+     "en": "总之，我支持穿校服。",
+     "fr": "En somme, je suis pour l'uniforme."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "首先",
+     "fr": "d'abord",
+     "pron": "shǒu xiān"
+    },
+    {
+     "en": "其次",
+     "fr": "ensuite",
+     "pron": "qí cì"
+    },
+    {
+     "en": "另外",
+     "fr": "de plus",
+     "pron": "lìng wài"
+    },
+    {
+     "en": "然而",
+     "fr": "cependant",
+     "pron": "rán ér"
+    },
+    {
+     "en": "总之",
+     "fr": "en somme",
+     "pron": "zǒng zhī"
+    },
+    {
+     "en": "支持",
+     "fr": "soutenir, être pour",
+     "pron": "zhī chí"
+    },
+    {
+     "en": "反对",
+     "fr": "s'opposer",
+     "pron": "fǎn duì"
+    },
+    {
+     "en": "校服",
+     "fr": "uniforme scolaire",
+     "pron": "xiào fú"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你支持穿校服吗？",
+     "fr": "Es-tu pour l'uniforme ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "支持。首先，很方便；其次，大家都一样。",
+     "fr": "Oui. D'abord c'est pratique ; ensuite, tout le monde est égal."
+    },
+    {
+     "qui": "prof",
+     "en": "然而，有人认为校服限制个性。",
+     "fr": "Cependant, certains pensent que l'uniforme limite la personnalité."
+    },
+    {
+     "qui": "eleve",
+     "en": "我不太同意。总之，好处比坏处多。",
+     "fr": "Je ne suis pas tout à fait d'accord. En somme, il y a plus d'avantages que d'inconvénients."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« d'abord » =",
+   "choix": [
+    "首先",
+    "总之",
+    "其次"
+   ],
+   "bonne": 0,
+   "explication": "shǒuxiān."
+  },
+  {
+   "type": "qcm",
+   "question": "« s'opposer » =",
+   "choix": [
+    "反对",
+    "支持",
+    "同意"
+   ],
+   "bonne": 0,
+   "explication": "fǎnduì."
+  },
+  {
+   "type": "ordre",
+   "en": "首先 校服 很 方便",
+   "fr": "D'abord l'uniforme est pratique"
+  },
+  {
+   "type": "traduire",
+   "fr": "En somme, je suis pour.",
+   "reponses": [
+    "总之，我支持",
+    "zongzhi wo zhichi"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我不太同意你的观点。",
+   "choix": [
+    "Je ne suis pas tout à fait d'accord avec ton point de vue.",
+    "Je suis d'accord.",
+    "Je n'ai pas compris."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "总之，好处比坏处多。",
+   "fr": "En somme, il y a plus d'avantages que d'inconvénients."
+  }
+ ]
+}

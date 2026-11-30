@@ -1,0 +1,150 @@
+{
+ "id": "zh-n2-l04",
+ "langue": "zh",
+ "niveau": 2,
+ "lecon": 4,
+ "cecrl": "A2 (HSK 2)",
+ "titre": "怎么走？",
+ "objectifs": [
+  "Demander et indiquer le chemin"
+ ],
+ "resume": "请问，药店怎么走？一直走，往右拐。药店在银行旁边。",
+ "devoir": "Explique le chemin de ta maison à l'école.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Comment y aller ? » = …怎么走？Pour répondre : 一直走 (tout droit), 往左拐 (tourner à gauche), 往右拐 (tourner à droite). Pour situer : A 在 B 旁边 (à côté), 对面 (en face).",
+   "en": "一直走，然后往右拐。",
+   "exemples": [
+    {
+     "en": "请问，银行在哪儿？",
+     "fr": "Excusez-moi, où est la banque ?"
+    },
+    {
+     "en": "药店在银行对面。",
+     "fr": "La pharmacie est en face de la banque."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "怎么走",
+     "fr": "comment y aller",
+     "pron": "zěn me zǒu"
+    },
+    {
+     "en": "一直",
+     "fr": "tout droit",
+     "pron": "yì zhí"
+    },
+    {
+     "en": "往",
+     "fr": "vers",
+     "pron": "wǎng"
+    },
+    {
+     "en": "左",
+     "fr": "gauche",
+     "pron": "zuǒ"
+    },
+    {
+     "en": "右",
+     "fr": "droite",
+     "pron": "yòu"
+    },
+    {
+     "en": "拐",
+     "fr": "tourner",
+     "pron": "guǎi"
+    },
+    {
+     "en": "旁边",
+     "fr": "à côté",
+     "pron": "páng biān"
+    },
+    {
+     "en": "远 / 近",
+     "fr": "loin / près",
+     "pron": "yuǎn / jìn"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "请问，药店怎么走？",
+     "fr": "Excusez-moi, comment aller à la pharmacie ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "一直走，往右拐。",
+     "fr": "Allez tout droit, puis tournez à droite."
+    },
+    {
+     "qui": "autre",
+     "en": "远吗？",
+     "fr": "C'est loin ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "不远，就在银行旁边。",
+     "fr": "Non, c'est juste à côté de la banque."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Tournez à gauche » =",
+   "choix": [
+    "往左拐",
+    "往右拐",
+    "一直走"
+   ],
+   "bonne": 0,
+   "explication": "左 = gauche."
+  },
+  {
+   "type": "qcm",
+   "question": "« à côté de la banque » =",
+   "choix": [
+    "在银行旁边",
+    "在旁边银行",
+    "银行在旁"
+   ],
+   "bonne": 0,
+   "explication": "lieu + 旁边."
+  },
+  {
+   "type": "ordre",
+   "en": "药店 在 银行 旁边",
+   "fr": "La pharmacie est à côté de la banque"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tournez à droite.",
+   "reponses": [
+    "往右拐",
+    "wang you guai"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "市场很远。",
+   "choix": [
+    "Le marché est loin.",
+    "Le marché est près.",
+    "Le marché est fermé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "请问，火车站怎么走？",
+   "fr": "Excusez-moi, comment aller à la gare ?"
+  }
+ ]
+}

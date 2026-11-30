@@ -1,0 +1,151 @@
+{
+ "id": "zh-n4-l01",
+ "langue": "zh",
+ "niveau": 4,
+ "lecon": 1,
+ "cecrl": "B2 (HSK 4)",
+ "titre": "不但…而且…",
+ "objectifs": [
+  "Ajouter une idée plus forte"
+ ],
+ "resume": "她不但会说中文，而且会写汉字。这家饭馆不但便宜，而且好吃。",
+ "devoir": "Décris 4 personnes ou lieux avec 不但…而且.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "不但 A，而且 B = non seulement A, mais aussi B. 而且 peut s'utiliser seul : « et en plus ». Si les deux parties ont le même sujet, il se place avant 不但.",
+   "en": "她不但会说中文，而且会写汉字。",
+   "exemples": [
+    {
+     "en": "这家饭馆不但便宜，而且好吃。",
+     "fr": "Ce restaurant est non seulement bon marché, mais aussi délicieux."
+    },
+    {
+     "en": "他很聪明，而且很努力。",
+     "fr": "Il est intelligent et, en plus, travailleur."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "不但",
+     "fr": "non seulement",
+     "pron": "bú dàn"
+    },
+    {
+     "en": "而且",
+     "fr": "mais aussi, en plus",
+     "pron": "ér qiě"
+    },
+    {
+     "en": "聪明",
+     "fr": "intelligent",
+     "pron": "cōng ming"
+    },
+    {
+     "en": "饭馆",
+     "fr": "restaurant",
+     "pron": "fàn guǎn"
+    },
+    {
+     "en": "漂亮",
+     "fr": "beau, joli",
+     "pron": "piào liang"
+    },
+    {
+     "en": "热情",
+     "fr": "chaleureux",
+     "pron": "rè qíng"
+    },
+    {
+     "en": "方便",
+     "fr": "pratique",
+     "pron": "fāng biàn"
+    },
+    {
+     "en": "干净",
+     "fr": "propre",
+     "pron": "gān jìng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你觉得阿比让怎么样？",
+     "fr": "Que penses-tu d'Abidjan ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "阿比让不但很漂亮，而且人很热情。",
+     "fr": "Abidjan est non seulement belle, mais les gens sont aussi chaleureux."
+    },
+    {
+     "qui": "prof",
+     "en": "交通方便吗？",
+     "fr": "Les transports sont pratiques ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "不太方便，而且常常堵车！",
+     "fr": "Pas très, et en plus il y a souvent des embouteillages !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« non seulement… mais aussi » =",
+   "choix": [
+    "不但…而且",
+    "虽然…但是",
+    "因为…所以"
+   ],
+   "bonne": 0,
+   "explication": "不但…而且."
+  },
+  {
+   "type": "qcm",
+   "question": "« 热情 » =",
+   "choix": [
+    "chaleureux",
+    "chaud (météo)",
+    "fatigué"
+   ],
+   "bonne": 0,
+   "explication": "rèqíng."
+  },
+  {
+   "type": "ordre",
+   "en": "她 不但 会 说 中文 而且 会 写 汉字",
+   "fr": "Elle sait non seulement parler chinois, mais aussi écrire les caractères"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ce restaurant est bon marché et délicieux.",
+   "reponses": [
+    "这家饭馆不但便宜，而且好吃",
+    "这个饭馆又便宜又好吃",
+    "zhe jia fanguan budan pianyi erqie haochi"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "这个手机不但贵，而且不好用。",
+   "choix": [
+    "Ce téléphone est cher et en plus peu pratique.",
+    "Ce téléphone est bon marché.",
+    "J'aime ce téléphone."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "学中文不但有意思，而且很有用。",
+   "fr": "Apprendre le chinois est non seulement intéressant, mais aussi très utile."
+  }
+ ]
+}

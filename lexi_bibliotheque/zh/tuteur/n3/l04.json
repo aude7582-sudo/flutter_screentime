@@ -1,0 +1,150 @@
+{
+ "id": "zh-n3-l04",
+ "langue": "zh",
+ "niveau": 3,
+ "lecon": 4,
+ "cecrl": "B1 (HSK 3)",
+ "titre": "越来越…",
+ "objectifs": [
+  "Décrire un changement"
+ ],
+ "resume": "天气越来越热。我的中文越来越好。他长高了。",
+ "devoir": "Décris 5 changements dans ta ville ou ta vie.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "越来越 + adjectif = de plus en plus. 我的中文越来越好 = mon chinois est de mieux en mieux. 了 en fin de phrase indique un changement : 他长高了 (il a grandi), 天黑了 (il fait nuit maintenant).",
+   "en": "阿比让越来越大。",
+   "exemples": [
+    {
+     "en": "我的中文越来越好。",
+     "fr": "Mon chinois est de mieux en mieux."
+    },
+    {
+     "en": "天黑了。",
+     "fr": "Il fait nuit (maintenant)."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "越来越",
+     "fr": "de plus en plus",
+     "pron": "yuè lái yuè"
+    },
+    {
+     "en": "变",
+     "fr": "changer, devenir",
+     "pron": "biàn"
+    },
+    {
+     "en": "长高",
+     "fr": "grandir",
+     "pron": "zhǎng gāo"
+    },
+    {
+     "en": "黑",
+     "fr": "noir, sombre",
+     "pron": "hēi"
+    },
+    {
+     "en": "城市",
+     "fr": "ville",
+     "pron": "chéng shì"
+    },
+    {
+     "en": "人",
+     "fr": "gens",
+     "pron": "rén"
+    },
+    {
+     "en": "多",
+     "fr": "nombreux",
+     "pron": "duō"
+    },
+    {
+     "en": "贵",
+     "fr": "cher",
+     "pron": "guì"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "阿比让变了吗？",
+     "fr": "Abidjan a-t-elle changé ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "变了很多！人越来越多，房子越来越贵。",
+     "fr": "Beaucoup ! Il y a de plus en plus de monde et les maisons sont de plus en plus chères."
+    },
+    {
+     "qui": "prof",
+     "en": "你的中文呢？",
+     "fr": "Et ton chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "越来越好了！",
+     "fr": "De mieux en mieux !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« de plus en plus chaud » =",
+   "choix": [
+    "越来越热",
+    "越热越来",
+    "来越越热"
+   ],
+   "bonne": 0,
+   "explication": "越来越 + adj."
+  },
+  {
+   "type": "qcm",
+   "question": "« 他长高了 » =",
+   "choix": [
+    "Il a grandi",
+    "Il est grand",
+    "Il va grandir"
+   ],
+   "bonne": 0,
+   "explication": "了 = changement."
+  },
+  {
+   "type": "ordre",
+   "en": "天气 越来越 热",
+   "fr": "Il fait de plus en plus chaud"
+  },
+  {
+   "type": "traduire",
+   "fr": "Mon chinois est de mieux en mieux.",
+   "reponses": [
+    "我的中文越来越好",
+    "wo de zhongwen yuelaiyue hao"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "东西越来越贵了。",
+   "choix": [
+    "Les choses sont de plus en plus chères.",
+    "Les choses sont bon marché.",
+    "J'achète des choses."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我的中文越来越好了。",
+   "fr": "Mon chinois est de mieux en mieux."
+  }
+ ]
+}

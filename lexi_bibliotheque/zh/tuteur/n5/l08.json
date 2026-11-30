@@ -1,0 +1,149 @@
+{
+ "id": "zh-n5-l08",
+ "langue": "zh",
+ "niveau": 5,
+ "lecon": 8,
+ "cecrl": "C1 (HSK 5)",
+ "titre": "普通话和方言",
+ "objectifs": [
+  "Comprendre la diversité linguistique de la Chine"
+ ],
+ "resume": "普通话 (mandarin standard) · 粤语 (cantonais) · 简体字 / 繁体字",
+ "devoir": "Compare la situation des langues en Chine et en Côte d'Ivoire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En Chine, on parle le 普通话 (pǔtōnghuà, mandarin standard), mais aussi beaucoup de 方言 (dialectes) comme le cantonais (粤语). La Chine continentale écrit en caractères simplifiés (简体字), Taïwan et Hong Kong en caractères traditionnels (繁体字). Comme en Côte d'Ivoire avec plus de 60 langues et le français commun !",
+   "en": "中国人都学普通话。",
+   "exemples": [
+    {
+     "en": "香港人说粤语。",
+     "fr": "Les Hongkongais parlent cantonais."
+    },
+    {
+     "en": "科特迪瓦有六十多种语言。",
+     "fr": "La Côte d'Ivoire compte plus de 60 langues."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "普通话",
+     "fr": "mandarin standard",
+     "pron": "pǔ tōng huà"
+    },
+    {
+     "en": "方言",
+     "fr": "dialecte",
+     "pron": "fāng yán"
+    },
+    {
+     "en": "粤语",
+     "fr": "cantonais",
+     "pron": "Yuè yǔ"
+    },
+    {
+     "en": "简体字",
+     "fr": "caractères simplifiés",
+     "pron": "jiǎn tǐ zì"
+    },
+    {
+     "en": "繁体字",
+     "fr": "caractères traditionnels",
+     "pron": "fán tǐ zì"
+    },
+    {
+     "en": "母语",
+     "fr": "langue maternelle",
+     "pron": "mǔ yǔ"
+    },
+    {
+     "en": "官方语言",
+     "fr": "langue officielle",
+     "pron": "guān fāng yǔ yán"
+    },
+    {
+     "en": "多种",
+     "fr": "plusieurs sortes",
+     "pron": "duō zhǒng"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你的母语是什么？",
+     "fr": "Quelle est ta langue maternelle ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我的母语是巴乌莱语，官方语言是法语。",
+     "fr": "Ma langue maternelle est le baoulé, la langue officielle est le français."
+    },
+    {
+     "qui": "prof",
+     "en": "中国也一样：很多人说方言，也说普通话。",
+     "fr": "C'est pareil en Chine : beaucoup parlent un dialecte et aussi le mandarin standard."
+    },
+    {
+     "qui": "eleve",
+     "en": "所以普通话就像我们的法语！",
+     "fr": "Donc le mandarin standard, c'est comme notre français !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Langue de Hong Kong :",
+   "choix": [
+    "粤语",
+    "普通话 seulement",
+    "日语"
+   ],
+   "bonne": 0,
+   "explication": "cantonais."
+  },
+  {
+   "type": "qcm",
+   "question": "Caractères de Chine continentale :",
+   "choix": [
+    "简体字",
+    "繁体字"
+   ],
+   "bonne": 0,
+   "explication": "simplifiés."
+  },
+  {
+   "type": "ordre",
+   "en": "我 的 母语 是 巴乌莱语",
+   "fr": "Ma langue maternelle est le baoulé"
+  },
+  {
+   "type": "traduire",
+   "fr": "La langue officielle est le français.",
+   "reponses": [
+    "官方语言是法语",
+    "guanfang yuyan shi fayu"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "中国有很多种方言。",
+   "choix": [
+    "La Chine a beaucoup de dialectes.",
+    "La Chine n'a qu'une langue.",
+    "Les dialectes sont interdits."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "普通话是中国的官方语言。",
+   "fr": "Le mandarin standard est la langue officielle de la Chine."
+  }
+ ]
+}
