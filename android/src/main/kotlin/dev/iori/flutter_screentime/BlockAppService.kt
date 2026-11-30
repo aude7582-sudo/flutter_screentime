@@ -210,7 +210,16 @@ class BlockAppService : Service() {
     ): Int {
         ensureNotificationChannel()
         dernierModeNotif = null
-        startForeground(notificationId, construireNotification(ScreenTimePreferences.blocageActif(this)))
+        // Android 14+ : le service doit déclarer son type (ici « specialUse »).
+        if (Build.VERSION.SDK_INT >= 34) {
+            startForeground(
+                notificationId,
+                construireNotification(ScreenTimePreferences.blocageActif(this)),
+                android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE,
+            )
+        } else {
+            startForeground(notificationId, construireNotification(ScreenTimePreferences.blocageActif(this)))
+        }
         dernierModeNotif = ScreenTimePreferences.blocageActif(this)
 
         if (overlayView == null) {
