@@ -1,0 +1,152 @@
+{
+ "id": "es-n4-l10",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 10,
+ "cecrl": "B2",
+ "titre": "Redacción argumentativa",
+ "objectifs": [
+  "Écrire un texte argumentatif organisé"
+ ],
+ "resume": "Introducción → En primer lugar… En segundo lugar… Por otra parte… En conclusión…",
+ "devoir": "Écris un texte argumentatif de 150 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un texte argumentatif : introduction (le sujet), arguments avec connecteurs (en primer lugar, además, por otra parte, sin embargo), conclusion (en conclusión, en definitiva).",
+   "en": "En conclusión, el teléfono es útil si se usa con moderación.",
+   "exemples": [
+    {
+     "en": "En primer lugar, permite comunicarse.",
+     "fr": "En premier lieu, il permet de communiquer."
+    },
+    {
+     "en": "Por otra parte, crea dependencia.",
+     "fr": "D'autre part, il crée une dépendance."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "en primer lugar",
+     "fr": "en premier lieu",
+     "pron": "énn primér lou-gar"
+    },
+    {
+     "en": "en segundo lugar",
+     "fr": "en second lieu",
+     "pron": "énn sé-gounndo"
+    },
+    {
+     "en": "por otra parte",
+     "fr": "d'autre part",
+     "pron": "por otra parté"
+    },
+    {
+     "en": "en conclusión",
+     "fr": "en conclusion",
+     "pron": "énn konn-klou-sion"
+    },
+    {
+     "en": "en definitiva",
+     "fr": "en définitive",
+     "pron": "énn dé-fi-ni-tiba"
+    },
+    {
+     "en": "con moderación",
+     "fr": "avec modération",
+     "pron": "konn mo-dé-ra-sion"
+    },
+    {
+     "en": "la dependencia",
+     "fr": "la dépendance",
+     "pron": "dé-pénn-dénnsia"
+    },
+    {
+     "en": "plantear",
+     "fr": "poser (une question)",
+     "pron": "plann-téar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Cómo organizas tu redacción?",
+     "fr": "Comment organises-tu ta rédaction ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Introducción, dos argumentos a favor, uno en contra y conclusión.",
+     "fr": "Introduction, deux arguments pour, un contre et conclusion."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y qué conectores usas?",
+     "fr": "Et quels connecteurs utilises-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "En primer lugar, además, sin embargo y en conclusión.",
+     "fr": "En premier lieu, de plus, cependant et en conclusion."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Pour conclure :",
+   "choix": [
+    "En primer lugar",
+    "En conclusión",
+    "Además"
+   ],
+   "bonne": 1,
+   "explication": "en conclusión."
+  },
+  {
+   "type": "qcm",
+   "question": "« D'autre part » =",
+   "choix": [
+    "por otra parte",
+    "por lo tanto",
+    "por eso"
+   ],
+   "bonne": 0,
+   "explication": "por otra parte."
+  },
+  {
+   "type": "ordre",
+   "en": "En primer lugar el teléfono es muy útil",
+   "fr": "En premier lieu le téléphone est très utile"
+  },
+  {
+   "type": "dictee",
+   "en": "Hoy en día, los jóvenes pasan muchas horas frente a las pantallas. En primer lugar, internet permite aprender. Sin embargo, el exceso puede causar dependencia. En conclusión, hay que encontrar un equilibrio.",
+   "fr": "De nos jours, les jeunes passent beaucoup d'heures devant les écrans. En premier lieu, internet permet d'apprendre. Cependant, l'excès peut causer une dépendance. En conclusion, il faut trouver un équilibre.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "« ¿Los teléfonos deberían estar prohibidos en la escuela? » — Écris un texte argumentatif (150 mots).",
+   "consignes": [
+    "Introduis le sujet",
+    "Donne 2 arguments pour",
+    "Donne 1 argument contre avec « sin embargo »",
+    "Conclus avec ton avis",
+    "Utilise au moins une fois le subjonctif"
+   ],
+   "mots": [
+    "en primer lugar",
+    "además",
+    "sin embargo",
+    "dudo que",
+    "en conclusión"
+   ],
+   "modele": "Hoy en día, casi todos los alumnos tienen un teléfono. ¿Deberían estar prohibidos en la escuela? En primer lugar, los teléfonos distraen: muchos alumnos miran las redes sociales en lugar de escuchar al profesor. Además, pueden provocar conflictos y ciberacoso. Sin embargo, también son herramientas útiles: con un diccionario o una aplicación como Léxi, se aprende más rápido. Dudo que la prohibición total sea la mejor solución. En conclusión, creo que los teléfonos deberían estar apagados en clase, pero permitidos cuando el profesor los necesite para una actividad."
+  }
+ ]
+}

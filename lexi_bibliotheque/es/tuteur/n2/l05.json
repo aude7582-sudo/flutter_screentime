@@ -1,0 +1,149 @@
+{
+ "id": "es-n2-l05",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 5,
+ "cecrl": "A2",
+ "titre": "¿Dónde está?",
+ "objectifs": [
+  "Demander et indiquer le chemin"
+ ],
+ "resume": "Gira a la derecha. Sigue todo recto. El banco está al lado de la farmacia.",
+ "devoir": "Explique le chemin de ta maison à l'école.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour indiquer le chemin, on utilise l'impératif (tú) : gira (tourne), sigue (continue), cruza (traverse), toma (prends). a la derecha = à droite, a la izquierda = à gauche, todo recto = tout droit.",
+   "en": "Gira a la izquierda y sigue todo recto.",
+   "exemples": [
+    {
+     "en": "Cruza la calle.",
+     "fr": "Traverse la rue."
+    },
+    {
+     "en": "Toma la primera calle.",
+     "fr": "Prends la première rue."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a la derecha",
+     "fr": "à droite",
+     "pron": "a la dé-rétcha"
+    },
+    {
+     "en": "a la izquierda",
+     "fr": "à gauche",
+     "pron": "a la iss-kiérda"
+    },
+    {
+     "en": "todo recto",
+     "fr": "tout droit",
+     "pron": "todo rékto"
+    },
+    {
+     "en": "al lado de",
+     "fr": "à côté de",
+     "pron": "al lado dé"
+    },
+    {
+     "en": "enfrente de",
+     "fr": "en face de",
+     "pron": "én-frénté dé"
+    },
+    {
+     "en": "cerca / lejos",
+     "fr": "près / loin",
+     "pron": "sérka / lé-rhoss"
+    },
+    {
+     "en": "la farmacia",
+     "fr": "la pharmacie",
+     "pron": "far-masia"
+    },
+    {
+     "en": "la esquina",
+     "fr": "le coin",
+     "pron": "éss-kina"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Perdón, ¿dónde está la farmacia?",
+     "fr": "Pardon, où est la pharmacie ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sigue todo recto y gira a la derecha.",
+     "fr": "Continuez tout droit et tournez à droite."
+    },
+    {
+     "qui": "autre",
+     "en": "¿Está lejos?",
+     "fr": "C'est loin ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No, está cerca, enfrente del banco.",
+     "fr": "Non, c'est près, en face de la banque."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« à gauche » =",
+   "choix": [
+    "a la derecha",
+    "a la izquierda",
+    "todo recto"
+   ],
+   "bonne": 1,
+   "explication": "izquierda = gauche."
+  },
+  {
+   "type": "qcm",
+   "question": "« Traverse la rue » =",
+   "choix": [
+    "Cruza la calle.",
+    "Gira la calle.",
+    "Sigue la calle."
+   ],
+   "bonne": 0,
+   "explication": "cruzar = traverser."
+  },
+  {
+   "type": "ordre",
+   "en": "La farmacia está al lado del banco",
+   "fr": "La pharmacie est à côté de la banque"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tourne à droite.",
+   "reponses": [
+    "Gira a la derecha."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "El mercado está lejos de aquí.",
+   "choix": [
+    "Le marché est loin d'ici.",
+    "Le marché est à côté.",
+    "Le marché est fermé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Perdón, ¿dónde está la estación?",
+   "fr": "Pardon, où est la gare ?"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "es-n5-l07",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 7,
+ "cecrl": "C1",
+ "titre": "Negociar",
+ "objectifs": [
+  "Négocier poliment",
+  "Faire des propositions"
+ ],
+ "resume": "Estaríamos dispuestos a… Siempre que… Le propongo que… ¿Qué le parecería…?",
+ "devoir": "Écris un dialogue de négociation (prix, délai).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En négociation : le conditionnel adoucit (estaríamos dispuestos a, ¿qué le parecería…?), le subjonctif pose des conditions (siempre que, con tal de que + subjonctif), et « le propongo que » + subjonctif.",
+   "en": "Estaríamos dispuestos a bajar el precio, siempre que paguen por adelantado.",
+   "exemples": [
+    {
+     "en": "¿Qué le parecería un descuento del 10 %?",
+     "fr": "Que diriez-vous d'une remise de 10 % ?"
+    },
+    {
+     "en": "Le propongo que firmemos mañana.",
+     "fr": "Je vous propose que nous signions demain."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "dispuesto a",
+     "fr": "prêt à",
+     "pron": "diss-pouéssto a"
+    },
+    {
+     "en": "siempre que",
+     "fr": "à condition que",
+     "pron": "siémmpré ké"
+    },
+    {
+     "en": "con tal de que",
+     "fr": "pourvu que",
+     "pron": "konn tal dé ké"
+    },
+    {
+     "en": "el descuento",
+     "fr": "la remise",
+     "pron": "déss-kouénnto"
+    },
+    {
+     "en": "el plazo",
+     "fr": "le délai",
+     "pron": "plasso"
+    },
+    {
+     "en": "el contrato",
+     "fr": "le contrat",
+     "pron": "konn-trato"
+    },
+    {
+     "en": "firmar",
+     "fr": "signer",
+     "pron": "fir-mar"
+    },
+    {
+     "en": "por adelantado",
+     "fr": "d'avance",
+     "pron": "por a-dé-lann-tado"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "El precio es de dos millones de francos.",
+     "fr": "Le prix est de deux millions de francs."
+    },
+    {
+     "qui": "eleve",
+     "en": "¿Qué le parecería un descuento del diez por ciento?",
+     "fr": "Que diriez-vous d'une remise de dix pour cent ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Estaríamos dispuestos, siempre que el pedido sea grande.",
+     "fr": "Nous serions prêts, à condition que la commande soit importante."
+    },
+    {
+     "qui": "eleve",
+     "en": "De acuerdo. Le propongo que firmemos el contrato el lunes.",
+     "fr": "D'accord. Je vous propose que nous signions le contrat lundi."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« siempre que » (condition) est suivi…",
+   "choix": [
+    "de l'indicatif",
+    "du subjonctif"
+   ],
+   "bonne": 1,
+   "explication": "condition → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nous serions prêts » =",
+   "choix": [
+    "Estaríamos dispuestos",
+    "Estamos dispuestos",
+    "Estaremos dispuestos"
+   ],
+   "bonne": 0,
+   "explication": "conditionnel."
+  },
+  {
+   "type": "ordre",
+   "en": "Le propongo que firmemos el lunes",
+   "fr": "Je vous propose que nous signions lundi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Que diriez-vous d'une remise ?",
+   "reponses": [
+    "¿Qué le parecería un descuento?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Aceptamos, con tal de que respeten el plazo.",
+   "choix": [
+    "Nous acceptons, pourvu que vous respectiez le délai.",
+    "Nous refusons le délai.",
+    "Le délai est terminé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Estaríamos dispuestos a negociar.",
+   "fr": "Nous serions prêts à négocier."
+  }
+ ]
+}

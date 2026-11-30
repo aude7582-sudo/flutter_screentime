@@ -1,0 +1,150 @@
+{
+ "id": "es-n3-l08",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 8,
+ "cecrl": "B1",
+ "titre": "Cuidemos el planeta",
+ "objectifs": [
+  "Parler de l'environnement",
+  "Donner des consignes"
+ ],
+ "resume": "No tires basura. Reciclemos el plástico. Apague la luz, por favor.",
+ "devoir": "Écris 6 consignes pour protéger l'environnement dans ton école.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Impératif négatif = no + subjonctif : no tires (ne jette pas), no uses. Impératif « usted » et « nosotros » = subjonctif : apague (éteignez), reciclemos (recyclons).",
+   "en": "No tires plástico en la calle.",
+   "exemples": [
+    {
+     "en": "Reciclemos las botellas.",
+     "fr": "Recyclons les bouteilles."
+    },
+    {
+     "en": "Cierre el grifo, por favor.",
+     "fr": "Fermez le robinet, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el medio ambiente",
+     "fr": "l'environnement",
+     "pron": "médio amm-biénnté"
+    },
+    {
+     "en": "la basura",
+     "fr": "les déchets",
+     "pron": "ba-soura"
+    },
+    {
+     "en": "reciclar",
+     "fr": "recycler",
+     "pron": "ré-si-klar"
+    },
+    {
+     "en": "el plástico",
+     "fr": "le plastique",
+     "pron": "plass-tiko"
+    },
+    {
+     "en": "tirar",
+     "fr": "jeter",
+     "pron": "ti-rar"
+    },
+    {
+     "en": "ahorrar",
+     "fr": "économiser",
+     "pron": "a-o-rrar"
+    },
+    {
+     "en": "la contaminación",
+     "fr": "la pollution",
+     "pron": "konn-ta-mi-na-sion"
+    },
+    {
+     "en": "el árbol",
+     "fr": "l'arbre",
+     "pron": "ar-bol"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué podemos hacer por el medio ambiente?",
+     "fr": "Que pouvons-nous faire pour l'environnement ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Reciclemos el plástico y plantemos árboles.",
+     "fr": "Recyclons le plastique et plantons des arbres."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y en casa?",
+     "fr": "Et à la maison ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No dejes la luz encendida y ahorra agua.",
+     "fr": "Ne laisse pas la lumière allumée et économise l'eau."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ne jette pas » =",
+   "choix": [
+    "No tira.",
+    "No tires.",
+    "No tirar."
+   ],
+   "bonne": 1,
+   "explication": "no + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Recyclons » =",
+   "choix": [
+    "Reciclamos",
+    "Reciclemos",
+    "Reciclar"
+   ],
+   "bonne": 1,
+   "explication": "nosotros : subjonctif."
+  },
+  {
+   "type": "ordre",
+   "en": "No tires basura en la playa",
+   "fr": "Ne jette pas de déchets sur la plage"
+  },
+  {
+   "type": "traduire",
+   "fr": "Plantons des arbres.",
+   "reponses": [
+    "Plantemos árboles."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Apaguen la luz antes de salir.",
+   "choix": [
+    "Éteignez la lumière avant de sortir.",
+    "Allumez la lumière.",
+    "Ne sortez pas."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Cuidemos nuestro planeta.",
+   "fr": "Prenons soin de notre planète."
+  }
+ ]
+}

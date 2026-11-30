@@ -1,0 +1,150 @@
+{
+ "id": "es-n3-l07",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 7,
+ "cecrl": "B1",
+ "titre": "La persona que…",
+ "objectifs": [
+  "Faire des phrases plus longues",
+  "Décrire des personnes et des lieux"
+ ],
+ "resume": "El chico que vive aquí. La ciudad donde nací. La profesora con quien hablo.",
+ "devoir": "Décris 3 personnes importantes avec « que » et « donde ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« que » relie deux phrases (personne ou chose) : el libro que leo. « donde » pour un lieu : la ciudad donde vivo. « quien / quienes » après une préposition pour une personne : la amiga con quien viajo.",
+   "en": "Es la ciudad donde nací.",
+   "exemples": [
+    {
+     "en": "El chico que canta es mi primo.",
+     "fr": "Le garçon qui chante est mon cousin."
+    },
+    {
+     "en": "La señora con quien hablé es médica.",
+     "fr": "La dame avec qui j'ai parlé est médecin."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "que",
+     "fr": "qui, que",
+     "pron": "ké"
+    },
+    {
+     "en": "donde",
+     "fr": "où",
+     "pron": "donndé"
+    },
+    {
+     "en": "quien",
+     "fr": "qui (personne)",
+     "pron": "kiénn"
+    },
+    {
+     "en": "nacer",
+     "fr": "naître",
+     "pron": "na-sér"
+    },
+    {
+     "en": "el barrio",
+     "fr": "le quartier",
+     "pron": "ba-rrio"
+    },
+    {
+     "en": "el vecino",
+     "fr": "le voisin",
+     "pron": "bé-sino"
+    },
+    {
+     "en": "conocer",
+     "fr": "connaître",
+     "pron": "ko-no-sér"
+    },
+    {
+     "en": "el recuerdo",
+     "fr": "le souvenir",
+     "pron": "ré-kouérdo"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Quién es la persona más importante para ti?",
+     "fr": "Qui est la personne la plus importante pour toi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Mi abuela, que vive en Man.",
+     "fr": "Ma grand-mère, qui vit à Man."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Es la ciudad donde naciste?",
+     "fr": "C'est la ville où tu es né ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, y es el lugar donde tengo mis mejores recuerdos.",
+     "fr": "Oui, et c'est l'endroit où j'ai mes meilleurs souvenirs."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« La maison où je vis » =",
+   "choix": [
+    "La casa que vivo",
+    "La casa donde vivo",
+    "La casa quien vivo"
+   ],
+   "bonne": 1,
+   "explication": "lieu → donde."
+  },
+  {
+   "type": "qcm",
+   "question": "« L'amie avec qui je voyage » =",
+   "choix": [
+    "la amiga con quien viajo",
+    "la amiga con que viajo",
+    "la amiga donde viajo"
+   ],
+   "bonne": 0,
+   "explication": "préposition + personne → quien."
+  },
+  {
+   "type": "ordre",
+   "en": "El libro que leo es muy interesante",
+   "fr": "Le livre que je lis est très intéressant"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le garçon qui chante est mon frère.",
+   "reponses": [
+    "El chico que canta es mi hermano."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Es el barrio donde crecí.",
+   "choix": [
+    "C'est le quartier où j'ai grandi.",
+    "C'est mon quartier préféré.",
+    "Je n'aime pas ce quartier."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Abiyán es la ciudad donde vivo.",
+   "fr": "Abidjan est la ville où je vis."
+  }
+ ]
+}

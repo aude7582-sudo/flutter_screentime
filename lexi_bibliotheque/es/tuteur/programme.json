@@ -76,12 +76,304 @@
      "theme": "raconter sa journée"
     }
    ]
+  },
+  {
+   "niveau": 2,
+   "nom": "Intermédiaire",
+   "cecrl": "A2",
+   "profs": [
+    "zeynab",
+    "abdul",
+    "doudou"
+   ],
+   "langue_prof": "En français, avec beaucoup de phrases en espagnol à écouter et répéter.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Mi rutina",
+     "grammaire": "verbes pronominaux (levantarse)",
+     "theme": "la routine du matin"
+    },
+    {
+     "n": 2,
+     "titre": "El tiempo y la ropa",
+     "grammaire": "hace / está / hay pour la météo",
+     "theme": "météo et vêtements"
+    },
+    {
+     "n": 3,
+     "titre": "Voy a viajar",
+     "grammaire": "ir a + infinitif (futur proche)",
+     "theme": "projets et vacances"
+    },
+    {
+     "n": 4,
+     "titre": "Más grande que…",
+     "grammaire": "comparatifs más / menos / tan… como",
+     "theme": "comparer"
+    },
+    {
+     "n": 5,
+     "titre": "¿Dónde está?",
+     "grammaire": "prépositions de lieu, impératif tú",
+     "theme": "demander son chemin"
+    },
+    {
+     "n": 6,
+     "titre": "He comido",
+     "grammaire": "passé composé (pretérito perfecto)",
+     "theme": "expériences récentes"
+    },
+    {
+     "n": 7,
+     "titre": "Cuando era niño",
+     "grammaire": "imparfait (pretérito imperfecto)",
+     "theme": "souvenirs d'enfance"
+    },
+    {
+     "n": 8,
+     "titre": "En el médico",
+     "grammaire": "doler, tener que, deber",
+     "theme": "la santé"
+    },
+    {
+     "n": 9,
+     "titre": "Lo compro",
+     "grammaire": "pronoms COD lo, la, los, las",
+     "theme": "les courses, les cadeaux"
+    },
+    {
+     "n": 10,
+     "titre": "Una carta a un amigo",
+     "grammaire": "révision : présent, passé, futur proche",
+     "theme": "écrire à un ami"
+    }
+   ]
+  },
+  {
+   "niveau": 3,
+   "nom": "Difficile",
+   "cecrl": "B1",
+   "profs": [
+    "letty",
+    "narcisse"
+   ],
+   "langue_prof": "En français pour la grammaire, en espagnol pour les dialogues.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Mañana será otro día",
+     "grammaire": "futur simple (hablaré)",
+     "theme": "l'avenir"
+    },
+    {
+     "n": 2,
+     "titre": "Me gustaría…",
+     "grammaire": "conditionnel (hablaría)",
+     "theme": "souhaits et politesse"
+    },
+    {
+     "n": 3,
+     "titre": "Mientras dormía…",
+     "grammaire": "pretérito ou imperfecto",
+     "theme": "raconter une histoire"
+    },
+    {
+     "n": 4,
+     "titre": "Espero que vengas",
+     "grammaire": "subjonctif présent",
+     "theme": "souhaits pour les autres"
+    },
+    {
+     "n": 5,
+     "titre": "Creo que… / No creo que…",
+     "grammaire": "opinion : indicatif ou subjonctif",
+     "theme": "donner son avis"
+    },
+    {
+     "n": 6,
+     "titre": "Por y para",
+     "grammaire": "por / para",
+     "theme": "voyages et objectifs"
+    },
+    {
+     "n": 7,
+     "titre": "La persona que…",
+     "grammaire": "pronoms relatifs que, donde, quien",
+     "theme": "décrire"
+    },
+    {
+     "n": 8,
+     "titre": "Cuidemos el planeta",
+     "grammaire": "impératif (usted / nosotros), négatif",
+     "theme": "l'environnement"
+    },
+    {
+     "n": 9,
+     "titre": "Una entrevista de trabajo",
+     "grammaire": "usted, questions formelles",
+     "theme": "le monde du travail"
+    },
+    {
+     "n": 10,
+     "titre": "Un correo formal",
+     "grammaire": "révision B1 : lettre formelle",
+     "theme": "écrire un e-mail formel"
+    }
+   ]
+  },
+  {
+   "niveau": 4,
+   "nom": "Avancé",
+   "cecrl": "B2",
+   "profs": [
+    "karine",
+    "sagesse"
+   ],
+   "langue_prof": "En français pour les pièges, tout le reste en espagnol.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Si tuviera dinero…",
+     "grammaire": "si + subjonctif imparfait + conditionnel",
+     "theme": "hypothèses"
+    },
+    {
+     "n": 2,
+     "titre": "Cuando llegues…",
+     "grammaire": "subjonctif dans les phrases de temps",
+     "theme": "projets et conditions"
+    },
+    {
+     "n": 3,
+     "titre": "Ya había salido",
+     "grammaire": "plus-que-parfait (había comido)",
+     "theme": "raconter dans l'ordre"
+    },
+    {
+     "n": 4,
+     "titre": "Dijo que…",
+     "grammaire": "discours rapporté",
+     "theme": "rapporter des paroles"
+    },
+    {
+     "n": 5,
+     "titre": "Aunque llueva",
+     "grammaire": "aunque, a pesar de, sin embargo",
+     "theme": "nuancer, concéder"
+    },
+    {
+     "n": 6,
+     "titre": "Se dice que…",
+     "grammaire": "se impersonnel et passif",
+     "theme": "les médias, les infos"
+    },
+    {
+     "n": 7,
+     "titre": "Expresiones con gracia",
+     "grammaire": "expressions idiomatiques",
+     "theme": "parler comme un natif"
+    },
+    {
+     "n": 8,
+     "titre": "América Latina",
+     "grammaire": "variantes : vosotros / ustedes, vos",
+     "theme": "l'espagnol dans le monde"
+    },
+    {
+     "n": 9,
+     "titre": "Debatir",
+     "grammaire": "argumenter, exprimer le doute",
+     "theme": "débat de société"
+    },
+    {
+     "n": 10,
+     "titre": "Redacción argumentativa",
+     "grammaire": "révision B2 : texte argumentatif",
+     "theme": "écrire un essai"
+    }
+   ]
+  },
+  {
+   "niveau": 5,
+   "nom": "Expert",
+   "cecrl": "C1",
+   "profs": [
+    "malika",
+    "malik"
+   ],
+   "langue_prof": "Explications courtes en français, tout le reste en espagnol.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Si lo hubiera sabido…",
+     "grammaire": "si + plus-que-parfait du subjonctif + conditionnel passé",
+     "theme": "regrets"
+    },
+    {
+     "n": 2,
+     "titre": "Registros",
+     "grammaire": "registres : familier, courant, soutenu",
+     "theme": "adapter sa langue"
+    },
+    {
+     "n": 3,
+     "titre": "Matices del subjuntivo",
+     "grammaire": "subjonctif avancé : como si, por mucho que, quienquiera",
+     "theme": "nuances"
+    },
+    {
+     "n": 4,
+     "titre": "Prensa y opinión",
+     "grammaire": "lire la presse, nominalisation",
+     "theme": "comprendre un éditorial"
+    },
+    {
+     "n": 5,
+     "titre": "Literatura",
+     "grammaire": "passé simple littéraire, style",
+     "theme": "lire García Márquez, Neruda…"
+    },
+    {
+     "n": 6,
+     "titre": "Hablar en público",
+     "grammaire": "discours, rhétorique",
+     "theme": "faire un exposé"
+    },
+    {
+     "n": 7,
+     "titre": "Negociar",
+     "grammaire": "conditionnel, subjonctif dans la négociation",
+     "theme": "affaires"
+    },
+    {
+     "n": 8,
+     "titre": "Falsos amigos",
+     "grammaire": "faux amis français-espagnol",
+     "theme": "éviter les pièges"
+    },
+    {
+     "n": 9,
+     "titre": "Traducir con matices",
+     "grammaire": "traduction français → espagnol",
+     "theme": "traduire un texte"
+    },
+    {
+     "n": 10,
+     "titre": "Ensayo final",
+     "grammaire": "révision C1 : essai",
+     "theme": "l'Afrique et le monde hispanique"
+    }
+   ]
   }
  ],
  "placement": {
   "regle": "Pour commencer au niveau N (N>1), il faut réussir l'examen du niveau N-1 (9/12).",
   "fichiers": {
-   "2": "n1/examen.json"
+   "2": "n1/examen.json",
+   "3": "n2/examen.json",
+   "4": "n3/examen.json",
+   "5": "n4/examen.json"
   }
  }
 }

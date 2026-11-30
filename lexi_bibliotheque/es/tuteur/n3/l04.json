@@ -1,0 +1,151 @@
+{
+ "id": "es-n3-l04",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 4,
+ "cecrl": "B1",
+ "titre": "Espero que vengas",
+ "objectifs": [
+  "Exprimer un souhait pour quelqu'un",
+  "Former le subjonctif"
+ ],
+ "resume": "Espero que estés bien. Quiero que me ayudes. ¡Que tengas suerte!",
+ "devoir": "Écris 6 souhaits pour tes amis avec « Espero que… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Subjonctif présent : on part du « yo » du présent et on inverse la voyelle. -ar → -e (hable), -er / -ir → -a (coma, viva). tener → tengo → tenga. On l'utilise après espero que, quiero que, ojalá.",
+   "en": "Espero que tengas un buen día.",
+   "exemples": [
+    {
+     "en": "Quiero que estudies más.",
+     "fr": "Je veux que tu étudies plus."
+    },
+    {
+     "en": "Ojalá llueva.",
+     "fr": "Pourvu qu'il pleuve."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "esperar que",
+     "fr": "espérer que",
+     "pron": "éss-pé-rar ké"
+    },
+    {
+     "en": "querer que",
+     "fr": "vouloir que",
+     "pron": "ké-rér ké"
+    },
+    {
+     "en": "ojalá",
+     "fr": "pourvu que",
+     "pron": "o-rha-la"
+    },
+    {
+     "en": "la suerte",
+     "fr": "la chance",
+     "pron": "souérté"
+    },
+    {
+     "en": "aprobar",
+     "fr": "réussir (examen)",
+     "pron": "a-pro-bar"
+    },
+    {
+     "en": "sea",
+     "fr": "soit (ser)",
+     "pron": "séa"
+    },
+    {
+     "en": "vaya",
+     "fr": "aille (ir)",
+     "pron": "baya"
+    },
+    {
+     "en": "pueda",
+     "fr": "puisse (poder)",
+     "pron": "pouéda"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Mañana tienes el examen, ¿verdad?",
+     "fr": "Demain tu as l'examen, c'est ça ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí. Ojalá sea fácil.",
+     "fr": "Oui. Pourvu qu'il soit facile."
+    },
+    {
+     "qui": "prof",
+     "en": "Espero que duermas bien esta noche.",
+     "fr": "J'espère que tu dormiras bien cette nuit."
+    },
+    {
+     "qui": "eleve",
+     "en": "Gracias. ¡Quiero que estés orgullosa de mí!",
+     "fr": "Merci. Je veux que tu sois fière de moi !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Subjonctif de « tener » (tú) =",
+   "choix": [
+    "tienes",
+    "tengas",
+    "tendrás"
+   ],
+   "bonne": 1,
+   "explication": "tengo → tenga → tengas."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ojalá » est suivi…",
+   "choix": [
+    "de l'indicatif",
+    "du subjonctif",
+    "de l'infinitif"
+   ],
+   "bonne": 1,
+   "explication": "ojalá + subjonctif."
+  },
+  {
+   "type": "ordre",
+   "en": "Espero que apruebes el examen",
+   "fr": "J'espère que tu réussiras l'examen"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bonne chance ! (Que tu aies de la chance)",
+   "reponses": [
+    "¡Que tengas suerte!",
+    "Que tengas suerte."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Quiero que vengas a mi fiesta.",
+   "choix": [
+    "Je veux que tu viennes à ma fête.",
+    "Je viens à ta fête.",
+    "Tu es venu à ma fête."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Espero que todo vaya bien.",
+   "fr": "J'espère que tout ira bien."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "es-n2-l03",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 3,
+ "cecrl": "A2",
+ "titre": "Voy a viajar",
+ "objectifs": [
+  "Parler de ses projets",
+  "Utiliser ir a + infinitif"
+ ],
+ "resume": "Voy a viajar. Vamos a visitar Grand-Bassam. ¿Qué vas a hacer mañana?",
+ "devoir": "Écris 5 projets pour les prochaines vacances.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Futur proche : ir (voy, vas, va, vamos, van) + a + infinitif. Voy a estudiar = je vais étudier.",
+   "en": "Mañana voy a visitar a mi abuela.",
+   "exemples": [
+    {
+     "en": "Vamos a viajar en avión.",
+     "fr": "Nous allons voyager en avion."
+    },
+    {
+     "en": "¿Qué vas a hacer?",
+     "fr": "Que vas-tu faire ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "viajar",
+     "fr": "voyager",
+     "pron": "bia-rhar"
+    },
+    {
+     "en": "las vacaciones",
+     "fr": "les vacances",
+     "pron": "ba-ka-sionéss"
+    },
+    {
+     "en": "la playa",
+     "fr": "la plage",
+     "pron": "playa"
+    },
+    {
+     "en": "el billete",
+     "fr": "le billet",
+     "pron": "bi-yété"
+    },
+    {
+     "en": "el autobús",
+     "fr": "le bus",
+     "pron": "aou-to-bouss"
+    },
+    {
+     "en": "la maleta",
+     "fr": "la valise",
+     "pron": "ma-léta"
+    },
+    {
+     "en": "mañana",
+     "fr": "demain",
+     "pron": "ma-gnana"
+    },
+    {
+     "en": "el próximo año",
+     "fr": "l'année prochaine",
+     "pron": "prok-simo agno"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué vas a hacer en las vacaciones?",
+     "fr": "Que vas-tu faire pendant les vacances ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Voy a ir a la playa de Assinie con mis primos.",
+     "fr": "Je vais aller à la plage d'Assinie avec mes cousins."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Vais a viajar en autobús?",
+     "fr": "Vous allez voyager en bus ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, y vamos a llevar una maleta grande.",
+     "fr": "Oui, et nous allons prendre une grande valise."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ellos ___ a viajar. »",
+   "choix": [
+    "va",
+    "van",
+    "vamos"
+   ],
+   "bonne": 1,
+   "explication": "ellos → van."
+  },
+  {
+   "type": "qcm",
+   "question": "Il manque un mot : « Voy ___ estudiar. »",
+   "choix": [
+    "de",
+    "a",
+    "en"
+   ],
+   "bonne": 1,
+   "explication": "ir A + infinitif."
+  },
+  {
+   "type": "ordre",
+   "en": "Vamos a visitar Grand-Bassam mañana",
+   "fr": "Nous allons visiter Grand-Bassam demain"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je vais voyager l'année prochaine.",
+   "reponses": [
+    "Voy a viajar el próximo año.",
+    "El próximo año voy a viajar."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "¿Vas a venir mañana?",
+   "choix": [
+    "Tu vas venir demain ?",
+    "Tu es venu hier ?",
+    "Tu viens maintenant ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "El próximo año voy a viajar a España.",
+   "fr": "L'année prochaine je vais voyager en Espagne."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "es-n3-l05",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 5,
+ "cecrl": "B1",
+ "titre": "Creo que… / No creo que…",
+ "objectifs": [
+  "Donner son opinion",
+  "Être d'accord ou pas"
+ ],
+ "resume": "Creo que es importante. No creo que sea fácil. Estoy de acuerdo contigo.",
+ "devoir": "Donne ton opinion sur les réseaux sociaux en 6 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Creo que / pienso que + indicatif (opinion positive). No creo que / no pienso que + subjonctif. Es importante que + subjonctif.",
+   "en": "Creo que el español es útil.",
+   "exemples": [
+    {
+     "en": "No creo que sea difícil.",
+     "fr": "Je ne crois pas que ce soit difficile."
+    },
+    {
+     "en": "Es importante que leas.",
+     "fr": "Il est important que tu lises."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "creer",
+     "fr": "croire",
+     "pron": "kré-ér"
+    },
+    {
+     "en": "opinar",
+     "fr": "penser, être d'avis",
+     "pron": "o-pi-nar"
+    },
+    {
+     "en": "estar de acuerdo",
+     "fr": "être d'accord",
+     "pron": "éss-tar dé a-kouérdo"
+    },
+    {
+     "en": "en mi opinión",
+     "fr": "à mon avis",
+     "pron": "én mi o-pi-nion"
+    },
+    {
+     "en": "las redes sociales",
+     "fr": "les réseaux sociaux",
+     "pron": "rédéss so-sialéss"
+    },
+    {
+     "en": "útil",
+     "fr": "utile",
+     "pron": "outil"
+    },
+    {
+     "en": "peligroso",
+     "fr": "dangereux",
+     "pron": "pé-li-grosso"
+    },
+    {
+     "en": "sin embargo",
+     "fr": "cependant",
+     "pron": "sinn ém-bargo"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué opinas de las redes sociales?",
+     "fr": "Que penses-tu des réseaux sociaux ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Creo que son útiles, pero pasamos demasiado tiempo en ellas.",
+     "fr": "Je crois qu'ils sont utiles, mais nous y passons trop de temps."
+    },
+    {
+     "qui": "prof",
+     "en": "Estoy de acuerdo. No creo que sean malas, sin embargo.",
+     "fr": "Je suis d'accord. Je ne crois pas qu'ils soient mauvais, cependant."
+    },
+    {
+     "qui": "eleve",
+     "en": "Es importante que limitemos el tiempo de pantalla.",
+     "fr": "Il est important que nous limitions le temps d'écran."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« No creo que ___ verdad. »",
+   "choix": [
+    "es",
+    "sea",
+    "será"
+   ],
+   "bonne": 1,
+   "explication": "no creo que + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Creo que ___ útil. »",
+   "choix": [
+    "es",
+    "sea",
+    "seas"
+   ],
+   "bonne": 0,
+   "explication": "creo que + indicatif."
+  },
+  {
+   "type": "ordre",
+   "en": "En mi opinión las redes sociales son útiles",
+   "fr": "À mon avis les réseaux sociaux sont utiles"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis d'accord avec toi.",
+   "reponses": [
+    "Estoy de acuerdo contigo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "No pienso que sea peligroso.",
+   "choix": [
+    "Je ne pense pas que ce soit dangereux.",
+    "Je pense que c'est dangereux.",
+    "C'est très dangereux."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Creo que aprender idiomas es importante.",
+   "fr": "Je crois qu'apprendre des langues est important."
+  }
+ ]
+}

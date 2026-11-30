@@ -1,0 +1,149 @@
+{
+ "id": "es-n5-l08",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 8,
+ "cecrl": "C1",
+ "titre": "Falsos amigos",
+ "objectifs": [
+  "Éviter les faux amis"
+ ],
+ "resume": "embarazada = enceinte (pas embarrassée). constipado = enrhumé. la carta = la lettre / le menu.",
+ "devoir": "Écris 6 phrases avec des faux amis bien utilisés.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les faux amis ressemblent au français mais ont un autre sens. « Estoy embarazada » = je suis enceinte ! « Estoy constipado » = je suis enrhumé. « Exitoso » = qui a du succès. « Largo » = long (pas large). « Salir » = sortir.",
+   "en": "Estoy constipado, tengo la nariz tapada.",
+   "exemples": [
+    {
+     "en": "La película fue un éxito.",
+     "fr": "Le film a été un succès."
+    },
+    {
+     "en": "El camino es largo.",
+     "fr": "Le chemin est long."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "embarazada",
+     "fr": "enceinte",
+     "pron": "émm-ba-ra-sada"
+    },
+    {
+     "en": "constipado",
+     "fr": "enrhumé",
+     "pron": "konss-ti-pado"
+    },
+    {
+     "en": "largo",
+     "fr": "long",
+     "pron": "largo"
+    },
+    {
+     "en": "el éxito",
+     "fr": "le succès",
+     "pron": "ék-sito"
+    },
+    {
+     "en": "la salida",
+     "fr": "la sortie",
+     "pron": "sa-lida"
+    },
+    {
+     "en": "el vaso",
+     "fr": "le verre",
+     "pron": "basso"
+    },
+    {
+     "en": "la carta",
+     "fr": "la lettre / le menu",
+     "pron": "karta"
+    },
+    {
+     "en": "subir",
+     "fr": "monter",
+     "pron": "sou-bir"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Por qué te ríes?",
+     "fr": "Pourquoi tu ris ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Un amigo francés dijo « estoy embarazado » porque estaba avergonzado.",
+     "fr": "Un ami français a dit « je suis enceint » parce qu'il était gêné."
+    },
+    {
+     "qui": "prof",
+     "en": "¡Qué gracioso! Debía decir « estoy avergonzado ».",
+     "fr": "Trop drôle ! Il devait dire « j'ai honte / je suis gêné »."
+    },
+    {
+     "qui": "eleve",
+     "en": "Ahora no lo olvidará nunca.",
+     "fr": "Maintenant il ne l'oubliera jamais."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Estoy constipado » =",
+   "choix": [
+    "Je suis constipé",
+    "Je suis enrhumé",
+    "Je suis fatigué"
+   ],
+   "bonne": 1,
+   "explication": "faux ami."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je suis gêné » =",
+   "choix": [
+    "Estoy embarazado",
+    "Estoy avergonzado",
+    "Estoy constipado"
+   ],
+   "bonne": 1,
+   "explication": "avergonzado."
+  },
+  {
+   "type": "ordre",
+   "en": "La película fue un gran éxito",
+   "fr": "Le film a été un grand succès"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le chemin est très long.",
+   "reponses": [
+    "El camino es muy largo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "¿Me trae la carta, por favor?",
+   "choix": [
+    "Vous m'apportez le menu, s'il vous plaît ?",
+    "Vous m'apportez une lettre ?",
+    "Vous m'apportez la carte d'identité ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Mi hermana está embarazada.",
+   "fr": "Ma sœur est enceinte."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "es-n5-l03",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 3,
+ "cecrl": "C1",
+ "titre": "Matices del subjuntivo",
+ "objectifs": [
+  "Maîtriser les tournures subtiles avec le subjonctif"
+ ],
+ "resume": "Habla como si fuera el jefe. Por mucho que insistas, no iré. Sea como sea…",
+ "devoir": "Écris 5 phrases avec « como si » et « por mucho que ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Como si » + subjonctif imparfait (comme si). « Por mucho que » + subjonctif (on a beau…). « Sea como sea » (quoi qu'il en soit). « Lo que sea » (n'importe quoi). « Digan lo que digan » (quoi qu'ils disent).",
+   "en": "Habla como si lo supiera todo.",
+   "exemples": [
+    {
+     "en": "Por mucho que estudie, no lo entiendo.",
+     "fr": "J'ai beau étudier, je ne comprends pas."
+    },
+    {
+     "en": "Digan lo que digan, seguiré adelante.",
+     "fr": "Quoi qu'ils disent, je continuerai."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "como si",
+     "fr": "comme si",
+     "pron": "komo si"
+    },
+    {
+     "en": "por mucho que",
+     "fr": "avoir beau",
+     "pron": "por moutcho ké"
+    },
+    {
+     "en": "sea como sea",
+     "fr": "quoi qu'il en soit",
+     "pron": "séa komo séa"
+    },
+    {
+     "en": "lo que sea",
+     "fr": "n'importe quoi",
+     "pron": "lo ké séa"
+    },
+    {
+     "en": "dondequiera que",
+     "fr": "où que",
+     "pron": "donn-dé-kiéra ké"
+    },
+    {
+     "en": "quienquiera que",
+     "fr": "qui que",
+     "pron": "kiénn-kiéra ké"
+    },
+    {
+     "en": "seguir adelante",
+     "fr": "aller de l'avant",
+     "pron": "sé-guir a-dé-lannté"
+    },
+    {
+     "en": "a no ser que",
+     "fr": "à moins que",
+     "pron": "a no sér ké"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "eleve",
+     "en": "Mi vecino habla como si fuera el dueño del barrio.",
+     "fr": "Mon voisin parle comme s'il était le propriétaire du quartier."
+    },
+    {
+     "qui": "prof",
+     "en": "Sea como sea, no merece la pena discutir.",
+     "fr": "Quoi qu'il en soit, ça ne vaut pas la peine de se disputer."
+    },
+    {
+     "qui": "eleve",
+     "en": "Por mucho que le explique, no escucha.",
+     "fr": "J'ai beau lui expliquer, il n'écoute pas."
+    },
+    {
+     "qui": "prof",
+     "en": "Pues déjalo, a no ser que te moleste de verdad.",
+     "fr": "Alors laisse-le, à moins qu'il ne te dérange vraiment."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« comme s'il savait » =",
+   "choix": [
+    "como si sabe",
+    "como si supiera",
+    "como si sabría"
+   ],
+   "bonne": 1,
+   "explication": "como si + subj. imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai beau insister » =",
+   "choix": [
+    "Por mucho que insista",
+    "Aunque insisto mucho",
+    "Mucho que insisto"
+   ],
+   "bonne": 0,
+   "explication": "por mucho que + subj."
+  },
+  {
+   "type": "ordre",
+   "en": "Digan lo que digan voy a seguir adelante",
+   "fr": "Quoi qu'ils disent je vais aller de l'avant"
+  },
+  {
+   "type": "traduire",
+   "fr": "Quoi qu'il en soit, nous partirons.",
+   "reponses": [
+    "Sea como sea, nos iremos.",
+    "Sea como sea, saldremos."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Me miró como si no me conociera.",
+   "choix": [
+    "Il m'a regardé comme s'il ne me connaissait pas.",
+    "Il ne m'a pas regardé.",
+    "Il me connaît bien."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Por mucho que cueste, lo conseguiré.",
+   "fr": "Aussi difficile que ce soit, j'y arriverai."
+  }
+ ]
+}

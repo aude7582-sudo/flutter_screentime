@@ -1,0 +1,151 @@
+{
+ "id": "es-n5-l05",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 5,
+ "cecrl": "C1",
+ "titre": "Literatura",
+ "objectifs": [
+  "Découvrir des auteurs hispaniques",
+  "Analyser un style"
+ ],
+ "resume": "Gabriel García Márquez (Colombia), Pablo Neruda (Chile), Isabel Allende (Chile). El realismo mágico.",
+ "devoir": "Présente un auteur hispanophone en 100 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "La littérature hispanique a donné plusieurs prix Nobel : Gabriel García Márquez (Cien años de soledad, réalisme magique), Pablo Neruda (poésie), Mario Vargas Llosa. Le « réalisme magique » mêle le quotidien et le merveilleux, comme dans les contes africains.",
+   "en": "El realismo mágico mezcla la realidad y la fantasía.",
+   "exemples": [
+    {
+     "en": "García Márquez ganó el Premio Nobel en 1982.",
+     "fr": "García Márquez a reçu le prix Nobel en 1982."
+    },
+    {
+     "en": "Neruda escribió poemas de amor.",
+     "fr": "Neruda a écrit des poèmes d'amour."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "la novela",
+     "fr": "le roman",
+     "pron": "no-béla"
+    },
+    {
+     "en": "el cuento",
+     "fr": "la nouvelle, le conte",
+     "pron": "kouénnto"
+    },
+    {
+     "en": "el poema",
+     "fr": "le poème",
+     "pron": "po-éma"
+    },
+    {
+     "en": "el personaje",
+     "fr": "le personnage",
+     "pron": "pér-so-na-rhé"
+    },
+    {
+     "en": "el narrador",
+     "fr": "le narrateur",
+     "pron": "na-rra-dor"
+    },
+    {
+     "en": "la trama",
+     "fr": "l'intrigue",
+     "pron": "trama"
+    },
+    {
+     "en": "el realismo mágico",
+     "fr": "le réalisme magique",
+     "pron": "réa-lismo ma-rhiko"
+    },
+    {
+     "en": "la metáfora",
+     "fr": "la métaphore",
+     "pron": "mé-ta-fora"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Conoces el realismo mágico?",
+     "fr": "Connais-tu le réalisme magique ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, es cuando pasan cosas mágicas como si fueran normales.",
+     "fr": "Oui, c'est quand des choses magiques arrivent comme si elles étaient normales."
+    },
+    {
+     "qui": "prof",
+     "en": "Exacto. Como en los cuentos de nuestros abuelos.",
+     "fr": "Exactement. Comme dans les contes de nos grands-parents."
+    },
+    {
+     "qui": "eleve",
+     "en": "Me gustaría leer Cien años de soledad.",
+     "fr": "J'aimerais lire Cent ans de solitude."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Auteur de « Cien años de soledad » :",
+   "choix": [
+    "Pablo Neruda",
+    "Gabriel García Márquez",
+    "Isabel Allende"
+   ],
+   "bonne": 1,
+   "explication": "García Márquez, Colombie."
+  },
+  {
+   "type": "qcm",
+   "question": "« la trama » =",
+   "choix": [
+    "l'intrigue",
+    "le trame de fond",
+    "la traduction"
+   ],
+   "bonne": 0,
+   "explication": "trama = intrigue."
+  },
+  {
+   "type": "ordre",
+   "en": "El narrador cuenta la historia de una familia",
+   "fr": "Le narrateur raconte l'histoire d'une famille"
+  },
+  {
+   "type": "traduire",
+   "fr": "C'est mon roman préféré.",
+   "reponses": [
+    "Es mi novela favorita.",
+    "Es mi novela preferida."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "El personaje principal es una mujer valiente.",
+   "choix": [
+    "Le personnage principal est une femme courageuse.",
+    "La femme principale est fatiguée.",
+    "Le livre est court."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "La literatura nos permite vivir otras vidas.",
+   "fr": "La littérature nous permet de vivre d'autres vies."
+  }
+ ]
+}

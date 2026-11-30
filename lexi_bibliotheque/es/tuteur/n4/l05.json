@@ -1,0 +1,151 @@
+{
+ "id": "es-n4-l05",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 5,
+ "cecrl": "B2",
+ "titre": "Aunque llueva",
+ "objectifs": [
+  "Exprimer la concession",
+  "Relier ses idées"
+ ],
+ "resume": "Aunque llueva, iré. A pesar del calor, trabajamos. Sin embargo, no estoy de acuerdo.",
+ "devoir": "Écris un paragraphe « pour et contre » avec 4 connecteurs.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Aunque + indicatif » = bien que (fait réel). « Aunque + subjonctif » = même si (hypothèse). « A pesar de + nom / infinitif ». « Sin embargo », « no obstante » = cependant.",
+   "en": "Aunque esté cansado, estudiaré.",
+   "exemples": [
+    {
+     "en": "Aunque hace calor, llevo chaqueta.",
+     "fr": "Bien qu'il fasse chaud, je porte une veste."
+    },
+    {
+     "en": "A pesar de la lluvia, salimos.",
+     "fr": "Malgré la pluie, nous sommes sortis."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "aunque",
+     "fr": "bien que / même si",
+     "pron": "aounn-ké"
+    },
+    {
+     "en": "a pesar de",
+     "fr": "malgré",
+     "pron": "a pé-sar dé"
+    },
+    {
+     "en": "sin embargo",
+     "fr": "cependant",
+     "pron": "sinn ém-bargo"
+    },
+    {
+     "en": "no obstante",
+     "fr": "néanmoins",
+     "pron": "no obss-tannté"
+    },
+    {
+     "en": "además",
+     "fr": "de plus",
+     "pron": "a-dé-mass"
+    },
+    {
+     "en": "por lo tanto",
+     "fr": "par conséquent",
+     "pron": "por lo tannto"
+    },
+    {
+     "en": "en cambio",
+     "fr": "en revanche",
+     "pron": "énn kamm-bio"
+    },
+    {
+     "en": "por un lado",
+     "fr": "d'un côté",
+     "pron": "por oun lado"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Vale la pena estudiar en el extranjero?",
+     "fr": "Est-ce que ça vaut la peine d'étudier à l'étranger ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Por un lado, aprendes mucho. Por otro lado, es caro.",
+     "fr": "D'un côté, on apprend beaucoup. De l'autre, c'est cher."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y tú lo harías?",
+     "fr": "Et toi, tu le ferais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Aunque sea difícil, lo intentaría.",
+     "fr": "Même si c'est difficile, j'essaierais."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Même s'il pleut (demain), j'irai » =",
+   "choix": [
+    "Aunque llueve, iré.",
+    "Aunque llueva, iré.",
+    "A pesar llueve, iré."
+   ],
+   "bonne": 1,
+   "explication": "hypothèse → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Malgré la chaleur » =",
+   "choix": [
+    "A pesar del calor",
+    "Aunque el calor",
+    "Sin embargo el calor"
+   ],
+   "bonne": 0,
+   "explication": "a pesar de + nom."
+  },
+  {
+   "type": "ordre",
+   "en": "A pesar de la lluvia fuimos al mercado",
+   "fr": "Malgré la pluie nous sommes allés au marché"
+  },
+  {
+   "type": "traduire",
+   "fr": "Cependant, je ne suis pas d'accord.",
+   "reponses": [
+    "Sin embargo, no estoy de acuerdo.",
+    "No obstante, no estoy de acuerdo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Aunque es tarde, seguimos trabajando.",
+   "choix": [
+    "Bien qu'il soit tard, nous continuons à travailler.",
+    "Il est tôt, travaillons.",
+    "Nous avons arrêté de travailler."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Aunque sea difícil, no voy a rendirme.",
+   "fr": "Même si c'est difficile, je ne vais pas abandonner."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "es-n4-l02",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 2,
+ "cecrl": "B2",
+ "titre": "Cuando llegues…",
+ "objectifs": [
+  "Parler d'actions futures avec cuando, en cuanto, hasta que"
+ ],
+ "resume": "Cuando llegues, llámame. En cuanto termine, saldré. Esperaré hasta que vuelvas.",
+ "devoir": "Écris 5 phrases sur tes projets avec « cuando + subjonctif ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour le FUTUR, après cuando, en cuanto, hasta que, antes de que, on met le subjonctif : Cuando sea mayor, seré piloto. Pour une habitude ou le passé, l'indicatif : Cuando llego, como.",
+   "en": "Cuando termine el bachillerato, iré a la universidad.",
+   "exemples": [
+    {
+     "en": "Llámame en cuanto llegues.",
+     "fr": "Appelle-moi dès que tu arrives."
+    },
+    {
+     "en": "Antes de que salgas, cierra la puerta.",
+     "fr": "Avant que tu sortes, ferme la porte."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "en cuanto",
+     "fr": "dès que",
+     "pron": "énn kouannto"
+    },
+    {
+     "en": "hasta que",
+     "fr": "jusqu'à ce que",
+     "pron": "assta ké"
+    },
+    {
+     "en": "antes de que",
+     "fr": "avant que",
+     "pron": "anntéss dé ké"
+    },
+    {
+     "en": "después de que",
+     "fr": "après que",
+     "pron": "déss-pouéss dé ké"
+    },
+    {
+     "en": "mayor",
+     "fr": "grand, adulte",
+     "pron": "ma-yor"
+    },
+    {
+     "en": "jubilarse",
+     "fr": "prendre sa retraite",
+     "pron": "rhou-bi-larsé"
+    },
+    {
+     "en": "graduarse",
+     "fr": "obtenir son diplôme",
+     "pron": "gra-douarsé"
+    },
+    {
+     "en": "mudarse",
+     "fr": "déménager",
+     "pron": "mou-darsé"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué harás cuando te gradúes?",
+     "fr": "Que feras-tu quand tu auras ton diplôme ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Cuando me gradúe, buscaré trabajo en una empresa de turismo.",
+     "fr": "Quand j'aurai mon diplôme, je chercherai du travail dans une entreprise de tourisme."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y te mudarás?",
+     "fr": "Et tu déménageras ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No hasta que tenga un buen sueldo.",
+     "fr": "Pas avant d'avoir un bon salaire."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Cuando ___ mayor, seré médico. »",
+   "choix": [
+    "soy",
+    "sea",
+    "seré"
+   ],
+   "bonne": 1,
+   "explication": "futur → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Cuando ___ a casa, siempre como. » (habitude)",
+   "choix": [
+    "llego",
+    "llegue",
+    "llegara"
+   ],
+   "bonne": 0,
+   "explication": "habitude → indicatif."
+  },
+  {
+   "type": "ordre",
+   "en": "Llámame en cuanto llegues a casa",
+   "fr": "Appelle-moi dès que tu arrives à la maison"
+  },
+  {
+   "type": "traduire",
+   "fr": "Attends jusqu'à ce que je revienne.",
+   "reponses": [
+    "Espera hasta que vuelva."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Cuando tenga dinero, compraré un coche.",
+   "choix": [
+    "Quand j'aurai de l'argent, j'achèterai une voiture.",
+    "Quand j'avais de l'argent, j'achetais.",
+    "J'ai acheté une voiture."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Cuando termine mis estudios, viajaré.",
+   "fr": "Quand je finirai mes études, je voyagerai."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "es-n5-examen",
+ "langue": "es",
+ "niveau": 5,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Si je l'avais su, je serais venu » =",
+   "choix": [
+    "Si lo hubiera sabido, habría venido.",
+    "Si lo habría sabido, hubiera venido.",
+    "Si lo sabía, vendría."
+   ],
+   "bonne": 0,
+   "explication": "hubiera / habría."
+  },
+  {
+   "type": "qcm",
+   "question": "Registre soutenu :",
+   "choix": [
+    "mola",
+    "cabe señalar",
+    "tío"
+   ],
+   "bonne": 1,
+   "explication": "soutenu."
+  },
+  {
+   "type": "qcm",
+   "question": "« comme s'il était le chef » =",
+   "choix": [
+    "como si es el jefe",
+    "como si fuera el jefe",
+    "como si sería el jefe"
+   ],
+   "bonne": 1,
+   "explication": "como si + subj. imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai beau étudier » =",
+   "choix": [
+    "Por mucho que estudie",
+    "Aunque estudio mucho",
+    "Mucho estudio"
+   ],
+   "bonne": 0,
+   "explication": "por mucho que."
+  },
+  {
+   "type": "qcm",
+   "question": "« la croissance » =",
+   "choix": [
+    "el crecimiento",
+    "la crecida",
+    "el creciente"
+   ],
+   "bonne": 0,
+   "explication": "nominalisation."
+  },
+  {
+   "type": "qcm",
+   "question": "Auteur de « Cien años de soledad » :",
+   "choix": [
+    "Neruda",
+    "García Márquez",
+    "Cervantes"
+   ],
+   "bonne": 1,
+   "explication": "Colombie, 1967."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je vais vous parler de » (public) =",
+   "choix": [
+    "voy a hablarles de",
+    "voy a hablarte de",
+    "voy hablar de"
+   ],
+   "bonne": 0,
+   "explication": "ustedes → les."
+  },
+  {
+   "type": "qcm",
+   "question": "« siempre que » (condition) + …",
+   "choix": [
+    "indicatif",
+    "subjonctif"
+   ],
+   "bonne": 1,
+   "explication": "condition."
+  },
+  {
+   "type": "qcm",
+   "question": "« Estoy constipado » =",
+   "choix": [
+    "Je suis enrhumé",
+    "Je suis constipé",
+    "Je suis gêné"
+   ],
+   "bonne": 0,
+   "explication": "faux ami."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il vient de partir » =",
+   "choix": [
+    "Acaba de salir.",
+    "Viene de salir.",
+    "Va a salir."
+   ],
+   "bonne": 0,
+   "explication": "acabar de."
+  },
+  {
+   "type": "qcm",
+   "question": "Pays africain hispanophone :",
+   "choix": [
+    "Guinée équatoriale",
+    "Cameroun",
+    "Mali"
+   ],
+   "bonne": 0,
+   "explication": "Guinea Ecuatorial."
+  },
+  {
+   "type": "traduire",
+   "fr": "J'habite ici depuis deux ans.",
+   "reponses": [
+    "Hace dos años que vivo aquí.",
+    "Llevo dos años viviendo aquí.",
+    "Vivo aquí desde hace dos años."
+   ]
+  }
+ ]
+}

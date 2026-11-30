@@ -1,0 +1,151 @@
+{
+ "id": "es-n4-l06",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 6,
+ "cecrl": "B2",
+ "titre": "Se dice que…",
+ "objectifs": [
+  "Parler de façon impersonnelle",
+  "Comprendre les informations"
+ ],
+ "resume": "Se habla español en 20 países. Se venden casas. El puente fue construido en 2014.",
+ "devoir": "Écris 5 phrases sur ton pays avec « se ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Se » impersonnel = on : se dice que (on dit que), se habla español. Passif : ser + participe (fue construido) — plus rare, surtout à l'écrit et dans la presse.",
+   "en": "En Costa de Marfil se habla francés.",
+   "exemples": [
+    {
+     "en": "Se venden mangos.",
+     "fr": "On vend des mangues."
+    },
+    {
+     "en": "El puente fue inaugurado en 2014.",
+     "fr": "Le pont a été inauguré en 2014."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "se dice que",
+     "fr": "on dit que",
+     "pron": "sé dissé ké"
+    },
+    {
+     "en": "la noticia",
+     "fr": "la nouvelle",
+     "pron": "no-tissia"
+    },
+    {
+     "en": "el periódico",
+     "fr": "le journal",
+     "pron": "pé-rio-diko"
+    },
+    {
+     "en": "el titular",
+     "fr": "le gros titre",
+     "pron": "ti-tou-lar"
+    },
+    {
+     "en": "según",
+     "fr": "selon",
+     "pron": "sé-goun"
+    },
+    {
+     "en": "inaugurar",
+     "fr": "inaugurer",
+     "pron": "i-naou-gou-rar"
+    },
+    {
+     "en": "la encuesta",
+     "fr": "le sondage",
+     "pron": "énn-kouéssta"
+    },
+    {
+     "en": "el periodista",
+     "fr": "le journaliste",
+     "pron": "pé-rio-dissta"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Has leído la noticia?",
+     "fr": "As-tu lu la nouvelle ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, se dice que van a construir un nuevo metro en Abiyán.",
+     "fr": "Oui, on dit qu'ils vont construire un nouveau métro à Abidjan."
+    },
+    {
+     "qui": "prof",
+     "en": "Según el periódico, será inaugurado pronto.",
+     "fr": "Selon le journal, il sera inauguré bientôt."
+    },
+    {
+     "qui": "eleve",
+     "en": "Ojalá sea verdad. ¡Se pierde mucho tiempo en el tráfico!",
+     "fr": "Pourvu que ce soit vrai. On perd beaucoup de temps dans les embouteillages !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« On vend des maisons » =",
+   "choix": [
+    "Se vende casas.",
+    "Se venden casas.",
+    "Venden se casas."
+   ],
+   "bonne": 1,
+   "explication": "pluriel → venden."
+  },
+  {
+   "type": "qcm",
+   "question": "« Le pont a été construit » =",
+   "choix": [
+    "El puente fue construido.",
+    "El puente se construyó por.",
+    "El puente era construir."
+   ],
+   "bonne": 0,
+   "explication": "ser + participe."
+  },
+  {
+   "type": "ordre",
+   "en": "Se dice que el examen será difícil",
+   "fr": "On dit que l'examen sera difficile"
+  },
+  {
+   "type": "traduire",
+   "fr": "On parle espagnol ici.",
+   "reponses": [
+    "Aquí se habla español.",
+    "Se habla español aquí."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Según la encuesta, los jóvenes leen poco.",
+   "choix": [
+    "Selon le sondage, les jeunes lisent peu.",
+    "Les jeunes lisent beaucoup.",
+    "Le journal est jeune."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "En mi país se hablan muchas lenguas.",
+   "fr": "Dans mon pays on parle beaucoup de langues."
+  }
+ ]
+}

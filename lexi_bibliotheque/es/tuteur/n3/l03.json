@@ -1,0 +1,151 @@
+{
+ "id": "es-n3-l03",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 3,
+ "cecrl": "B1",
+ "titre": "Mientras dormía…",
+ "objectifs": [
+  "Raconter une histoire au passé",
+  "Choisir entre deux passés"
+ ],
+ "resume": "Mientras dormía, sonó el teléfono. Hacía calor cuando llegamos.",
+ "devoir": "Raconte une anecdote (le décor à l'imparfait, les actions au pretérito).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le décor et les habitudes → imparfait (hacía sol, estaba cansado). Une action précise, terminée → pretérito (llegó, sonó). Souvent : « Mientras + imparfait, pretérito ».",
+   "en": "Mientras cocinaba, llegó mi tío.",
+   "exemples": [
+    {
+     "en": "Era de noche y llovía.",
+     "fr": "Il faisait nuit et il pleuvait."
+    },
+    {
+     "en": "De repente, se fue la luz.",
+     "fr": "Soudain, il y a eu une coupure de courant."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "mientras",
+     "fr": "pendant que",
+     "pron": "miénn-trass"
+    },
+    {
+     "en": "de repente",
+     "fr": "soudain",
+     "pron": "dé ré-pénnté"
+    },
+    {
+     "en": "sonar",
+     "fr": "sonner",
+     "pron": "so-nar"
+    },
+    {
+     "en": "llegar",
+     "fr": "arriver",
+     "pron": "yé-gar"
+    },
+    {
+     "en": "la luz",
+     "fr": "la lumière, le courant",
+     "pron": "louss"
+    },
+    {
+     "en": "asustarse",
+     "fr": "avoir peur",
+     "pron": "a-souss-tarsé"
+    },
+    {
+     "en": "al final",
+     "fr": "à la fin",
+     "pron": "al fi-nal"
+    },
+    {
+     "en": "entonces",
+     "fr": "alors",
+     "pron": "énn-tonnséss"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué pasó anoche?",
+     "fr": "Que s'est-il passé hier soir ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Estaba en casa y veía la tele. De repente, se fue la luz.",
+     "fr": "J'étais à la maison et je regardais la télé. Soudain, il y a eu une coupure."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y qué hiciste?",
+     "fr": "Et qu'as-tu fait ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Encendí una vela y llamé a mi madre.",
+     "fr": "J'ai allumé une bougie et j'ai appelé ma mère."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Il pleuvait quand je suis sorti » =",
+   "choix": [
+    "Llovía cuando salí.",
+    "Llovió cuando salía.",
+    "Llueve cuando salí."
+   ],
+   "bonne": 0,
+   "explication": "décor → imparfait, action → pretérito."
+  },
+  {
+   "type": "qcm",
+   "question": "« De repente, ___ el teléfono. »",
+   "choix": [
+    "sonaba",
+    "sonó",
+    "suena"
+   ],
+   "bonne": 1,
+   "explication": "action soudaine → pretérito."
+  },
+  {
+   "type": "ordre",
+   "en": "Mientras estudiaba llegó mi hermano",
+   "fr": "Pendant que j'étudiais mon frère est arrivé"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il faisait beau.",
+   "reponses": [
+    "Hacía buen tiempo.",
+    "Hacía sol."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Cuando llegué, todos dormían.",
+   "choix": [
+    "Quand je suis arrivé, tout le monde dormait.",
+    "Quand j'arrive, tout le monde dort.",
+    "Tout le monde est arrivé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Era un día tranquilo cuando, de repente, empezó a llover.",
+   "fr": "C'était un jour calme quand, soudain, il a commencé à pleuvoir."
+  }
+ ]
+}

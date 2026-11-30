@@ -1,0 +1,151 @@
+{
+ "id": "es-n2-l01",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 1,
+ "cecrl": "A2",
+ "titre": "Mi rutina",
+ "objectifs": [
+  "Raconter sa routine",
+  "Conjuguer les verbes pronominaux"
+ ],
+ "resume": "Me levanto a las seis. Me ducho y me visto. Nos acostamos tarde.",
+ "devoir": "Écris ta routine du matin en 6 phrases avec des verbes pronominaux.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Certains verbes ont « se » : levantarse (se lever), ducharse (se doucher), vestirse (s'habiller). Le « se » change : me levanto, te levantas, se levanta, nos levantamos, se levantan.",
+   "en": "Me levanto a las seis.",
+   "exemples": [
+    {
+     "en": "Me ducho con agua fría.",
+     "fr": "Je me douche à l'eau froide."
+    },
+    {
+     "en": "Nos acostamos a las diez.",
+     "fr": "Nous nous couchons à dix heures."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "levantarse",
+     "fr": "se lever",
+     "pron": "lé-van-tarsé"
+    },
+    {
+     "en": "ducharse",
+     "fr": "se doucher",
+     "pron": "dou-tcharsé"
+    },
+    {
+     "en": "vestirse",
+     "fr": "s'habiller",
+     "pron": "béss-tirsé"
+    },
+    {
+     "en": "acostarse",
+     "fr": "se coucher",
+     "pron": "a-koss-tarsé"
+    },
+    {
+     "en": "lavarse los dientes",
+     "fr": "se brosser les dents",
+     "pron": "la-varsé loss diénntéss"
+    },
+    {
+     "en": "peinarse",
+     "fr": "se coiffer",
+     "pron": "péï-narsé"
+    },
+    {
+     "en": "temprano",
+     "fr": "tôt",
+     "pron": "tém-prano"
+    },
+    {
+     "en": "tarde",
+     "fr": "tard",
+     "pron": "tardé"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿A qué hora te levantas?",
+     "fr": "À quelle heure te lèves-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Me levanto a las seis, me ducho y me visto.",
+     "fr": "Je me lève à six heures, je me douche et je m'habille."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y te acuestas tarde?",
+     "fr": "Et tu te couches tard ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No, me acuesto temprano, a las diez.",
+     "fr": "Non, je me couche tôt, à dix heures."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Nosotros ___ a las siete. » (se lever)",
+   "choix": [
+    "nos levantamos",
+    "se levantan",
+    "me levanto"
+   ],
+   "bonne": 0,
+   "explication": "nosotros → nos levantamos."
+  },
+  {
+   "type": "qcm",
+   "question": "« vestirse » veut dire…",
+   "choix": [
+    "s'habiller",
+    "se laver",
+    "se reposer"
+   ],
+   "bonne": 0,
+   "explication": "vestirse = s'habiller."
+  },
+  {
+   "type": "ordre",
+   "en": "Me lavo los dientes después de comer",
+   "fr": "Je me brosse les dents après avoir mangé"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je me lève tôt.",
+   "reponses": [
+    "Me levanto temprano.",
+    "Yo me levanto temprano."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Mi hermana se peina.",
+   "choix": [
+    "Ma sœur se coiffe.",
+    "Ma sœur se douche.",
+    "Ma sœur dort."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Me levanto, me ducho y me visto.",
+   "fr": "Je me lève, je me douche et je m'habille."
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "es-n4-l01",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 1,
+ "cecrl": "B2",
+ "titre": "Si tuviera dinero…",
+ "objectifs": [
+  "Faire des hypothèses irréelles"
+ ],
+ "resume": "Si tuviera dinero, viajaría. Si fuera presidente, construiría escuelas.",
+ "devoir": "Écris 6 phrases : « Si yo fuera… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Hypothèse irréelle : si + subjonctif imparfait, conditionnel. Le subjonctif imparfait se forme sur le pretérito (ellos tuvieron → tuviera, fueron → fuera, hablaron → hablara). Jamais de conditionnel après « si » !",
+   "en": "Si tuviera tiempo, leería más.",
+   "exemples": [
+    {
+     "en": "Si fuera rico, ayudaría a mi pueblo.",
+     "fr": "Si j'étais riche, j'aiderais mon village."
+    },
+    {
+     "en": "Si pudiera, viviría en la playa.",
+     "fr": "Si je pouvais, je vivrais à la plage."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "tuviera",
+     "fr": "j'avais (subj.)",
+     "pron": "tou-biéra"
+    },
+    {
+     "en": "fuera",
+     "fr": "j'étais / j'allais (subj.)",
+     "pron": "fouéra"
+    },
+    {
+     "en": "pudiera",
+     "fr": "je pouvais (subj.)",
+     "pron": "pou-diéra"
+    },
+    {
+     "en": "hiciera",
+     "fr": "je faisais (subj.)",
+     "pron": "i-siéra"
+    },
+    {
+     "en": "supongamos",
+     "fr": "supposons",
+     "pron": "sou-ponn-gamoss"
+    },
+    {
+     "en": "ganar la lotería",
+     "fr": "gagner au loto",
+     "pron": "ga-nar la lo-té-ria"
+    },
+    {
+     "en": "cambiar",
+     "fr": "changer",
+     "pron": "kamm-biar"
+    },
+    {
+     "en": "el mundo",
+     "fr": "le monde",
+     "pron": "mounndo"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué harías si ganaras la lotería?",
+     "fr": "Que ferais-tu si tu gagnais au loto ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Si ganara la lotería, construiría una escuela en mi pueblo.",
+     "fr": "Si je gagnais au loto, je construirais une école dans mon village."
+    },
+    {
+     "qui": "prof",
+     "en": "¡Qué generoso! ¿Y si fueras ministro?",
+     "fr": "Quelle générosité ! Et si tu étais ministre ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Si fuera ministro, daría internet gratis a todos los estudiantes.",
+     "fr": "Si j'étais ministre, je donnerais internet gratuit à tous les étudiants."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Si ___ tiempo, iría. »",
+   "choix": [
+    "tendría",
+    "tuviera",
+    "tengo"
+   ],
+   "bonne": 1,
+   "explication": "si + subjonctif imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "Subjonctif imparfait de « ser » (yo) =",
+   "choix": [
+    "sería",
+    "fuera",
+    "era"
+   ],
+   "bonne": 1,
+   "explication": "fueron → fuera."
+  },
+  {
+   "type": "ordre",
+   "en": "Si pudiera viajaría por todo el mundo",
+   "fr": "Si je pouvais je voyagerais dans le monde entier"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si j'étais riche, j'aiderais ma famille.",
+   "reponses": [
+    "Si fuera rico, ayudaría a mi familia.",
+    "Si fuera rica, ayudaría a mi familia.",
+    "Si yo fuera rico, ayudaría a mi familia."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Si hiciera buen tiempo, iríamos a la playa.",
+   "choix": [
+    "S'il faisait beau, nous irions à la plage.",
+    "Il fait beau, allons à la plage.",
+    "Nous sommes allés à la plage."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Si tuviera alas, volaría.",
+   "fr": "Si j'avais des ailes, je volerais."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "es-n2-l04",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 4,
+ "cecrl": "A2",
+ "titre": "Más grande que…",
+ "objectifs": [
+  "Comparer des choses et des personnes"
+ ],
+ "resume": "Abiyán es más grande que Bouaké. Yo soy tan alto como tú. Es el mejor.",
+ "devoir": "Compare 4 choses (villes, aliments, sports).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Comparer : más + adjectif + que (plus… que), menos… que (moins… que), tan… como (aussi… que). Irréguliers : mejor (meilleur), peor (pire), mayor (plus âgé), menor (plus jeune).",
+   "en": "Abiyán es más grande que Bouaké.",
+   "exemples": [
+    {
+     "en": "El mango es más dulce que el limón.",
+     "fr": "La mangue est plus sucrée que le citron."
+    },
+    {
+     "en": "Mi hermano es mayor que yo.",
+     "fr": "Mon frère est plus âgé que moi."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "más… que",
+     "fr": "plus… que",
+     "pron": "mass… ké"
+    },
+    {
+     "en": "menos… que",
+     "fr": "moins… que",
+     "pron": "ménoss… ké"
+    },
+    {
+     "en": "tan… como",
+     "fr": "aussi… que",
+     "pron": "tann… komo"
+    },
+    {
+     "en": "mejor",
+     "fr": "meilleur",
+     "pron": "mé-rhor"
+    },
+    {
+     "en": "peor",
+     "fr": "pire",
+     "pron": "pé-or"
+    },
+    {
+     "en": "mayor",
+     "fr": "plus âgé",
+     "pron": "ma-yor"
+    },
+    {
+     "en": "menor",
+     "fr": "plus jeune",
+     "pron": "ménor"
+    },
+    {
+     "en": "barato",
+     "fr": "bon marché",
+     "pron": "ba-rato"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué ciudad es más bonita, Abiyán o Yamusukro?",
+     "fr": "Quelle ville est plus belle, Abidjan ou Yamoussoukro ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Abiyán es más grande, pero Yamusukro es más tranquila.",
+     "fr": "Abidjan est plus grande, mais Yamoussoukro est plus calme."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y la comida?",
+     "fr": "Et la nourriture ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "¡La comida de mi madre es la mejor!",
+     "fr": "La cuisine de ma mère est la meilleure !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Aussi grand que » =",
+   "choix": [
+    "tan grande como",
+    "más grande que",
+    "tan grande que"
+   ],
+   "bonne": 0,
+   "explication": "tan… como."
+  },
+  {
+   "type": "qcm",
+   "question": "« Meilleur » =",
+   "choix": [
+    "más bueno",
+    "mejor",
+    "mayor"
+   ],
+   "bonne": 1,
+   "explication": "bueno → mejor."
+  },
+  {
+   "type": "ordre",
+   "en": "El fútbol es más popular que el tenis",
+   "fr": "Le football est plus populaire que le tennis"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ma sœur est plus jeune que moi.",
+   "reponses": [
+    "Mi hermana es menor que yo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "El pescado es más barato que la carne.",
+   "choix": [
+    "Le poisson est moins cher que la viande.",
+    "La viande est moins chère que le poisson.",
+    "J'aime le poisson."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Mi ciudad es más tranquila que Abiyán.",
+   "fr": "Ma ville est plus calme qu'Abidjan."
+  }
+ ]
+}

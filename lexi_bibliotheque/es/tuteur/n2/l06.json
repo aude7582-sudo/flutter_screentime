@@ -1,0 +1,164 @@
+{
+ "id": "es-n2-l06",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 6,
+ "cecrl": "A2",
+ "titre": "He comido",
+ "objectifs": [
+  "Parler de ce qu'on a fait aujourd'hui ou dans sa vie"
+ ],
+ "resume": "Hoy he comido arroz. ¿Has visitado España? Nunca he visto la nieve.",
+ "devoir": "Écris 5 choses que tu as déjà faites et 2 que tu n'as jamais faites.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le pretérito perfecto = haber (he, has, ha, hemos, han) + participe. Participe : -ar → -ado (hablado), -er / -ir → -ido (comido, vivido). On l'utilise avec hoy, esta semana, ya (déjà), nunca (jamais).",
+   "en": "Hoy he estudiado mucho.",
+   "exemples": [
+    {
+     "en": "¿Has comido?",
+     "fr": "As-tu mangé ?"
+    },
+    {
+     "en": "Nunca he viajado en avión.",
+     "fr": "Je n'ai jamais voyagé en avion."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "he comido",
+     "fr": "j'ai mangé",
+     "pron": "é ko-mido"
+    },
+    {
+     "en": "ya",
+     "fr": "déjà",
+     "pron": "ya"
+    },
+    {
+     "en": "todavía no",
+     "fr": "pas encore",
+     "pron": "to-da-bia no"
+    },
+    {
+     "en": "nunca",
+     "fr": "jamais",
+     "pron": "nounka"
+    },
+    {
+     "en": "alguna vez",
+     "fr": "déjà (une fois)",
+     "pron": "al-gouna béss"
+    },
+    {
+     "en": "visto",
+     "fr": "vu",
+     "pron": "bisto"
+    },
+    {
+     "en": "hecho",
+     "fr": "fait",
+     "pron": "étcho"
+    },
+    {
+     "en": "escrito",
+     "fr": "écrit",
+     "pron": "éss-krito"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Participes irréguliers à connaître : hacer → hecho, ver → visto, escribir → escrito, decir → dicho, abrir → abierto, volver → vuelto.",
+   "en": "¿Has hecho los deberes?",
+   "exemples": [
+    {
+     "en": "Ya he visto esta película.",
+     "fr": "J'ai déjà vu ce film."
+    },
+    {
+     "en": "He escrito una carta.",
+     "fr": "J'ai écrit une lettre."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Has hecho los deberes?",
+     "fr": "As-tu fait les devoirs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Todavía no. He ayudado a mi madre.",
+     "fr": "Pas encore. J'ai aidé ma mère."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Has estado alguna vez en España?",
+     "fr": "Es-tu déjà allé en Espagne ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No, nunca he estado en Europa.",
+     "fr": "Non, je ne suis jamais allé en Europe."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Participe de « hacer » =",
+   "choix": [
+    "hacido",
+    "hecho",
+    "hacado"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier : hecho."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nosotros ___ comido. »",
+   "choix": [
+    "hemos",
+    "han",
+    "has"
+   ],
+   "bonne": 0,
+   "explication": "nosotros → hemos."
+  },
+  {
+   "type": "ordre",
+   "en": "Nunca he visto la nieve",
+   "fr": "Je n'ai jamais vu la neige"
+  },
+  {
+   "type": "traduire",
+   "fr": "As-tu mangé ?",
+   "reponses": [
+    "¿Has comido?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ya he terminado.",
+   "choix": [
+    "J'ai déjà fini.",
+    "Je n'ai pas encore fini.",
+    "Je vais finir."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Hoy he aprendido muchas palabras.",
+   "fr": "Aujourd'hui j'ai appris beaucoup de mots."
+  }
+ ]
+}

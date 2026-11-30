@@ -1,0 +1,149 @@
+{
+ "id": "es-n4-l03",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 3,
+ "cecrl": "B2",
+ "titre": "Ya había salido",
+ "objectifs": [
+  "Situer une action avant une autre dans le passé"
+ ],
+ "resume": "Cuando llegué, el tren ya había salido. Nunca había visto algo así.",
+ "devoir": "Raconte une journée où tout est allé de travers.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Plus-que-parfait = haber à l'imparfait (había, habías, había, habíamos, habían) + participe. Il exprime une action antérieure à une autre action passée.",
+   "en": "Cuando llegué a la estación, el autobús ya había salido.",
+   "exemples": [
+    {
+     "en": "Nunca había comido paella.",
+     "fr": "Je n'avais jamais mangé de paella."
+    },
+    {
+     "en": "Me dijo que había perdido las llaves.",
+     "fr": "Il m'a dit qu'il avait perdu les clés."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "ya",
+     "fr": "déjà",
+     "pron": "ya"
+    },
+    {
+     "en": "todavía no",
+     "fr": "pas encore",
+     "pron": "to-da-bia no"
+    },
+    {
+     "en": "perder",
+     "fr": "perdre",
+     "pron": "pér-dér"
+    },
+    {
+     "en": "olvidar",
+     "fr": "oublier",
+     "pron": "ol-bi-dar"
+    },
+    {
+     "en": "la estación",
+     "fr": "la gare",
+     "pron": "éss-ta-sion"
+    },
+    {
+     "en": "el retraso",
+     "fr": "le retard",
+     "pron": "ré-trasso"
+    },
+    {
+     "en": "darse cuenta",
+     "fr": "se rendre compte",
+     "pron": "darsé kouénnta"
+    },
+    {
+     "en": "por suerte",
+     "fr": "heureusement",
+     "pron": "por souérté"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Por qué llegaste tarde?",
+     "fr": "Pourquoi es-tu arrivé en retard ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Cuando llegué a la parada, el gbaka ya se había ido.",
+     "fr": "Quand je suis arrivé à l'arrêt, le gbaka était déjà parti."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y no habías salido temprano?",
+     "fr": "Et tu n'étais pas parti tôt ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, pero me di cuenta de que había olvidado mi cuaderno.",
+     "fr": "Si, mais je me suis rendu compte que j'avais oublié mon cahier."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« J'avais oublié » =",
+   "choix": [
+    "he olvidado",
+    "había olvidado",
+    "olvidaba"
+   ],
+   "bonne": 1,
+   "explication": "había + participe."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nosotros ya ___ comido. »",
+   "choix": [
+    "habíamos",
+    "hemos habido",
+    "habían"
+   ],
+   "bonne": 0,
+   "explication": "nosotros → habíamos."
+  },
+  {
+   "type": "ordre",
+   "en": "El tren ya había salido cuando llegué",
+   "fr": "Le train était déjà parti quand je suis arrivé"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je n'avais jamais vu la mer.",
+   "reponses": [
+    "Nunca había visto el mar."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Me dijo que había terminado.",
+   "choix": [
+    "Il m'a dit qu'il avait terminé.",
+    "Il me dit qu'il termine.",
+    "Il va terminer."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Cuando llegué, todos se habían ido.",
+   "fr": "Quand je suis arrivé, tout le monde était parti."
+  }
+ ]
+}

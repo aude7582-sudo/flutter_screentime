@@ -1,0 +1,150 @@
+{
+ "id": "es-n5-l04",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 4,
+ "cecrl": "C1",
+ "titre": "Prensa y opinión",
+ "objectifs": [
+  "Comprendre un article d'opinion",
+  "Utiliser la nominalisation"
+ ],
+ "resume": "La subida de los precios. El aumento del desempleo. La puesta en marcha del proyecto.",
+ "devoir": "Résume un article d'actualité en 100 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "La presse aime la nominalisation : on transforme un verbe en nom. subir → la subida, aumentar → el aumento, crecer → el crecimiento. Cela rend le style plus dense et formel.",
+   "en": "El aumento de los precios preocupa a las familias.",
+   "exemples": [
+    {
+     "en": "La construcción del puente terminó.",
+     "fr": "La construction du pont s'est achevée."
+    },
+    {
+     "en": "El crecimiento económico es del 6 %.",
+     "fr": "La croissance économique est de 6 %."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el aumento",
+     "fr": "l'augmentation",
+     "pron": "aou-ménnto"
+    },
+    {
+     "en": "el crecimiento",
+     "fr": "la croissance",
+     "pron": "kré-si-miénnto"
+    },
+    {
+     "en": "el desempleo",
+     "fr": "le chômage",
+     "pron": "déss-ém-pléo"
+    },
+    {
+     "en": "la puesta en marcha",
+     "fr": "la mise en route",
+     "pron": "pouéssta énn martcha"
+    },
+    {
+     "en": "el editorial",
+     "fr": "l'éditorial",
+     "pron": "é-di-to-rial"
+    },
+    {
+     "en": "el columnista",
+     "fr": "le chroniqueur",
+     "pron": "ko-loum-nissta"
+    },
+    {
+     "en": "la medida",
+     "fr": "la mesure",
+     "pron": "mé-dida"
+    },
+    {
+     "en": "el gobierno",
+     "fr": "le gouvernement",
+     "pron": "go-biérno"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿De qué trata el editorial?",
+     "fr": "De quoi parle l'éditorial ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Del aumento del precio del arroz y de sus consecuencias.",
+     "fr": "De l'augmentation du prix du riz et de ses conséquences."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y qué propone el columnista?",
+     "fr": "Et que propose le chroniqueur ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "La puesta en marcha de medidas para apoyar a los agricultores locales.",
+     "fr": "La mise en place de mesures pour soutenir les agriculteurs locaux."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Nom de « crecer » =",
+   "choix": [
+    "el crecimiento",
+    "la crecida",
+    "el crecer"
+   ],
+   "bonne": 0,
+   "explication": "crecimiento = croissance."
+  },
+  {
+   "type": "qcm",
+   "question": "« le chômage » =",
+   "choix": [
+    "el desempleo",
+    "el empleo",
+    "la empresa"
+   ],
+   "bonne": 0,
+   "explication": "desempleo."
+  },
+  {
+   "type": "ordre",
+   "en": "El aumento de los precios preocupa a todos",
+   "fr": "L'augmentation des prix inquiète tout le monde"
+  },
+  {
+   "type": "traduire",
+   "fr": "La croissance économique est forte.",
+   "reponses": [
+    "El crecimiento económico es fuerte."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "El gobierno anunció nuevas medidas.",
+   "choix": [
+    "Le gouvernement a annoncé de nouvelles mesures.",
+    "Le gouvernement a démissionné.",
+    "Les mesures sont anciennes."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "La puesta en marcha del proyecto será en enero.",
+   "fr": "La mise en route du projet sera en janvier."
+  }
+ ]
+}

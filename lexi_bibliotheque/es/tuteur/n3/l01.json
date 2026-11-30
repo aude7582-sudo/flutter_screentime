@@ -1,0 +1,150 @@
+{
+ "id": "es-n3-l01",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 1,
+ "cecrl": "B1",
+ "titre": "Mañana será otro día",
+ "objectifs": [
+  "Parler de l'avenir",
+  "Faire des prédictions"
+ ],
+ "resume": "Estudiaré medicina. Viviremos en Abiyán. Habrá más trabajo.",
+ "devoir": "Écris 6 phrases sur ta vie dans 10 ans.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le futur simple : infinitif + é, ás, á, emos, án. hablaré, comerás, vivirá. Irréguliers : tener → tendré, hacer → haré, poder → podré, salir → saldré, haber → habrá.",
+   "en": "En diez años tendré mi propia empresa.",
+   "exemples": [
+    {
+     "en": "Mañana lloverá.",
+     "fr": "Demain il pleuvra."
+    },
+    {
+     "en": "¿Qué harás después del bachillerato?",
+     "fr": "Que feras-tu après le bac ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el futuro",
+     "fr": "l'avenir",
+     "pron": "fou-touro"
+    },
+    {
+     "en": "la empresa",
+     "fr": "l'entreprise",
+     "pron": "ém-préssa"
+    },
+    {
+     "en": "la carrera",
+     "fr": "les études, la carrière",
+     "pron": "ka-rréra"
+    },
+    {
+     "en": "tendré",
+     "fr": "j'aurai",
+     "pron": "ténn-dré"
+    },
+    {
+     "en": "haré",
+     "fr": "je ferai",
+     "pron": "a-ré"
+    },
+    {
+     "en": "podré",
+     "fr": "je pourrai",
+     "pron": "po-dré"
+    },
+    {
+     "en": "habrá",
+     "fr": "il y aura",
+     "pron": "a-bra"
+    },
+    {
+     "en": "quizás",
+     "fr": "peut-être",
+     "pron": "ki-sass"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué harás después del bachillerato?",
+     "fr": "Que feras-tu après le bac ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Estudiaré informática en la universidad.",
+     "fr": "J'étudierai l'informatique à l'université."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y dónde vivirás?",
+     "fr": "Et où vivras-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Quizás viviré en Abiyán. Tendré un buen trabajo.",
+     "fr": "Peut-être que je vivrai à Abidjan. J'aurai un bon travail."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je ferai » =",
+   "choix": [
+    "haceré",
+    "haré",
+    "hací"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier : haré."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il y aura » =",
+   "choix": [
+    "habrá",
+    "hay",
+    "haberá"
+   ],
+   "bonne": 0,
+   "explication": "haber → habrá."
+  },
+  {
+   "type": "ordre",
+   "en": "En el futuro viviré en una casa grande",
+   "fr": "Dans le futur je vivrai dans une grande maison"
+  },
+  {
+   "type": "traduire",
+   "fr": "Demain il pleuvra.",
+   "reponses": [
+    "Mañana lloverá."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Saldremos a las ocho.",
+   "choix": [
+    "Nous sortirons à huit heures.",
+    "Nous sommes sortis à huit heures.",
+    "Nous sortons à huit heures."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Algún día hablaré español perfectamente.",
+   "fr": "Un jour je parlerai parfaitement espagnol."
+  }
+ ]
+}

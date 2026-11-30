@@ -1,0 +1,136 @@
+{
+ "id": "es-n4-examen",
+ "langue": "es",
+ "niveau": 4,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Si ___ dinero, viajaría. »",
+   "choix": [
+    "tendría",
+    "tuviera",
+    "tengo"
+   ],
+   "bonne": 1,
+   "explication": "si + subj. imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« Cuando ___ mayor, seré piloto. »",
+   "choix": [
+    "soy",
+    "sea",
+    "seré"
+   ],
+   "bonne": 1,
+   "explication": "futur → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Quand je suis arrivé, il était déjà parti » =",
+   "choix": [
+    "ya se había ido",
+    "ya se ha ido",
+    "ya se iba"
+   ],
+   "bonne": 0,
+   "explication": "plus-que-parfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« Vendré » → Dijo que…",
+   "choix": [
+    "vendrá",
+    "vendría",
+    "venía"
+   ],
+   "bonne": 1,
+   "explication": "futur → conditionnel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ven » → Me pidió que…",
+   "choix": [
+    "venga",
+    "viniera",
+    "vendría"
+   ],
+   "bonne": 1,
+   "explication": "subj. imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« Même s'il pleut » =",
+   "choix": [
+    "aunque llueve",
+    "aunque llueva",
+    "a pesar llueve"
+   ],
+   "bonne": 1,
+   "explication": "hypothèse → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« On vend des maisons » =",
+   "choix": [
+    "Se vende casas.",
+    "Se venden casas.",
+    "Venden se casas."
+   ],
+   "bonne": 1,
+   "explication": "accord pluriel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ser pan comido » =",
+   "choix": [
+    "être facile",
+    "avoir faim",
+    "être pauvre"
+   ],
+   "bonne": 0,
+   "explication": "expression."
+  },
+  {
+   "type": "qcm",
+   "question": "En Amérique latine, « vous » (amis) =",
+   "choix": [
+    "vosotros",
+    "ustedes",
+    "vos"
+   ],
+   "bonne": 1,
+   "explication": "ustedes."
+  },
+  {
+   "type": "qcm",
+   "question": "« Dudo que ___ verdad. »",
+   "choix": [
+    "es",
+    "sea"
+   ],
+   "bonne": 1,
+   "explication": "doute → subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« D'autre part » =",
+   "choix": [
+    "por otra parte",
+    "por eso",
+    "por fin"
+   ],
+   "bonne": 0,
+   "explication": "connecteur."
+  },
+  {
+   "type": "traduire",
+   "fr": "Si j'étais riche, j'aiderais ma famille.",
+   "reponses": [
+    "Si fuera rico, ayudaría a mi familia.",
+    "Si fuera rica, ayudaría a mi familia."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "es-n5-l09",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 9,
+ "cecrl": "C1",
+ "titre": "Traducir con matices",
+ "objectifs": [
+  "Traduire en respectant le sens, pas les mots"
+ ],
+ "resume": "Il vient de partir → Acaba de salir. Il faut que… → Hay que / Es necesario que… On → se / la gente.",
+ "devoir": "Traduis un petit paragraphe du français vers l'espagnol.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Traduire, c'est rendre le sens. « Venir de + infinitif » → acabar de. « Il faut » → hay que (général) ou tener que (personnel). « On » → se ou la gente. « Être en train de » → estar + gérondif. « Depuis » → desde hace / hace… que.",
+   "en": "Acabo de llegar.",
+   "exemples": [
+    {
+     "en": "Hace dos años que vivo aquí.",
+     "fr": "J'habite ici depuis deux ans."
+    },
+    {
+     "en": "Hay que proteger la naturaleza.",
+     "fr": "Il faut protéger la nature."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "acabar de",
+     "fr": "venir de",
+     "pron": "a-ka-bar dé"
+    },
+    {
+     "en": "hace… que",
+     "fr": "depuis…",
+     "pron": "assé… ké"
+    },
+    {
+     "en": "hay que",
+     "fr": "il faut",
+     "pron": "aï ké"
+    },
+    {
+     "en": "volver a + inf.",
+     "fr": "re-… (refaire)",
+     "pron": "bol-bér a"
+    },
+    {
+     "en": "soler",
+     "fr": "avoir l'habitude de",
+     "pron": "so-lér"
+    },
+    {
+     "en": "llevar + durée",
+     "fr": "faire depuis",
+     "pron": "yé-bar"
+    },
+    {
+     "en": "dejar de",
+     "fr": "arrêter de",
+     "pron": "dé-rhar dé"
+    },
+    {
+     "en": "ponerse a",
+     "fr": "se mettre à",
+     "pron": "po-nérsé a"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Cómo traduces « Je viens de finir » ?",
+     "fr": "Comment traduis-tu « Je viens de finir » ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Acabo de terminar.",
+     "fr": "Acabo de terminar."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y « J'apprends l'espagnol depuis un an » ?",
+     "fr": "Et « J'apprends l'espagnol depuis un an » ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Llevo un año aprendiendo español, o hace un año que aprendo español.",
+     "fr": "Llevo un año aprendiendo español, ou hace un año que aprendo español."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Il vient de partir » =",
+   "choix": [
+    "Viene de salir.",
+    "Acaba de salir.",
+    "Va a salir."
+   ],
+   "bonne": 1,
+   "explication": "venir de → acabar de."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il a arrêté de fumer » =",
+   "choix": [
+    "Dejó de fumar.",
+    "Paró fumar.",
+    "Acabó fumar."
+   ],
+   "bonne": 0,
+   "explication": "dejar de."
+  },
+  {
+   "type": "ordre",
+   "en": "Hace dos años que vivo en Abiyán",
+   "fr": "J'habite à Abidjan depuis deux ans"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il faut étudier tous les jours.",
+   "reponses": [
+    "Hay que estudiar todos los días."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Suelo levantarme temprano.",
+   "choix": [
+    "J'ai l'habitude de me lever tôt.",
+    "Je me suis levé tôt.",
+    "Je dois me lever tôt."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Llevo un año aprendiendo español con Léxi.",
+   "fr": "J'apprends l'espagnol avec Léxi depuis un an."
+  }
+ ]
+}

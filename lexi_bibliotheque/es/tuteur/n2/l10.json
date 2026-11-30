@@ -1,0 +1,160 @@
+{
+ "id": "es-n2-l10",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 10,
+ "cecrl": "A2",
+ "titre": "Una carta a un amigo",
+ "objectifs": [
+  "Écrire une petite lettre",
+  "Mélanger présent, passé et futur proche"
+ ],
+ "resume": "Querido Pablo: ¿Cómo estás? Ayer fui… Ahora estoy… El sábado voy a…",
+ "devoir": "Écris une lettre de 80 mots à un ami espagnol.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Une lettre amicale commence par « Querido / Querida… » et finit par « Un abrazo » ou « Besos ». On raconte le passé (ayer fui), le présent (ahora estudio) et les projets (voy a…).",
+   "en": "Querida Ana: ¿Qué tal?",
+   "exemples": [
+    {
+     "en": "Te escribo desde Abiyán.",
+     "fr": "Je t'écris d'Abidjan."
+    },
+    {
+     "en": "Un abrazo muy fuerte.",
+     "fr": "Je t'embrasse très fort."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "querido / querida",
+     "fr": "cher / chère",
+     "pron": "ké-rido"
+    },
+    {
+     "en": "te escribo",
+     "fr": "je t'écris",
+     "pron": "té éss-kribo"
+    },
+    {
+     "en": "un abrazo",
+     "fr": "je t'embrasse (une accolade)",
+     "pron": "oun a-brasso"
+    },
+    {
+     "en": "besos",
+     "fr": "bisous",
+     "pron": "béssoss"
+    },
+    {
+     "en": "contar",
+     "fr": "raconter",
+     "pron": "konn-tar"
+    },
+    {
+     "en": "la noticia",
+     "fr": "la nouvelle",
+     "pron": "no-tissia"
+    },
+    {
+     "en": "pronto",
+     "fr": "bientôt",
+     "pron": "pronnto"
+    },
+    {
+     "en": "echar de menos",
+     "fr": "manquer (qqn)",
+     "pron": "étchar dé ménoss"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Cómo empiezas una carta a un amigo?",
+     "fr": "Comment commences-tu une lettre à un ami ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Con « Querido » y su nombre.",
+     "fr": "Avec « Querido » et son prénom."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y cómo terminas?",
+     "fr": "Et comment termines-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Con « Un abrazo » y mi nombre.",
+     "fr": "Avec « Un abrazo » et mon prénom."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Pour une amie : …",
+   "choix": [
+    "Querido Ana",
+    "Querida Ana",
+    "Queridas Ana"
+   ],
+   "bonne": 1,
+   "explication": "féminin → querida."
+  },
+  {
+   "type": "qcm",
+   "question": "« Te echo de menos » =",
+   "choix": [
+    "Tu me manques",
+    "Je t'oublie",
+    "Je t'attends"
+   ],
+   "bonne": 0,
+   "explication": "echar de menos = manquer."
+  },
+  {
+   "type": "ordre",
+   "en": "Te escribo desde Abiyán",
+   "fr": "Je t'écris d'Abidjan"
+  },
+  {
+   "type": "traduire",
+   "fr": "À bientôt !",
+   "reponses": [
+    "¡Hasta pronto!"
+   ]
+  },
+  {
+   "type": "dictee",
+   "en": "Querido Pablo: Ayer fui a la playa con mi familia. Hoy estudio español. El sábado voy a visitar a mis abuelos. Un abrazo.",
+   "fr": "Cher Pablo : Hier je suis allé à la plage avec ma famille. Aujourd'hui j'étudie l'espagnol. Samedi je vais rendre visite à mes grands-parents. Je t'embrasse.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Écris une lettre à un ami espagnol (60 à 80 mots).",
+   "consignes": [
+    "Commence par « Querido / Querida »",
+    "Raconte une chose d'hier (passé)",
+    "Dis ce que tu fais maintenant",
+    "Parle d'un projet (voy a…)",
+    "Termine par « Un abrazo »"
+   ],
+   "mots": [
+    "Querido",
+    "ayer",
+    "ahora",
+    "voy a",
+    "un abrazo"
+   ],
+   "modele": "Querida Lucía: ¿Qué tal? Te escribo desde Abiyán. Ayer fui al mercado con mi madre y compré un vestido muy bonito. Ahora estoy estudiando español con Léxi. El próximo mes voy a visitar a mis abuelos en el pueblo. ¡Te echo de menos! Un abrazo, Awa."
+  }
+ ]
+}

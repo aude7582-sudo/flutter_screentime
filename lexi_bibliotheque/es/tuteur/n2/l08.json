@@ -1,0 +1,155 @@
+{
+ "id": "es-n2-l08",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 8,
+ "cecrl": "A2",
+ "titre": "En el médico",
+ "objectifs": [
+  "Dire où on a mal",
+  "Donner des conseils"
+ ],
+ "resume": "Me duele la cabeza. Tienes que descansar. Debes beber agua.",
+ "devoir": "Écris un petit dialogue chez le médecin.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour dire où on a mal : me duele + singulier (me duele la cabeza), me duelen + pluriel (me duelen los pies). Conseils : tienes que + infinitif (tu dois), debes + infinitif.",
+   "en": "Me duele el estómago.",
+   "exemples": [
+    {
+     "en": "Me duelen los ojos.",
+     "fr": "J'ai mal aux yeux."
+    },
+    {
+     "en": "Tienes que tomar la medicina.",
+     "fr": "Tu dois prendre le médicament."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "la cabeza",
+     "fr": "la tête",
+     "pron": "ka-béssa"
+    },
+    {
+     "en": "el estómago",
+     "fr": "l'estomac",
+     "pron": "éss-to-mago"
+    },
+    {
+     "en": "la garganta",
+     "fr": "la gorge",
+     "pron": "gar-gannta"
+    },
+    {
+     "en": "la fiebre",
+     "fr": "la fièvre",
+     "pron": "fiébré"
+    },
+    {
+     "en": "el paludismo",
+     "fr": "le paludisme",
+     "pron": "pa-lou-dismo"
+    },
+    {
+     "en": "descansar",
+     "fr": "se reposer",
+     "pron": "déss-kann-sar"
+    },
+    {
+     "en": "la medicina",
+     "fr": "le médicament",
+     "pron": "mé-di-sina"
+    },
+    {
+     "en": "enfermo",
+     "fr": "malade",
+     "pron": "én-férmo"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "¿Qué te pasa?",
+     "fr": "Qu'est-ce qui ne va pas ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Me duele la cabeza y tengo fiebre.",
+     "fr": "J'ai mal à la tête et j'ai de la fièvre."
+    },
+    {
+     "qui": "autre",
+     "en": "Tienes que hacer un test de paludismo.",
+     "fr": "Tu dois faire un test de paludisme."
+    },
+    {
+     "qui": "eleve",
+     "en": "De acuerdo, doctor. ¿Y debo descansar?",
+     "fr": "D'accord, docteur. Et je dois me reposer ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Sí, y debes beber mucha agua.",
+     "fr": "Oui, et tu dois boire beaucoup d'eau."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai mal aux pieds » =",
+   "choix": [
+    "Me duele los pies.",
+    "Me duelen los pies.",
+    "Tengo duele los pies."
+   ],
+   "bonne": 1,
+   "explication": "pluriel → duelen."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tu dois te reposer » =",
+   "choix": [
+    "Tienes que descansar.",
+    "Tienes descansar.",
+    "Tienes de descansar."
+   ],
+   "bonne": 0,
+   "explication": "tener QUE."
+  },
+  {
+   "type": "ordre",
+   "en": "Me duele mucho la garganta",
+   "fr": "J'ai très mal à la gorge"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai de la fièvre.",
+   "reponses": [
+    "Tengo fiebre."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Debes tomar la medicina.",
+   "choix": [
+    "Tu dois prendre le médicament.",
+    "Tu ne dois pas sortir.",
+    "Tu es malade."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Me duele la cabeza.",
+   "fr": "J'ai mal à la tête."
+  }
+ ]
+}

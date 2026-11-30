@@ -1,0 +1,150 @@
+{
+ "id": "es-n4-l07",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 7,
+ "cecrl": "B2",
+ "titre": "Expresiones con gracia",
+ "objectifs": [
+  "Comprendre et utiliser des expressions courantes"
+ ],
+ "resume": "Estar en las nubes. Costar un ojo de la cara. Ser pan comido. Tomar el pelo.",
+ "devoir": "Écris une petite histoire avec 4 expressions.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les expressions ne se traduisent pas mot à mot. « Costar un ojo de la cara » (coûter les yeux de la tête), « ser pan comido » (être du gâteau), « estar en las nubes » (être dans la lune), « tomar el pelo » (se moquer de quelqu'un).",
+   "en": "Este examen es pan comido.",
+   "exemples": [
+    {
+     "en": "El teléfono cuesta un ojo de la cara.",
+     "fr": "Le téléphone coûte les yeux de la tête."
+    },
+    {
+     "en": "¡Me estás tomando el pelo!",
+     "fr": "Tu te moques de moi !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "pan comido",
+     "fr": "facile (du gâteau)",
+     "pron": "pann ko-mido"
+    },
+    {
+     "en": "estar en las nubes",
+     "fr": "être dans la lune",
+     "pron": "éss-tar énn lass noubéss"
+    },
+    {
+     "en": "tomar el pelo",
+     "fr": "se moquer de",
+     "pron": "to-mar él pélo"
+    },
+    {
+     "en": "meter la pata",
+     "fr": "faire une gaffe",
+     "pron": "mé-tér la pata"
+    },
+    {
+     "en": "echar una mano",
+     "fr": "donner un coup de main",
+     "pron": "é-tchar ouna mano"
+    },
+    {
+     "en": "no tener pelos en la lengua",
+     "fr": "ne pas mâcher ses mots",
+     "pron": "no té-nér péloss"
+    },
+    {
+     "en": "ponerse las pilas",
+     "fr": "se bouger, se motiver",
+     "pron": "po-nérsé lass pilass"
+    },
+    {
+     "en": "estar hecho polvo",
+     "fr": "être épuisé",
+     "pron": "é-tcho polbo"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Por qué estás hecho polvo?",
+     "fr": "Pourquoi es-tu épuisé ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Ayer ayudé a mi tío con la mudanza. Le eché una mano todo el día.",
+     "fr": "Hier j'ai aidé mon oncle à déménager. Je lui ai donné un coup de main toute la journée."
+    },
+    {
+     "qui": "prof",
+     "en": "Pues ponte las pilas, ¡mañana hay examen!",
+     "fr": "Alors motive-toi, demain il y a un examen !"
+    },
+    {
+     "qui": "eleve",
+     "en": "Tranquila, será pan comido.",
+     "fr": "Tranquille, ce sera du gâteau."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Meter la pata » =",
+   "choix": [
+    "faire une gaffe",
+    "marcher vite",
+    "cuisiner"
+   ],
+   "bonne": 0,
+   "explication": "meter la pata = faire une gaffe."
+  },
+  {
+   "type": "qcm",
+   "question": "« Être dans la lune » =",
+   "choix": [
+    "estar en las nubes",
+    "estar en la luna de miel",
+    "estar hecho polvo"
+   ],
+   "bonne": 0,
+   "explication": "les nuages en espagnol."
+  },
+  {
+   "type": "ordre",
+   "en": "Este ejercicio es pan comido",
+   "fr": "Cet exercice est très facile"
+  },
+  {
+   "type": "traduire",
+   "fr": "Tu te moques de moi !",
+   "reponses": [
+    "¡Me estás tomando el pelo!",
+    "Me tomas el pelo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "¿Me echas una mano?",
+   "choix": [
+    "Tu me donnes un coup de main ?",
+    "Tu me donnes ta main ?",
+    "Tu me serres la main ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Hay que ponerse las pilas.",
+   "fr": "Il faut se motiver."
+  }
+ ]
+}

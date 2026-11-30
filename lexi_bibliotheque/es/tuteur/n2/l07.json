@@ -1,0 +1,150 @@
+{
+ "id": "es-n2-l07",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 7,
+ "cecrl": "A2",
+ "titre": "Cuando era niño",
+ "objectifs": [
+  "Raconter ses souvenirs",
+  "Décrire le passé"
+ ],
+ "resume": "Cuando era niño, vivía en el pueblo. Jugaba al fútbol todos los días.",
+ "devoir": "Raconte ton enfance en 6 phrases à l'imparfait.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "L'imparfait décrit les habitudes du passé. -ar → -aba (jugaba), -er / -ir → -ía (comía, vivía). Irréguliers : ser → era, ir → iba, ver → veía.",
+   "en": "Cuando era pequeña, vivía en Daloa.",
+   "exemples": [
+    {
+     "en": "Jugábamos en la calle.",
+     "fr": "Nous jouions dans la rue."
+    },
+    {
+     "en": "Mi abuelo contaba cuentos.",
+     "fr": "Mon grand-père racontait des contes."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "de niño / de niña",
+     "fr": "enfant (quand j'étais)",
+     "pron": "dé nigno"
+    },
+    {
+     "en": "el pueblo",
+     "fr": "le village",
+     "pron": "pouéblo"
+    },
+    {
+     "en": "jugar",
+     "fr": "jouer",
+     "pron": "rhou-gar"
+    },
+    {
+     "en": "contar",
+     "fr": "raconter",
+     "pron": "konn-tar"
+    },
+    {
+     "en": "el cuento",
+     "fr": "le conte",
+     "pron": "kouénnto"
+    },
+    {
+     "en": "siempre",
+     "fr": "toujours",
+     "pron": "siémmpré"
+    },
+    {
+     "en": "a menudo",
+     "fr": "souvent",
+     "pron": "a mé-noudo"
+    },
+    {
+     "en": "todos los días",
+     "fr": "tous les jours",
+     "pron": "todoss loss diass"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Dónde vivías de niño?",
+     "fr": "Où vivais-tu enfant ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Vivía en el pueblo con mis abuelos.",
+     "fr": "Je vivais au village avec mes grands-parents."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y qué hacías?",
+     "fr": "Et que faisais-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Jugaba con mis primos y escuchaba los cuentos de mi abuela.",
+     "fr": "Je jouais avec mes cousins et j'écoutais les contes de ma grand-mère."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je jouais » =",
+   "choix": [
+    "jugué",
+    "jugaba",
+    "juego"
+   ],
+   "bonne": 1,
+   "explication": "imparfait -aba."
+  },
+  {
+   "type": "qcm",
+   "question": "« ser » à l'imparfait (yo) =",
+   "choix": [
+    "fui",
+    "era",
+    "sería"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier : era."
+  },
+  {
+   "type": "ordre",
+   "en": "Cuando era niño vivía en el pueblo",
+   "fr": "Quand j'étais enfant je vivais au village"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nous jouions tous les jours.",
+   "reponses": [
+    "Jugábamos todos los días."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Mi abuela siempre cocinaba arroz.",
+   "choix": [
+    "Ma grand-mère cuisinait toujours du riz.",
+    "Ma grand-mère a cuisiné du riz hier.",
+    "Ma grand-mère va cuisiner."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Cuando era pequeño, jugaba mucho.",
+   "fr": "Quand j'étais petit, je jouais beaucoup."
+  }
+ ]
+}

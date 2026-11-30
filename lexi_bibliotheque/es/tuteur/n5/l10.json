@@ -1,0 +1,152 @@
+{
+ "id": "es-n5-l10",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 10,
+ "cecrl": "C1",
+ "titre": "Ensayo final",
+ "objectifs": [
+  "Écrire un essai nuancé de niveau C1"
+ ],
+ "resume": "Planteamiento → desarrollo con matices → conclusión personal.",
+ "devoir": "Écris un essai de 200 mots.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "L'essai C1 : une problématique claire, des arguments nuancés (si bien es cierto que…, no es menos cierto que…), des exemples précis et une conclusion personnelle. Saviez-vous que la Guinée équatoriale est le seul pays d'Afrique où l'espagnol est langue officielle ?",
+   "en": "Si bien es cierto que el inglés domina, no es menos cierto que el español crece.",
+   "exemples": [
+    {
+     "en": "Guinea Ecuatorial es el único país africano hispanohablante.",
+     "fr": "La Guinée équatoriale est le seul pays africain hispanophone."
+    },
+    {
+     "en": "A modo de conclusión…",
+     "fr": "En guise de conclusion…"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "si bien es cierto que",
+     "fr": "certes",
+     "pron": "si biénn éss siérto ké"
+    },
+    {
+     "en": "no es menos cierto que",
+     "fr": "il n'en est pas moins vrai que",
+     "pron": "no éss ménoss siérto ké"
+    },
+    {
+     "en": "a modo de conclusión",
+     "fr": "en guise de conclusion",
+     "pron": "a modo dé konn-klou-sion"
+    },
+    {
+     "en": "el planteamiento",
+     "fr": "la problématique",
+     "pron": "plann-téa-miénnto"
+    },
+    {
+     "en": "hispanohablante",
+     "fr": "hispanophone",
+     "pron": "iss-pa-no-a-blannté"
+    },
+    {
+     "en": "el vínculo",
+     "fr": "le lien",
+     "pron": "binn-koulo"
+    },
+    {
+     "en": "enriquecer",
+     "fr": "enrichir",
+     "pron": "énn-ri-ké-sér"
+    },
+    {
+     "en": "la diversidad",
+     "fr": "la diversité",
+     "pron": "di-bér-si-dad"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Por qué aprender español en Costa de Marfil?",
+     "fr": "Pourquoi apprendre l'espagnol en Côte d'Ivoire ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Si bien es cierto que el inglés es más útil, no es menos cierto que el español abre las puertas de veinte países.",
+     "fr": "Certes l'anglais est plus utile, mais il n'en est pas moins vrai que l'espagnol ouvre les portes de vingt pays."
+    },
+    {
+     "qui": "prof",
+     "en": "Excelente matiz. ¿Algún ejemplo?",
+     "fr": "Excellente nuance. Un exemple ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Guinea Ecuatorial, en nuestro continente, y el comercio con América Latina.",
+     "fr": "La Guinée équatoriale, sur notre continent, et le commerce avec l'Amérique latine."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Certes… » (concession soutenue) =",
+   "choix": [
+    "Si bien es cierto que",
+    "Por eso",
+    "A pesar que"
+   ],
+   "bonne": 0,
+   "explication": "tournure C1."
+  },
+  {
+   "type": "qcm",
+   "question": "Pays africain hispanophone :",
+   "choix": [
+    "Sénégal",
+    "Guinée équatoriale",
+    "Ghana"
+   ],
+   "bonne": 1,
+   "explication": "Guinea Ecuatorial."
+  },
+  {
+   "type": "ordre",
+   "en": "A modo de conclusión aprender idiomas nos enriquece",
+   "fr": "En guise de conclusion apprendre des langues nous enrichit"
+  },
+  {
+   "type": "dictee",
+   "en": "Si bien es cierto que el inglés domina el mundo, no es menos cierto que el español es la segunda lengua materna más hablada. Aprenderlo nos acerca a veinte países y enriquece nuestra visión del mundo.",
+   "fr": "Certes l'anglais domine le monde, mais il n'en est pas moins vrai que l'espagnol est la deuxième langue maternelle la plus parlée. L'apprendre nous rapproche de vingt pays et enrichit notre vision du monde.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "« ¿Por qué un joven africano debería aprender español hoy? » — Essai de 200 mots.",
+   "consignes": [
+    "Pose la problématique en introduction",
+    "Donne 3 arguments nuancés",
+    "Utilise « si bien es cierto que… no es menos cierto que »",
+    "Cite un exemple concret (pays, métier, culture)",
+    "Termine par une conclusion personnelle"
+   ],
+   "mots": [
+    "si bien es cierto que",
+    "no es menos cierto que",
+    "asimismo",
+    "cabe señalar",
+    "a modo de conclusión"
+   ],
+   "modele": "En un mundo cada vez más conectado, dominar varias lenguas se ha convertido en una necesidad. ¿Por qué, entonces, debería un joven africano aprender español? Si bien es cierto que el inglés sigue siendo la lengua de los negocios, no es menos cierto que el español, hablado por más de quinientos millones de personas, ofrece oportunidades enormes. En primer lugar, abre las puertas de veinte países, desde México hasta Argentina, con los que el comercio africano crece cada año. Asimismo, cabe señalar que Guinea Ecuatorial, en nuestro propio continente, lo tiene como lengua oficial. Por otra parte, el turismo y la diplomacia buscan perfiles plurilingües. Finalmente, aprender español permite descubrir una cultura rica, cercana a la nuestra por su música, su literatura y su sentido de la familia. A modo de conclusión, creo que el español no compite con el francés ni con el inglés: los completa y nos hace ciudadanos del mundo."
+  }
+ ]
+}

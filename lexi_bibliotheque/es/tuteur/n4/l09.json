@@ -1,0 +1,149 @@
+{
+ "id": "es-n4-l09",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 9,
+ "cecrl": "B2",
+ "titre": "Debatir",
+ "objectifs": [
+  "Défendre son point de vue",
+  "Réfuter un argument"
+ ],
+ "resume": "Desde mi punto de vista… Es cierto que… pero… Dudo que… Me parece que…",
+ "devoir": "Prépare 3 arguments pour ou contre l'uniforme scolaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour débattre : desde mi punto de vista (de mon point de vue), es cierto que + indicatif, pero…, dudo que + subjonctif, no es verdad que + subjonctif, me parece que + indicatif.",
+   "en": "Es cierto que el uniforme es práctico, pero limita la creatividad.",
+   "exemples": [
+    {
+     "en": "Dudo que sea la mejor solución.",
+     "fr": "Je doute que ce soit la meilleure solution."
+    },
+    {
+     "en": "Me parece que tienes razón.",
+     "fr": "Il me semble que tu as raison."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el punto de vista",
+     "fr": "le point de vue",
+     "pron": "pounnto dé bissta"
+    },
+    {
+     "en": "el argumento",
+     "fr": "l'argument",
+     "pron": "ar-gou-ménnto"
+    },
+    {
+     "en": "dudar",
+     "fr": "douter",
+     "pron": "dou-dar"
+    },
+    {
+     "en": "tener razón",
+     "fr": "avoir raison",
+     "pron": "té-nér ra-sonn"
+    },
+    {
+     "en": "convencer",
+     "fr": "convaincre",
+     "pron": "konn-bénn-sér"
+    },
+    {
+     "en": "el uniforme",
+     "fr": "l'uniforme",
+     "pron": "ou-ni-formé"
+    },
+    {
+     "en": "la ventaja",
+     "fr": "l'avantage",
+     "pron": "bénn-ta-rha"
+    },
+    {
+     "en": "el inconveniente",
+     "fr": "l'inconvénient",
+     "pron": "inn-konn-bé-niénnté"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Estás a favor del uniforme escolar?",
+     "fr": "Es-tu pour l'uniforme scolaire ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Desde mi punto de vista, tiene muchas ventajas: todos somos iguales.",
+     "fr": "De mon point de vue, il a beaucoup d'avantages : nous sommes tous égaux."
+    },
+    {
+     "qui": "prof",
+     "en": "Es cierto, pero dudo que los alumnos estén contentos.",
+     "fr": "C'est vrai, mais je doute que les élèves soient contents."
+    },
+    {
+     "qui": "eleve",
+     "en": "Me parece que se acostumbran rápido.",
+     "fr": "Il me semble qu'ils s'habituent vite."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Dudo que ___ verdad. »",
+   "choix": [
+    "es",
+    "sea",
+    "será"
+   ],
+   "bonne": 1,
+   "explication": "dudar que + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Es cierto que ___ caro. »",
+   "choix": [
+    "es",
+    "sea"
+   ],
+   "bonne": 0,
+   "explication": "es cierto que + indicatif."
+  },
+  {
+   "type": "ordre",
+   "en": "Desde mi punto de vista tienes razón",
+   "fr": "De mon point de vue tu as raison"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je doute que ce soit facile.",
+   "reponses": [
+    "Dudo que sea fácil."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "No es verdad que los jóvenes no lean.",
+   "choix": [
+    "Ce n'est pas vrai que les jeunes ne lisent pas.",
+    "Les jeunes ne lisent pas.",
+    "Les jeunes lisent trop."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Es cierto que tiene ventajas, pero también inconvenientes.",
+   "fr": "C'est vrai qu'il a des avantages, mais aussi des inconvénients."
+  }
+ ]
+}

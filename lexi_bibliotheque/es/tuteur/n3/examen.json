@@ -1,0 +1,134 @@
+{
+ "id": "es-n3-examen",
+ "langue": "es",
+ "niveau": 3,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« J'aurai » =",
+   "choix": [
+    "teneré",
+    "tendré",
+    "tenía"
+   ],
+   "bonne": 1,
+   "explication": "futur irrégulier."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'aimerais » =",
+   "choix": [
+    "me gustaría",
+    "me gustará",
+    "me gusto"
+   ],
+   "bonne": 0,
+   "explication": "conditionnel."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ cuando sonó el teléfono. » (je dormais)",
+   "choix": [
+    "Dormí",
+    "Dormía",
+    "Duermo"
+   ],
+   "bonne": 1,
+   "explication": "décor → imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« Espero que ___ bien. »",
+   "choix": [
+    "estás",
+    "estés",
+    "estarás"
+   ],
+   "bonne": 1,
+   "explication": "espero que + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« No creo que ___ fácil. »",
+   "choix": [
+    "es",
+    "sea",
+    "será"
+   ],
+   "bonne": 1,
+   "explication": "no creo que + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Estudio ___ aprender. »",
+   "choix": [
+    "por",
+    "para"
+   ],
+   "bonne": 1,
+   "explication": "but → para."
+  },
+  {
+   "type": "qcm",
+   "question": "« La ville où je suis né » =",
+   "choix": [
+    "la ciudad que nací",
+    "la ciudad donde nací",
+    "la ciudad quien nací"
+   ],
+   "bonne": 1,
+   "explication": "lieu → donde."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ne jette pas » =",
+   "choix": [
+    "No tira.",
+    "No tires.",
+    "No tiras."
+   ],
+   "bonne": 1,
+   "explication": "no + subjonctif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Avez-vous… ? » (vous de politesse) =",
+   "choix": [
+    "¿Tienes…?",
+    "¿Tiene usted…?",
+    "¿Tenéis…?"
+   ],
+   "bonne": 1,
+   "explication": "usted."
+  },
+  {
+   "type": "qcm",
+   "question": "« Cordialement » =",
+   "choix": [
+    "Atentamente",
+    "Un abrazo",
+    "Hasta luego"
+   ],
+   "bonne": 0,
+   "explication": "formule formelle."
+  },
+  {
+   "type": "qcm",
+   "question": "« Gracias ___ tu ayuda. »",
+   "choix": [
+    "por",
+    "para"
+   ],
+   "bonne": 0,
+   "explication": "remerciement → por."
+  },
+  {
+   "type": "traduire",
+   "fr": "J'espère que tu réussiras l'examen.",
+   "reponses": [
+    "Espero que apruebes el examen."
+   ]
+  }
+ ]
+}

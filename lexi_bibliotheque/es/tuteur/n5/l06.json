@@ -1,0 +1,150 @@
+{
+ "id": "es-n5-l06",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 6,
+ "cecrl": "C1",
+ "titre": "Hablar en público",
+ "objectifs": [
+  "Structurer un exposé oral",
+  "Captiver un public"
+ ],
+ "resume": "Buenos días a todos. Hoy voy a hablarles de… Para empezar… Para terminar… Muchas gracias por su atención.",
+ "devoir": "Prépare un exposé de 2 minutes sur ta ville.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un bon exposé : saluer, annoncer le sujet (hoy voy a hablarles de), le plan (en primer lugar… luego… por último), des exemples, une conclusion et remercier. On s'adresse au public avec « ustedes ».",
+   "en": "Hoy voy a hablarles de mi ciudad, Abiyán.",
+   "exemples": [
+    {
+     "en": "Como pueden ver en esta imagen…",
+     "fr": "Comme vous pouvez le voir sur cette image…"
+    },
+    {
+     "en": "Muchas gracias por su atención.",
+     "fr": "Merci beaucoup de votre attention."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "la ponencia",
+     "fr": "l'exposé, la communication",
+     "pron": "po-nénnsia"
+    },
+    {
+     "en": "el público",
+     "fr": "le public",
+     "pron": "pou-bliko"
+    },
+    {
+     "en": "para empezar",
+     "fr": "pour commencer",
+     "pron": "para ém-pé-sar"
+    },
+    {
+     "en": "por último",
+     "fr": "enfin",
+     "pron": "por oul-timo"
+    },
+    {
+     "en": "a continuación",
+     "fr": "ensuite",
+     "pron": "a konn-ti-noua-sion"
+    },
+    {
+     "en": "destacar",
+     "fr": "souligner",
+     "pron": "déss-ta-kar"
+    },
+    {
+     "en": "la diapositiva",
+     "fr": "la diapositive",
+     "pron": "dia-po-si-tiba"
+    },
+    {
+     "en": "¿Alguna pregunta?",
+     "fr": "Des questions ?",
+     "pron": "al-gouna pré-gounnta"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Cómo empiezas tu ponencia?",
+     "fr": "Comment commences-tu ton exposé ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Buenos días a todos. Hoy voy a hablarles del cacao en Costa de Marfil.",
+     "fr": "Bonjour à tous. Aujourd'hui je vais vous parler du cacao en Côte d'Ivoire."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y cómo terminas?",
+     "fr": "Et comment termines-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Por último, muchas gracias por su atención. ¿Alguna pregunta?",
+     "fr": "Enfin, merci beaucoup de votre attention. Des questions ?"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je vais vous parler de » (public) =",
+   "choix": [
+    "voy a hablarte de",
+    "voy a hablarles de",
+    "voy hablar de"
+   ],
+   "bonne": 1,
+   "explication": "ustedes → les."
+  },
+  {
+   "type": "qcm",
+   "question": "« Enfin » (dernier point) =",
+   "choix": [
+    "por último",
+    "por fin que",
+    "al principio"
+   ],
+   "bonne": 0,
+   "explication": "por último."
+  },
+  {
+   "type": "ordre",
+   "en": "Hoy voy a hablarles del cacao",
+   "fr": "Aujourd'hui je vais vous parler du cacao"
+  },
+  {
+   "type": "traduire",
+   "fr": "Merci beaucoup de votre attention.",
+   "reponses": [
+    "Muchas gracias por su atención."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Como pueden ver en esta diapositiva…",
+   "choix": [
+    "Comme vous pouvez le voir sur cette diapositive…",
+    "Regardez-moi bien…",
+    "Je n'ai pas de diapositive…"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Costa de Marfil es el primer productor de cacao del mundo.",
+   "fr": "La Côte d'Ivoire est le premier producteur de cacao au monde."
+  }
+ ]
+}

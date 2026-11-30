@@ -1,0 +1,136 @@
+{
+ "id": "es-n2-examen",
+ "langue": "es",
+ "niveau": 2,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Nous nous levons » =",
+   "choix": [
+    "nos levantamos",
+    "se levantan",
+    "levantamos nos"
+   ],
+   "bonne": 0,
+   "explication": "pronominal."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il fait froid » =",
+   "choix": [
+    "Es frío.",
+    "Hace frío.",
+    "Tiene frío."
+   ],
+   "bonne": 1,
+   "explication": "météo → hace."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je vais voyager » =",
+   "choix": [
+    "Voy viajar.",
+    "Voy a viajar.",
+    "Voy de viajar."
+   ],
+   "bonne": 1,
+   "explication": "ir a + infinitif."
+  },
+  {
+   "type": "qcm",
+   "question": "« Meilleur que » =",
+   "choix": [
+    "más bueno que",
+    "mejor que",
+    "mayor que"
+   ],
+   "bonne": 1,
+   "explication": "mejor."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tourne à gauche » =",
+   "choix": [
+    "Gira a la izquierda.",
+    "Gira a la derecha.",
+    "Sigue recto."
+   ],
+   "bonne": 0,
+   "explication": "izquierda."
+  },
+  {
+   "type": "qcm",
+   "question": "Participe de « ver » =",
+   "choix": [
+    "vido",
+    "visto",
+    "veído"
+   ],
+   "bonne": 1,
+   "explication": "irrégulier : visto."
+  },
+  {
+   "type": "qcm",
+   "question": "« Quand j'étais enfant, je ___ au village. »",
+   "choix": [
+    "viví",
+    "vivía",
+    "vivo"
+   ],
+   "bonne": 1,
+   "explication": "habitude passée : imparfait."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai mal aux yeux » =",
+   "choix": [
+    "Me duele los ojos.",
+    "Me duelen los ojos.",
+    "Tengo los ojos."
+   ],
+   "bonne": 1,
+   "explication": "pluriel → duelen."
+  },
+  {
+   "type": "qcm",
+   "question": "« ¿La carta? ___ escribo. »",
+   "choix": [
+    "Lo",
+    "La",
+    "Le"
+   ],
+   "bonne": 1,
+   "explication": "féminin → la."
+  },
+  {
+   "type": "qcm",
+   "question": "« Tu dois étudier » =",
+   "choix": [
+    "Tienes que estudiar.",
+    "Tienes estudiar.",
+    "Debes de que estudiar."
+   ],
+   "bonne": 0,
+   "explication": "tener que."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je n'ai jamais vu la neige » =",
+   "choix": [
+    "Nunca he visto la nieve.",
+    "Nunca vi nieve ayer.",
+    "No he nunca visto."
+   ],
+   "bonne": 0,
+   "explication": "nunca + perfecto."
+  },
+  {
+   "type": "traduire",
+   "fr": "Demain je vais aller au marché.",
+   "reponses": [
+    "Mañana voy a ir al mercado."
+   ]
+  }
+ ]
+}

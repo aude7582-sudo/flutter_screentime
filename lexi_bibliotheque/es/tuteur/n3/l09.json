@@ -1,0 +1,150 @@
+{
+ "id": "es-n3-l09",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 9,
+ "cecrl": "B1",
+ "titre": "Una entrevista de trabajo",
+ "objectifs": [
+  "Se présenter dans un entretien",
+  "Parler de ses qualités"
+ ],
+ "resume": "Encantado de conocerle. Tengo experiencia en ventas. Soy responsable y puntual.",
+ "devoir": "Prépare 5 réponses pour un entretien d'embauche.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Dans un entretien on vouvoie : usted (+ verbe à la 3e personne). ¿Tiene usted experiencia? Pour parler de soi : soy + qualité, tengo experiencia en…, he trabajado como…",
+   "en": "¿Por qué quiere trabajar aquí?",
+   "exemples": [
+    {
+     "en": "He trabajado como vendedor.",
+     "fr": "J'ai travaillé comme vendeur."
+    },
+    {
+     "en": "Soy una persona organizada.",
+     "fr": "Je suis une personne organisée."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "la entrevista",
+     "fr": "l'entretien",
+     "pron": "énn-tré-bista"
+    },
+    {
+     "en": "la experiencia",
+     "fr": "l'expérience",
+     "pron": "éks-pé-riénnsia"
+    },
+    {
+     "en": "el puesto",
+     "fr": "le poste",
+     "pron": "pouéssto"
+    },
+    {
+     "en": "el sueldo",
+     "fr": "le salaire",
+     "pron": "souéldo"
+    },
+    {
+     "en": "responsable",
+     "fr": "responsable",
+     "pron": "réss-ponn-sablé"
+    },
+    {
+     "en": "puntual",
+     "fr": "ponctuel",
+     "pron": "pounn-toual"
+    },
+    {
+     "en": "el currículum",
+     "fr": "le CV",
+     "pron": "kou-rri-koulom"
+    },
+    {
+     "en": "contratar",
+     "fr": "embaucher",
+     "pron": "konn-tra-tar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Buenos días. Siéntese, por favor. ¿Por qué quiere este puesto?",
+     "fr": "Bonjour. Asseyez-vous, s'il vous plaît. Pourquoi voulez-vous ce poste ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Porque me encanta el contacto con los clientes.",
+     "fr": "Parce que j'adore le contact avec les clients."
+    },
+    {
+     "qui": "autre",
+     "en": "¿Tiene experiencia?",
+     "fr": "Avez-vous de l'expérience ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, he trabajado dos años como recepcionista. Soy puntual y responsable.",
+     "fr": "Oui, j'ai travaillé deux ans comme réceptionniste. Je suis ponctuelle et responsable."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Avez-vous de l'expérience ? » (vouvoiement) =",
+   "choix": [
+    "¿Tienes experiencia?",
+    "¿Tiene usted experiencia?",
+    "¿Tenéis experiencia?"
+   ],
+   "bonne": 1,
+   "explication": "usted + 3e personne."
+  },
+  {
+   "type": "qcm",
+   "question": "« le salaire » =",
+   "choix": [
+    "el sueldo",
+    "el puesto",
+    "la empresa"
+   ],
+   "bonne": 0,
+   "explication": "sueldo."
+  },
+  {
+   "type": "ordre",
+   "en": "He trabajado como recepcionista",
+   "fr": "J'ai travaillé comme réceptionniste"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis ponctuel.",
+   "reponses": [
+    "Soy puntual."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Le llamaremos la próxima semana.",
+   "choix": [
+    "Nous vous appellerons la semaine prochaine.",
+    "Appelez-nous demain.",
+    "Vous êtes embauché."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Soy una persona responsable y trabajadora.",
+   "fr": "Je suis une personne responsable et travailleuse."
+  }
+ ]
+}

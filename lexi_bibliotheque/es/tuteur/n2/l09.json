@@ -1,0 +1,150 @@
+{
+ "id": "es-n2-l09",
+ "langue": "es",
+ "niveau": 2,
+ "lecon": 9,
+ "cecrl": "A2",
+ "titre": "Lo compro",
+ "objectifs": [
+  "Éviter les répétitions avec lo / la"
+ ],
+ "resume": "¿Compras el pan? — Sí, lo compro. ¿Ves a María? — Sí, la veo.",
+ "devoir": "Écris 5 questions-réponses avec lo / la / los / las.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les pronoms COD remplacent un nom : lo (le, masculin), la (la), los, las (les). Ils se placent AVANT le verbe conjugué : ¿El libro? Lo leo.",
+   "en": "¿Tienes el billete? — Sí, lo tengo.",
+   "exemples": [
+    {
+     "en": "¿Conoces a Fatou? — Sí, la conozco.",
+     "fr": "Tu connais Fatou ? — Oui, je la connais."
+    },
+    {
+     "en": "Los zapatos, los compré ayer.",
+     "fr": "Les chaussures, je les ai achetées hier."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "lo",
+     "fr": "le",
+     "pron": "lo"
+    },
+    {
+     "en": "la",
+     "fr": "la",
+     "pron": "la"
+    },
+    {
+     "en": "los / las",
+     "fr": "les",
+     "pron": "loss / lass"
+    },
+    {
+     "en": "comprar",
+     "fr": "acheter",
+     "pron": "komm-prar"
+    },
+    {
+     "en": "el regalo",
+     "fr": "le cadeau",
+     "pron": "ré-galo"
+    },
+    {
+     "en": "envolver",
+     "fr": "emballer",
+     "pron": "énn-bol-bér"
+    },
+    {
+     "en": "el cumpleaños",
+     "fr": "l'anniversaire",
+     "pron": "koum-pléa-gnoss"
+    },
+    {
+     "en": "conocer",
+     "fr": "connaître",
+     "pron": "ko-no-sér"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Has comprado el regalo para Aya?",
+     "fr": "As-tu acheté le cadeau pour Aya ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, lo compré ayer.",
+     "fr": "Oui, je l'ai acheté hier."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y las flores?",
+     "fr": "Et les fleurs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Las voy a comprar mañana.",
+     "fr": "Je vais les acheter demain."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« ¿La camisa? ___ compro. »",
+   "choix": [
+    "Lo",
+    "La",
+    "Le"
+   ],
+   "bonne": 1,
+   "explication": "camisa est féminin → la."
+  },
+  {
+   "type": "qcm",
+   "question": "« ¿Los libros? ___ leo. »",
+   "choix": [
+    "Los",
+    "Las",
+    "Lo"
+   ],
+   "bonne": 0,
+   "explication": "masculin pluriel → los."
+  },
+  {
+   "type": "ordre",
+   "en": "Sí lo compro mañana",
+   "fr": "Oui je l'achète demain"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je la connais.",
+   "reponses": [
+    "La conozco.",
+    "Yo la conozco."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "¿El pan? Lo tengo aquí.",
+   "choix": [
+    "Le pain ? Je l'ai ici.",
+    "Le pain ? Je n'en ai pas.",
+    "Je veux du pain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "¿El regalo? Lo tengo aquí.",
+   "fr": "Le cadeau ? Je l'ai ici."
+  }
+ ]
+}

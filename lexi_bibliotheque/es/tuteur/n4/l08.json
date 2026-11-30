@@ -1,0 +1,149 @@
+{
+ "id": "es-n4-l08",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 8,
+ "cecrl": "B2",
+ "titre": "América Latina",
+ "objectifs": [
+  "Découvrir les différences entre l'Espagne et l'Amérique latine"
+ ],
+ "resume": "En Latinoamérica: ustedes (pas vosotros), el carro / el coche, el celular / el móvil.",
+ "devoir": "Écris 5 mots qui changent entre l'Espagne et le Mexique.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "L'espagnol est parlé par plus de 500 millions de personnes. En Amérique latine on n'utilise pas « vosotros » : on dit « ustedes » pour plusieurs personnes. En Argentine on dit « vos » au lieu de « tú » (vos tenés). Le vocabulaire change aussi.",
+   "en": "¿Ustedes vienen a la fiesta?",
+   "exemples": [
+    {
+     "en": "En México: el carro, el celular.",
+     "fr": "Au Mexique : la voiture, le portable."
+    },
+    {
+     "en": "En España: el coche, el móvil.",
+     "fr": "En Espagne : la voiture, le portable."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el celular / el móvil",
+     "fr": "le portable",
+     "pron": "sé-loular / mo-bil"
+    },
+    {
+     "en": "el carro / el coche",
+     "fr": "la voiture",
+     "pron": "karro / kotché"
+    },
+    {
+     "en": "la computadora / el ordenador",
+     "fr": "l'ordinateur",
+     "pron": "komm-pou-ta-dora"
+    },
+    {
+     "en": "el jugo / el zumo",
+     "fr": "le jus",
+     "pron": "rhougo / soumo"
+    },
+    {
+     "en": "ustedes",
+     "fr": "vous (pluriel)",
+     "pron": "ouss-tédéss"
+    },
+    {
+     "en": "vos",
+     "fr": "tu (Argentine)",
+     "pron": "boss"
+    },
+    {
+     "en": "¡Qué padre!",
+     "fr": "Génial ! (Mexique)",
+     "pron": "ké padré"
+    },
+    {
+     "en": "¡Qué guay!",
+     "fr": "Génial ! (Espagne)",
+     "pron": "ké gouaï"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Sabes cómo se dice « portable » en México?",
+     "fr": "Sais-tu comment on dit « portable » au Mexique ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Celular. Y en España se dice móvil.",
+     "fr": "Celular. Et en Espagne on dit móvil."
+    },
+    {
+     "qui": "prof",
+     "en": "¡Muy bien! ¿Y « vosotros » se usa en Colombia?",
+     "fr": "Très bien ! Et « vosotros » s'utilise en Colombie ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No, allí dicen « ustedes ».",
+     "fr": "Non, là-bas ils disent « ustedes »."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "En Amérique latine, « vous » (plusieurs amis) =",
+   "choix": [
+    "vosotros",
+    "ustedes",
+    "vos"
+   ],
+   "bonne": 1,
+   "explication": "ustedes."
+  },
+  {
+   "type": "qcm",
+   "question": "« vos tenés » est typique de…",
+   "choix": [
+    "l'Espagne",
+    "l'Argentine",
+    "Cuba"
+   ],
+   "bonne": 1,
+   "explication": "le voseo argentin."
+  },
+  {
+   "type": "ordre",
+   "en": "En México se dice celular",
+   "fr": "Au Mexique on dit celular"
+  },
+  {
+   "type": "traduire",
+   "fr": "Vous venez à la fête ? (Amérique latine)",
+   "reponses": [
+    "¿Ustedes vienen a la fiesta?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Mi carro está en el taller.",
+   "choix": [
+    "Ma voiture est au garage.",
+    "Mon chariot est au marché.",
+    "Ma voiture est neuve."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "El español se habla en muchos países.",
+   "fr": "L'espagnol se parle dans beaucoup de pays."
+  }
+ ]
+}

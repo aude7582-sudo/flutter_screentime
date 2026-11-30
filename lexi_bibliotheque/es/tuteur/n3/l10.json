@@ -1,0 +1,161 @@
+{
+ "id": "es-n3-l10",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 10,
+ "cecrl": "B1",
+ "titre": "Un correo formal",
+ "objectifs": [
+  "Écrire un e-mail formel",
+  "Utiliser le conditionnel de politesse"
+ ],
+ "resume": "Estimado señor: Le escribo para… Me gustaría saber… Atentamente.",
+ "devoir": "Écris un e-mail formel pour demander des informations sur un cours.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un e-mail formel : « Estimado señor / Estimada señora » → « Le escribo para… » → la demande au conditionnel (¿Podría…? Me gustaría…) → « Quedo a la espera de su respuesta. Atentamente ».",
+   "en": "Estimada señora: Le escribo para pedir información.",
+   "exemples": [
+    {
+     "en": "Me gustaría saber el precio del curso.",
+     "fr": "J'aimerais connaître le prix du cours."
+    },
+    {
+     "en": "Atentamente.",
+     "fr": "Cordialement."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "estimado / estimada",
+     "fr": "cher / chère (formel)",
+     "pron": "éss-ti-mado"
+    },
+    {
+     "en": "le escribo para",
+     "fr": "je vous écris pour",
+     "pron": "lé éss-kribo para"
+    },
+    {
+     "en": "la información",
+     "fr": "l'information",
+     "pron": "im-for-ma-sion"
+    },
+    {
+     "en": "la inscripción",
+     "fr": "l'inscription",
+     "pron": "inss-krip-sion"
+    },
+    {
+     "en": "quedo a la espera",
+     "fr": "dans l'attente",
+     "pron": "kédo a la éss-péra"
+    },
+    {
+     "en": "su respuesta",
+     "fr": "votre réponse",
+     "pron": "sou réss-pouéssta"
+    },
+    {
+     "en": "atentamente",
+     "fr": "cordialement",
+     "pron": "a-ténn-ta-ménnté"
+    },
+    {
+     "en": "adjunto",
+     "fr": "ci-joint",
+     "pron": "ad-rhounnto"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Cómo terminas un correo formal?",
+     "fr": "Comment termines-tu un e-mail formel ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Con « Quedo a la espera de su respuesta. Atentamente ».",
+     "fr": "Avec « Dans l'attente de votre réponse. Cordialement »."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y para pedir algo?",
+     "fr": "Et pour demander quelque chose ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Uso el condicional: « ¿Podría enviarme…? »",
+     "fr": "J'utilise le conditionnel : « Pourriez-vous m'envoyer… ? »"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Formule finale formelle :",
+   "choix": [
+    "Un abrazo",
+    "Atentamente",
+    "Besos"
+   ],
+   "bonne": 1,
+   "explication": "atentamente = cordialement."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je vous écris pour… » =",
+   "choix": [
+    "Te escribo para…",
+    "Le escribo para…",
+    "Les escribo por…"
+   ],
+   "bonne": 1,
+   "explication": "formel : le."
+  },
+  {
+   "type": "ordre",
+   "en": "Le escribo para pedir información",
+   "fr": "Je vous écris pour demander des informations"
+  },
+  {
+   "type": "traduire",
+   "fr": "Pourriez-vous m'envoyer le programme ?",
+   "reponses": [
+    "¿Podría enviarme el programa?",
+    "¿Me podría enviar el programa?"
+   ]
+  },
+  {
+   "type": "dictee",
+   "en": "Estimada señora: Le escribo para pedir información sobre el curso de español. Me gustaría saber el precio y el horario. Quedo a la espera de su respuesta. Atentamente.",
+   "fr": "Chère Madame : Je vous écris pour demander des informations sur le cours d'espagnol. J'aimerais connaître le prix et l'horaire. Dans l'attente de votre réponse. Cordialement.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Écris un e-mail formel à une école de langues en Espagne (80 à 100 mots).",
+   "consignes": [
+    "Commence par « Estimado señor / Estimada señora »",
+    "Présente-toi en une phrase",
+    "Explique pourquoi tu écris",
+    "Pose 2 questions au conditionnel",
+    "Termine par « Atentamente »"
+   ],
+   "mots": [
+    "Estimado",
+    "le escribo para",
+    "me gustaría",
+    "¿podría…?",
+    "atentamente"
+   ],
+   "modele": "Estimado señor: Me llamo Kevin Kouassi y soy estudiante en Abiyán, Costa de Marfil. Le escribo para pedir información sobre sus cursos de español de verano. Me gustaría saber cuánto cuesta el curso intensivo y si ofrecen alojamiento con familias. ¿Podría enviarme también las fechas de inscripción? Muchas gracias por su atención. Quedo a la espera de su respuesta. Atentamente, Kevin Kouassi."
+  }
+ ]
+}

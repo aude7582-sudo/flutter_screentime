@@ -1,0 +1,149 @@
+{
+ "id": "es-n5-l02",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 2,
+ "cecrl": "C1",
+ "titre": "Registros",
+ "objectifs": [
+  "Choisir le bon registre selon la situation"
+ ],
+ "resume": "Familiar: ¿Qué onda? / ¡Tío! — Formal: ¿Cómo se encuentra usted? — Culto: Cabe señalar que…",
+ "devoir": "Réécris un même message en 3 registres.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Un locuteur C1 adapte son espagnol : familier avec les amis (¡Qué guay!, tío), courant au quotidien, soutenu à l'écrit ou au travail (cabe destacar, en lo que respecta a, no cabe duda de que).",
+   "en": "Cabe señalar que la situación ha mejorado.",
+   "exemples": [
+    {
+     "en": "¡Qué pasada, tío!",
+     "fr": "Trop génial, mec ! (familier)"
+    },
+    {
+     "en": "En lo que respecta a su solicitud…",
+     "fr": "En ce qui concerne votre demande… (soutenu)"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "cabe señalar",
+     "fr": "il convient de signaler",
+     "pron": "kabé sé-gna-lar"
+    },
+    {
+     "en": "no cabe duda",
+     "fr": "il ne fait aucun doute",
+     "pron": "no kabé douda"
+    },
+    {
+     "en": "en lo que respecta a",
+     "fr": "en ce qui concerne",
+     "pron": "énn lo ké réss-pékta a"
+    },
+    {
+     "en": "asimismo",
+     "fr": "de même",
+     "pron": "a-si-mismo"
+    },
+    {
+     "en": "tío / tía",
+     "fr": "mec / meuf (Espagne)",
+     "pron": "tio"
+    },
+    {
+     "en": "mola",
+     "fr": "c'est cool",
+     "pron": "mola"
+    },
+    {
+     "en": "currar",
+     "fr": "bosser",
+     "pron": "kou-rrar"
+    },
+    {
+     "en": "la pasta",
+     "fr": "le fric",
+     "pron": "passta"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Cómo dirías « estoy cansado de trabajar » a un amigo?",
+     "fr": "Comment dirais-tu « je suis fatigué de travailler » à un ami ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "« Tío, estoy hecho polvo de tanto currar ».",
+     "fr": "« Mec, je suis crevé à force de bosser »."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y en un informe?",
+     "fr": "Et dans un rapport ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "« Cabe señalar que la carga de trabajo es excesiva ».",
+     "fr": "« Il convient de signaler que la charge de travail est excessive »."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Registre soutenu :",
+   "choix": [
+    "mola",
+    "no cabe duda de que",
+    "tío"
+   ],
+   "bonne": 1,
+   "explication": "expression soutenue."
+  },
+  {
+   "type": "qcm",
+   "question": "« currar » =",
+   "choix": [
+    "bosser",
+    "courir",
+    "cuisiner"
+   ],
+   "bonne": 0,
+   "explication": "familier : travailler."
+  },
+  {
+   "type": "ordre",
+   "en": "Cabe señalar que el proyecto ha sido un éxito",
+   "fr": "Il convient de signaler que le projet a été un succès"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il ne fait aucun doute que c'est important.",
+   "reponses": [
+    "No cabe duda de que es importante."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "En lo que respecta a su pregunta, le responderemos pronto.",
+   "choix": [
+    "En ce qui concerne votre question, nous vous répondrons bientôt.",
+    "Votre question est mauvaise.",
+    "Répondez vite."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "No cabe duda de que el esfuerzo vale la pena.",
+   "fr": "Il ne fait aucun doute que l'effort en vaut la peine."
+  }
+ ]
+}

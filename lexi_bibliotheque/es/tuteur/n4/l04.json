@@ -1,0 +1,150 @@
+{
+ "id": "es-n4-l04",
+ "langue": "es",
+ "niveau": 4,
+ "lecon": 4,
+ "cecrl": "B2",
+ "titre": "Dijo que…",
+ "objectifs": [
+  "Rapporter ce que quelqu'un a dit"
+ ],
+ "resume": "« Estoy cansado » → Dijo que estaba cansado. « Ven » → Me pidió que fuera.",
+ "devoir": "Rapporte une conversation de 5 répliques.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Au passé, les temps reculent : présent → imparfait, pretérito → plus-que-parfait, futur → conditionnel. Un ordre devient « pedir / decir que + subjonctif imparfait ».",
+   "en": "Dijo que vendría mañana.",
+   "exemples": [
+    {
+     "en": "« Tengo hambre » → Dijo que tenía hambre.",
+     "fr": "« J'ai faim » → Il a dit qu'il avait faim."
+    },
+    {
+     "en": "« Estudia » → Me dijo que estudiara.",
+     "fr": "« Étudie » → Il m'a dit d'étudier."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "decir",
+     "fr": "dire",
+     "pron": "dé-sir"
+    },
+    {
+     "en": "preguntar si",
+     "fr": "demander si",
+     "pron": "pré-gounn-tar si"
+    },
+    {
+     "en": "pedir que",
+     "fr": "demander de",
+     "pron": "pé-dir ké"
+    },
+    {
+     "en": "contestar",
+     "fr": "répondre",
+     "pron": "konn-téss-tar"
+    },
+    {
+     "en": "explicar",
+     "fr": "expliquer",
+     "pron": "éks-pli-kar"
+    },
+    {
+     "en": "prometer",
+     "fr": "promettre",
+     "pron": "pro-mé-tér"
+    },
+    {
+     "en": "añadir",
+     "fr": "ajouter",
+     "pron": "a-gna-dir"
+    },
+    {
+     "en": "según",
+     "fr": "selon",
+     "pron": "sé-goun"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué te dijo tu madre?",
+     "fr": "Que t'a dit ta mère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Me dijo que volvería tarde y me pidió que cocinara.",
+     "fr": "Elle m'a dit qu'elle rentrerait tard et m'a demandé de cuisiner."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y tu hermano?",
+     "fr": "Et ton frère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Me preguntó si había hecho los deberes.",
+     "fr": "Il m'a demandé si j'avais fait les devoirs."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Vendré » → Dijo que…",
+   "choix": [
+    "vendrá",
+    "vendría",
+    "viene"
+   ],
+   "bonne": 1,
+   "explication": "futur → conditionnel."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ayúdame » → Me pidió que lo…",
+   "choix": [
+    "ayudo",
+    "ayudara",
+    "ayudaré"
+   ],
+   "bonne": 1,
+   "explication": "ordre → subjonctif imparfait."
+  },
+  {
+   "type": "ordre",
+   "en": "Me preguntó si quería venir",
+   "fr": "Il m'a demandé si je voulais venir"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle a dit qu'elle était fatiguée.",
+   "reponses": [
+    "Dijo que estaba cansada.",
+    "Ella dijo que estaba cansada."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Prometió que llamaría.",
+   "choix": [
+    "Il a promis qu'il appellerait.",
+    "Il appelle maintenant.",
+    "Il n'a pas appelé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Mi profesora dijo que el examen sería fácil.",
+   "fr": "Ma professeure a dit que l'examen serait facile."
+  }
+ ]
+}

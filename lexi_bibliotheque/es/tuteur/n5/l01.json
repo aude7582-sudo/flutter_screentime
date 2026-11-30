@@ -1,0 +1,150 @@
+{
+ "id": "es-n5-l01",
+ "langue": "es",
+ "niveau": 5,
+ "lecon": 1,
+ "cecrl": "C1",
+ "titre": "Si lo hubiera sabido…",
+ "objectifs": [
+  "Exprimer un regret, une hypothèse dans le passé"
+ ],
+ "resume": "Si lo hubiera sabido, habría venido. ¡Ojalá hubiera estudiado más!",
+ "devoir": "Écris 5 regrets avec « Si hubiera… habría… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Hypothèse dans le passé : si + hubiera + participe, habría + participe. « Si hubiera estudiado, habría aprobado. » Avec « ojalá » : regret sur le passé.",
+   "en": "Si hubiera salido antes, no habría perdido el autobús.",
+   "exemples": [
+    {
+     "en": "Ojalá me lo hubieras dicho.",
+     "fr": "Si seulement tu me l'avais dit."
+    },
+    {
+     "en": "Habría preferido quedarme.",
+     "fr": "J'aurais préféré rester."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "hubiera sabido",
+     "fr": "j'avais su (subj.)",
+     "pron": "ou-biéra sa-bido"
+    },
+    {
+     "en": "habría venido",
+     "fr": "je serais venu",
+     "pron": "a-bria bé-nido"
+    },
+    {
+     "en": "arrepentirse",
+     "fr": "regretter",
+     "pron": "a-rré-pénn-tirsé"
+    },
+    {
+     "en": "la oportunidad",
+     "fr": "l'occasion",
+     "pron": "o-por-tou-ni-dad"
+    },
+    {
+     "en": "aprovechar",
+     "fr": "profiter de",
+     "pron": "a-pro-bé-tchar"
+    },
+    {
+     "en": "a tiempo",
+     "fr": "à temps",
+     "pron": "a tiémmpo"
+    },
+    {
+     "en": "de haberlo sabido",
+     "fr": "si je l'avais su",
+     "pron": "dé a-bérlo sa-bido"
+    },
+    {
+     "en": "lamentar",
+     "fr": "déplorer",
+     "pron": "la-ménn-tar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Te arrepientes de algo?",
+     "fr": "Regrettes-tu quelque chose ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Si hubiera aprendido español antes, habría aprovechado la beca para Madrid.",
+     "fr": "Si j'avais appris l'espagnol plus tôt, j'aurais profité de la bourse pour Madrid."
+    },
+    {
+     "qui": "prof",
+     "en": "Nunca es tarde. Habrá otras oportunidades.",
+     "fr": "Il n'est jamais trop tard. Il y aura d'autres occasions."
+    },
+    {
+     "qui": "eleve",
+     "en": "Tiene razón. ¡Ojalá me lo hubieran dicho antes!",
+     "fr": "Vous avez raison. Si seulement on me l'avait dit avant !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Si je l'avais su, je serais venu » =",
+   "choix": [
+    "Si lo habría sabido, hubiera venido.",
+    "Si lo hubiera sabido, habría venido.",
+    "Si lo sabía, venía."
+   ],
+   "bonne": 1,
+   "explication": "si + hubiera, habría."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'aurais préféré » =",
+   "choix": [
+    "habría preferido",
+    "hubiera preferir",
+    "he preferido"
+   ],
+   "bonne": 0,
+   "explication": "conditionnel passé."
+  },
+  {
+   "type": "ordre",
+   "en": "Si hubiera estudiado habría aprobado",
+   "fr": "Si j'avais étudié j'aurais réussi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si seulement tu me l'avais dit !",
+   "reponses": [
+    "¡Ojalá me lo hubieras dicho!",
+    "Ojalá me lo hubieras dicho."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "De haberlo sabido, no habría venido.",
+   "choix": [
+    "Si je l'avais su, je ne serais pas venu.",
+    "Je savais que tu viendrais.",
+    "Je viendrai demain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Si hubiera tenido tiempo, te habría llamado.",
+   "fr": "Si j'avais eu le temps, je t'aurais appelé."
+  }
+ ]
+}

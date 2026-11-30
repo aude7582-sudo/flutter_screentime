@@ -1,0 +1,152 @@
+{
+ "id": "es-n3-l02",
+ "langue": "es",
+ "niveau": 3,
+ "lecon": 2,
+ "cecrl": "B1",
+ "titre": "Me gustaría…",
+ "objectifs": [
+  "Exprimer un souhait",
+  "Demander poliment",
+  "Donner un conseil"
+ ],
+ "resume": "Me gustaría viajar. ¿Podrías ayudarme? Yo que tú, estudiaría más.",
+ "devoir": "Écris ce que tu ferais si tu avais une journée libre.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Conditionnel : infinitif + ía, ías, ía, íamos, ían. Mêmes radicaux irréguliers que le futur : tendría, haría, podría, saldría. On l'utilise pour la politesse (¿Podrías…?) et les conseils (Yo que tú… = à ta place…).",
+   "en": "Me gustaría visitar Madrid.",
+   "exemples": [
+    {
+     "en": "¿Podría hablar con el director?",
+     "fr": "Pourrais-je parler au directeur ?"
+    },
+    {
+     "en": "Yo que tú, descansaría.",
+     "fr": "À ta place, je me reposerais."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "me gustaría",
+     "fr": "j'aimerais",
+     "pron": "mé gous-ta-ria"
+    },
+    {
+     "en": "podría",
+     "fr": "je pourrais",
+     "pron": "po-dria"
+    },
+    {
+     "en": "debería",
+     "fr": "je devrais",
+     "pron": "dé-bé-ria"
+    },
+    {
+     "en": "yo que tú",
+     "fr": "à ta place",
+     "pron": "yo ké tou"
+    },
+    {
+     "en": "el consejo",
+     "fr": "le conseil",
+     "pron": "konn-sé-rho"
+    },
+    {
+     "en": "ayudar",
+     "fr": "aider",
+     "pron": "a-you-dar"
+    },
+    {
+     "en": "el deseo",
+     "fr": "le souhait",
+     "pron": "dé-séo"
+    },
+    {
+     "en": "encantar",
+     "fr": "adorer",
+     "pron": "énn-kann-tar"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "eleve",
+     "en": "Estoy cansado y tengo examen mañana.",
+     "fr": "Je suis fatigué et j'ai un examen demain."
+    },
+    {
+     "qui": "prof",
+     "en": "Yo que tú, dormiría temprano.",
+     "fr": "À ta place, je dormirais tôt."
+    },
+    {
+     "qui": "eleve",
+     "en": "¿Podrías explicarme el subjuntivo otra vez?",
+     "fr": "Pourrais-tu m'expliquer le subjonctif encore une fois ?"
+    },
+    {
+     "qui": "prof",
+     "en": "¡Claro! Me encantaría.",
+     "fr": "Bien sûr ! Avec grand plaisir."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je devrais » =",
+   "choix": [
+    "debería",
+    "deberé",
+    "debo"
+   ],
+   "bonne": 0,
+   "explication": "conditionnel -ía."
+  },
+  {
+   "type": "qcm",
+   "question": "« À ta place » =",
+   "choix": [
+    "Yo que tú",
+    "Tú que yo",
+    "En tu lugar de"
+   ],
+   "bonne": 0,
+   "explication": "expression : yo que tú."
+  },
+  {
+   "type": "ordre",
+   "en": "Me gustaría ser médico",
+   "fr": "J'aimerais être médecin"
+  },
+  {
+   "type": "traduire",
+   "fr": "Pourrais-tu m'aider ?",
+   "reponses": [
+    "¿Podrías ayudarme?",
+    "¿Me podrías ayudar?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Deberías beber más agua.",
+   "choix": [
+    "Tu devrais boire plus d'eau.",
+    "Tu bois beaucoup d'eau.",
+    "Tu as bu de l'eau."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Me gustaría conocer España algún día.",
+   "fr": "J'aimerais connaître l'Espagne un jour."
+  }
+ ]
+}
