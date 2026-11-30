@@ -1,0 +1,177 @@
+{
+ "id": "es-n1-l01",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 1,
+ "cecrl": "A1",
+ "titre": "¡Hola! Se présenter",
+ "objectifs": [
+  "Dire bonjour et au revoir",
+  "Dire son prénom et son âge"
+ ],
+ "resume": "¡Hola! = salut. Me llamo… = je m'appelle. Tengo 18 años = j'ai 18 ans. ¿Qué tal? → Bien, gracias.",
+ "devoir": "Présente-toi à voix haute en espagnol : ton prénom, ton âge et « ¡Mucho gusto! ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Bienvenue en espagnol ! Pour dire bonjour : « ¡Hola! ». Le matin on dit aussi « Buenos días », l'après-midi « Buenas tardes », le soir « Buenas noches ». Remarque : en espagnol, on met un point d'exclamation à l'envers au début : ¡Hola!",
+   "en": "¡Hola! Buenos días.",
+   "exemples": [
+    {
+     "en": "¡Hola!",
+     "fr": "Salut ! / Bonjour !"
+    },
+    {
+     "en": "Buenos días.",
+     "fr": "Bonjour (le matin)."
+    },
+    {
+     "en": "¡Adiós!",
+     "fr": "Au revoir !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "hola",
+     "fr": "salut, bonjour",
+     "pron": "o-la"
+    },
+    {
+     "en": "buenos días",
+     "fr": "bonjour (matin)",
+     "pron": "bouénoss dia-ss"
+    },
+    {
+     "en": "buenas noches",
+     "fr": "bonsoir, bonne nuit",
+     "pron": "bouénass notchéss"
+    },
+    {
+     "en": "adiós",
+     "fr": "au revoir",
+     "pron": "a-dioss"
+    },
+    {
+     "en": "me llamo",
+     "fr": "je m'appelle",
+     "pron": "mé yamo"
+    },
+    {
+     "en": "tengo",
+     "fr": "j'ai",
+     "pron": "tén-go"
+    },
+    {
+     "en": "años",
+     "fr": "ans",
+     "pron": "a-gnoss"
+    },
+    {
+     "en": "mucho gusto",
+     "fr": "enchanté",
+     "pron": "moutcho gousto"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour dire ton nom : « Me llamo Awa » (je m'appelle Awa). Pour l'âge, on utilise « tengo » (j'ai), comme en français : « Tengo dieciocho años ». Le « ll » se prononce presque comme « y ».",
+   "en": "Me llamo Awa. Tengo dieciocho años.",
+   "exemples": [
+    {
+     "en": "Me llamo Kevin.",
+     "fr": "Je m'appelle Kevin."
+    },
+    {
+     "en": "Tengo veinte años.",
+     "fr": "J'ai vingt ans."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¡Hola! Me llamo Kenza. ¿Cómo te llamas?",
+     "fr": "Salut ! Je m'appelle Kenza. Comment tu t'appelles ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "¡Hola! Me llamo Awa.",
+     "fr": "Salut ! Je m'appelle Awa."
+    },
+    {
+     "qui": "prof",
+     "en": "Mucho gusto, Awa. ¿Qué tal?",
+     "fr": "Enchantée, Awa. Comment ça va ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Bien, gracias. ¿Y tú?",
+     "fr": "Bien, merci. Et toi ?"
+    },
+    {
+     "qui": "prof",
+     "en": "Muy bien. ¡Hasta luego!",
+     "fr": "Très bien. À plus tard !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Comment dit-on « J'ai 18 ans » ?",
+   "choix": [
+    "Soy 18 años.",
+    "Tengo 18 años.",
+    "Estoy 18 años."
+   ],
+   "bonne": 1,
+   "explication": "Comme en français, on « a » son âge : tengo."
+  },
+  {
+   "type": "qcm",
+   "question": "« Buenas noches » s'utilise…",
+   "choix": [
+    "le matin",
+    "le soir",
+    "à midi"
+   ],
+   "bonne": 1,
+   "explication": "noches = la nuit, le soir."
+  },
+  {
+   "type": "ordre",
+   "en": "Me llamo Kevin y tengo veinte años",
+   "fr": "Je m'appelle Kevin et j'ai vingt ans"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bonjour, je m'appelle Malik.",
+   "reponses": [
+    "Hola, me llamo Malik.",
+    "¡Hola! Me llamo Malik.",
+    "Buenos días, me llamo Malik.",
+    "Hola, soy Malik."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "¡Mucho gusto!",
+   "choix": [
+    "Enchanté !",
+    "Au revoir !",
+    "Merci !"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "¡Hola! Me llamo … y tengo … años.",
+   "fr": "Salut ! Je m'appelle … et j'ai … ans."
+  }
+ ]
+}

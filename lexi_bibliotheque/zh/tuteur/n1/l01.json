@@ -1,0 +1,171 @@
+{
+ "id": "zh-n1-l01",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 1,
+ "cecrl": "A1",
+ "titre": "你好！Se présenter",
+ "objectifs": [
+  "Dire bonjour et au revoir",
+  "Dire son prénom"
+ ],
+ "resume": "你好 nǐ hǎo = bonjour. 我叫 Awa wǒ jiào Awa = je m'appelle Awa. 再见 zàijiàn = au revoir.",
+ "devoir": "Dis à voix haute : 你好！我叫 … 。认识你很高兴！",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Bienvenue en chinois ! Le chinois s'écrit avec des caractères. Sous chaque mot tu verras le pinyin (la prononciation en lettres). Le chinois a 4 tons : la voix monte, descend… écoute bien le prof ! Bonjour = 你好 (nǐ hǎo).",
+   "en": "你好！",
+   "exemples": [
+    {
+     "en": "你好！",
+     "fr": "Bonjour !"
+    },
+    {
+     "en": "再见！",
+     "fr": "Au revoir !"
+    },
+    {
+     "en": "谢谢！",
+     "fr": "Merci !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "你好",
+     "fr": "bonjour",
+     "pron": "nǐ hǎo"
+    },
+    {
+     "en": "再见",
+     "fr": "au revoir",
+     "pron": "zài jiàn"
+    },
+    {
+     "en": "谢谢",
+     "fr": "merci",
+     "pron": "xiè xie"
+    },
+    {
+     "en": "我",
+     "fr": "je, moi",
+     "pron": "wǒ"
+    },
+    {
+     "en": "你",
+     "fr": "tu, toi",
+     "pron": "nǐ"
+    },
+    {
+     "en": "叫",
+     "fr": "s'appeler",
+     "pron": "jiào"
+    },
+    {
+     "en": "什么",
+     "fr": "quoi",
+     "pron": "shén me"
+    },
+    {
+     "en": "名字",
+     "fr": "prénom, nom",
+     "pron": "míng zi"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour dire ton nom : 我叫 Awa (wǒ jiào Awa) = je m'appelle Awa. Pour demander : 你叫什么名字？(nǐ jiào shénme míngzi ?) = comment t'appelles-tu ? En chinois, le mot interrogatif reste à sa place, pas d'inversion.",
+   "en": "我叫 Awa。",
+   "exemples": [
+    {
+     "en": "你叫什么名字？",
+     "fr": "Comment t'appelles-tu ?"
+    },
+    {
+     "en": "我叫 Kevin。",
+     "fr": "Je m'appelle Kevin."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你好！我叫 Kenza。你叫什么名字？",
+     "fr": "Bonjour ! Je m'appelle Kenza. Comment t'appelles-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "你好！我叫 Awa。",
+     "fr": "Bonjour ! Je m'appelle Awa."
+    },
+    {
+     "qui": "prof",
+     "en": "认识你很高兴！",
+     "fr": "Ravie de te connaître !"
+    },
+    {
+     "qui": "eleve",
+     "en": "我也很高兴。再见！",
+     "fr": "Moi aussi. Au revoir !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 谢谢 » (xiè xie) veut dire…",
+   "choix": [
+    "bonjour",
+    "merci",
+    "au revoir"
+   ],
+   "bonne": 1,
+   "explication": "谢谢 = merci."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je m'appelle » se dit…",
+   "choix": [
+    "我是",
+    "我叫",
+    "你叫"
+   ],
+   "bonne": 1,
+   "explication": "我叫 wǒ jiào."
+  },
+  {
+   "type": "ordre",
+   "en": "我 叫 Kevin",
+   "fr": "Je m'appelle Kevin"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bonjour !",
+   "reponses": [
+    "你好",
+    "ni hao",
+    "nihao"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "再见！",
+   "choix": [
+    "Au revoir !",
+    "Merci !",
+    "Bonjour !"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "你好！我叫 Léxi。",
+   "fr": "Bonjour ! Je m'appelle Léxi."
+  }
+ ]
+}

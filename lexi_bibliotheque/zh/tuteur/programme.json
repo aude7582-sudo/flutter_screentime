@@ -1,0 +1,87 @@
+{
+ "langue": "zh",
+ "nom": "Mandarin",
+ "reference": "HSK 1 / CECRL A1",
+ "niveaux": [
+  {
+   "niveau": 1,
+   "nom": "Débutant",
+   "cecrl": "A1 (HSK 1)",
+   "profs": [
+    "kenza",
+    "kevin",
+    "lexi",
+    "koko"
+   ],
+   "langue_prof": "En français, avec chaque mot chinois, son pinyin et sa traduction.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "你好！Se présenter",
+     "grammaire": "我叫…, 我是…",
+     "theme": "salutations, prénom"
+    },
+    {
+     "n": 2,
+     "titre": "你是哪国人？",
+     "grammaire": "phrase avec 是, la question 吗",
+     "theme": "pays et nationalités"
+    },
+    {
+     "n": 3,
+     "titre": "我的家",
+     "grammaire": "的, 有 / 没有",
+     "theme": "la famille"
+    },
+    {
+     "n": 4,
+     "titre": "数字和时间",
+     "grammaire": "nombres, 几点？",
+     "theme": "l'heure, les jours"
+    },
+    {
+     "n": 5,
+     "titre": "我的一天",
+     "grammaire": "ordre : qui + quand + quoi",
+     "theme": "la routine"
+    },
+    {
+     "n": 6,
+     "titre": "工作和学习",
+     "grammaire": "en / 在 (lieu)",
+     "theme": "métiers"
+    },
+    {
+     "n": 7,
+     "titre": "在市场",
+     "grammaire": "多少钱？, 要",
+     "theme": "nourriture et prix"
+    },
+    {
+     "n": 8,
+     "titre": "我喜欢…",
+     "grammaire": "喜欢, 会",
+     "theme": "goûts et loisirs"
+    },
+    {
+     "n": 9,
+     "titre": "现在",
+     "grammaire": "在 + verbe (en train de)",
+     "theme": "ce qu'on fait maintenant"
+    },
+    {
+     "n": 10,
+     "titre": "昨天",
+     "grammaire": "了 (action finie)",
+     "theme": "raconter sa journée"
+    }
+   ]
+  }
+ ],
+ "placement": {
+  "regle": "Pour commencer au niveau N (N>1), il faut réussir l'examen du niveau N-1 (9/12).",
+  "fichiers": {
+   "2": "n1/examen.json"
+  }
+ }
+}

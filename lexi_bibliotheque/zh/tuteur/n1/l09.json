@@ -1,0 +1,166 @@
+{
+ "id": "zh-n1-l09",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 9,
+ "cecrl": "A1",
+ "titre": "现在",
+ "objectifs": [
+  "Dire ce qu'on fait maintenant",
+  "Utiliser 在 + verbe"
+ ],
+ "resume": "我在学习 = je suis en train d'étudier. 你在做什么？她在吃饭。",
+ "devoir": "Écris ce que font 4 personnes en ce moment : « 妈妈在… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour « être en train de » : 在 (zài) + verbe. 我在学习 = je suis en train d'étudier. Pas de terminaison, juste 在 !",
+   "en": "我在学习中文。",
+   "exemples": [
+    {
+     "en": "她在吃饭。",
+     "fr": "Elle est en train de manger."
+    },
+    {
+     "en": "我们在说话。",
+     "fr": "Nous sommes en train de parler."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "做",
+     "fr": "faire",
+     "pron": "zuò"
+    },
+    {
+     "en": "吃饭",
+     "fr": "manger (un repas)",
+     "pron": "chī fàn"
+    },
+    {
+     "en": "看电视",
+     "fr": "regarder la télé",
+     "pron": "kàn diàn shì"
+    },
+    {
+     "en": "说话",
+     "fr": "parler",
+     "pron": "shuō huà"
+    },
+    {
+     "en": "玩",
+     "fr": "jouer",
+     "pron": "wán"
+    },
+    {
+     "en": "睡觉",
+     "fr": "dormir",
+     "pron": "shuì jiào"
+    },
+    {
+     "en": "现在",
+     "fr": "maintenant",
+     "pron": "xiàn zài"
+    },
+    {
+     "en": "呢",
+     "fr": "et… ? (question)",
+     "pron": "ne"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« 你在做什么？» (nǐ zài zuò shénme ?) = qu'est-ce que tu fais ? Et pour renvoyer la question : 你呢？= et toi ?",
+   "en": "你在做什么？",
+   "exemples": [
+    {
+     "en": "我在看电视。",
+     "fr": "Je regarde la télé."
+    },
+    {
+     "en": "我弟弟在睡觉。",
+     "fr": "Mon petit frère dort."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你好！你在做什么？",
+     "fr": "Salut ! Qu'est-ce que tu fais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我在学习中文。",
+     "fr": "J'étudie le chinois."
+    },
+    {
+     "qui": "prof",
+     "en": "你妹妹呢？",
+     "fr": "Et ta petite sœur ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "她在玩。",
+     "fr": "Elle joue."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Elle est en train de manger » =",
+   "choix": [
+    "她在吃饭",
+    "她吃饭在",
+    "她是吃饭"
+   ],
+   "bonne": 0,
+   "explication": "在 + verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "« 你呢？» =",
+   "choix": [
+    "Et toi ?",
+    "Qui es-tu ?",
+    "Où es-tu ?"
+   ],
+   "bonne": 0,
+   "explication": "呢 renvoie la question."
+  },
+  {
+   "type": "ordre",
+   "en": "我 在 学习 中文",
+   "fr": "J'étudie le chinois (maintenant)"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je regarde la télé.",
+   "reponses": [
+    "我在看电视",
+    "wo zai kan dianshi"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "爸爸在工作。",
+   "choix": [
+    "Papa est en train de travailler.",
+    "Papa dort.",
+    "Papa est à la maison."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我在学习中文。",
+   "fr": "Je suis en train d'étudier le chinois."
+  }
+ ]
+}

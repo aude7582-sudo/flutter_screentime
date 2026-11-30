@@ -1,0 +1,170 @@
+{
+ "id": "es-n1-l03",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 3,
+ "cecrl": "A1",
+ "titre": "Mi familia",
+ "objectifs": [
+  "Présenter sa famille",
+  "Utiliser mi / tu / su et tener"
+ ],
+ "resume": "Mi padre, mi madre, mis hermanos. Tengo dos hermanas. ¿Tienes hermanos?",
+ "devoir": "Présente 5 personnes de ta famille : « Mi hermano se llama… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Possessifs : mi (mon / ma), tu (ton / ta), su (son / sa). Au pluriel : mis, tus, sus. « Mi madre, mis hermanos ».",
+   "en": "Mi madre se llama Fatou.",
+   "exemples": [
+    {
+     "en": "Mi padre es profesor.",
+     "fr": "Mon père est professeur."
+    },
+    {
+     "en": "Mis hermanos son pequeños.",
+     "fr": "Mes frères sont petits."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el padre",
+     "fr": "le père",
+     "pron": "él padré"
+    },
+    {
+     "en": "la madre",
+     "fr": "la mère",
+     "pron": "la madré"
+    },
+    {
+     "en": "el hermano",
+     "fr": "le frère",
+     "pron": "él èrmano"
+    },
+    {
+     "en": "la hermana",
+     "fr": "la sœur",
+     "pron": "la èrmana"
+    },
+    {
+     "en": "los abuelos",
+     "fr": "les grands-parents",
+     "pron": "loss abouéloss"
+    },
+    {
+     "en": "el tío",
+     "fr": "l'oncle",
+     "pron": "él ti-o"
+    },
+    {
+     "en": "la tía",
+     "fr": "la tante",
+     "pron": "la ti-a"
+    },
+    {
+     "en": "el hijo",
+     "fr": "le fils",
+     "pron": "él i-rho"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le verbe « tener » (avoir) : tengo, tienes, tiene, tenemos, tienen. « Tengo dos hermanas » = j'ai deux sœurs. Le « h » ne se prononce jamais en espagnol.",
+   "en": "Tengo dos hermanas.",
+   "exemples": [
+    {
+     "en": "¿Tienes hermanos?",
+     "fr": "As-tu des frères et sœurs ?"
+    },
+    {
+     "en": "Tenemos una familia grande.",
+     "fr": "Nous avons une grande famille."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Tienes hermanos?",
+     "fr": "As-tu des frères et sœurs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, tengo un hermano y dos hermanas.",
+     "fr": "Oui, j'ai un frère et deux sœurs."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Cómo se llama tu hermano?",
+     "fr": "Comment s'appelle ton frère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Se llama Yao. Tiene quince años.",
+     "fr": "Il s'appelle Yao. Il a quinze ans."
+    },
+    {
+     "qui": "prof",
+     "en": "¡Qué familia tan bonita!",
+     "fr": "Quelle belle famille !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ hermanos son altos. » (mes)",
+   "choix": [
+    "Mi",
+    "Mis",
+    "Tus"
+   ],
+   "bonne": 1,
+   "explication": "Pluriel : mis."
+  },
+  {
+   "type": "qcm",
+   "question": "La sœur de ton père est ta…",
+   "choix": [
+    "abuela",
+    "tía",
+    "hija"
+   ],
+   "bonne": 1,
+   "explication": "tía = tante."
+  },
+  {
+   "type": "ordre",
+   "en": "Mi madre se llama Aya",
+   "fr": "Ma mère s'appelle Aya"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai deux frères.",
+   "reponses": [
+    "Tengo dos hermanos."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Mis abuelos viven en el pueblo.",
+   "choix": [
+    "Mes grands-parents vivent au village.",
+    "Mes parents travaillent.",
+    "Mon oncle est en ville."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Tengo una familia grande.",
+   "fr": "J'ai une grande famille."
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "id": "zh-n1-l02",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 2,
+ "cecrl": "A1",
+ "titre": "你是哪国人？",
+ "objectifs": [
+  "Dire d'où on vient",
+  "Poser une question avec 吗"
+ ],
+ "resume": "我是科特迪瓦人 = je suis ivoirien(ne). 你是中国人吗？= es-tu chinois(e) ?",
+ "devoir": "Écris la nationalité de 3 personnes : « 她是法国人 ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour dire « je suis » + nationalité : 我是 (wǒ shì) + pays + 人 (rén, personne). 科特迪瓦 (Kētèdíwǎ) = Côte d'Ivoire. 我是科特迪瓦人 = je suis ivoirien(ne).",
+   "en": "我是科特迪瓦人。",
+   "exemples": [
+    {
+     "en": "他是中国人。",
+     "fr": "Il est chinois."
+    },
+    {
+     "en": "她是法国人。",
+     "fr": "Elle est française."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "是",
+     "fr": "être",
+     "pron": "shì"
+    },
+    {
+     "en": "人",
+     "fr": "personne",
+     "pron": "rén"
+    },
+    {
+     "en": "中国",
+     "fr": "Chine",
+     "pron": "Zhōng guó"
+    },
+    {
+     "en": "法国",
+     "fr": "France",
+     "pron": "Fǎ guó"
+    },
+    {
+     "en": "科特迪瓦",
+     "fr": "Côte d'Ivoire",
+     "pron": "Kē tè dí wǎ"
+    },
+    {
+     "en": "他",
+     "fr": "il",
+     "pron": "tā"
+    },
+    {
+     "en": "她",
+     "fr": "elle",
+     "pron": "tā"
+    },
+    {
+     "en": "吗",
+     "fr": "(question oui/non)",
+     "pron": "ma"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour poser une question oui/non, on ajoute simplement 吗 (ma) à la fin. 你是中国人吗？= Es-tu chinois ? Réponse : 是 (oui) ou 不是 (bù shì, non).",
+   "en": "你是中国人吗？",
+   "exemples": [
+    {
+     "en": "不是，我是科特迪瓦人。",
+     "fr": "Non, je suis ivoirien."
+    },
+    {
+     "en": "她是老师吗？",
+     "fr": "Est-elle professeure ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你是中国人吗？",
+     "fr": "Es-tu chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "不是，我是科特迪瓦人。",
+     "fr": "Non, je suis ivoirien."
+    },
+    {
+     "qui": "prof",
+     "en": "你会说中文吗？",
+     "fr": "Tu parles chinois ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "会一点儿！",
+     "fr": "Un petit peu !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Pour faire une question oui/non, on ajoute…",
+   "choix": [
+    "吗 à la fin",
+    "什么 au début",
+    "是 à la fin"
+   ],
+   "bonne": 0,
+   "explication": "吗 (ma) à la fin."
+  },
+  {
+   "type": "qcm",
+   "question": "« 不是 » veut dire…",
+   "choix": [
+    "oui",
+    "non (ce n'est pas)",
+    "merci"
+   ],
+   "bonne": 1,
+   "explication": "不 = négation."
+  },
+  {
+   "type": "ordre",
+   "en": "我 是 科特迪瓦 人",
+   "fr": "Je suis ivoirien(ne)"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il est chinois.",
+   "reponses": [
+    "他是中国人",
+    "ta shi zhongguo ren",
+    "ta shi zhongguoren"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "你是法国人吗？",
+   "choix": [
+    "Es-tu français ?",
+    "Comment t'appelles-tu ?",
+    "Où habites-tu ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我是科特迪瓦人。",
+   "fr": "Je suis ivoirien(ne)."
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "es-n1-l08",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 8,
+ "cecrl": "A1",
+ "titre": "Me gusta…",
+ "objectifs": [
+  "Dire ce qu'on aime",
+  "Dire ce qu'on peut faire"
+ ],
+ "resume": "Me gusta el fútbol. Me gustan los libros. No me gusta bailar. Puedo nadar.",
+ "devoir": "Écris 3 choses que tu aimes et 3 que tu n'aimes pas.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour dire « j'aime » : « Me gusta » + une chose ou un verbe, « Me gustan » + plusieurs choses. « No me gusta » = je n'aime pas.",
+   "en": "Me gusta el fútbol.",
+   "exemples": [
+    {
+     "en": "Me gusta bailar.",
+     "fr": "J'aime danser."
+    },
+    {
+     "en": "Me gustan las frutas.",
+     "fr": "J'aime les fruits."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el fútbol",
+     "fr": "le football",
+     "pron": "él fout-bol"
+    },
+    {
+     "en": "bailar",
+     "fr": "danser",
+     "pron": "baï-lar"
+    },
+    {
+     "en": "cantar",
+     "fr": "chanter",
+     "pron": "cann-tar"
+    },
+    {
+     "en": "nadar",
+     "fr": "nager",
+     "pron": "na-dar"
+    },
+    {
+     "en": "la música",
+     "fr": "la musique",
+     "pron": "la mou-sika"
+    },
+    {
+     "en": "leer",
+     "fr": "lire",
+     "pron": "lé-ér"
+    },
+    {
+     "en": "poder",
+     "fr": "pouvoir",
+     "pron": "po-dér"
+    },
+    {
+     "en": "mucho",
+     "fr": "beaucoup",
+     "pron": "moutcho"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« Poder » (pouvoir) : puedo, puedes, puede, podemos, pueden. « Puedo nadar » = je sais / je peux nager.",
+   "en": "Puedo nadar y bailar.",
+   "exemples": [
+    {
+     "en": "¿Puedes cantar?",
+     "fr": "Tu sais chanter ?"
+    },
+    {
+     "en": "No puedo venir hoy.",
+     "fr": "Je ne peux pas venir aujourd'hui."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué te gusta hacer?",
+     "fr": "Qu'aimes-tu faire ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Me gusta mucho bailar y escuchar música.",
+     "fr": "J'aime beaucoup danser et écouter de la musique."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Te gusta el fútbol?",
+     "fr": "Tu aimes le football ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, ¡y puedo jugar muy bien!",
+     "fr": "Oui, et je sais très bien jouer !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Me ___ los libros. »",
+   "choix": [
+    "gusta",
+    "gustan",
+    "gusto"
+   ],
+   "bonne": 1,
+   "explication": "Plusieurs choses → gustan."
+  },
+  {
+   "type": "qcm",
+   "question": "« Puedo nadar » =",
+   "choix": [
+    "Je sais nager",
+    "J'aime nager",
+    "Je nage maintenant"
+   ],
+   "bonne": 0,
+   "explication": "poder = pouvoir / savoir faire."
+  },
+  {
+   "type": "ordre",
+   "en": "Me gusta mucho la música",
+   "fr": "J'aime beaucoup la musique"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je n'aime pas danser.",
+   "reponses": [
+    "No me gusta bailar."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Me gustan los mangos.",
+   "choix": [
+    "J'aime les mangues.",
+    "Je n'aime pas les mangues.",
+    "Je mange des mangues."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Me gusta el fútbol y puedo nadar.",
+   "fr": "J'aime le football et je sais nager."
+  }
+ ]
+}

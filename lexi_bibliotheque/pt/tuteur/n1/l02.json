@@ -1,0 +1,165 @@
+{
+ "id": "pt-n1-l02",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 2,
+ "cecrl": "A1",
+ "titre": "De onde você é?",
+ "objectifs": [
+  "Dire d'où on vient",
+  "Utiliser le verbe ser"
+ ],
+ "resume": "Sou da Costa do Marfim. Sou marfinense. De onde você é?",
+ "devoir": "Écris d'où viennent 3 personnes de ta famille : « Minha mãe é de Bouaké ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le verbe « ser » (être) : eu sou, você é, ele / ela é, nós somos, eles são. Au Brésil, on dit « você » pour « tu ».",
+   "en": "Sou da Costa do Marfim.",
+   "exemples": [
+    {
+     "en": "Sou de Abidjan.",
+     "fr": "Je viens d'Abidjan."
+    },
+    {
+     "en": "Ela é do Senegal.",
+     "fr": "Elle vient du Sénégal."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a Costa do Marfim",
+     "fr": "la Côte d'Ivoire",
+     "pron": "a koshta dou marfin"
+    },
+    {
+     "en": "marfinense",
+     "fr": "ivoirien(ne)",
+     "pron": "marfi-nènnsi"
+    },
+    {
+     "en": "o Brasil",
+     "fr": "le Brésil",
+     "pron": "ou bra-ziou"
+    },
+    {
+     "en": "o país",
+     "fr": "le pays",
+     "pron": "ou pa-iss"
+    },
+    {
+     "en": "a cidade",
+     "fr": "la ville",
+     "pron": "a si-dadji"
+    },
+    {
+     "en": "de onde",
+     "fr": "d'où",
+     "pron": "dji onndji"
+    },
+    {
+     "en": "falar",
+     "fr": "parler",
+     "pron": "fa-lar"
+    },
+    {
+     "en": "francês",
+     "fr": "français",
+     "pron": "frann-sèss"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« de » + « a » = « da » (da Costa do Marfim), « de » + « o » = « do » (do Brasil). Les nationalités s'écrivent sans majuscule.",
+   "en": "Ele é do Brasil.",
+   "exemples": [
+    {
+     "en": "Sou da Costa do Marfim.",
+     "fr": "Je viens de Côte d'Ivoire."
+    },
+    {
+     "en": "Ela é brasileira.",
+     "fr": "Elle est brésilienne."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "De onde você é, Kevin?",
+     "fr": "D'où viens-tu, Kevin ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sou da Costa do Marfim, de Yamoussoukro.",
+     "fr": "Je viens de Côte d'Ivoire, de Yamoussoukro."
+    },
+    {
+     "qui": "prof",
+     "en": "Que legal! Você fala português?",
+     "fr": "Super ! Tu parles portugais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Falo um pouco. E falo francês!",
+     "fr": "Je parle un peu. Et je parle français !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Nós ___ de Abidjan. »",
+   "choix": [
+    "somos",
+    "são",
+    "é"
+   ],
+   "bonne": 0,
+   "explication": "nós → somos."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ele é ___ Brasil. »",
+   "choix": [
+    "da",
+    "do",
+    "de"
+   ],
+   "bonne": 1,
+   "explication": "de + o (o Brasil) = do."
+  },
+  {
+   "type": "ordre",
+   "en": "Sou da Costa do Marfim",
+   "fr": "Je viens de Côte d'Ivoire"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle vient du Sénégal.",
+   "reponses": [
+    "Ela é do Senegal."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "De onde você é?",
+   "choix": [
+    "D'où viens-tu ?",
+    "Quel âge as-tu ?",
+    "Ça va ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Sou da Costa do Marfim e falo francês.",
+   "fr": "Je viens de Côte d'Ivoire et je parle français."
+  }
+ ]
+}

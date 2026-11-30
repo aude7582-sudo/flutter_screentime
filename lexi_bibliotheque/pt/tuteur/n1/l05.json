@@ -1,0 +1,166 @@
+{
+ "id": "pt-n1-l05",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 5,
+ "cecrl": "A1",
+ "titre": "Meu dia",
+ "objectifs": [
+  "Raconter sa journée",
+  "Conjuguer les verbes en -ar"
+ ],
+ "resume": "falar : falo, fala, falamos, falam. Tomo café às sete. Estudo à tarde.",
+ "devoir": "Écris 5 phrases sur ta journée avec des verbes en -ar.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les verbes en -ar au présent : eu falo, você / ele fala, nós falamos, eles falam.",
+   "en": "Eu falo português.",
+   "exemples": [
+    {
+     "en": "Estudo à tarde.",
+     "fr": "J'étudie l'après-midi."
+    },
+    {
+     "en": "Trabalhamos muito.",
+     "fr": "Nous travaillons beaucoup."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "falar",
+     "fr": "parler",
+     "pron": "fa-lar"
+    },
+    {
+     "en": "estudar",
+     "fr": "étudier",
+     "pron": "ésh-tou-dar"
+    },
+    {
+     "en": "trabalhar",
+     "fr": "travailler",
+     "pron": "tra-ba-lhar"
+    },
+    {
+     "en": "tomar café",
+     "fr": "prendre le petit-déjeuner",
+     "pron": "to-mar ka-fè"
+    },
+    {
+     "en": "jantar",
+     "fr": "dîner",
+     "pron": "jann-tar"
+    },
+    {
+     "en": "escutar",
+     "fr": "écouter",
+     "pron": "éss-kou-tar"
+    },
+    {
+     "en": "de manhã",
+     "fr": "le matin",
+     "pron": "dji ma-gnan"
+    },
+    {
+     "en": "à noite",
+     "fr": "le soir",
+     "pron": "a noïtchi"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "On peut souvent enlever « eu » : « Falo » suffit pour « je parle ». Mais au Brésil on garde souvent « você » et « ele ».",
+   "en": "Tomo café às sete.",
+   "exemples": [
+    {
+     "en": "Janto com a minha família.",
+     "fr": "Je dîne avec ma famille."
+    },
+    {
+     "en": "Escuto música.",
+     "fr": "J'écoute de la musique."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "A que horas você toma café?",
+     "fr": "À quelle heure prends-tu le petit-déjeuner ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Tomo café às seis e meia.",
+     "fr": "Je prends le petit-déjeuner à six heures et demie."
+    },
+    {
+     "qui": "prof",
+     "en": "E você estuda à tarde?",
+     "fr": "Et tu étudies l'après-midi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sim, estudo e escuto música.",
+     "fr": "Oui, j'étudie et j'écoute de la musique."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Nós ___ português. »",
+   "choix": [
+    "falo",
+    "falamos",
+    "falam"
+   ],
+   "bonne": 1,
+   "explication": "nós → -amos."
+  },
+  {
+   "type": "qcm",
+   "question": "« Janto » veut dire…",
+   "choix": [
+    "je dîne",
+    "je dors",
+    "je joue"
+   ],
+   "bonne": 0,
+   "explication": "jantar = dîner."
+  },
+  {
+   "type": "ordre",
+   "en": "Estudo português à tarde",
+   "fr": "J'étudie le portugais l'après-midi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je travaille le matin.",
+   "reponses": [
+    "Trabalho de manhã.",
+    "Eu trabalho de manhã."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Escuto música à noite.",
+   "choix": [
+    "J'écoute de la musique le soir.",
+    "Je dors le soir.",
+    "Je travaille la nuit."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Falo um pouco de português.",
+   "fr": "Je parle un peu portugais."
+  }
+ ]
+}

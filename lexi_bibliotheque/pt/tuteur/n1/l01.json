@@ -1,0 +1,177 @@
+{
+ "id": "pt-n1-l01",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 1,
+ "cecrl": "A1",
+ "titre": "Olá! Se présenter",
+ "objectifs": [
+  "Dire bonjour et au revoir",
+  "Dire son prénom et son âge"
+ ],
+ "resume": "Olá! = salut. Meu nome é… = je m'appelle. Tenho 18 anos = j'ai 18 ans. Tudo bem? → Tudo bem!",
+ "devoir": "Présente-toi à voix haute en portugais : ton prénom, ton âge et « Prazer! ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Bienvenue en portugais du Brésil ! Pour dire bonjour : « Olá! » ou « Oi! » (plus familier). Le matin : « Bom dia », l'après-midi : « Boa tarde », le soir : « Boa noite ».",
+   "en": "Olá! Bom dia.",
+   "exemples": [
+    {
+     "en": "Oi!",
+     "fr": "Salut !"
+    },
+    {
+     "en": "Bom dia.",
+     "fr": "Bonjour (le matin)."
+    },
+    {
+     "en": "Tchau!",
+     "fr": "Salut ! (au revoir)"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "olá / oi",
+     "fr": "bonjour / salut",
+     "pron": "o-la / oï"
+    },
+    {
+     "en": "bom dia",
+     "fr": "bonjour (matin)",
+     "pron": "bon djia"
+    },
+    {
+     "en": "boa noite",
+     "fr": "bonsoir, bonne nuit",
+     "pron": "boa noïtchi"
+    },
+    {
+     "en": "tchau",
+     "fr": "au revoir, salut",
+     "pron": "tcha-ou"
+    },
+    {
+     "en": "meu nome é",
+     "fr": "je m'appelle",
+     "pron": "mé-ou nomi è"
+    },
+    {
+     "en": "tenho",
+     "fr": "j'ai",
+     "pron": "tè-gnou"
+    },
+    {
+     "en": "anos",
+     "fr": "ans",
+     "pron": "a-nouss"
+    },
+    {
+     "en": "prazer",
+     "fr": "enchanté",
+     "pron": "pra-zèr"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour ton nom : « Meu nome é Awa » ou « Eu sou a Awa ». Pour l'âge, on utilise « tenho » (j'ai), comme en français. Au Brésil, « de » et « te » se prononcent souvent « dji » et « tchi ».",
+   "en": "Meu nome é Awa. Tenho dezoito anos.",
+   "exemples": [
+    {
+     "en": "Meu nome é Kevin.",
+     "fr": "Je m'appelle Kevin."
+    },
+    {
+     "en": "Tenho vinte anos.",
+     "fr": "J'ai vingt ans."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Oi! Meu nome é Kenza. Qual é o seu nome?",
+     "fr": "Salut ! Je m'appelle Kenza. Comment t'appelles-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Oi! Meu nome é Awa.",
+     "fr": "Salut ! Je m'appelle Awa."
+    },
+    {
+     "qui": "prof",
+     "en": "Prazer, Awa! Tudo bem?",
+     "fr": "Enchantée, Awa ! Ça va ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Tudo bem, obrigada. E você?",
+     "fr": "Ça va, merci. Et toi ?"
+    },
+    {
+     "qui": "prof",
+     "en": "Tudo ótimo. Até logo!",
+     "fr": "Très bien. À plus tard !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Comment dit-on « J'ai 18 ans » ?",
+   "choix": [
+    "Sou 18 anos.",
+    "Tenho 18 anos.",
+    "Estou 18 anos."
+   ],
+   "bonne": 1,
+   "explication": "Comme en français, on « a » son âge : tenho."
+  },
+  {
+   "type": "qcm",
+   "question": "Une fille dit merci : …",
+   "choix": [
+    "obrigado",
+    "obrigada",
+    "obrigados"
+   ],
+   "bonne": 1,
+   "explication": "Une fille dit « obrigada », un garçon « obrigado »."
+  },
+  {
+   "type": "ordre",
+   "en": "Meu nome é Kevin e tenho vinte anos",
+   "fr": "Je m'appelle Kevin et j'ai vingt ans"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bonjour, je m'appelle Malik.",
+   "reponses": [
+    "Olá, meu nome é Malik.",
+    "Oi, meu nome é Malik.",
+    "Bom dia, meu nome é Malik.",
+    "Olá, eu sou o Malik."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Prazer!",
+   "choix": [
+    "Enchanté !",
+    "Au revoir !",
+    "Merci !"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Olá! Meu nome é … e tenho … anos.",
+   "fr": "Salut ! Je m'appelle … et j'ai … ans."
+  }
+ ]
+}

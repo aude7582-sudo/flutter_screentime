@@ -1,0 +1,166 @@
+{
+ "id": "zh-n1-l07",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 7,
+ "cecrl": "A1",
+ "titre": "在市场",
+ "objectifs": [
+  "Acheter au marché",
+  "Demander le prix"
+ ],
+ "resume": "多少钱？= combien ? 我要两个芒果 = je veux deux mangues. 太贵了！= trop cher !",
+ "devoir": "Écris 4 choses que tu veux acheter : « 我要… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour le prix : 多少钱？(duōshao qián ?) = combien ça coûte ? Pour acheter : 我要 (wǒ yào) = je veux. 我要两个芒果 = je veux deux mangues.",
+   "en": "这个多少钱？",
+   "exemples": [
+    {
+     "en": "我要米饭。",
+     "fr": "Je veux du riz."
+    },
+    {
+     "en": "太贵了！",
+     "fr": "C'est trop cher !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "多少钱",
+     "fr": "combien (prix)",
+     "pron": "duō shao qián"
+    },
+    {
+     "en": "要",
+     "fr": "vouloir",
+     "pron": "yào"
+    },
+    {
+     "en": "米饭",
+     "fr": "riz",
+     "pron": "mǐ fàn"
+    },
+    {
+     "en": "鱼",
+     "fr": "poisson",
+     "pron": "yú"
+    },
+    {
+     "en": "鸡",
+     "fr": "poulet",
+     "pron": "jī"
+    },
+    {
+     "en": "芒果",
+     "fr": "mangue",
+     "pron": "máng guǒ"
+    },
+    {
+     "en": "贵",
+     "fr": "cher",
+     "pron": "guì"
+    },
+    {
+     "en": "便宜",
+     "fr": "bon marché",
+     "pron": "pián yi"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« 太…了 » (tài… le) = trop… ! 太贵了 = trop cher ! Pour négocier : 便宜一点儿吧 (piányi yìdiǎnr ba) = un peu moins cher, s'il te plaît.",
+   "en": "太贵了！便宜一点儿吧。",
+   "exemples": [
+    {
+     "en": "鱼很便宜。",
+     "fr": "Le poisson est bon marché."
+    },
+    {
+     "en": "我不要鸡。",
+     "fr": "Je ne veux pas de poulet."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "你好！你要什么？",
+     "fr": "Bonjour ! Que voulez-vous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我要三个芒果。多少钱？",
+     "fr": "Je veux trois mangues. Combien ?"
+    },
+    {
+     "qui": "autre",
+     "en": "五百块。",
+     "fr": "Cinq cents."
+    },
+    {
+     "qui": "eleve",
+     "en": "好，谢谢！",
+     "fr": "D'accord, merci !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 多少钱？ » veut dire…",
+   "choix": [
+    "Combien ça coûte ?",
+    "Qu'est-ce que c'est ?",
+    "Tu veux quoi ?"
+   ],
+   "bonne": 0,
+   "explication": "钱 = argent."
+  },
+  {
+   "type": "qcm",
+   "question": "« 便宜 » =",
+   "choix": [
+    "cher",
+    "bon marché",
+    "bon"
+   ],
+   "bonne": 1,
+   "explication": "便宜 piányi."
+  },
+  {
+   "type": "ordre",
+   "en": "我 要 两个 芒果",
+   "fr": "Je veux deux mangues"
+  },
+  {
+   "type": "traduire",
+   "fr": "C'est trop cher !",
+   "reponses": [
+    "太贵了",
+    "tai gui le"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我要鱼和米饭。",
+   "choix": [
+    "Je veux du poisson et du riz.",
+    "Je n'aime pas le poisson.",
+    "Le riz est cher."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "这个多少钱？",
+   "fr": "Combien coûte ceci ?"
+  }
+ ]
+}

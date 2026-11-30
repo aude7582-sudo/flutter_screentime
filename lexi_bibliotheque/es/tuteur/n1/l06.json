@@ -1,0 +1,167 @@
+{
+ "id": "es-n1-l06",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 6,
+ "cecrl": "A1",
+ "titre": "Trabaja y estudia",
+ "objectifs": [
+  "Parler des métiers",
+  "Conjuguer les verbes en -er / -ir"
+ ],
+ "resume": "comer : como, comes, come. vivir : vivo, vives, vive. Mi madre es enfermera.",
+ "devoir": "Écris le métier de 3 personnes et où elles vivent.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Verbes en -er : comer → como, comes, come, comemos, coméis, comen. Verbes en -ir : vivir → vivo, vives, vive, vivimos, vivís, viven.",
+   "en": "Vivo en Abiyán y como arroz.",
+   "exemples": [
+    {
+     "en": "Ella vive en Bouaké.",
+     "fr": "Elle habite à Bouaké."
+    },
+    {
+     "en": "Comemos juntos.",
+     "fr": "Nous mangeons ensemble."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el médico",
+     "fr": "le médecin",
+     "pron": "él mé-diko"
+    },
+    {
+     "en": "la enfermera",
+     "fr": "l'infirmière",
+     "pron": "la énn-fér-méra"
+    },
+    {
+     "en": "el profesor",
+     "fr": "le professeur",
+     "pron": "él pro-féssor"
+    },
+    {
+     "en": "el comerciante",
+     "fr": "le commerçant",
+     "pron": "él co-mér-sianté"
+    },
+    {
+     "en": "el estudiante",
+     "fr": "l'étudiant",
+     "pron": "él éss-toudianté"
+    },
+    {
+     "en": "vivir",
+     "fr": "vivre, habiter",
+     "pron": "vi-vir"
+    },
+    {
+     "en": "comer",
+     "fr": "manger",
+     "pron": "co-mér"
+    },
+    {
+     "en": "leer",
+     "fr": "lire",
+     "pron": "lé-ér"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour un métier, pas d'article : « Mi madre es enfermera » (ma mère est infirmière), comme en français.",
+   "en": "Mi padre es médico.",
+   "exemples": [
+    {
+     "en": "Soy estudiante.",
+     "fr": "Je suis étudiant."
+    },
+    {
+     "en": "¿Qué haces?",
+     "fr": "Que fais-tu (comme métier) ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué hace tu madre?",
+     "fr": "Que fait ta mère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Es comerciante. Vende ropa en el mercado.",
+     "fr": "Elle est commerçante. Elle vend des vêtements au marché."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y tú?",
+     "fr": "Et toi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Soy estudiante. Leo mucho.",
+     "fr": "Je suis étudiant. Je lis beaucoup."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ellos ___ en Abiyán. »",
+   "choix": [
+    "vive",
+    "viven",
+    "vivimos"
+   ],
+   "bonne": 1,
+   "explication": "ellos → -en."
+  },
+  {
+   "type": "qcm",
+   "question": "« Mi tía es ___ . » (infirmière)",
+   "choix": [
+    "una enfermera",
+    "enfermera",
+    "la enfermera"
+   ],
+   "bonne": 1,
+   "explication": "Pas d'article avec un métier."
+  },
+  {
+   "type": "ordre",
+   "en": "Mi padre es profesor",
+   "fr": "Mon père est professeur"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'habite à Abidjan.",
+   "reponses": [
+    "Vivo en Abiyán.",
+    "Yo vivo en Abiyán.",
+    "Vivo en Abidjan."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ella lee un libro.",
+   "choix": [
+    "Elle lit un livre.",
+    "Elle mange du riz.",
+    "Elle vit à Paris."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Soy estudiante y vivo en Costa de Marfil.",
+   "fr": "Je suis étudiant et j'habite en Côte d'Ivoire."
+  }
+ ]
+}

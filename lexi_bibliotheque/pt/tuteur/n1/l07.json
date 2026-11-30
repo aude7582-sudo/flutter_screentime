@@ -1,0 +1,165 @@
+{
+ "id": "pt-n1-l07",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 7,
+ "cecrl": "A1",
+ "titre": "No mercado",
+ "objectifs": [
+  "Acheter au marché",
+  "Utiliser tem et quanto custa?"
+ ],
+ "resume": "Tem manga = il y a des mangues. Quanto custa? = combien ça coûte ? Quero um quilo de arroz.",
+ "devoir": "Écris une liste de courses de 6 produits en portugais.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Au Brésil, « tem » = il y a. « Tem manga e abacaxi. » Pour le prix : « Quanto custa? » (un objet) / « Quanto custam? » (plusieurs).",
+   "en": "Quanto custa o peixe?",
+   "exemples": [
+    {
+     "en": "Tem muitas frutas.",
+     "fr": "Il y a beaucoup de fruits."
+    },
+    {
+     "en": "Quanto custam os tomates?",
+     "fr": "Combien coûtent les tomates ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o arroz",
+     "fr": "le riz",
+     "pron": "ou a-rrôss"
+    },
+    {
+     "en": "o peixe",
+     "fr": "le poisson",
+     "pron": "ou pèi-shi"
+    },
+    {
+     "en": "o frango",
+     "fr": "le poulet",
+     "pron": "ou frann-gou"
+    },
+    {
+     "en": "a manga",
+     "fr": "la mangue",
+     "pron": "a mann-ga"
+    },
+    {
+     "en": "o abacaxi",
+     "fr": "l'ananas",
+     "pron": "ou a-ba-ka-shi"
+    },
+    {
+     "en": "o tomate",
+     "fr": "la tomate",
+     "pron": "ou to-ma-tchi"
+    },
+    {
+     "en": "quero",
+     "fr": "je veux",
+     "pron": "kè-rou"
+    },
+    {
+     "en": "barato / caro",
+     "fr": "bon marché / cher",
+     "pron": "ba-ratou / karou"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour commander poliment : « Quero… » (je veux) ou « Queria… » (je voudrais). « Por favor » = s'il vous plaît, « obrigado / obrigada » = merci.",
+   "en": "Quero um quilo de arroz, por favor.",
+   "exemples": [
+    {
+     "en": "Queria duas mangas.",
+     "fr": "Je voudrais deux mangues."
+    },
+    {
+     "en": "É muito caro.",
+     "fr": "C'est très cher."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Bom dia! O que você quer?",
+     "fr": "Bonjour ! Que voulez-vous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Quero três mangas, por favor. Quanto custam?",
+     "fr": "Je veux trois mangues, s'il vous plaît. Combien coûtent-elles ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Quinhentos francos.",
+     "fr": "Cinq cents francs."
+    },
+    {
+     "qui": "eleve",
+     "en": "Tá bom. Obrigada!",
+     "fr": "D'accord. Merci !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ manga no mercado. » (il y a)",
+   "choix": [
+    "É",
+    "Tem",
+    "Está"
+   ],
+   "bonne": 1,
+   "explication": "Il y a = tem (au Brésil)."
+  },
+  {
+   "type": "qcm",
+   "question": "« caro » veut dire…",
+   "choix": [
+    "cher",
+    "bon marché",
+    "beau"
+   ],
+   "bonne": 0,
+   "explication": "caro = cher."
+  },
+  {
+   "type": "ordre",
+   "en": "Quero um quilo de arroz por favor",
+   "fr": "Je veux un kilo de riz s'il vous plaît"
+  },
+  {
+   "type": "traduire",
+   "fr": "Combien coûte le poulet ?",
+   "reponses": [
+    "Quanto custa o frango?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Tem peixe e frango.",
+   "choix": [
+    "Il y a du poisson et du poulet.",
+    "Je n'aime pas le poisson.",
+    "Le poulet est cher."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Quanto custa, por favor?",
+   "fr": "Combien ça coûte, s'il vous plaît ?"
+  }
+ ]
+}

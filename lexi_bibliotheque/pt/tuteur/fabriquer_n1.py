@@ -1,0 +1,287 @@
+"""Tuteur Léxi — PORTUGAIS (du Brésil), niveau 1 (Débutant, A1).
+Les champs 'en' contiennent la phrase en portugais (format commun des leçons).
+Lance : python3 fabriquer_n1.py → programme.json, n1/l01…l10.json, n1/examen.json
+"""
+import json, os
+ICI = os.path.dirname(os.path.abspath(__file__))
+
+def E(fr, en='', ex=None):
+    d = {'type': 'explication', 'fr': fr, 'en': en}
+    if ex: d['exemples'] = [{'en': a, 'fr': b} for a, b in ex]
+    return d
+def V(*m): return {'type': 'vocabulaire', 'mots': [{'en': a, 'fr': b, 'pron': c} for a, b, c in m]}
+def D(*l): return {'type': 'dialogue', 'lignes': [{'qui': q, 'en': a, 'fr': b} for q, a, b in l]}
+def Q(q, c, b, e): return {'type': 'qcm', 'question': q, 'choix': c, 'bonne': b, 'explication': e}
+def O(en, fr): return {'type': 'ordre', 'en': en, 'fr': fr}
+def T(fr, *r): return {'type': 'traduire', 'fr': fr, 'reponses': list(r)}
+def R(en, fr): return {'type': 'repeter', 'en': en, 'fr': fr}
+def L(en, c, b): return {'type': 'ecoute', 'en': en, 'choix': c, 'bonne': b}
+
+TITRES = [
+ ('Olá! Se présenter', 'meu nome é, eu sou, tenho … anos', 'salutations, prénom, âge'),
+ ('De onde você é?', 'verbe ser, nationalités', 'pays et villes'),
+ ('Minha família', 'possessifs meu / minha, ter', 'la famille'),
+ ('Números e horas', 'nombres, Que horas são?', 'l\'heure, les jours'),
+ ('Meu dia', 'présent des verbes en -ar', 'la routine'),
+ ('Trabalho e estudo', 'verbes en -er / -ir', 'métiers'),
+ ('No mercado', 'tem, quanto custa?', 'nourriture et prix'),
+ ('Eu gosto de…', 'gostar de, poder', 'goûts et loisirs'),
+ ('Agora', 'estar + gérondif', 'ce qu\'on fait maintenant'),
+ ('Ontem', 'passé (pretérito perfeito)', 'raconter sa journée'),
+]
+
+PROGRAMME = {
+ 'langue': 'pt', 'nom': 'Portugais (Brésil)', 'reference': 'CECRL — QECR (Quadro Europeu Comum de Referência)',
+ 'niveaux': [
+  {'niveau': 1, 'nom': 'Débutant', 'cecrl': 'A1', 'profs': ['kenza', 'kevin', 'lexi', 'koko'],
+   'langue_prof': 'Surtout en français, avec les mots portugais expliqués un par un.',
+   'lecons': [{'n': i + 1, 'titre': t, 'grammaire': g, 'theme': th} for i, (t, g, th) in enumerate(TITRES)]},
+ ],
+ 'placement': {'regle': 'Pour commencer au niveau N (N>1), il faut réussir l\'examen du niveau N-1 (9/12).',
+               'fichiers': {'2': 'n1/examen.json'}},
+}
+
+LECONS = [
+ dict(objectifs=['Dire bonjour et au revoir', 'Dire son prénom et son âge'],
+  resume='Olá! = salut. Meu nome é… = je m\'appelle. Tenho 18 anos = j\'ai 18 ans. Tudo bem? → Tudo bem!',
+  devoir='Présente-toi à voix haute en portugais : ton prénom, ton âge et « Prazer! ».',
+  etapes=[
+   E('Bienvenue en portugais du Brésil ! Pour dire bonjour : « Olá! » ou « Oi! » (plus familier). Le matin : « Bom dia », l\'après-midi : « Boa tarde », le soir : « Boa noite ».',
+     'Olá! Bom dia.', [('Oi!', 'Salut !'), ('Bom dia.', 'Bonjour (le matin).'), ('Tchau!', 'Salut ! (au revoir)')]),
+   V(('olá / oi', 'bonjour / salut', 'o-la / oï'), ('bom dia', 'bonjour (matin)', 'bon djia'), ('boa noite', 'bonsoir, bonne nuit', 'boa noïtchi'),
+     ('tchau', 'au revoir, salut', 'tcha-ou'), ('meu nome é', 'je m\'appelle', 'mé-ou nomi è'), ('tenho', 'j\'ai', 'tè-gnou'), ('anos', 'ans', 'a-nouss'), ('prazer', 'enchanté', 'pra-zèr')),
+   E('Pour ton nom : « Meu nome é Awa » ou « Eu sou a Awa ». Pour l\'âge, on utilise « tenho » (j\'ai), comme en français. Au Brésil, « de » et « te » se prononcent souvent « dji » et « tchi ».',
+     'Meu nome é Awa. Tenho dezoito anos.', [('Meu nome é Kevin.', 'Je m\'appelle Kevin.'), ('Tenho vinte anos.', 'J\'ai vingt ans.')]),
+   D(('prof', 'Oi! Meu nome é Kenza. Qual é o seu nome?', 'Salut ! Je m\'appelle Kenza. Comment t\'appelles-tu ?'),
+     ('eleve', 'Oi! Meu nome é Awa.', 'Salut ! Je m\'appelle Awa.'),
+     ('prof', 'Prazer, Awa! Tudo bem?', 'Enchantée, Awa ! Ça va ?'),
+     ('eleve', 'Tudo bem, obrigada. E você?', 'Ça va, merci. Et toi ?'),
+     ('prof', 'Tudo ótimo. Até logo!', 'Très bien. À plus tard !')),
+   Q('Comment dit-on « J\'ai 18 ans » ?', ['Sou 18 anos.', 'Tenho 18 anos.', 'Estou 18 anos.'], 1, 'Comme en français, on « a » son âge : tenho.'),
+   Q('Une fille dit merci : …', ['obrigado', 'obrigada', 'obrigados'], 1, 'Une fille dit « obrigada », un garçon « obrigado ».'),
+   O('Meu nome é Kevin e tenho vinte anos', 'Je m\'appelle Kevin et j\'ai vingt ans'),
+   T('Bonjour, je m\'appelle Malik.', 'Olá, meu nome é Malik.', 'Oi, meu nome é Malik.', 'Bom dia, meu nome é Malik.', 'Olá, eu sou o Malik.'),
+   L('Prazer!', ['Enchanté !', 'Au revoir !', 'Merci !'], 0),
+   R('Olá! Meu nome é … e tenho … anos.', 'Salut ! Je m\'appelle … et j\'ai … ans.'),
+  ]),
+ dict(objectifs=['Dire d\'où on vient', 'Utiliser le verbe ser'],
+  resume='Sou da Costa do Marfim. Sou marfinense. De onde você é?',
+  devoir='Écris d\'où viennent 3 personnes de ta famille : « Minha mãe é de Bouaké ».',
+  etapes=[
+   E('Le verbe « ser » (être) : eu sou, você é, ele / ela é, nós somos, eles são. Au Brésil, on dit « você » pour « tu ».',
+     'Sou da Costa do Marfim.', [('Sou de Abidjan.', 'Je viens d\'Abidjan.'), ('Ela é do Senegal.', 'Elle vient du Sénégal.')]),
+   V(('a Costa do Marfim', 'la Côte d\'Ivoire', 'a koshta dou marfin'), ('marfinense', 'ivoirien(ne)', 'marfi-nènnsi'), ('o Brasil', 'le Brésil', 'ou bra-ziou'),
+     ('o país', 'le pays', 'ou pa-iss'), ('a cidade', 'la ville', 'a si-dadji'), ('de onde', 'd\'où', 'dji onndji'), ('falar', 'parler', 'fa-lar'), ('francês', 'français', 'frann-sèss')),
+   E('« de » + « a » = « da » (da Costa do Marfim), « de » + « o » = « do » (do Brasil). Les nationalités s\'écrivent sans majuscule.',
+     'Ele é do Brasil.', [('Sou da Costa do Marfim.', 'Je viens de Côte d\'Ivoire.'), ('Ela é brasileira.', 'Elle est brésilienne.')]),
+   D(('prof', 'De onde você é, Kevin?', 'D\'où viens-tu, Kevin ?'),
+     ('eleve', 'Sou da Costa do Marfim, de Yamoussoukro.', 'Je viens de Côte d\'Ivoire, de Yamoussoukro.'),
+     ('prof', 'Que legal! Você fala português?', 'Super ! Tu parles portugais ?'),
+     ('eleve', 'Falo um pouco. E falo francês!', 'Je parle un peu. Et je parle français !')),
+   Q('« Nós ___ de Abidjan. »', ['somos', 'são', 'é'], 0, 'nós → somos.'),
+   Q('« Ele é ___ Brasil. »', ['da', 'do', 'de'], 1, 'de + o (o Brasil) = do.'),
+   O('Sou da Costa do Marfim', 'Je viens de Côte d\'Ivoire'),
+   T('Elle vient du Sénégal.', 'Ela é do Senegal.'),
+   L('De onde você é?', ['D\'où viens-tu ?', 'Quel âge as-tu ?', 'Ça va ?'], 0),
+   R('Sou da Costa do Marfim e falo francês.', 'Je viens de Côte d\'Ivoire et je parle français.'),
+  ]),
+ dict(objectifs=['Présenter sa famille', 'Utiliser meu / minha et ter'],
+  resume='Meu pai, minha mãe, meus irmãos. Tenho duas irmãs. Você tem irmãos?',
+  devoir='Présente 5 personnes de ta famille : « Meu irmão se chama… ».',
+  etapes=[
+   E('Possessifs : meu (masculin), minha (féminin) ; au pluriel meus, minhas. « Meu pai, minha mãe ».',
+     'Minha mãe se chama Fatou.', [('Meu pai é professor.', 'Mon père est professeur.'), ('Meus irmãos são pequenos.', 'Mes frères sont petits.')]),
+   V(('o pai', 'le père', 'ou paï'), ('a mãe', 'la mère', 'a maïn'), ('o irmão', 'le frère', 'ou ir-maon'), ('a irmã', 'la sœur', 'a ir-man'),
+     ('os avós', 'les grands-parents', 'ouss a-voss'), ('o tio', 'l\'oncle', 'ou tchiou'), ('a tia', 'la tante', 'a tchia'), ('o filho', 'le fils', 'ou fi-lhou')),
+   E('Le verbe « ter » (avoir) : tenho, tem, temos, têm. « Tenho duas irmãs » = j\'ai deux sœurs. Le tilde (ã) rend le son nasal, comme « an ».',
+     'Tenho duas irmãs.', [('Você tem irmãos?', 'As-tu des frères et sœurs ?'), ('Temos uma família grande.', 'Nous avons une grande famille.')]),
+   D(('prof', 'Você tem irmãos?', 'As-tu des frères et sœurs ?'),
+     ('eleve', 'Tenho um irmão e duas irmãs.', 'J\'ai un frère et deux sœurs.'),
+     ('prof', 'Como se chama o seu irmão?', 'Comment s\'appelle ton frère ?'),
+     ('eleve', 'Ele se chama Yao. Tem quinze anos.', 'Il s\'appelle Yao. Il a quinze ans.')),
+   Q('« ___ mãe é enfermeira. »', ['Meu', 'Minha', 'Meus'], 1, 'mãe est féminin → minha.'),
+   Q('La sœur de ton père est ta…', ['avó', 'tia', 'filha'], 1, 'tia = tante.'),
+   O('Minha mãe se chama Aya', 'Ma mère s\'appelle Aya'),
+   T('J\'ai deux frères.', 'Tenho dois irmãos.', 'Eu tenho dois irmãos.'),
+   L('Meus avós moram na aldeia.', ['Mes grands-parents vivent au village.', 'Mes parents travaillent.', 'Mon oncle est en ville.'], 0),
+   R('Tenho uma família grande.', 'J\'ai une grande famille.'),
+  ]),
+ dict(objectifs=['Compter', 'Dire l\'heure et les jours'],
+  resume='um, dois, três… Que horas são? — São oito horas. Hoje é segunda-feira.',
+  devoir='Écris ton emploi du temps de demain avec les heures en portugais.',
+  etapes=[
+   E('Les nombres : um, dois, três, quatro, cinco, seis, sete, oito, nove, dez… vinte (20), trinta (30), cem (100).',
+     'um, dois, três', [('dez', 'dix'), ('vinte', 'vingt'), ('cem', 'cent')]),
+   V(('segunda-feira', 'lundi', 'ségounda fèra'), ('terça-feira', 'mardi', 'tèrssa fèra'), ('quarta-feira', 'mercredi', 'kouarta fèra'), ('quinta-feira', 'jeudi', 'kinnta fèra'),
+     ('sexta-feira', 'vendredi', 'sèshta fèra'), ('sábado', 'samedi', 'sa-ba-dou'), ('domingo', 'dimanche', 'do-minn-gou'), ('a hora', 'l\'heure', 'a ora')),
+   E('Pour l\'heure : « Que horas são? » → « É uma hora » (1 h), « São oito horas » (8 h), « São oito e meia » (8 h 30). Les jours de semaine se comptent : segunda (2e), terça (3e)…',
+     'São oito e meia.', [('É uma hora.', 'Il est une heure.'), ('Hoje é sexta-feira.', 'Aujourd\'hui c\'est vendredi.')]),
+   D(('prof', 'Que horas são?', 'Quelle heure est-il ?'),
+     ('eleve', 'São dez horas.', 'Il est dix heures.'),
+     ('prof', 'Que dia é hoje?', 'Quel jour sommes-nous ?'),
+     ('eleve', 'Hoje é quinta-feira.', 'Aujourd\'hui c\'est jeudi.')),
+   Q('« São oito e meia » =', ['8 h 30', '8 h 15', '9 h 30'], 0, 'e meia = et demie.'),
+   Q('« samedi » se dit…', ['domingo', 'sábado', 'sexta-feira'], 1, 'sábado = samedi.'),
+   O('Hoje é segunda-feira', 'Aujourd\'hui c\'est lundi'),
+   T('Il est neuf heures.', 'São nove horas.', 'São nove.'),
+   L('É uma e meia.', ['Il est une heure et demie.', 'Il est onze heures.', 'Il est midi.'], 0),
+   R('Que horas são? São oito horas.', 'Quelle heure est-il ? Il est huit heures.'),
+  ]),
+ dict(objectifs=['Raconter sa journée', 'Conjuguer les verbes en -ar'],
+  resume='falar : falo, fala, falamos, falam. Tomo café às sete. Estudo à tarde.',
+  devoir='Écris 5 phrases sur ta journée avec des verbes en -ar.',
+  etapes=[
+   E('Les verbes en -ar au présent : eu falo, você / ele fala, nós falamos, eles falam.',
+     'Eu falo português.', [('Estudo à tarde.', 'J\'étudie l\'après-midi.'), ('Trabalhamos muito.', 'Nous travaillons beaucoup.')]),
+   V(('falar', 'parler', 'fa-lar'), ('estudar', 'étudier', 'ésh-tou-dar'), ('trabalhar', 'travailler', 'tra-ba-lhar'), ('tomar café', 'prendre le petit-déjeuner', 'to-mar ka-fè'),
+     ('jantar', 'dîner', 'jann-tar'), ('escutar', 'écouter', 'éss-kou-tar'), ('de manhã', 'le matin', 'dji ma-gnan'), ('à noite', 'le soir', 'a noïtchi')),
+   E('On peut souvent enlever « eu » : « Falo » suffit pour « je parle ». Mais au Brésil on garde souvent « você » et « ele ».',
+     'Tomo café às sete.', [('Janto com a minha família.', 'Je dîne avec ma famille.'), ('Escuto música.', 'J\'écoute de la musique.')]),
+   D(('prof', 'A que horas você toma café?', 'À quelle heure prends-tu le petit-déjeuner ?'),
+     ('eleve', 'Tomo café às seis e meia.', 'Je prends le petit-déjeuner à six heures et demie.'),
+     ('prof', 'E você estuda à tarde?', 'Et tu étudies l\'après-midi ?'),
+     ('eleve', 'Sim, estudo e escuto música.', 'Oui, j\'étudie et j\'écoute de la musique.')),
+   Q('« Nós ___ português. »', ['falo', 'falamos', 'falam'], 1, 'nós → -amos.'),
+   Q('« Janto » veut dire…', ['je dîne', 'je dors', 'je joue'], 0, 'jantar = dîner.'),
+   O('Estudo português à tarde', 'J\'étudie le portugais l\'après-midi'),
+   T('Je travaille le matin.', 'Trabalho de manhã.', 'Eu trabalho de manhã.'),
+   L('Escuto música à noite.', ['J\'écoute de la musique le soir.', 'Je dors le soir.', 'Je travaille la nuit.'], 0),
+   R('Falo um pouco de português.', 'Je parle un peu portugais.'),
+  ]),
+ dict(objectifs=['Parler des métiers', 'Conjuguer les verbes en -er / -ir'],
+  resume='comer : como, come, comemos, comem. morar : moro em Abidjan. Minha mãe é enfermeira.',
+  devoir='Écris le métier de 3 personnes et où elles habitent.',
+  etapes=[
+   E('Verbes en -er : comer → como, come, comemos, comem. Verbes en -ir : abrir → abro, abre, abrimos, abrem. Pour « habiter » on dit « morar em ».',
+     'Moro em Abidjan e como arroz.', [('Ela mora em Bouaké.', 'Elle habite à Bouaké.'), ('Comemos juntos.', 'Nous mangeons ensemble.')]),
+   V(('o médico', 'le médecin', 'ou mè-djikou'), ('a enfermeira', 'l\'infirmière', 'a ïnn-fér-mèra'), ('o professor', 'le professeur', 'ou pro-fé-ssor'), ('o comerciante', 'le commerçant', 'ou ko-mér-siann-tchi'),
+     ('o estudante', 'l\'étudiant', 'ou ésh-tou-dann-tchi'), ('morar', 'habiter', 'mo-rar'), ('comer', 'manger', 'ko-mér'), ('ler', 'lire', 'lér')),
+   E('Pour un métier, pas d\'article : « Minha mãe é enfermeira ». Pour demander : « O que você faz? » (Que fais-tu ?).',
+     'Meu pai é médico.', [('Sou estudante.', 'Je suis étudiant.'), ('O que você faz?', 'Que fais-tu (comme métier) ?')]),
+   D(('prof', 'O que a sua mãe faz?', 'Que fait ta mère ?'),
+     ('eleve', 'Ela é comerciante. Vende roupa no mercado.', 'Elle est commerçante. Elle vend des vêtements au marché.'),
+     ('prof', 'E você?', 'Et toi ?'),
+     ('eleve', 'Sou estudante. Leio muito.', 'Je suis étudiant. Je lis beaucoup.')),
+   Q('« Eles ___ em Abidjan. »', ['mora', 'moram', 'moramos'], 1, 'eles → -am.'),
+   Q('« Minha tia é ___ . » (infirmière)', ['uma enfermeira', 'enfermeira', 'a enfermeira'], 1, 'Pas d\'article avec un métier.'),
+   O('Meu pai é professor', 'Mon père est professeur'),
+   T('J\'habite à Abidjan.', 'Moro em Abidjan.', 'Eu moro em Abidjan.'),
+   L('Ela lê um livro.', ['Elle lit un livre.', 'Elle mange du riz.', 'Elle habite à Paris.'], 0),
+   R('Sou estudante e moro na Costa do Marfim.', 'Je suis étudiant et j\'habite en Côte d\'Ivoire.'),
+  ]),
+ dict(objectifs=['Acheter au marché', 'Utiliser tem et quanto custa?'],
+  resume='Tem manga = il y a des mangues. Quanto custa? = combien ça coûte ? Quero um quilo de arroz.',
+  devoir='Écris une liste de courses de 6 produits en portugais.',
+  etapes=[
+   E('Au Brésil, « tem » = il y a. « Tem manga e abacaxi. » Pour le prix : « Quanto custa? » (un objet) / « Quanto custam? » (plusieurs).',
+     'Quanto custa o peixe?', [('Tem muitas frutas.', 'Il y a beaucoup de fruits.'), ('Quanto custam os tomates?', 'Combien coûtent les tomates ?')]),
+   V(('o arroz', 'le riz', 'ou a-rrôss'), ('o peixe', 'le poisson', 'ou pèi-shi'), ('o frango', 'le poulet', 'ou frann-gou'), ('a manga', 'la mangue', 'a mann-ga'),
+     ('o abacaxi', 'l\'ananas', 'ou a-ba-ka-shi'), ('o tomate', 'la tomate', 'ou to-ma-tchi'), ('quero', 'je veux', 'kè-rou'), ('barato / caro', 'bon marché / cher', 'ba-ratou / karou')),
+   E('Pour commander poliment : « Quero… » (je veux) ou « Queria… » (je voudrais). « Por favor » = s\'il vous plaît, « obrigado / obrigada » = merci.',
+     'Quero um quilo de arroz, por favor.', [('Queria duas mangas.', 'Je voudrais deux mangues.'), ('É muito caro.', 'C\'est très cher.')]),
+   D(('autre', 'Bom dia! O que você quer?', 'Bonjour ! Que voulez-vous ?'),
+     ('eleve', 'Quero três mangas, por favor. Quanto custam?', 'Je veux trois mangues, s\'il vous plaît. Combien coûtent-elles ?'),
+     ('autre', 'Quinhentos francos.', 'Cinq cents francs.'),
+     ('eleve', 'Tá bom. Obrigada!', 'D\'accord. Merci !')),
+   Q('« ___ manga no mercado. » (il y a)', ['É', 'Tem', 'Está'], 1, 'Il y a = tem (au Brésil).'),
+   Q('« caro » veut dire…', ['cher', 'bon marché', 'beau'], 0, 'caro = cher.'),
+   O('Quero um quilo de arroz por favor', 'Je veux un kilo de riz s\'il vous plaît'),
+   T('Combien coûte le poulet ?', 'Quanto custa o frango?'),
+   L('Tem peixe e frango.', ['Il y a du poisson et du poulet.', 'Je n\'aime pas le poisson.', 'Le poulet est cher.'], 0),
+   R('Quanto custa, por favor?', 'Combien ça coûte, s\'il vous plaît ?'),
+  ]),
+ dict(objectifs=['Dire ce qu\'on aime', 'Dire ce qu\'on peut faire'],
+  resume='Gosto de futebol. Não gosto de dançar. Posso nadar.',
+  devoir='Écris 3 choses que tu aimes et 3 que tu n\'aimes pas.',
+  etapes=[
+   E('Pour dire « j\'aime » : « Gosto de » + chose ou verbe. Attention au « de » : « Gosto de música ». de + o = do : « Gosto do Brasil ». « Não gosto de » = je n\'aime pas.',
+     'Gosto de futebol.', [('Gosto de dançar.', 'J\'aime danser.'), ('Gosto das frutas.', 'J\'aime les fruits.')]),
+   V(('o futebol', 'le football', 'ou fou-tchi-bôou'), ('dançar', 'danser', 'dann-ssar'), ('cantar', 'chanter', 'kann-tar'), ('nadar', 'nager', 'na-dar'),
+     ('a música', 'la musique', 'a mou-zika'), ('ler', 'lire', 'lér'), ('poder', 'pouvoir', 'po-dér'), ('muito', 'beaucoup', 'mouïn-tou')),
+   E('« Poder » (pouvoir) : posso, pode, podemos, podem. « Sei nadar » = je sais nager ; « Posso nadar » = je peux nager.',
+     'Posso nadar e dançar.', [('Você pode cantar?', 'Tu peux chanter ?'), ('Não posso vir hoje.', 'Je ne peux pas venir aujourd\'hui.')]),
+   D(('prof', 'Do que você gosta?', 'Qu\'est-ce que tu aimes ?'),
+     ('eleve', 'Gosto muito de dançar e de escutar música.', 'J\'aime beaucoup danser et écouter de la musique.'),
+     ('prof', 'Você gosta de futebol?', 'Tu aimes le football ?'),
+     ('eleve', 'Sim! E posso jogar hoje.', 'Oui ! Et je peux jouer aujourd\'hui.')),
+   Q('« Gosto ___ música. »', ['de', 'a', 'em'], 0, 'gostar DE.'),
+   Q('« Posso nadar » =', ['Je peux nager', 'J\'aime nager', 'Je nage maintenant'], 0, 'poder = pouvoir.'),
+   O('Gosto muito de música', 'J\'aime beaucoup la musique'),
+   T('Je n\'aime pas danser.', 'Não gosto de dançar.', 'Eu não gosto de dançar.'),
+   L('Gosto de manga.', ['J\'aime la mangue.', 'Je n\'aime pas la mangue.', 'Je mange une mangue.'], 0),
+   R('Gosto de futebol e posso nadar.', 'J\'aime le football et je peux nager.'),
+  ]),
+ dict(objectifs=['Dire ce qu\'on fait maintenant', 'Utiliser estar + gérondif'],
+  resume='Estou estudando = je suis en train d\'étudier. O que você está fazendo? Ela está comendo.',
+  devoir='Écris ce que font 4 personnes de ta famille en ce moment.',
+  etapes=[
+   E('Pour une action en cours : estar (estou, está, estamos, estão) + gérondif. Gérondif : on remplace -r par -ndo : falar → falando, comer → comendo, dormir → dormindo.',
+     'Estou estudando português.', [('Ela está comendo.', 'Elle est en train de manger.'), ('Estamos falando.', 'Nous sommes en train de parler.')]),
+   V(('agora', 'maintenant', 'a-go-ra'), ('estar', 'être (en train de)', 'ésh-tar'), ('falando', 'en train de parler', 'fa-lann-dou'), ('comendo', 'en train de manger', 'ko-mènn-dou'),
+     ('dormindo', 'en train de dormir', 'dor-minn-dou'), ('jogando', 'en train de jouer', 'jo-gann-dou'), ('fazendo', 'en train de faire', 'fa-zènn-dou'), ('assistindo', 'en train de regarder', 'a-sish-tchinn-dou')),
+   E('« O que você está fazendo? » = Qu\'est-ce que tu es en train de faire ?',
+     'O que você está fazendo?', [('Estou assistindo TV.', 'Je regarde la télé.'), ('Meu irmão está dormindo.', 'Mon frère dort.')]),
+   D(('prof', 'Oi! O que você está fazendo?', 'Salut ! Qu\'est-ce que tu fais ?'),
+     ('eleve', 'Estou estudando com a Léxi.', 'J\'étudie avec Léxi.'),
+     ('prof', 'E a sua irmã?', 'Et ta sœur ?'),
+     ('eleve', 'Ela está jogando no quintal.', 'Elle joue dans la cour.')),
+   Q('Le gérondif de « comer » est…', ['comando', 'comendo', 'comido'], 1, '-r → -ndo : comendo.'),
+   Q('« Nós ___ jogando. »', ['estamos', 'somos', 'estão'], 0, 'nós → estamos.'),
+   O('Estou estudando português agora', 'J\'étudie le portugais maintenant'),
+   T('Elle est en train de manger.', 'Ela está comendo.', 'Está comendo.'),
+   L('Meu pai está trabalhando.', ['Mon père est en train de travailler.', 'Mon père dort.', 'Mon père est malade.'], 0),
+   R('Estou aprendendo português.', 'Je suis en train d\'apprendre le portugais.'),
+  ]),
+ dict(objectifs=['Raconter sa journée d\'hier', 'Utiliser le passé (pretérito perfeito)'],
+  resume='Ontem falei com minha mãe. Comi arroz. Fui ao mercado.',
+  devoir='Raconte ta journée d\'hier en 5 phrases.',
+  etapes=[
+   E('Le passé des verbes en -ar : falei, falou, falamos, falaram. En -er : comi, comeu, comemos, comeram.',
+     'Ontem falei com a minha avó.', [('Comi arroz com peixe.', 'J\'ai mangé du riz avec du poisson.'), ('Ela estudou muito.', 'Elle a beaucoup étudié.')]),
+   V(('ontem', 'hier', 'onn-tèin'), ('ontem à noite', 'hier soir', 'onn-tèin a noïtchi'), ('falei', 'j\'ai parlé', 'fa-lèï'), ('comi', 'j\'ai mangé', 'ko-mi'),
+     ('fui', 'je suis allé', 'foui'), ('vi', 'j\'ai vu', 'vi'), ('a semana passada', 'la semaine dernière', 'a sé-mana pa-ssada'), ('depois', 'après', 'dé-poïss')),
+   E('Le verbe « ir » (aller) est irrégulier : fui, foi, fomos, foram. « Ontem fui ao mercado » = hier je suis allé au marché.',
+     'Ontem fui ao mercado.', [('Fomos à praia.', 'Nous sommes allés à la plage.'), ('Aonde você foi?', 'Où es-tu allé ?')]),
+   D(('prof', 'O que você fez ontem?', 'Qu\'as-tu fait hier ?'),
+     ('eleve', 'Fui ao mercado com a minha mãe.', 'Je suis allé au marché avec ma mère.'),
+     ('prof', 'E o que você comeu?', 'Et qu\'as-tu mangé ?'),
+     ('eleve', 'Comi attiéké com peixe. Muito gostoso!', 'J\'ai mangé de l\'attiéké avec du poisson. Très bon !')),
+   Q('« Ontem eu ___ com meu pai. » (parler)', ['falo', 'falei', 'falou'], 1, 'eu au passé : falei.'),
+   Q('« Fui » vient du verbe…', ['ir (aller)', 'comer', 'falar'], 0, 'ir → fui.'),
+   O('Ontem fui à escola', 'Hier je suis allé à l\'école'),
+   T('Hier j\'ai mangé du poulet.', 'Ontem comi frango.', 'Ontem eu comi frango.'),
+   L('Ontem à noite vi um filme.', ['Hier soir j\'ai vu un film.', 'Ce soir je vais au cinéma.', 'J\'aime les films.'], 0),
+   R('Ontem fui ao mercado e comi peixe.', 'Hier je suis allé au marché et j\'ai mangé du poisson.'),
+  ]),
+]
+
+EXAMEN = [
+ Q('« Je m\'appelle Awa » =', ['Sou chamo Awa.', 'Meu nome é Awa.', 'Tenho Awa.'], 1, 'meu nome é.'),
+ Q('« J\'ai 15 ans » =', ['Tenho 15 anos.', 'Sou 15 anos.', 'Estou 15 anos.'], 0, 'ter + anos.'),
+ Q('« Nós ___ de Abidjan. »', ['somos', 'são', 'é'], 0, 'nós → somos.'),
+ Q('« ___ mãe é professora. »', ['Meu', 'Minha', 'Meus'], 1, 'féminin → minha.'),
+ Q('« São oito e meia » =', ['8 h 30', '8 h 15', '9 h'], 0, 'e meia = et demie.'),
+ Q('« Eles ___ português. » (parler)', ['fala', 'falamos', 'falam'], 2, 'eles → -am.'),
+ Q('« Ela ___ em Bouaké. » (habiter)', ['mora', 'moro', 'moram'], 0, 'ela → mora.'),
+ Q('« ___ manga no mercado. » (il y a)', ['Tem', 'É', 'São'], 0, 'il y a = tem.'),
+ Q('« Gosto ___ futebol. »', ['de', 'do', 'da'], 1, 'de + o futebol = do.'),
+ Q('« Estou ___ . » (en train de manger)', ['comer', 'comendo', 'comido'], 1, 'gérondif : comendo.'),
+ Q('« Ontem eu ___ ao mercado. » (aller)', ['vou', 'fui', 'foi'], 1, 'ir au passé, eu : fui.'),
+ T('Je suis étudiant et j\'aime la musique.', 'Sou estudante e gosto de música.', 'Eu sou estudante e gosto de música.'),
+]
+
+
+def main():
+    json.dump(PROGRAMME, open(os.path.join(ICI, 'programme.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    d = os.path.join(ICI, 'n1')
+    os.makedirs(d, exist_ok=True)
+    for i, l in enumerate(LECONS, start=1):
+        doc = {'id': 'pt-n1-l%02d' % i, 'langue': 'pt', 'niveau': 1, 'lecon': i, 'cecrl': 'A1', 'titre': TITRES[i - 1][0], **l}
+        json.dump(doc, open(os.path.join(d, 'l%02d.json' % i), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump({'id': 'pt-n1-examen', 'langue': 'pt', 'niveau': 1, 'reussite': 9, 'etapes': EXAMEN},
+              open(os.path.join(d, 'examen.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(len(LECONS), 'leçons de portugais (niveau 1)')
+
+
+if __name__ == '__main__':
+    main()

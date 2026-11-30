@@ -1,0 +1,172 @@
+{
+ "id": "es-n1-l02",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 2,
+ "cecrl": "A1",
+ "titre": "¿De dónde eres?",
+ "objectifs": [
+  "Dire d'où on vient",
+  "Utiliser le verbe ser"
+ ],
+ "resume": "Soy de Costa de Marfil = je viens de Côte d'Ivoire. Soy marfileño / marfileña. ¿De dónde eres?",
+ "devoir": "Écris d'où viennent 3 personnes de ta famille : « Mi madre es de Bouaké ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le verbe « ser » (être) sert à dire qui on est et d'où on vient : yo soy, tú eres, él / ella es, nosotros somos, ellos son.",
+   "en": "Soy de Costa de Marfil.",
+   "exemples": [
+    {
+     "en": "Soy de Abiyán.",
+     "fr": "Je viens d'Abidjan."
+    },
+    {
+     "en": "Ella es de Senegal.",
+     "fr": "Elle vient du Sénégal."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "Costa de Marfil",
+     "fr": "Côte d'Ivoire",
+     "pron": "kossta dé marfil"
+    },
+    {
+     "en": "marfileño / marfileña",
+     "fr": "ivoirien / ivoirienne",
+     "pron": "marfilégno"
+    },
+    {
+     "en": "francés",
+     "fr": "français",
+     "pron": "frann-séss"
+    },
+    {
+     "en": "España",
+     "fr": "Espagne",
+     "pron": "éss-pagna"
+    },
+    {
+     "en": "el país",
+     "fr": "le pays",
+     "pron": "él pa-iss"
+    },
+    {
+     "en": "la ciudad",
+     "fr": "la ville",
+     "pron": "la sioudad"
+    },
+    {
+     "en": "de dónde",
+     "fr": "d'où",
+     "pron": "dé donndé"
+    },
+    {
+     "en": "ser",
+     "fr": "être",
+     "pron": "sèr"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Les nationalités changent au féminin : marfileño → marfileña, español → española. Elles s'écrivent SANS majuscule en espagnol.",
+   "en": "Soy marfileña.",
+   "exemples": [
+    {
+     "en": "Él es marfileño.",
+     "fr": "Il est ivoirien."
+    },
+    {
+     "en": "Ella es española.",
+     "fr": "Elle est espagnole."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿De dónde eres, Kevin?",
+     "fr": "D'où viens-tu, Kevin ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Soy de Costa de Marfil, de Yamusukro.",
+     "fr": "Je viens de Côte d'Ivoire, de Yamoussoukro."
+    },
+    {
+     "qui": "prof",
+     "en": "¡Qué bien! Yo soy de Abiyán.",
+     "fr": "Super ! Moi je viens d'Abidjan."
+    },
+    {
+     "qui": "eleve",
+     "en": "¿Hablas español?",
+     "fr": "Tu parles espagnol ?"
+    },
+    {
+     "qui": "prof",
+     "en": "Sí, un poco. ¡Y francés!",
+     "fr": "Oui, un peu. Et français !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Nosotros ___ de Abiyán. »",
+   "choix": [
+    "somos",
+    "son",
+    "eres"
+   ],
+   "bonne": 0,
+   "explication": "nosotros → somos."
+  },
+  {
+   "type": "qcm",
+   "question": "Une Ivoirienne dit : « Soy … »",
+   "choix": [
+    "marfileño",
+    "marfileña",
+    "Marfileña"
+   ],
+   "bonne": 1,
+   "explication": "Féminin en -a, et pas de majuscule."
+  },
+  {
+   "type": "ordre",
+   "en": "Soy de Costa de Marfil",
+   "fr": "Je viens de Côte d'Ivoire"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle vient du Sénégal.",
+   "reponses": [
+    "Ella es de Senegal.",
+    "Es de Senegal.",
+    "Ella es del Senegal."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "¿De dónde eres?",
+   "choix": [
+    "D'où viens-tu ?",
+    "Quel âge as-tu ?",
+    "Comment ça va ?"
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Soy de Costa de Marfil y hablo francés.",
+   "fr": "Je viens de Côte d'Ivoire et je parle français."
+  }
+ ]
+}

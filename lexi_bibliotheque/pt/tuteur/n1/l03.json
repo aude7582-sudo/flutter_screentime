@@ -1,0 +1,166 @@
+{
+ "id": "pt-n1-l03",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 3,
+ "cecrl": "A1",
+ "titre": "Minha família",
+ "objectifs": [
+  "Présenter sa famille",
+  "Utiliser meu / minha et ter"
+ ],
+ "resume": "Meu pai, minha mãe, meus irmãos. Tenho duas irmãs. Você tem irmãos?",
+ "devoir": "Présente 5 personnes de ta famille : « Meu irmão se chama… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Possessifs : meu (masculin), minha (féminin) ; au pluriel meus, minhas. « Meu pai, minha mãe ».",
+   "en": "Minha mãe se chama Fatou.",
+   "exemples": [
+    {
+     "en": "Meu pai é professor.",
+     "fr": "Mon père est professeur."
+    },
+    {
+     "en": "Meus irmãos são pequenos.",
+     "fr": "Mes frères sont petits."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o pai",
+     "fr": "le père",
+     "pron": "ou paï"
+    },
+    {
+     "en": "a mãe",
+     "fr": "la mère",
+     "pron": "a maïn"
+    },
+    {
+     "en": "o irmão",
+     "fr": "le frère",
+     "pron": "ou ir-maon"
+    },
+    {
+     "en": "a irmã",
+     "fr": "la sœur",
+     "pron": "a ir-man"
+    },
+    {
+     "en": "os avós",
+     "fr": "les grands-parents",
+     "pron": "ouss a-voss"
+    },
+    {
+     "en": "o tio",
+     "fr": "l'oncle",
+     "pron": "ou tchiou"
+    },
+    {
+     "en": "a tia",
+     "fr": "la tante",
+     "pron": "a tchia"
+    },
+    {
+     "en": "o filho",
+     "fr": "le fils",
+     "pron": "ou fi-lhou"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le verbe « ter » (avoir) : tenho, tem, temos, têm. « Tenho duas irmãs » = j'ai deux sœurs. Le tilde (ã) rend le son nasal, comme « an ».",
+   "en": "Tenho duas irmãs.",
+   "exemples": [
+    {
+     "en": "Você tem irmãos?",
+     "fr": "As-tu des frères et sœurs ?"
+    },
+    {
+     "en": "Temos uma família grande.",
+     "fr": "Nous avons une grande famille."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Você tem irmãos?",
+     "fr": "As-tu des frères et sœurs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Tenho um irmão e duas irmãs.",
+     "fr": "J'ai un frère et deux sœurs."
+    },
+    {
+     "qui": "prof",
+     "en": "Como se chama o seu irmão?",
+     "fr": "Comment s'appelle ton frère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Ele se chama Yao. Tem quinze anos.",
+     "fr": "Il s'appelle Yao. Il a quinze ans."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ mãe é enfermeira. »",
+   "choix": [
+    "Meu",
+    "Minha",
+    "Meus"
+   ],
+   "bonne": 1,
+   "explication": "mãe est féminin → minha."
+  },
+  {
+   "type": "qcm",
+   "question": "La sœur de ton père est ta…",
+   "choix": [
+    "avó",
+    "tia",
+    "filha"
+   ],
+   "bonne": 1,
+   "explication": "tia = tante."
+  },
+  {
+   "type": "ordre",
+   "en": "Minha mãe se chama Aya",
+   "fr": "Ma mère s'appelle Aya"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai deux frères.",
+   "reponses": [
+    "Tenho dois irmãos.",
+    "Eu tenho dois irmãos."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Meus avós moram na aldeia.",
+   "choix": [
+    "Mes grands-parents vivent au village.",
+    "Mes parents travaillent.",
+    "Mon oncle est en ville."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Tenho uma família grande.",
+   "fr": "J'ai une grande famille."
+  }
+ ]
+}

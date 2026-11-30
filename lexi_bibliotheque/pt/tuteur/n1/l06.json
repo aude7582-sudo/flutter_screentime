@@ -1,0 +1,166 @@
+{
+ "id": "pt-n1-l06",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 6,
+ "cecrl": "A1",
+ "titre": "Trabalho e estudo",
+ "objectifs": [
+  "Parler des métiers",
+  "Conjuguer les verbes en -er / -ir"
+ ],
+ "resume": "comer : como, come, comemos, comem. morar : moro em Abidjan. Minha mãe é enfermeira.",
+ "devoir": "Écris le métier de 3 personnes et où elles habitent.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Verbes en -er : comer → como, come, comemos, comem. Verbes en -ir : abrir → abro, abre, abrimos, abrem. Pour « habiter » on dit « morar em ».",
+   "en": "Moro em Abidjan e como arroz.",
+   "exemples": [
+    {
+     "en": "Ela mora em Bouaké.",
+     "fr": "Elle habite à Bouaké."
+    },
+    {
+     "en": "Comemos juntos.",
+     "fr": "Nous mangeons ensemble."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o médico",
+     "fr": "le médecin",
+     "pron": "ou mè-djikou"
+    },
+    {
+     "en": "a enfermeira",
+     "fr": "l'infirmière",
+     "pron": "a ïnn-fér-mèra"
+    },
+    {
+     "en": "o professor",
+     "fr": "le professeur",
+     "pron": "ou pro-fé-ssor"
+    },
+    {
+     "en": "o comerciante",
+     "fr": "le commerçant",
+     "pron": "ou ko-mér-siann-tchi"
+    },
+    {
+     "en": "o estudante",
+     "fr": "l'étudiant",
+     "pron": "ou ésh-tou-dann-tchi"
+    },
+    {
+     "en": "morar",
+     "fr": "habiter",
+     "pron": "mo-rar"
+    },
+    {
+     "en": "comer",
+     "fr": "manger",
+     "pron": "ko-mér"
+    },
+    {
+     "en": "ler",
+     "fr": "lire",
+     "pron": "lér"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour un métier, pas d'article : « Minha mãe é enfermeira ». Pour demander : « O que você faz? » (Que fais-tu ?).",
+   "en": "Meu pai é médico.",
+   "exemples": [
+    {
+     "en": "Sou estudante.",
+     "fr": "Je suis étudiant."
+    },
+    {
+     "en": "O que você faz?",
+     "fr": "Que fais-tu (comme métier) ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que a sua mãe faz?",
+     "fr": "Que fait ta mère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Ela é comerciante. Vende roupa no mercado.",
+     "fr": "Elle est commerçante. Elle vend des vêtements au marché."
+    },
+    {
+     "qui": "prof",
+     "en": "E você?",
+     "fr": "Et toi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sou estudante. Leio muito.",
+     "fr": "Je suis étudiant. Je lis beaucoup."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Eles ___ em Abidjan. »",
+   "choix": [
+    "mora",
+    "moram",
+    "moramos"
+   ],
+   "bonne": 1,
+   "explication": "eles → -am."
+  },
+  {
+   "type": "qcm",
+   "question": "« Minha tia é ___ . » (infirmière)",
+   "choix": [
+    "uma enfermeira",
+    "enfermeira",
+    "a enfermeira"
+   ],
+   "bonne": 1,
+   "explication": "Pas d'article avec un métier."
+  },
+  {
+   "type": "ordre",
+   "en": "Meu pai é professor",
+   "fr": "Mon père est professeur"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'habite à Abidjan.",
+   "reponses": [
+    "Moro em Abidjan.",
+    "Eu moro em Abidjan."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ela lê um livro.",
+   "choix": [
+    "Elle lit un livre.",
+    "Elle mange du riz.",
+    "Elle habite à Paris."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Sou estudante e moro na Costa do Marfim.",
+   "fr": "Je suis étudiant et j'habite en Côte d'Ivoire."
+  }
+ ]
+}

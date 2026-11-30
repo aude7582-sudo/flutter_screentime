@@ -1,0 +1,166 @@
+{
+ "id": "zh-n1-l06",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 6,
+ "cecrl": "A1",
+ "titre": "工作和学习",
+ "objectifs": [
+  "Parler des métiers",
+  "Dire où on habite avec 在"
+ ],
+ "resume": "我妈妈是医生。我住在阿比让 = j'habite à Abidjan. 你做什么工作？",
+ "devoir": "Écris le métier de 3 personnes et où elles habitent.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Métier : 是 + métier. 我妈妈是医生 = ma mère est médecin. Pour demander : 你做什么工作？(nǐ zuò shénme gōngzuò ?) = quel est ton travail ?",
+   "en": "我爸爸是老师。",
+   "exemples": [
+    {
+     "en": "我是学生。",
+     "fr": "Je suis élève / étudiant."
+    },
+    {
+     "en": "她是医生。",
+     "fr": "Elle est médecin."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "老师",
+     "fr": "professeur",
+     "pron": "lǎo shī"
+    },
+    {
+     "en": "医生",
+     "fr": "médecin",
+     "pron": "yī shēng"
+    },
+    {
+     "en": "学生",
+     "fr": "élève, étudiant",
+     "pron": "xué sheng"
+    },
+    {
+     "en": "住",
+     "fr": "habiter",
+     "pron": "zhù"
+    },
+    {
+     "en": "在",
+     "fr": "à, dans (lieu)",
+     "pron": "zài"
+    },
+    {
+     "en": "阿比让",
+     "fr": "Abidjan",
+     "pron": "Ā bǐ ràng"
+    },
+    {
+     "en": "学校",
+     "fr": "école",
+     "pron": "xué xiào"
+    },
+    {
+     "en": "医院",
+     "fr": "hôpital",
+     "pron": "yī yuàn"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour le lieu : 在 (zài) + lieu, placé AVANT le verbe. 他在医院工作 = il travaille à l'hôpital. Mais « habiter » : 我住在阿比让.",
+   "en": "我住在阿比让。",
+   "exemples": [
+    {
+     "en": "她在学校工作。",
+     "fr": "Elle travaille à l'école."
+    },
+    {
+     "en": "你住在哪儿？",
+     "fr": "Où habites-tu ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你妈妈做什么工作？",
+     "fr": "Que fait ta mère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "她是医生，在医院工作。",
+     "fr": "Elle est médecin, elle travaille à l'hôpital."
+    },
+    {
+     "qui": "prof",
+     "en": "你呢？",
+     "fr": "Et toi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我是学生。我住在阿比让。",
+     "fr": "Je suis étudiant. J'habite à Abidjan."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 老师 » =",
+   "choix": [
+    "professeur",
+    "médecin",
+    "élève"
+   ],
+   "bonne": 0,
+   "explication": "老师 lǎoshī."
+  },
+  {
+   "type": "qcm",
+   "question": "« Il travaille à l'hôpital » =",
+   "choix": [
+    "他工作在医院",
+    "他在医院工作",
+    "在他医院工作"
+   ],
+   "bonne": 1,
+   "explication": "在 + lieu avant le verbe."
+  },
+  {
+   "type": "ordre",
+   "en": "我 住 在 阿比让",
+   "fr": "J'habite à Abidjan"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis élève.",
+   "reponses": [
+    "我是学生",
+    "wo shi xuesheng"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "她在学校工作。",
+   "choix": [
+    "Elle travaille à l'école.",
+    "Elle est malade.",
+    "Elle habite à Abidjan."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我是学生。我住在阿比让。",
+   "fr": "Je suis étudiant. J'habite à Abidjan."
+  }
+ ]
+}

@@ -358,6 +358,10 @@ class _LxTuteurState extends State<_LxTuteur> {
 
   bool get _bloque => _acces < 0;
 
+  // Le prof parle français aux niveaux 1-2, et toujours hors anglais
+  // (ses phrases d'accueil n'existent qu'en français et en anglais).
+  bool get _parleFr => _niveau <= 2 || widget.langue != 'en';
+
   // ---------------- Programme de l'école (Côte d'Ivoire, 6e → Tle) --------
   static const _classes = ['6e', '5e', '4e', '3e', '2nde', '1ère', 'Tle'];
   String _classe = '6e';
@@ -543,10 +547,10 @@ class _LxTuteurState extends State<_LxTuteur> {
       _tts.stop();
       setState(() => _ecran = 'pro');
       _dire(
-          _niveau <= 2
+          _parleFr
               ? 'Bravo ! Pour continuer à apprendre avec moi, passe à Léxi Pro.'
               : 'Well done! To keep learning with me, upgrade to Léxi Pro.',
-          francais: _niveau <= 2);
+          francais: _parleFr);
       return;
     }
     final d = await _lire('n' + _niveau.toString() + '/l' +
@@ -593,7 +597,7 @@ class _LxTuteurState extends State<_LxTuteur> {
     if (e['type'] == 'explication') {
       final fr = (e['fr'] ?? '').toString();
       final en = (e['en'] ?? '').toString();
-      if ((_niveau <= 2 || _ecran == 'leconEcole') && fr.isNotEmpty) {
+      if ((_parleFr || _ecran == 'leconEcole') && fr.isNotEmpty) {
         _dire(fr, francais: true);
       } else if (en.isNotEmpty) {
         _dire(en);
@@ -644,7 +648,7 @@ class _LxTuteurState extends State<_LxTuteur> {
       } catch (_) {}
       setState(() => _ecran = 'fin');
       final suite = _prochaineLecon;
-      final fr = _niveau <= 2;
+      final fr = _parleFr;
       _dire(
           suite != null
               ? (fr
@@ -765,7 +769,7 @@ class _LxTuteurState extends State<_LxTuteur> {
             '! You finished all 10 lessons. Shall we take the final exam? Are you ready?';
       }
     }
-    final francais = _niveau <= 2;
+    final francais = _parleFr;
     return francais ? [fr, en, true] : [en, fr, false];
   }
 
@@ -975,7 +979,7 @@ class _LxTuteurState extends State<_LxTuteur> {
   /// Bulle du prof : son texte, 🔊 pour réécouter, « TRADUIS » pour la
   /// traduction.
   Widget _bulle(_LxtCouleurs c, String texte, {String? sous}) {
-    final francais = _niveau <= 2 && widget.langue != 'fr';
+    final francais = _parleFr;
     final aTraduire = sous != null && sous.isNotEmpty && sous != texte;
     return Container(
       width: double.infinity,
@@ -1058,18 +1062,28 @@ class _LxTuteurState extends State<_LxTuteur> {
       Color(0xFF8B5CF6),
       Color(0xFFE11D48),
     ];
+    // Niveaux déjà écrits pour cette langue (les autres arrivent bientôt)
+    final prets = ((_programme?['niveaux'] as List?) ?? [])
+        .where((x) => ((x as Map)['lecons'] as List? ?? []).isNotEmpty)
+        .length;
     Widget carre(int i) {
       final n = i + 1;
+      final bientot = _programme != null && n > prets;
       final ouvert = n <= _max || n == 1;
       final enCours = _max > 0 && n == _niveau;
-      final etiquette = enCours
-          ? 'En cours'
-          : ouvert
-              ? (_max == 0 ? 'On commence' : 'Ouvert')
-              : 'Petit test 📝';
+      final etiquette = bientot
+          ? 'Bientôt ⏳'
+          : enCours
+              ? 'En cours'
+              : ouvert
+                  ? (_max == 0 ? 'On commence' : 'Ouvert')
+                  : 'Petit test 📝';
       return GestureDetector(
         onTap: () async {
-          if (ouvert) {
+          if (bientot) {
+            ScaffoldMessenger.of(context).showSnackBar(const SnackBar(
+                content: Text('Ce niveau arrive bientôt dans cette langue !')));
+          } else if (ouvert) {
             _niveau = n;
             if (_max < 1) _max = 1;
             await _sauver();
@@ -1436,7 +1450,7 @@ class _LxTuteurState extends State<_LxTuteur> {
     final lecons = (infos['lecons'] as List?) ?? [];
     final p = _profActuel;
     final t = _texteScene();
-    final fr = _niveau <= 2;
+    final fr = _parleFr;
     final sombre = _LxtCouleurs().s;
     List<Widget> reponses;
     if (_dialogue == 0) {
@@ -1670,7 +1684,7 @@ class _LxTuteurState extends State<_LxTuteur> {
           // « Passons à la leçon 2, tu es prêt(e) ? » → Oui : on enchaîne.
           Builder(builder: (_) {
             final l = _prochaineLecon;
-            final fr = _niveau <= 2;
+            final fr = _parleFr;
             final question = l != null
                 ? (fr
                     ? 'Passons à la leçon numéro ' + l.toString() + '. Tu es prêt(e) ?'
@@ -1924,11 +1938,15 @@ class _LxtEtapeState extends State<_LxtEtape> {
 
   // % de mots de la phrase attendue retrouvés dans ce que l'élève a dit.
   int _noteDiction(String attendu, List<String> props) {
-    final a = _norm(attendu).split(' ').where((m) => m.isNotEmpty).toList();
+    // En chinois il n'y a pas d'espaces : on compte caractère par caractère.
+    List<String> mots(String x) => RegExp(r'[\u4e00-\u9fff]').hasMatch(x)
+        ? _norm(x).replaceAll(' ', '').split('')
+        : _norm(x).split(' ');
+    final a = mots(attendu).where((m) => m.isNotEmpty).toList();
     if (a.isEmpty) return 0;
     var mieux = 0;
     for (final p in props) {
-      final reste = _norm(p).split(' ').toList();
+      final reste = mots(p).toList();
       var n = 0;
       for (final m in a) {
         final k = reste.indexOf(m);
@@ -1997,10 +2015,23 @@ class _LxtEtapeState extends State<_LxtEtape> {
     if (props != null) widget.dire(ok ? 'Good!' : 'Try again: ' + mot);
   }
 
+  // Compare sans tenir compte des accents ni de la ponctuation ;
+  // garde les caractères chinois (sinon la réponse serait vide).
+  static const _lxtAccents = {
+    'á': 'a', 'à': 'a', 'â': 'a', 'ã': 'a', 'ä': 'a', 'é': 'e', 'è': 'e',
+    'ê': 'e', 'ë': 'e', 'í': 'i', 'ì': 'i', 'î': 'i', 'ï': 'i', 'ó': 'o',
+    'ò': 'o', 'ô': 'o', 'õ': 'o', 'ö': 'o', 'ú': 'u', 'ù': 'u', 'û': 'u',
+    'ü': 'u', 'ñ': 'n', 'ç': 'c', 'ā': 'a', 'ǎ': 'a', 'ē': 'e', 'ě': 'e',
+    'ī': 'i', 'ǐ': 'i', 'ō': 'o', 'ǒ': 'o', 'ū': 'u', 'ǔ': 'u', 'ǖ': 'u',
+    'ǘ': 'u', 'ǚ': 'u', 'ǜ': 'u',
+  };
   String _norm(String s) => s
       .toLowerCase()
       .replaceAll('’', "'")
-      .replaceAll(RegExp(r"[^a-z0-9' ]"), '')
+      .split('')
+      .map((ch) => _lxtAccents[ch] ?? ch)
+      .join()
+      .replaceAll(RegExp(r"[^a-z0-9' \u4e00-\u9fff]"), '')
       .replaceAll(RegExp(r'\s+'), ' ')
       .trim();
 

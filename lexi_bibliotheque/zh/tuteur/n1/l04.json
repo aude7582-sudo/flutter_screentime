@@ -1,0 +1,172 @@
+{
+ "id": "zh-n1-l04",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 4,
+ "cecrl": "A1",
+ "titre": "数字和时间",
+ "objectifs": [
+  "Compter jusqu'à 99",
+  "Dire l'heure et les jours"
+ ],
+ "resume": "一 二 三… 现在几点？— 八点。今天星期一。",
+ "devoir": "Écris l'heure de 3 moments de ta journée : « 七点 ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les nombres : 一 yī, 二 èr, 三 sān, 四 sì, 五 wǔ, 六 liù, 七 qī, 八 bā, 九 jiǔ, 十 shí. Ensuite c'est logique : 十一 = 11, 二十 = 20, 二十五 = 25.",
+   "en": "一 二 三",
+   "exemples": [
+    {
+     "en": "十",
+     "fr": "dix"
+    },
+    {
+     "en": "二十",
+     "fr": "vingt"
+    },
+    {
+     "en": "九十九",
+     "fr": "quatre-vingt-dix-neuf"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "点",
+     "fr": "heure (pour l'heure)",
+     "pron": "diǎn"
+    },
+    {
+     "en": "半",
+     "fr": "demi",
+     "pron": "bàn"
+    },
+    {
+     "en": "现在",
+     "fr": "maintenant",
+     "pron": "xiàn zài"
+    },
+    {
+     "en": "今天",
+     "fr": "aujourd'hui",
+     "pron": "jīn tiān"
+    },
+    {
+     "en": "星期一",
+     "fr": "lundi",
+     "pron": "xīng qī yī"
+    },
+    {
+     "en": "星期五",
+     "fr": "vendredi",
+     "pron": "xīng qī wǔ"
+    },
+    {
+     "en": "星期天",
+     "fr": "dimanche",
+     "pron": "xīng qī tiān"
+    },
+    {
+     "en": "几",
+     "fr": "combien (petit nombre)",
+     "pron": "jǐ"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "L'heure : 现在几点？(xiànzài jǐ diǎn ?) = quelle heure est-il ? → 八点 (8 h), 八点半 (8 h 30). Les jours : 星期 + numéro ! 星期一 = lundi (jour 1), 星期二 = mardi… sauf dimanche : 星期天.",
+   "en": "现在八点半。",
+   "exemples": [
+    {
+     "en": "今天星期五。",
+     "fr": "Aujourd'hui c'est vendredi."
+    },
+    {
+     "en": "现在几点？",
+     "fr": "Quelle heure est-il ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "现在几点？",
+     "fr": "Quelle heure est-il ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "现在十点。",
+     "fr": "Il est dix heures."
+    },
+    {
+     "qui": "prof",
+     "en": "今天星期几？",
+     "fr": "Quel jour sommes-nous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "今天星期四。",
+     "fr": "Aujourd'hui c'est jeudi."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« 八点半 » =",
+   "choix": [
+    "8 h 30",
+    "8 h 15",
+    "9 h 30"
+   ],
+   "bonne": 0,
+   "explication": "半 = et demie."
+  },
+  {
+   "type": "qcm",
+   "question": "« Mercredi » (jour 3) se dit…",
+   "choix": [
+    "星期三",
+    "星期天",
+    "星期五"
+   ],
+   "bonne": 0,
+   "explication": "星期 + 三."
+  },
+  {
+   "type": "ordre",
+   "en": "今天 星期一",
+   "fr": "Aujourd'hui c'est lundi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il est neuf heures.",
+   "reponses": [
+    "九点",
+    "现在九点",
+    "jiu dian",
+    "xianzai jiu dian"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "现在一点半。",
+   "choix": [
+    "Il est une heure et demie.",
+    "Il est onze heures.",
+    "Il est midi."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "现在几点？现在八点。",
+   "fr": "Quelle heure est-il ? Il est huit heures."
+  }
+ ]
+}

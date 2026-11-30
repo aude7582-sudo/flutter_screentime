@@ -1,0 +1,87 @@
+{
+ "langue": "es",
+ "nom": "Espagnol",
+ "reference": "CECRL — Plan curricular del Instituto Cervantes",
+ "niveaux": [
+  {
+   "niveau": 1,
+   "nom": "Débutant",
+   "cecrl": "A1",
+   "profs": [
+    "kenza",
+    "kevin",
+    "lexi",
+    "koko"
+   ],
+   "langue_prof": "Surtout en français, avec les mots espagnols expliqués un par un.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "¡Hola! Se présenter",
+     "grammaire": "me llamo, soy, tengo … años",
+     "theme": "salutations, prénom, âge"
+    },
+    {
+     "n": 2,
+     "titre": "¿De dónde eres?",
+     "grammaire": "verbe ser, nationalités",
+     "theme": "pays et villes"
+    },
+    {
+     "n": 3,
+     "titre": "Mi familia",
+     "grammaire": "possessifs mi / tu / su, tener",
+     "theme": "la famille"
+    },
+    {
+     "n": 4,
+     "titre": "Números y horas",
+     "grammaire": "nombres 1-100, ¿Qué hora es?",
+     "theme": "l'heure, les jours"
+    },
+    {
+     "n": 5,
+     "titre": "Mi día",
+     "grammaire": "présent des verbes en -ar",
+     "theme": "la routine"
+    },
+    {
+     "n": 6,
+     "titre": "Trabaja y estudia",
+     "grammaire": "verbes en -er / -ir",
+     "theme": "métiers et études"
+    },
+    {
+     "n": 7,
+     "titre": "En el mercado",
+     "grammaire": "hay, ¿cuánto cuesta?",
+     "theme": "nourriture et prix"
+    },
+    {
+     "n": 8,
+     "titre": "Me gusta…",
+     "grammaire": "gustar, poder",
+     "theme": "goûts et loisirs"
+    },
+    {
+     "n": 9,
+     "titre": "Ahora mismo",
+     "grammaire": "estar + gérondif",
+     "theme": "ce qu'on fait maintenant"
+    },
+    {
+     "n": 10,
+     "titre": "Ayer",
+     "grammaire": "passé simple (pretérito) de base",
+     "theme": "raconter sa journée"
+    }
+   ]
+  }
+ ],
+ "placement": {
+  "regle": "Pour commencer au niveau N (N>1), il faut réussir l'examen du niveau N-1 (9/12).",
+  "fichiers": {
+   "2": "n1/examen.json"
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": "pt-n1-l10",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 10,
+ "cecrl": "A1",
+ "titre": "Ontem",
+ "objectifs": [
+  "Raconter sa journée d'hier",
+  "Utiliser le passé (pretérito perfeito)"
+ ],
+ "resume": "Ontem falei com minha mãe. Comi arroz. Fui ao mercado.",
+ "devoir": "Raconte ta journée d'hier en 5 phrases.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le passé des verbes en -ar : falei, falou, falamos, falaram. En -er : comi, comeu, comemos, comeram.",
+   "en": "Ontem falei com a minha avó.",
+   "exemples": [
+    {
+     "en": "Comi arroz com peixe.",
+     "fr": "J'ai mangé du riz avec du poisson."
+    },
+    {
+     "en": "Ela estudou muito.",
+     "fr": "Elle a beaucoup étudié."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "ontem",
+     "fr": "hier",
+     "pron": "onn-tèin"
+    },
+    {
+     "en": "ontem à noite",
+     "fr": "hier soir",
+     "pron": "onn-tèin a noïtchi"
+    },
+    {
+     "en": "falei",
+     "fr": "j'ai parlé",
+     "pron": "fa-lèï"
+    },
+    {
+     "en": "comi",
+     "fr": "j'ai mangé",
+     "pron": "ko-mi"
+    },
+    {
+     "en": "fui",
+     "fr": "je suis allé",
+     "pron": "foui"
+    },
+    {
+     "en": "vi",
+     "fr": "j'ai vu",
+     "pron": "vi"
+    },
+    {
+     "en": "a semana passada",
+     "fr": "la semaine dernière",
+     "pron": "a sé-mana pa-ssada"
+    },
+    {
+     "en": "depois",
+     "fr": "après",
+     "pron": "dé-poïss"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le verbe « ir » (aller) est irrégulier : fui, foi, fomos, foram. « Ontem fui ao mercado » = hier je suis allé au marché.",
+   "en": "Ontem fui ao mercado.",
+   "exemples": [
+    {
+     "en": "Fomos à praia.",
+     "fr": "Nous sommes allés à la plage."
+    },
+    {
+     "en": "Aonde você foi?",
+     "fr": "Où es-tu allé ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "O que você fez ontem?",
+     "fr": "Qu'as-tu fait hier ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Fui ao mercado com a minha mãe.",
+     "fr": "Je suis allé au marché avec ma mère."
+    },
+    {
+     "qui": "prof",
+     "en": "E o que você comeu?",
+     "fr": "Et qu'as-tu mangé ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Comi attiéké com peixe. Muito gostoso!",
+     "fr": "J'ai mangé de l'attiéké avec du poisson. Très bon !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ontem eu ___ com meu pai. » (parler)",
+   "choix": [
+    "falo",
+    "falei",
+    "falou"
+   ],
+   "bonne": 1,
+   "explication": "eu au passé : falei."
+  },
+  {
+   "type": "qcm",
+   "question": "« Fui » vient du verbe…",
+   "choix": [
+    "ir (aller)",
+    "comer",
+    "falar"
+   ],
+   "bonne": 0,
+   "explication": "ir → fui."
+  },
+  {
+   "type": "ordre",
+   "en": "Ontem fui à escola",
+   "fr": "Hier je suis allé à l'école"
+  },
+  {
+   "type": "traduire",
+   "fr": "Hier j'ai mangé du poulet.",
+   "reponses": [
+    "Ontem comi frango.",
+    "Ontem eu comi frango."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Ontem à noite vi um filme.",
+   "choix": [
+    "Hier soir j'ai vu un film.",
+    "Ce soir je vais au cinéma.",
+    "J'aime les films."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Ontem fui ao mercado e comi peixe.",
+   "fr": "Hier je suis allé au marché et j'ai mangé du poisson."
+  }
+ ]
+}

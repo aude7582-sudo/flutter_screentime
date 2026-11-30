@@ -1,0 +1,166 @@
+{
+ "id": "es-n1-l05",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 5,
+ "cecrl": "A1",
+ "titre": "Mi día",
+ "objectifs": [
+  "Raconter sa journée",
+  "Conjuguer les verbes en -ar"
+ ],
+ "resume": "hablar : hablo, hablas, habla, hablamos, hablan. Desayuno a las siete. Estudio por la tarde.",
+ "devoir": "Écris 5 phrases sur ta journée avec des verbes en -ar.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les verbes en -ar au présent : on enlève -ar et on ajoute -o, -as, -a, -amos, -áis, -an. « hablar » → hablo, hablas, habla, hablamos, habláis, hablan.",
+   "en": "Hablo español.",
+   "exemples": [
+    {
+     "en": "Estudio por la tarde.",
+     "fr": "J'étudie l'après-midi."
+    },
+    {
+     "en": "Trabajamos mucho.",
+     "fr": "Nous travaillons beaucoup."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "hablar",
+     "fr": "parler",
+     "pron": "a-blar"
+    },
+    {
+     "en": "estudiar",
+     "fr": "étudier",
+     "pron": "éss-toudiar"
+    },
+    {
+     "en": "trabajar",
+     "fr": "travailler",
+     "pron": "tra-ba-rhar"
+    },
+    {
+     "en": "desayunar",
+     "fr": "prendre le petit-déjeuner",
+     "pron": "dé-sa-you-nar"
+    },
+    {
+     "en": "cenar",
+     "fr": "dîner",
+     "pron": "sé-nar"
+    },
+    {
+     "en": "escuchar",
+     "fr": "écouter",
+     "pron": "éss-coutchar"
+    },
+    {
+     "en": "por la mañana",
+     "fr": "le matin",
+     "pron": "por la ma-gnana"
+    },
+    {
+     "en": "por la noche",
+     "fr": "le soir",
+     "pron": "por la notché"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "En espagnol, on n'a souvent pas besoin du pronom : « Hablo » suffit pour dire « je parle », car la terminaison -o indique « je ».",
+   "en": "Desayuno a las siete.",
+   "exemples": [
+    {
+     "en": "Ceno con mi familia.",
+     "fr": "Je dîne avec ma famille."
+    },
+    {
+     "en": "Escucho música.",
+     "fr": "J'écoute de la musique."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿A qué hora desayunas?",
+     "fr": "À quelle heure prends-tu le petit-déjeuner ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Desayuno a las seis y media.",
+     "fr": "Je prends le petit-déjeuner à six heures et demie."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y estudias por la tarde?",
+     "fr": "Et tu étudies l'après-midi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sí, estudio y escucho música.",
+     "fr": "Oui, j'étudie et j'écoute de la musique."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Nosotros ___ español. »",
+   "choix": [
+    "hablo",
+    "hablamos",
+    "hablan"
+   ],
+   "bonne": 1,
+   "explication": "nosotros → -amos."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ceno » veut dire…",
+   "choix": [
+    "je dîne",
+    "je dors",
+    "je mange à midi"
+   ],
+   "bonne": 0,
+   "explication": "cenar = dîner."
+  },
+  {
+   "type": "ordre",
+   "en": "Estudio español por la tarde",
+   "fr": "J'étudie l'espagnol l'après-midi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je travaille le matin.",
+   "reponses": [
+    "Trabajo por la mañana.",
+    "Yo trabajo por la mañana."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Escucho música por la noche.",
+   "choix": [
+    "J'écoute de la musique le soir.",
+    "Je dors le soir.",
+    "Je travaille la nuit."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Hablo un poco de español.",
+   "fr": "Je parle un peu espagnol."
+  }
+ ]
+}

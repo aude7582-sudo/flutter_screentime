@@ -1,0 +1,166 @@
+{
+ "id": "zh-n1-l08",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 8,
+ "cecrl": "A1",
+ "titre": "我喜欢…",
+ "objectifs": [
+  "Dire ce qu'on aime",
+  "Dire ce qu'on sait faire avec 会"
+ ],
+ "resume": "我喜欢足球 = j'aime le football. 我不喜欢… 我会游泳 = je sais nager.",
+ "devoir": "Écris 3 choses que tu aimes et une chose que tu sais faire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Aimer » = 喜欢 (xǐhuan). 我喜欢足球 = j'aime le football. Négation : 不 (bù) avant le verbe : 我不喜欢 = je n'aime pas.",
+   "en": "我喜欢足球。",
+   "exemples": [
+    {
+     "en": "我喜欢跳舞。",
+     "fr": "J'aime danser."
+    },
+    {
+     "en": "我不喜欢鱼。",
+     "fr": "Je n'aime pas le poisson."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "喜欢",
+     "fr": "aimer",
+     "pron": "xǐ huan"
+    },
+    {
+     "en": "足球",
+     "fr": "football",
+     "pron": "zú qiú"
+    },
+    {
+     "en": "跳舞",
+     "fr": "danser",
+     "pron": "tiào wǔ"
+    },
+    {
+     "en": "唱歌",
+     "fr": "chanter",
+     "pron": "chàng gē"
+    },
+    {
+     "en": "游泳",
+     "fr": "nager",
+     "pron": "yóu yǒng"
+    },
+    {
+     "en": "音乐",
+     "fr": "musique",
+     "pron": "yīn yuè"
+    },
+    {
+     "en": "会",
+     "fr": "savoir faire",
+     "pron": "huì"
+    },
+    {
+     "en": "很",
+     "fr": "très",
+     "pron": "hěn"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« Savoir faire » (appris) = 会 (huì). 我会游泳 = je sais nager. 你会唱歌吗？= tu sais chanter ?",
+   "en": "我会游泳。",
+   "exemples": [
+    {
+     "en": "你会说中文吗？",
+     "fr": "Tu sais parler chinois ?"
+    },
+    {
+     "en": "我不会跳舞。",
+     "fr": "Je ne sais pas danser."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你喜欢什么？",
+     "fr": "Qu'est-ce que tu aimes ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我很喜欢跳舞和听音乐。",
+     "fr": "J'aime beaucoup danser et écouter de la musique."
+    },
+    {
+     "qui": "prof",
+     "en": "你会游泳吗？",
+     "fr": "Tu sais nager ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "会！我也喜欢足球。",
+     "fr": "Oui ! J'aime aussi le football."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je n'aime pas » =",
+   "choix": [
+    "我没喜欢",
+    "我不喜欢",
+    "我喜欢不"
+   ],
+   "bonne": 1,
+   "explication": "不 avant le verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "« 我会游泳 » =",
+   "choix": [
+    "Je sais nager",
+    "J'aime nager",
+    "Je nage maintenant"
+   ],
+   "bonne": 0,
+   "explication": "会 = savoir faire."
+  },
+  {
+   "type": "ordre",
+   "en": "我 很 喜欢 音乐",
+   "fr": "J'aime beaucoup la musique"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aime danser.",
+   "reponses": [
+    "我喜欢跳舞",
+    "wo xihuan tiaowu"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我不喜欢唱歌。",
+   "choix": [
+    "Je n'aime pas chanter.",
+    "J'aime chanter.",
+    "Je sais chanter."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我喜欢足球，我会游泳。",
+   "fr": "J'aime le football, je sais nager."
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "es-n1-l09",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 9,
+ "cecrl": "A1",
+ "titre": "Ahora mismo",
+ "objectifs": [
+  "Dire ce qu'on fait maintenant",
+  "Utiliser estar + gérondif"
+ ],
+ "resume": "Estoy estudiando = je suis en train d'étudier. ¿Qué estás haciendo? Ella está comiendo.",
+ "devoir": "Écris ce que font 4 personnes de ta famille en ce moment.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour une action en cours : estar (estoy, estás, está, estamos, están) + gérondif. Gérondif : -ar → -ando (hablando), -er / -ir → -iendo (comiendo, viviendo).",
+   "en": "Estoy estudiando español.",
+   "exemples": [
+    {
+     "en": "Ella está comiendo.",
+     "fr": "Elle est en train de manger."
+    },
+    {
+     "en": "Estamos hablando.",
+     "fr": "Nous sommes en train de parler."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "ahora",
+     "fr": "maintenant",
+     "pron": "a-o-ra"
+    },
+    {
+     "en": "estar",
+     "fr": "être (état, en train de)",
+     "pron": "éss-tar"
+    },
+    {
+     "en": "hablando",
+     "fr": "en train de parler",
+     "pron": "a-blann-do"
+    },
+    {
+     "en": "comiendo",
+     "fr": "en train de manger",
+     "pron": "co-miénn-do"
+    },
+    {
+     "en": "durmiendo",
+     "fr": "en train de dormir",
+     "pron": "dour-miénn-do"
+    },
+    {
+     "en": "jugando",
+     "fr": "en train de jouer",
+     "pron": "rhou-gann-do"
+    },
+    {
+     "en": "haciendo",
+     "fr": "en train de faire",
+     "pron": "a-siénn-do"
+    },
+    {
+     "en": "mirando",
+     "fr": "en train de regarder",
+     "pron": "mi-rann-do"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« ¿Qué estás haciendo? » = Qu'est-ce que tu es en train de faire ? On répond avec estar + gérondif.",
+   "en": "¿Qué estás haciendo?",
+   "exemples": [
+    {
+     "en": "Estoy mirando la tele.",
+     "fr": "Je regarde la télé."
+    },
+    {
+     "en": "Mi hermano está durmiendo.",
+     "fr": "Mon frère dort."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¡Hola! ¿Qué estás haciendo?",
+     "fr": "Salut ! Qu'est-ce que tu fais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Estoy estudiando con Léxi.",
+     "fr": "J'étudie avec Léxi."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Y tu hermana?",
+     "fr": "Et ta sœur ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Está jugando en el patio.",
+     "fr": "Elle joue dans la cour."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Le gérondif de « comer » est…",
+   "choix": [
+    "comando",
+    "comiendo",
+    "comido"
+   ],
+   "bonne": 1,
+   "explication": "-er → -iendo."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nosotros ___ jugando. »",
+   "choix": [
+    "estamos",
+    "somos",
+    "están"
+   ],
+   "bonne": 0,
+   "explication": "nosotros → estamos."
+  },
+  {
+   "type": "ordre",
+   "en": "Estoy estudiando español ahora",
+   "fr": "J'étudie l'espagnol maintenant"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle est en train de manger.",
+   "reponses": [
+    "Ella está comiendo.",
+    "Está comiendo."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Mi padre está trabajando.",
+   "choix": [
+    "Mon père est en train de travailler.",
+    "Mon père dort.",
+    "Mon père est malade."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Estoy aprendiendo español.",
+   "fr": "Je suis en train d'apprendre l'espagnol."
+  }
+ ]
+}

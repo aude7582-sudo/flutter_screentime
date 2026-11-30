@@ -1,0 +1,166 @@
+{
+ "id": "zh-n1-l05",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 5,
+ "cecrl": "A1",
+ "titre": "我的一天",
+ "objectifs": [
+  "Raconter sa journée",
+  "Placer le moment avant le verbe"
+ ],
+ "resume": "我七点吃早饭 = je prends le petit-déjeuner à 7 h. Le moment se place AVANT le verbe.",
+ "devoir": "Écris 4 phrases sur ta journée : qui + quand + quoi.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Bonne nouvelle : en chinois, les verbes ne se conjuguent pas ! 我吃, 你吃, 他吃 : toujours 吃 (manger). Règle d'ordre : QUI + QUAND + QUOI. 我七点吃早饭 = je mange le petit-déjeuner à 7 h.",
+   "en": "我七点吃早饭。",
+   "exemples": [
+    {
+     "en": "我下午学习。",
+     "fr": "J'étudie l'après-midi."
+    },
+    {
+     "en": "我们晚上吃饭。",
+     "fr": "Nous mangeons le soir."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "吃",
+     "fr": "manger",
+     "pron": "chī"
+    },
+    {
+     "en": "早饭",
+     "fr": "petit-déjeuner",
+     "pron": "zǎo fàn"
+    },
+    {
+     "en": "学习",
+     "fr": "étudier",
+     "pron": "xué xí"
+    },
+    {
+     "en": "工作",
+     "fr": "travailler",
+     "pron": "gōng zuò"
+    },
+    {
+     "en": "睡觉",
+     "fr": "dormir",
+     "pron": "shuì jiào"
+    },
+    {
+     "en": "听",
+     "fr": "écouter",
+     "pron": "tīng"
+    },
+    {
+     "en": "上午",
+     "fr": "le matin",
+     "pron": "shàng wǔ"
+    },
+    {
+     "en": "晚上",
+     "fr": "le soir",
+     "pron": "wǎn shang"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le moment va toujours avant le verbe, jamais à la fin comme en français : 我晚上听音乐 = le soir j'écoute de la musique.",
+   "en": "我晚上听音乐。",
+   "exemples": [
+    {
+     "en": "他上午工作。",
+     "fr": "Il travaille le matin."
+    },
+    {
+     "en": "我十点睡觉。",
+     "fr": "Je dors à 10 h."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你几点吃早饭？",
+     "fr": "À quelle heure prends-tu le petit-déjeuner ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我六点半吃早饭。",
+     "fr": "Je prends le petit-déjeuner à six heures et demie."
+    },
+    {
+     "qui": "prof",
+     "en": "你下午学习吗？",
+     "fr": "Tu étudies l'après-midi ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "学习。我也听音乐。",
+     "fr": "Oui. J'écoute aussi de la musique."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Ils mangent » =",
+   "choix": [
+    "他们吃",
+    "他们吃了们",
+    "他们吃们"
+   ],
+   "bonne": 0,
+   "explication": "Le verbe ne change jamais."
+  },
+  {
+   "type": "qcm",
+   "question": "Où va « 晚上 » (le soir) ?",
+   "choix": [
+    "avant le verbe",
+    "à la fin",
+    "au tout début seulement"
+   ],
+   "bonne": 0,
+   "explication": "qui + quand + quoi."
+  },
+  {
+   "type": "ordre",
+   "en": "我 晚上 听 音乐",
+   "fr": "Le soir j'écoute de la musique"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'étudie le matin.",
+   "reponses": [
+    "我上午学习",
+    "wo shangwu xuexi"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我十点睡觉。",
+   "choix": [
+    "Je dors à 10 h.",
+    "Je mange à 10 h.",
+    "Il est 10 h."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我七点吃早饭。",
+   "fr": "Je prends le petit-déjeuner à 7 h."
+  }
+ ]
+}

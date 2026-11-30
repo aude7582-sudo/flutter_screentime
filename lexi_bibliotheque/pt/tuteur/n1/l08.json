@@ -1,0 +1,166 @@
+{
+ "id": "pt-n1-l08",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 8,
+ "cecrl": "A1",
+ "titre": "Eu gosto de…",
+ "objectifs": [
+  "Dire ce qu'on aime",
+  "Dire ce qu'on peut faire"
+ ],
+ "resume": "Gosto de futebol. Não gosto de dançar. Posso nadar.",
+ "devoir": "Écris 3 choses que tu aimes et 3 que tu n'aimes pas.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour dire « j'aime » : « Gosto de » + chose ou verbe. Attention au « de » : « Gosto de música ». de + o = do : « Gosto do Brasil ». « Não gosto de » = je n'aime pas.",
+   "en": "Gosto de futebol.",
+   "exemples": [
+    {
+     "en": "Gosto de dançar.",
+     "fr": "J'aime danser."
+    },
+    {
+     "en": "Gosto das frutas.",
+     "fr": "J'aime les fruits."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "o futebol",
+     "fr": "le football",
+     "pron": "ou fou-tchi-bôou"
+    },
+    {
+     "en": "dançar",
+     "fr": "danser",
+     "pron": "dann-ssar"
+    },
+    {
+     "en": "cantar",
+     "fr": "chanter",
+     "pron": "kann-tar"
+    },
+    {
+     "en": "nadar",
+     "fr": "nager",
+     "pron": "na-dar"
+    },
+    {
+     "en": "a música",
+     "fr": "la musique",
+     "pron": "a mou-zika"
+    },
+    {
+     "en": "ler",
+     "fr": "lire",
+     "pron": "lér"
+    },
+    {
+     "en": "poder",
+     "fr": "pouvoir",
+     "pron": "po-dér"
+    },
+    {
+     "en": "muito",
+     "fr": "beaucoup",
+     "pron": "mouïn-tou"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« Poder » (pouvoir) : posso, pode, podemos, podem. « Sei nadar » = je sais nager ; « Posso nadar » = je peux nager.",
+   "en": "Posso nadar e dançar.",
+   "exemples": [
+    {
+     "en": "Você pode cantar?",
+     "fr": "Tu peux chanter ?"
+    },
+    {
+     "en": "Não posso vir hoje.",
+     "fr": "Je ne peux pas venir aujourd'hui."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Do que você gosta?",
+     "fr": "Qu'est-ce que tu aimes ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Gosto muito de dançar e de escutar música.",
+     "fr": "J'aime beaucoup danser et écouter de la musique."
+    },
+    {
+     "qui": "prof",
+     "en": "Você gosta de futebol?",
+     "fr": "Tu aimes le football ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Sim! E posso jogar hoje.",
+     "fr": "Oui ! Et je peux jouer aujourd'hui."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Gosto ___ música. »",
+   "choix": [
+    "de",
+    "a",
+    "em"
+   ],
+   "bonne": 0,
+   "explication": "gostar DE."
+  },
+  {
+   "type": "qcm",
+   "question": "« Posso nadar » =",
+   "choix": [
+    "Je peux nager",
+    "J'aime nager",
+    "Je nage maintenant"
+   ],
+   "bonne": 0,
+   "explication": "poder = pouvoir."
+  },
+  {
+   "type": "ordre",
+   "en": "Gosto muito de música",
+   "fr": "J'aime beaucoup la musique"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je n'aime pas danser.",
+   "reponses": [
+    "Não gosto de dançar.",
+    "Eu não gosto de dançar."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Gosto de manga.",
+   "choix": [
+    "J'aime la mangue.",
+    "Je n'aime pas la mangue.",
+    "Je mange une mangue."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Gosto de futebol e posso nadar.",
+   "fr": "J'aime le football et je peux nager."
+  }
+ ]
+}

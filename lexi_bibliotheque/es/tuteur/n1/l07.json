@@ -1,0 +1,165 @@
+{
+ "id": "es-n1-l07",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 7,
+ "cecrl": "A1",
+ "titre": "En el mercado",
+ "objectifs": [
+  "Acheter au marché",
+  "Utiliser hay et ¿cuánto cuesta?"
+ ],
+ "resume": "Hay mangos = il y a des mangues. ¿Cuánto cuesta? = combien ça coûte ? Quiero un kilo de arroz.",
+ "devoir": "Écris une liste de courses de 6 produits en espagnol.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« Hay » = il y a (singulier et pluriel). « Hay mangos y piñas. » Pour demander le prix : « ¿Cuánto cuesta? » (un objet) / « ¿Cuánto cuestan? » (plusieurs).",
+   "en": "¿Cuánto cuesta el pescado?",
+   "exemples": [
+    {
+     "en": "Hay muchas frutas.",
+     "fr": "Il y a beaucoup de fruits."
+    },
+    {
+     "en": "¿Cuánto cuestan los tomates?",
+     "fr": "Combien coûtent les tomates ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "el arroz",
+     "fr": "le riz",
+     "pron": "él a-rross"
+    },
+    {
+     "en": "el pescado",
+     "fr": "le poisson",
+     "pron": "él pèss-kado"
+    },
+    {
+     "en": "el pollo",
+     "fr": "le poulet",
+     "pron": "él po-yo"
+    },
+    {
+     "en": "el mango",
+     "fr": "la mangue",
+     "pron": "él mann-go"
+    },
+    {
+     "en": "la piña",
+     "fr": "l'ananas",
+     "pron": "la pi-gna"
+    },
+    {
+     "en": "el tomate",
+     "fr": "la tomate",
+     "pron": "él to-maté"
+    },
+    {
+     "en": "quiero",
+     "fr": "je veux",
+     "pron": "kié-ro"
+    },
+    {
+     "en": "barato / caro",
+     "fr": "bon marché / cher",
+     "pron": "ba-rato / ka-ro"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour commander poliment : « Quiero… » (je veux) ou « Quisiera… » (je voudrais). « Por favor » = s'il vous plaît, « gracias » = merci.",
+   "en": "Quiero un kilo de arroz, por favor.",
+   "exemples": [
+    {
+     "en": "Quisiera dos mangos.",
+     "fr": "Je voudrais deux mangues."
+    },
+    {
+     "en": "Es muy caro.",
+     "fr": "C'est très cher."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "¡Buenos días! ¿Qué quiere?",
+     "fr": "Bonjour ! Que voulez-vous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Quiero tres mangos, por favor. ¿Cuánto cuestan?",
+     "fr": "Je veux trois mangues, s'il vous plaît. Combien coûtent-elles ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Quinientos francos.",
+     "fr": "Cinq cents francs."
+    },
+    {
+     "qui": "eleve",
+     "en": "Muy bien. ¡Gracias!",
+     "fr": "Très bien. Merci !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ mangos en el mercado. » (il y a)",
+   "choix": [
+    "Es",
+    "Hay",
+    "Está"
+   ],
+   "bonne": 1,
+   "explication": "Il y a = hay."
+  },
+  {
+   "type": "qcm",
+   "question": "« caro » veut dire…",
+   "choix": [
+    "cher",
+    "bon marché",
+    "beau"
+   ],
+   "bonne": 0,
+   "explication": "caro = cher."
+  },
+  {
+   "type": "ordre",
+   "en": "Quiero un kilo de arroz por favor",
+   "fr": "Je veux un kilo de riz s'il vous plaît"
+  },
+  {
+   "type": "traduire",
+   "fr": "Combien coûte le poulet ?",
+   "reponses": [
+    "¿Cuánto cuesta el pollo?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Hay pescado y pollo.",
+   "choix": [
+    "Il y a du poisson et du poulet.",
+    "Je n'aime pas le poisson.",
+    "Le poulet est cher."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "¿Cuánto cuesta, por favor?",
+   "fr": "Combien ça coûte, s'il vous plaît ?"
+  }
+ ]
+}

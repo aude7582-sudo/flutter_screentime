@@ -1,0 +1,168 @@
+{
+ "id": "zh-n1-l03",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 3,
+ "cecrl": "A1",
+ "titre": "我的家",
+ "objectifs": [
+  "Présenter sa famille",
+  "Utiliser 的 et 有"
+ ],
+ "resume": "我的妈妈 = ma mère. 我有两个姐姐 = j'ai deux grandes sœurs. 没有 = ne pas avoir.",
+ "devoir": "Présente 4 personnes de ta famille : « 这是我的爸爸 ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour « mon / ma » : 我的 (wǒ de) + nom. 我的妈妈 = ma mère. 你的 = ton / ta. Avec la famille proche on peut enlever 的 : 我妈妈.",
+   "en": "这是我的妈妈。",
+   "exemples": [
+    {
+     "en": "这是我爸爸。",
+     "fr": "Voici mon père."
+    },
+    {
+     "en": "你的哥哥很高。",
+     "fr": "Ton grand frère est grand."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "爸爸",
+     "fr": "papa",
+     "pron": "bà ba"
+    },
+    {
+     "en": "妈妈",
+     "fr": "maman",
+     "pron": "mā ma"
+    },
+    {
+     "en": "哥哥",
+     "fr": "grand frère",
+     "pron": "gē ge"
+    },
+    {
+     "en": "姐姐",
+     "fr": "grande sœur",
+     "pron": "jiě jie"
+    },
+    {
+     "en": "弟弟",
+     "fr": "petit frère",
+     "pron": "dì di"
+    },
+    {
+     "en": "妹妹",
+     "fr": "petite sœur",
+     "pron": "mèi mei"
+    },
+    {
+     "en": "有",
+     "fr": "avoir",
+     "pron": "yǒu"
+    },
+    {
+     "en": "没有",
+     "fr": "ne pas avoir",
+     "pron": "méi yǒu"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« Avoir » = 有 (yǒu). La négation est spéciale : 没有 (méi yǒu). Pour compter des personnes : 两个 (liǎng ge) = deux, 一个 = un. 个 est un « classificateur ».",
+   "en": "我有两个姐姐。",
+   "exemples": [
+    {
+     "en": "你有哥哥吗？",
+     "fr": "As-tu un grand frère ?"
+    },
+    {
+     "en": "我没有弟弟。",
+     "fr": "Je n'ai pas de petit frère."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你有哥哥吗？",
+     "fr": "As-tu un grand frère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "有，我有一个哥哥和两个妹妹。",
+     "fr": "Oui, j'ai un grand frère et deux petites sœurs."
+    },
+    {
+     "qui": "prof",
+     "en": "你哥哥叫什么名字？",
+     "fr": "Comment s'appelle ton grand frère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "他叫 Yao。",
+     "fr": "Il s'appelle Yao."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Je n'ai pas » se dit…",
+   "choix": [
+    "不有",
+    "没有",
+    "有不"
+   ],
+   "bonne": 1,
+   "explication": "La négation de 有 est 没有."
+  },
+  {
+   "type": "qcm",
+   "question": "« 妹妹 » =",
+   "choix": [
+    "petite sœur",
+    "grande sœur",
+    "maman"
+   ],
+   "bonne": 0,
+   "explication": "妹妹 mèimei = petite sœur."
+  },
+  {
+   "type": "ordre",
+   "en": "这 是 我的 妈妈",
+   "fr": "Voici ma mère"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai un grand frère.",
+   "reponses": [
+    "我有一个哥哥",
+    "我有哥哥",
+    "wo you yi ge gege",
+    "wo you gege"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "我没有弟弟。",
+   "choix": [
+    "Je n'ai pas de petit frère.",
+    "J'ai un petit frère.",
+    "Mon frère est petit."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "我有一个哥哥。",
+   "fr": "J'ai un grand frère."
+  }
+ ]
+}

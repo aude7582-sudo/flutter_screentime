@@ -1,0 +1,137 @@
+{
+ "id": "pt-n1-examen",
+ "langue": "pt",
+ "niveau": 1,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Je m'appelle Awa » =",
+   "choix": [
+    "Sou chamo Awa.",
+    "Meu nome é Awa.",
+    "Tenho Awa."
+   ],
+   "bonne": 1,
+   "explication": "meu nome é."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai 15 ans » =",
+   "choix": [
+    "Tenho 15 anos.",
+    "Sou 15 anos.",
+    "Estou 15 anos."
+   ],
+   "bonne": 0,
+   "explication": "ter + anos."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nós ___ de Abidjan. »",
+   "choix": [
+    "somos",
+    "são",
+    "é"
+   ],
+   "bonne": 0,
+   "explication": "nós → somos."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ mãe é professora. »",
+   "choix": [
+    "Meu",
+    "Minha",
+    "Meus"
+   ],
+   "bonne": 1,
+   "explication": "féminin → minha."
+  },
+  {
+   "type": "qcm",
+   "question": "« São oito e meia » =",
+   "choix": [
+    "8 h 30",
+    "8 h 15",
+    "9 h"
+   ],
+   "bonne": 0,
+   "explication": "e meia = et demie."
+  },
+  {
+   "type": "qcm",
+   "question": "« Eles ___ português. » (parler)",
+   "choix": [
+    "fala",
+    "falamos",
+    "falam"
+   ],
+   "bonne": 2,
+   "explication": "eles → -am."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ela ___ em Bouaké. » (habiter)",
+   "choix": [
+    "mora",
+    "moro",
+    "moram"
+   ],
+   "bonne": 0,
+   "explication": "ela → mora."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ manga no mercado. » (il y a)",
+   "choix": [
+    "Tem",
+    "É",
+    "São"
+   ],
+   "bonne": 0,
+   "explication": "il y a = tem."
+  },
+  {
+   "type": "qcm",
+   "question": "« Gosto ___ futebol. »",
+   "choix": [
+    "de",
+    "do",
+    "da"
+   ],
+   "bonne": 1,
+   "explication": "de + o futebol = do."
+  },
+  {
+   "type": "qcm",
+   "question": "« Estou ___ . » (en train de manger)",
+   "choix": [
+    "comer",
+    "comendo",
+    "comido"
+   ],
+   "bonne": 1,
+   "explication": "gérondif : comendo."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ontem eu ___ ao mercado. » (aller)",
+   "choix": [
+    "vou",
+    "fui",
+    "foi"
+   ],
+   "bonne": 1,
+   "explication": "ir au passé, eu : fui."
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis étudiant et j'aime la musique.",
+   "reponses": [
+    "Sou estudante e gosto de música.",
+    "Eu sou estudante e gosto de música."
+   ]
+  }
+ ]
+}

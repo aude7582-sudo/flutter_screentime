@@ -1,0 +1,169 @@
+{
+ "id": "es-n1-l04",
+ "langue": "es",
+ "niveau": 1,
+ "lecon": 4,
+ "cecrl": "A1",
+ "titre": "Números y horas",
+ "objectifs": [
+  "Compter jusqu'à 100",
+  "Dire l'heure et les jours"
+ ],
+ "resume": "uno, dos, tres… ¿Qué hora es? — Son las ocho. Hoy es lunes.",
+ "devoir": "Écris ton emploi du temps de demain avec les heures en espagnol.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les nombres : uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez… veinte (20), treinta (30), cien (100).",
+   "en": "uno, dos, tres",
+   "exemples": [
+    {
+     "en": "diez",
+     "fr": "dix"
+    },
+    {
+     "en": "veinte",
+     "fr": "vingt"
+    },
+    {
+     "en": "cien",
+     "fr": "cent"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "lunes",
+     "fr": "lundi",
+     "pron": "lou-néss"
+    },
+    {
+     "en": "martes",
+     "fr": "mardi",
+     "pron": "mar-téss"
+    },
+    {
+     "en": "miércoles",
+     "fr": "mercredi",
+     "pron": "miér-colèss"
+    },
+    {
+     "en": "jueves",
+     "fr": "jeudi",
+     "pron": "rhoué-véss"
+    },
+    {
+     "en": "viernes",
+     "fr": "vendredi",
+     "pron": "viér-néss"
+    },
+    {
+     "en": "sábado",
+     "fr": "samedi",
+     "pron": "sa-ba-do"
+    },
+    {
+     "en": "domingo",
+     "fr": "dimanche",
+     "pron": "do-minn-go"
+    },
+    {
+     "en": "la hora",
+     "fr": "l'heure",
+     "pron": "la o-ra"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour l'heure : « ¿Qué hora es? » → « Es la una » (1 h), « Son las ocho » (8 h), « Son las ocho y media » (8 h 30). Les jours s'écrivent sans majuscule.",
+   "en": "Son las ocho y media.",
+   "exemples": [
+    {
+     "en": "Es la una.",
+     "fr": "Il est une heure."
+    },
+    {
+     "en": "Hoy es viernes.",
+     "fr": "Aujourd'hui c'est vendredi."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "¿Qué hora es?",
+     "fr": "Quelle heure est-il ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Son las diez.",
+     "fr": "Il est dix heures."
+    },
+    {
+     "qui": "prof",
+     "en": "¿Qué día es hoy?",
+     "fr": "Quel jour sommes-nous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Hoy es jueves.",
+     "fr": "Aujourd'hui c'est jeudi."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Son las ocho y media » =",
+   "choix": [
+    "8 h 30",
+    "8 h 15",
+    "9 h 30"
+   ],
+   "bonne": 0,
+   "explication": "y media = et demie."
+  },
+  {
+   "type": "qcm",
+   "question": "« samedi » se dit…",
+   "choix": [
+    "domingo",
+    "sábado",
+    "viernes"
+   ],
+   "bonne": 1,
+   "explication": "sábado = samedi."
+  },
+  {
+   "type": "ordre",
+   "en": "Hoy es lunes",
+   "fr": "Aujourd'hui c'est lundi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il est neuf heures.",
+   "reponses": [
+    "Son las nueve."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Es la una y media.",
+   "choix": [
+    "Il est une heure et demie.",
+    "Il est onze heures.",
+    "Il est midi."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "¿Qué hora es? Son las ocho.",
+   "fr": "Quelle heure est-il ? Il est huit heures."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "zh-n1-examen",
+ "langue": "zh",
+ "niveau": 1,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Bonjour » =",
+   "choix": [
+    "再见",
+    "你好",
+    "谢谢"
+   ],
+   "bonne": 1,
+   "explication": "你好 nǐ hǎo."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je m'appelle Awa » =",
+   "choix": [
+    "我叫 Awa",
+    "我有 Awa",
+    "你叫 Awa"
+   ],
+   "bonne": 0,
+   "explication": "我叫."
+  },
+  {
+   "type": "qcm",
+   "question": "Question oui/non : on ajoute…",
+   "choix": [
+    "吗",
+    "呢",
+    "了"
+   ],
+   "bonne": 0,
+   "explication": "吗 à la fin."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je n'ai pas de frère » =",
+   "choix": [
+    "我不有哥哥",
+    "我没有哥哥",
+    "我有没哥哥"
+   ],
+   "bonne": 1,
+   "explication": "没有."
+  },
+  {
+   "type": "qcm",
+   "question": "« 八点半 » =",
+   "choix": [
+    "8 h 30",
+    "8 h",
+    "9 h 30"
+   ],
+   "bonne": 0,
+   "explication": "半 = demie."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je mange à 7 h » =",
+   "choix": [
+    "我吃七点",
+    "我七点吃",
+    "七点吃我"
+   ],
+   "bonne": 1,
+   "explication": "qui + quand + quoi."
+  },
+  {
+   "type": "qcm",
+   "question": "« Elle travaille à l'école » =",
+   "choix": [
+    "她在学校工作",
+    "她工作在学校",
+    "她学校在工作"
+   ],
+   "bonne": 0,
+   "explication": "在 + lieu avant le verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "« 多少钱？» =",
+   "choix": [
+    "Combien ça coûte ?",
+    "Qu'est-ce que c'est ?",
+    "Tu veux quoi ?"
+   ],
+   "bonne": 0,
+   "explication": "钱 = argent."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je sais nager » =",
+   "choix": [
+    "我喜欢游泳",
+    "我会游泳",
+    "我在游泳"
+   ],
+   "bonne": 1,
+   "explication": "会 = savoir faire."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je suis en train d'étudier » =",
+   "choix": [
+    "我在学习",
+    "我学习了",
+    "我会学习"
+   ],
+   "bonne": 0,
+   "explication": "在 + verbe."
+  },
+  {
+   "type": "qcm",
+   "question": "« Hier je suis allé au marché » =",
+   "choix": [
+    "昨天我去市场了",
+    "昨天我去了市场",
+    "Les deux sont justes"
+   ],
+   "bonne": 2,
+   "explication": "了 après le verbe ou en fin de phrase."
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aime la musique.",
+   "reponses": [
+    "我喜欢音乐",
+    "wo xihuan yinyue"
+   ]
+  }
+ ]
+}

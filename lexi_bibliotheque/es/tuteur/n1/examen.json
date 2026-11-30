@@ -1,0 +1,136 @@
+{
+ "id": "es-n1-examen",
+ "langue": "es",
+ "niveau": 1,
+ "reussite": 9,
+ "etapes": [
+  {
+   "type": "qcm",
+   "question": "« Je m'appelle Awa » =",
+   "choix": [
+    "Soy llamo Awa.",
+    "Me llamo Awa.",
+    "Tengo Awa."
+   ],
+   "bonne": 1,
+   "explication": "me llamo."
+  },
+  {
+   "type": "qcm",
+   "question": "« J'ai 15 ans » =",
+   "choix": [
+    "Tengo 15 años.",
+    "Soy 15 años.",
+    "Estoy 15 años."
+   ],
+   "bonne": 0,
+   "explication": "tener + años."
+  },
+  {
+   "type": "qcm",
+   "question": "« Nosotros ___ de Abiyán. »",
+   "choix": [
+    "somos",
+    "son",
+    "es"
+   ],
+   "bonne": 0,
+   "explication": "nosotros → somos."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ hermanas son altas. » (mes)",
+   "choix": [
+    "Mi",
+    "Mis",
+    "Su"
+   ],
+   "bonne": 1,
+   "explication": "Pluriel : mis."
+  },
+  {
+   "type": "qcm",
+   "question": "« Son las ocho y media » =",
+   "choix": [
+    "8 h 30",
+    "8 h 15",
+    "9 h"
+   ],
+   "bonne": 0,
+   "explication": "y media = et demie."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ellos ___ español. » (parler)",
+   "choix": [
+    "habla",
+    "hablamos",
+    "hablan"
+   ],
+   "bonne": 2,
+   "explication": "ellos → -an."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ella ___ en Bouaké. » (vivre)",
+   "choix": [
+    "vive",
+    "vivo",
+    "viven"
+   ],
+   "bonne": 0,
+   "explication": "ella → vive."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ mangos en el mercado. »",
+   "choix": [
+    "Hay",
+    "Es",
+    "Son"
+   ],
+   "bonne": 0,
+   "explication": "il y a = hay."
+  },
+  {
+   "type": "qcm",
+   "question": "« Me ___ las frutas. »",
+   "choix": [
+    "gusta",
+    "gustan",
+    "gusto"
+   ],
+   "bonne": 1,
+   "explication": "pluriel → gustan."
+  },
+  {
+   "type": "qcm",
+   "question": "« Estoy ___ . » (en train de manger)",
+   "choix": [
+    "comer",
+    "comiendo",
+    "comido"
+   ],
+   "bonne": 1,
+   "explication": "gérondif : comiendo."
+  },
+  {
+   "type": "qcm",
+   "question": "« Ayer yo ___ al mercado. » (aller)",
+   "choix": [
+    "voy",
+    "fui",
+    "fue"
+   ],
+   "bonne": 1,
+   "explication": "ir au passé, yo : fui."
+  },
+  {
+   "type": "traduire",
+   "fr": "Je suis étudiant et j'aime la musique.",
+   "reponses": [
+    "Soy estudiante y me gusta la música."
+   ]
+  }
+ ]
+}

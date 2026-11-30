@@ -1,0 +1,166 @@
+{
+ "id": "zh-n1-l10",
+ "langue": "zh",
+ "niveau": 1,
+ "lecon": 10,
+ "cecrl": "A1",
+ "titre": "昨天",
+ "objectifs": [
+  "Raconter ce qu'on a fait hier",
+  "Utiliser 了 pour une action finie"
+ ],
+ "resume": "昨天我去了市场 = hier je suis allé au marché. 我吃了鱼。没去 = je ne suis pas allé.",
+ "devoir": "Raconte ta journée d'hier en 4 phrases avec 了.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pas de conjugaison au passé : on met 昨天 (hier) et on ajoute 了 (le) après le verbe pour dire que c'est fini. 我去了市场 = je suis allé au marché.",
+   "en": "昨天我去了市场。",
+   "exemples": [
+    {
+     "en": "我吃了鱼。",
+     "fr": "J'ai mangé du poisson."
+    },
+    {
+     "en": "她看了电视。",
+     "fr": "Elle a regardé la télé."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "昨天",
+     "fr": "hier",
+     "pron": "zuó tiān"
+    },
+    {
+     "en": "去",
+     "fr": "aller",
+     "pron": "qù"
+    },
+    {
+     "en": "了",
+     "fr": "(action finie)",
+     "pron": "le"
+    },
+    {
+     "en": "市场",
+     "fr": "marché",
+     "pron": "shì chǎng"
+    },
+    {
+     "en": "看",
+     "fr": "regarder, voir",
+     "pron": "kàn"
+    },
+    {
+     "en": "电影",
+     "fr": "film",
+     "pron": "diàn yǐng"
+    },
+    {
+     "en": "朋友",
+     "fr": "ami",
+     "pron": "péng you"
+    },
+    {
+     "en": "没",
+     "fr": "ne… pas (passé)",
+     "pron": "méi"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "La négation au passé : 没 (méi) + verbe, SANS 了. 我没去 = je ne suis pas allé.",
+   "en": "我昨天没去学校。",
+   "exemples": [
+    {
+     "en": "他没吃饭。",
+     "fr": "Il n'a pas mangé."
+    },
+    {
+     "en": "你去了吗？",
+     "fr": "Tu y es allé ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "你昨天做了什么？",
+     "fr": "Qu'as-tu fait hier ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我和妈妈去了市场。",
+     "fr": "Je suis allé au marché avec maman."
+    },
+    {
+     "qui": "prof",
+     "en": "你吃了什么？",
+     "fr": "Qu'as-tu mangé ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "我吃了 attiéké 和鱼。很好吃！",
+     "fr": "J'ai mangé de l'attiéké et du poisson. Très bon !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Pour une action finie, on ajoute…",
+   "choix": [
+    "了 après le verbe",
+    "在 avant le verbe",
+    "吗 à la fin"
+   ],
+   "bonne": 0,
+   "explication": "了 = action finie."
+  },
+  {
+   "type": "qcm",
+   "question": "« Je ne suis pas allé » =",
+   "choix": [
+    "我不去了",
+    "我没去",
+    "我没去了"
+   ],
+   "bonne": 1,
+   "explication": "没 + verbe, sans 了."
+  },
+  {
+   "type": "ordre",
+   "en": "昨天 我 去了 市场",
+   "fr": "Hier je suis allé au marché"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai mangé du poisson.",
+   "reponses": [
+    "我吃了鱼",
+    "wo chi le yu"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "昨天我看了电影。",
+   "choix": [
+    "Hier j'ai vu un film.",
+    "Ce soir je vais au cinéma.",
+    "J'aime les films."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "昨天我去了市场。",
+   "fr": "Hier je suis allé au marché."
+  }
+ ]
+}

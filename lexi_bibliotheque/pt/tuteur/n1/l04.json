@@ -1,0 +1,170 @@
+{
+ "id": "pt-n1-l04",
+ "langue": "pt",
+ "niveau": 1,
+ "lecon": 4,
+ "cecrl": "A1",
+ "titre": "Números e horas",
+ "objectifs": [
+  "Compter",
+  "Dire l'heure et les jours"
+ ],
+ "resume": "um, dois, três… Que horas são? — São oito horas. Hoje é segunda-feira.",
+ "devoir": "Écris ton emploi du temps de demain avec les heures en portugais.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les nombres : um, dois, três, quatro, cinco, seis, sete, oito, nove, dez… vinte (20), trinta (30), cem (100).",
+   "en": "um, dois, três",
+   "exemples": [
+    {
+     "en": "dez",
+     "fr": "dix"
+    },
+    {
+     "en": "vinte",
+     "fr": "vingt"
+    },
+    {
+     "en": "cem",
+     "fr": "cent"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "segunda-feira",
+     "fr": "lundi",
+     "pron": "ségounda fèra"
+    },
+    {
+     "en": "terça-feira",
+     "fr": "mardi",
+     "pron": "tèrssa fèra"
+    },
+    {
+     "en": "quarta-feira",
+     "fr": "mercredi",
+     "pron": "kouarta fèra"
+    },
+    {
+     "en": "quinta-feira",
+     "fr": "jeudi",
+     "pron": "kinnta fèra"
+    },
+    {
+     "en": "sexta-feira",
+     "fr": "vendredi",
+     "pron": "sèshta fèra"
+    },
+    {
+     "en": "sábado",
+     "fr": "samedi",
+     "pron": "sa-ba-dou"
+    },
+    {
+     "en": "domingo",
+     "fr": "dimanche",
+     "pron": "do-minn-gou"
+    },
+    {
+     "en": "a hora",
+     "fr": "l'heure",
+     "pron": "a ora"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour l'heure : « Que horas são? » → « É uma hora » (1 h), « São oito horas » (8 h), « São oito e meia » (8 h 30). Les jours de semaine se comptent : segunda (2e), terça (3e)…",
+   "en": "São oito e meia.",
+   "exemples": [
+    {
+     "en": "É uma hora.",
+     "fr": "Il est une heure."
+    },
+    {
+     "en": "Hoje é sexta-feira.",
+     "fr": "Aujourd'hui c'est vendredi."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Que horas são?",
+     "fr": "Quelle heure est-il ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "São dez horas.",
+     "fr": "Il est dix heures."
+    },
+    {
+     "qui": "prof",
+     "en": "Que dia é hoje?",
+     "fr": "Quel jour sommes-nous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Hoje é quinta-feira.",
+     "fr": "Aujourd'hui c'est jeudi."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« São oito e meia » =",
+   "choix": [
+    "8 h 30",
+    "8 h 15",
+    "9 h 30"
+   ],
+   "bonne": 0,
+   "explication": "e meia = et demie."
+  },
+  {
+   "type": "qcm",
+   "question": "« samedi » se dit…",
+   "choix": [
+    "domingo",
+    "sábado",
+    "sexta-feira"
+   ],
+   "bonne": 1,
+   "explication": "sábado = samedi."
+  },
+  {
+   "type": "ordre",
+   "en": "Hoje é segunda-feira",
+   "fr": "Aujourd'hui c'est lundi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il est neuf heures.",
+   "reponses": [
+    "São nove horas.",
+    "São nove."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "É uma e meia.",
+   "choix": [
+    "Il est une heure et demie.",
+    "Il est onze heures.",
+    "Il est midi."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Que horas são? São oito horas.",
+   "fr": "Quelle heure est-il ? Il est huit heures."
+  }
+ ]
+}

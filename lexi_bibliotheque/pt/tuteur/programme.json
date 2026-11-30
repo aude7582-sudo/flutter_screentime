@@ -1,0 +1,87 @@
+{
+ "langue": "pt",
+ "nom": "Portugais (Brésil)",
+ "reference": "CECRL — QECR (Quadro Europeu Comum de Referência)",
+ "niveaux": [
+  {
+   "niveau": 1,
+   "nom": "Débutant",
+   "cecrl": "A1",
+   "profs": [
+    "kenza",
+    "kevin",
+    "lexi",
+    "koko"
+   ],
+   "langue_prof": "Surtout en français, avec les mots portugais expliqués un par un.",
+   "lecons": [
+    {
+     "n": 1,
+     "titre": "Olá! Se présenter",
+     "grammaire": "meu nome é, eu sou, tenho … anos",
+     "theme": "salutations, prénom, âge"
+    },
+    {
+     "n": 2,
+     "titre": "De onde você é?",
+     "grammaire": "verbe ser, nationalités",
+     "theme": "pays et villes"
+    },
+    {
+     "n": 3,
+     "titre": "Minha família",
+     "grammaire": "possessifs meu / minha, ter",
+     "theme": "la famille"
+    },
+    {
+     "n": 4,
+     "titre": "Números e horas",
+     "grammaire": "nombres, Que horas são?",
+     "theme": "l'heure, les jours"
+    },
+    {
+     "n": 5,
+     "titre": "Meu dia",
+     "grammaire": "présent des verbes en -ar",
+     "theme": "la routine"
+    },
+    {
+     "n": 6,
+     "titre": "Trabalho e estudo",
+     "grammaire": "verbes en -er / -ir",
+     "theme": "métiers"
+    },
+    {
+     "n": 7,
+     "titre": "No mercado",
+     "grammaire": "tem, quanto custa?",
+     "theme": "nourriture et prix"
+    },
+    {
+     "n": 8,
+     "titre": "Eu gosto de…",
+     "grammaire": "gostar de, poder",
+     "theme": "goûts et loisirs"
+    },
+    {
+     "n": 9,
+     "titre": "Agora",
+     "grammaire": "estar + gérondif",
+     "theme": "ce qu'on fait maintenant"
+    },
+    {
+     "n": 10,
+     "titre": "Ontem",
+     "grammaire": "passé (pretérito perfeito)",
+     "theme": "raconter sa journée"
+    }
+   ]
+  }
+ ],
+ "placement": {
+  "regle": "Pour commencer au niveau N (N>1), il faut réussir l'examen du niveau N-1 (9/12).",
+  "fichiers": {
+   "2": "n1/examen.json"
+  }
+ }
+}
