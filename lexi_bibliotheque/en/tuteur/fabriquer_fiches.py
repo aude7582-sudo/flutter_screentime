@@ -271,6 +271,37 @@ FICHES = [
     ('She won\'t come.', 'Elle ne viendra pas.')],
    ['Dans un devoir ou une lettre officielle, écris plutôt la forme complète : I am, do not.',
     '« it\'s » = it is. Le possessif « its » n\'a pas d\'apostrophe.']),
+ # ----------------------------------------------------------- VARIANTES US / UK
+ f('us_uk_mots', 'variantes', 2, '🇺🇸🇬🇧', 'Américain ou britannique : les mots',
+   'L\'anglais des États-Unis et celui du Royaume-Uni sont la même langue, mais certains mots changent. Les deux sont justes !',
+   ['🇺🇸 apartment / 🇬🇧 flat (appartement)', '🇺🇸 elevator / 🇬🇧 lift (ascenseur)', '🇺🇸 cell phone / 🇬🇧 mobile phone (portable)',
+    '🇺🇸 vacation / 🇬🇧 holiday (vacances)', '🇺🇸 soccer / 🇬🇧 football (football)', '🇺🇸 cookie / 🇬🇧 biscuit (biscuit)',
+    '🇺🇸 French fries / 🇬🇧 chips (frites)', '🇺🇸 movie / 🇬🇧 film (film)', '🇺🇸 truck / 🇬🇧 lorry (camion)', '🇺🇸 gas / 🇬🇧 petrol (essence)',
+    '🇺🇸 subway / 🇬🇧 underground (métro)', '🇺🇸 fall / 🇬🇧 autumn (automne)'],
+   [('I live in an apartment on the fifth floor.', '🇺🇸 J\'habite dans un appartement au cinquième étage.'),
+    ('I live in a flat on the fifth floor.', '🇬🇧 J\'habite dans un appartement au cinquième étage.'),
+    ('Let\'s take the elevator.', '🇺🇸 Prenons l\'ascenseur.'), ('Let\'s take the lift.', '🇬🇧 Prenons l\'ascenseur.')],
+   ['Ne mélange pas trop dans un même texte : choisis un style et garde-le, surtout à l\'examen.',
+    'À l\'école en Côte d\'Ivoire, on rencontre plutôt l\'anglais britannique, mais les deux sont acceptés.']),
+ f('us_uk_ortho', 'variantes', 2, '✏️', 'Américain ou britannique : l\'orthographe',
+   'Quelques mots s\'écrivent différemment.',
+   ['-or / -our : 🇺🇸 color, favorite, neighbor / 🇬🇧 colour, favourite, neighbour',
+    '-er / -re : 🇺🇸 center, theater / 🇬🇧 centre, theatre',
+    '-ize / -ise : 🇺🇸 organize, realize / 🇬🇧 organise, realise (les deux existent au Royaume-Uni)',
+    '-l / -ll : 🇺🇸 traveled, canceled / 🇬🇧 travelled, cancelled',
+    '🇺🇸 program / 🇬🇧 programme (une émission, un programme)'],
+   [('My favorite color is blue.', '🇺🇸 Ma couleur préférée est le bleu.'), ('My favourite colour is blue.', '🇬🇧 Ma couleur préférée est le bleu.')],
+   ['Le correcteur automatique de ton téléphone peut changer l\'orthographe : vérifie s\'il est réglé sur anglais US ou UK.']),
+ f('us_uk_prononciation', 'variantes', 3, '🗣️', 'Américain ou britannique : l\'accent et la grammaire',
+   'L\'accent change, et quelques petites règles de grammaire aussi.',
+   ['Le « r » : très prononcé en américain (car, water), presque muet en britannique.',
+    'Le « t » au milieu d\'un mot ressemble à un « d » en américain : water → « wa-der ».',
+    '« can\'t » : « kènt » en américain, « kânt » en britannique.',
+    'Grammaire : 🇺🇸 Did you eat yet? / 🇬🇧 Have you eaten yet?',
+    'Avoir : 🇺🇸 Do you have a pen? / 🇬🇧 Have you got a pen?',
+    'Les dates : 🇺🇸 12/25 = 25 décembre (mois/jour) ; 🇬🇧 25/12 (jour/mois).'],
+   [('Have you got a pen?', '🇬🇧 As-tu un stylo ?'), ('Do you have a pen?', '🇺🇸 As-tu un stylo ?')],
+   ['Dans Léxi, tu peux choisir l\'accent de la voix (🇺🇸 ou 🇬🇧) sur la page des niveaux du Tuteur.']),
 ]
 
 
@@ -280,7 +311,8 @@ def main():
     doc = {'langue': 'en', 'fiches': FICHES}
     json.dump(doc, open(os.path.join(d, 'fiches.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len([x for x in FICHES if x['categorie'] == G]), 'grammaire,',
-          len([x for x in FICHES if x['categorie'] == O]), 'orthographe')
+          len([x for x in FICHES if x['categorie'] == O]), 'orthographe,',
+          len([x for x in FICHES if x['categorie'] == 'variantes']), 'variantes')
 
 
 if __name__ == '__main__':

@@ -39,7 +39,10 @@ Future<void> _lxsVoixProf(FlutterTts tts, String prof, String langue) async {
       .toList();
   if (voix.isEmpty) return;
   Map<String, String>? choix;
-  for (final code in (reglage[2] as String).split(',')) {
+  final gb = langue.toLowerCase().contains('gb');
+  for (final code
+      in (gb ? (femme ? _lxGbFemmes : _lxGbHommes) : reglage[2] as String)
+          .split(',')) {
     if (code.isEmpty) continue;
     for (final v in voix) {
       final n = v['name']!.toLowerCase();
@@ -95,7 +98,7 @@ class _LxShadowingState extends State<_LxShadowing> {
   bool _ouverte = false;
   final Map<int, GlobalKey> _cles = {};
 
-  String get _locale => _lxtVoix[widget.langue] ?? 'en-US';
+  String get _locale => _lxVoixLangue(widget.langue);
   String get _cleSave => 'lexi_shadow2_' + widget.langue;
 
   @override
@@ -133,6 +136,7 @@ class _LxShadowingState extends State<_LxShadowing> {
   }
 
   Future<void> _charger() async {
+    await _lxChargerAccent();
     try {
       final pr = await SharedPreferences.getInstance();
       _sons = pr.getBool('lexi_sons') ?? true;

@@ -58,6 +58,24 @@ const Map<String, List<Object>> _lxtVoixProfs = {
   'malik': [0.8, 0.95, 'iol,tpd,iom', 'frb,frd'],
 };
 
+// Accent anglais choisi (🇺🇸 en-US ou 🇬🇧 en-GB), gardé dans lexi_accent_en.
+String _lxAccentEn = 'en-US';
+
+Future<void> _lxChargerAccent() async {
+  try {
+    final pr = await SharedPreferences.getInstance();
+    _lxAccentEn = pr.getString('lexi_accent_en') ?? 'en-US';
+  } catch (_) {}
+}
+
+/// Langue de la voix pour une langue de cours (tient compte de l'accent).
+String _lxVoixLangue(String langue) =>
+    langue == 'en' ? _lxAccentEn : (_lxtVoix[langue] ?? 'en-US');
+
+// Voix Google britanniques : femmes / hommes.
+const String _lxGbFemmes = 'gba,gbc,gbg';
+const String _lxGbHommes = 'gbb,gbd';
+
 const Map<String, String> _lxtVoix = {
   'en': 'en-US',
   'es': 'es-ES',
@@ -144,6 +162,7 @@ class _LxTuteurState extends State<_LxTuteur> {
   }
 
   Future<void> _charger() async {
+    await _lxChargerAccent();
     try {
       _acces = await lexiAcces();
     } catch (_) {}
@@ -231,7 +250,10 @@ class _LxTuteurState extends State<_LxTuteur> {
     try {
       await _tts.setPitch(pitch);
     } catch (_) {}
-    final codes = (reglage[francais ? 3 : 2] as String)
+    final gb = !francais && langue.toLowerCase().contains('gb');
+    final codes = (gb
+            ? (femme ? _lxGbFemmes : _lxGbHommes)
+            : reglage[francais ? 3 : 2] as String)
         .split(',')
         .where((x) => x.isNotEmpty)
         .toList();
@@ -270,7 +292,7 @@ class _LxTuteurState extends State<_LxTuteur> {
     if (t.trim().isEmpty) return;
     try {
       await _tts.stop();
-      final langue = francais ? 'fr-FR' : (_lxtVoix[widget.langue] ?? 'en-US');
+      final langue = francais ? 'fr-FR' : _lxVoixLangue(widget.langue);
       await _tts.setLanguage(langue);
       await _voixDuProf(langue, francais);
       final reglage = _lxtVoixProfs[_profActuel[0].toString()];
@@ -1146,6 +1168,41 @@ class _LxTuteurState extends State<_LxTuteur> {
             'Pour commencer plus haut que Débutant, je te fais passer un petit test.',
             textAlign: TextAlign.center,
             style: TextStyle(color: c.gris, fontSize: 13.5)),
+        if (widget.langue == 'en') ...[
+          const SizedBox(height: 16),
+          Text('Accent de la voix',
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                  color: c.gris, fontSize: 13.5, fontWeight: FontWeight.w700)),
+          const SizedBox(height: 8),
+          Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+            for (final a in const [
+              ['en-US', '🇺🇸 Américain'],
+              ['en-GB', '🇬🇧 Britannique']
+            ])
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 5),
+                child: ChoiceChip(
+                  label: Text(a[1]),
+                  selected: _lxAccentEn == a[0],
+                  selectedColor: _LxtCouleurs.violet.withOpacity(0.25),
+                  backgroundColor: c.carte,
+                  labelStyle:
+                      TextStyle(color: c.texte, fontWeight: FontWeight.w800),
+                  onSelected: (_) async {
+                    setState(() => _lxAccentEn = a[0]);
+                    try {
+                      final pr = await SharedPreferences.getInstance();
+                      await pr.setString('lexi_accent_en', a[0]);
+                    } catch (_) {}
+                    _dire(a[0] == 'en-GB'
+                        ? 'Hello! I speak British English.'
+                        : 'Hello! I speak American English.');
+                  },
+                ),
+              ),
+          ]),
+        ],
         const SizedBox(height: 16),
         GestureDetector(
           onTap: () => setState(() => _ecran = 'ecole'),
@@ -1573,7 +1630,7 @@ class _LxTuteurState extends State<_LxTuteur> {
               dire: _dire,
               noter: _noter,
               suivant: _suivant,
-              locale: _lxtVoix[widget.langue] ?? 'en-US',
+              locale: _lxVoixLangue(widget.langue),
             ),
           ),
         ),
@@ -2569,7 +2626,7 @@ class _LxtFichesState extends State<_LxtFiches> {
   Future<void> _dire(String t) async {
     try {
       await _tts.stop();
-      await _tts.setLanguage(_lxtVoix[widget.langue] ?? 'en-US');
+      await _tts.setLanguage(_lxVoixLangue(widget.langue));
       await _tts.setSpeechRate(0.42);
       await _tts.speak(t);
     } catch (_) {}
@@ -2578,12 +2635,14 @@ class _LxtFichesState extends State<_LxtFiches> {
   Widget _liste(_LxtCouleurs c) {
     final l = (_fiches ?? []).where((x) => (x as Map)['categorie'] == _cat).toList();
     return Column(children: [
-      Padding(
+      SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.fromLTRB(16, 4, 16, 10),
         child: Row(children: [
           for (final k in const [
             ['grammaire', '📘 Grammaire'],
-            ['orthographe', '✏️ Orthographe']
+            ['orthographe', '✏️ Orthographe'],
+            ['variantes', '🌍 US / UK']
           ])
             Padding(
               padding: const EdgeInsets.only(right: 8),

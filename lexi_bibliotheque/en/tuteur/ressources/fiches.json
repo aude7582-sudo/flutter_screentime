@@ -903,6 +903,107 @@
     "Dans un devoir ou une lettre officielle, écris plutôt la forme complète : I am, do not.",
     "« it's » = it is. Le possessif « its » n'a pas d'apostrophe."
    ]
+  },
+  {
+   "id": "us_uk_mots",
+   "categorie": "variantes",
+   "niveau": 2,
+   "emoji": "🇺🇸🇬🇧",
+   "titre": "Américain ou britannique : les mots",
+   "resume": "L'anglais des États-Unis et celui du Royaume-Uni sont la même langue, mais certains mots changent. Les deux sont justes !",
+   "regles": [
+    "🇺🇸 apartment / 🇬🇧 flat (appartement)",
+    "🇺🇸 elevator / 🇬🇧 lift (ascenseur)",
+    "🇺🇸 cell phone / 🇬🇧 mobile phone (portable)",
+    "🇺🇸 vacation / 🇬🇧 holiday (vacances)",
+    "🇺🇸 soccer / 🇬🇧 football (football)",
+    "🇺🇸 cookie / 🇬🇧 biscuit (biscuit)",
+    "🇺🇸 French fries / 🇬🇧 chips (frites)",
+    "🇺🇸 movie / 🇬🇧 film (film)",
+    "🇺🇸 truck / 🇬🇧 lorry (camion)",
+    "🇺🇸 gas / 🇬🇧 petrol (essence)",
+    "🇺🇸 subway / 🇬🇧 underground (métro)",
+    "🇺🇸 fall / 🇬🇧 autumn (automne)"
+   ],
+   "exemples": [
+    {
+     "en": "I live in an apartment on the fifth floor.",
+     "fr": "🇺🇸 J'habite dans un appartement au cinquième étage."
+    },
+    {
+     "en": "I live in a flat on the fifth floor.",
+     "fr": "🇬🇧 J'habite dans un appartement au cinquième étage."
+    },
+    {
+     "en": "Let's take the elevator.",
+     "fr": "🇺🇸 Prenons l'ascenseur."
+    },
+    {
+     "en": "Let's take the lift.",
+     "fr": "🇬🇧 Prenons l'ascenseur."
+    }
+   ],
+   "pieges": [
+    "Ne mélange pas trop dans un même texte : choisis un style et garde-le, surtout à l'examen.",
+    "À l'école en Côte d'Ivoire, on rencontre plutôt l'anglais britannique, mais les deux sont acceptés."
+   ]
+  },
+  {
+   "id": "us_uk_ortho",
+   "categorie": "variantes",
+   "niveau": 2,
+   "emoji": "✏️",
+   "titre": "Américain ou britannique : l'orthographe",
+   "resume": "Quelques mots s'écrivent différemment.",
+   "regles": [
+    "-or / -our : 🇺🇸 color, favorite, neighbor / 🇬🇧 colour, favourite, neighbour",
+    "-er / -re : 🇺🇸 center, theater / 🇬🇧 centre, theatre",
+    "-ize / -ise : 🇺🇸 organize, realize / 🇬🇧 organise, realise (les deux existent au Royaume-Uni)",
+    "-l / -ll : 🇺🇸 traveled, canceled / 🇬🇧 travelled, cancelled",
+    "🇺🇸 program / 🇬🇧 programme (une émission, un programme)"
+   ],
+   "exemples": [
+    {
+     "en": "My favorite color is blue.",
+     "fr": "🇺🇸 Ma couleur préférée est le bleu."
+    },
+    {
+     "en": "My favourite colour is blue.",
+     "fr": "🇬🇧 Ma couleur préférée est le bleu."
+    }
+   ],
+   "pieges": [
+    "Le correcteur automatique de ton téléphone peut changer l'orthographe : vérifie s'il est réglé sur anglais US ou UK."
+   ]
+  },
+  {
+   "id": "us_uk_prononciation",
+   "categorie": "variantes",
+   "niveau": 3,
+   "emoji": "🗣️",
+   "titre": "Américain ou britannique : l'accent et la grammaire",
+   "resume": "L'accent change, et quelques petites règles de grammaire aussi.",
+   "regles": [
+    "Le « r » : très prononcé en américain (car, water), presque muet en britannique.",
+    "Le « t » au milieu d'un mot ressemble à un « d » en américain : water → « wa-der ».",
+    "« can't » : « kènt » en américain, « kânt » en britannique.",
+    "Grammaire : 🇺🇸 Did you eat yet? / 🇬🇧 Have you eaten yet?",
+    "Avoir : 🇺🇸 Do you have a pen? / 🇬🇧 Have you got a pen?",
+    "Les dates : 🇺🇸 12/25 = 25 décembre (mois/jour) ; 🇬🇧 25/12 (jour/mois)."
+   ],
+   "exemples": [
+    {
+     "en": "Have you got a pen?",
+     "fr": "🇬🇧 As-tu un stylo ?"
+    },
+    {
+     "en": "Do you have a pen?",
+     "fr": "🇺🇸 As-tu un stylo ?"
+    }
+   ],
+   "pieges": [
+    "Dans Léxi, tu peux choisir l'accent de la voix (🇺🇸 ou 🇬🇧) sur la page des niveaux du Tuteur."
+   ]
   }
  ]
 }
