@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-1ère-l01",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 1,
+ "theme": "Travel and world tourism",
+ "titre": "Travel and world tourism",
+ "objectifs": [
+  "Parler du tourisme et de ses effets",
+  "Rapporter des questions (discours indirect)"
+ ],
+ "resume": "The guide asked us where we came from. — tourism / a destination / an eco-lodge / foreign currency",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Questions au discours indirect : pas d'inversion et pas de « do ». « Where do you live? » → She asked me where I lived. Question fermée : if / whether. « Are you a tourist? » → He asked if I was a tourist.",
+   "en": "The guide asked us where we came from.",
+   "exemples": [
+    {
+     "en": "She asked me if I had a passport.",
+     "fr": "Elle m'a demandé si j'avais un passeport."
+    },
+    {
+     "en": "He wanted to know how long we would stay.",
+     "fr": "Il voulait savoir combien de temps nous resterions."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "tourism",
+     "fr": "le tourisme",
+     "pron": ""
+    },
+    {
+     "en": "a destination",
+     "fr": "une destination",
+     "pron": ""
+    },
+    {
+     "en": "an eco-lodge",
+     "fr": "un écolodge",
+     "pron": ""
+    },
+    {
+     "en": "foreign currency",
+     "fr": "les devises",
+     "pron": ""
+    },
+    {
+     "en": "to boost",
+     "fr": "stimuler",
+     "pron": ""
+    },
+    {
+     "en": "mass tourism",
+     "fr": "le tourisme de masse",
+     "pron": ""
+    },
+    {
+     "en": "a souvenir",
+     "fr": "un souvenir (objet)",
+     "pron": ""
+    },
+    {
+     "en": "a local guide",
+     "fr": "un guide local",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Tourism is one of the fastest-growing industries in the world.",
+     "fr": "Le tourisme est l'une des industries qui croissent le plus vite au monde."
+    },
+    {
+     "qui": "autre",
+     "en": "It brings foreign currency and creates jobs for local people.",
+     "fr": "Il apporte des devises et crée des emplois pour les populations locales."
+    },
+    {
+     "qui": "autre",
+     "en": "When I visited Assinie, a guide asked me why I had chosen Côte d'Ivoire.",
+     "fr": "Quand j'ai visité Assinie, un guide m'a demandé pourquoi j'avais choisi la Côte d'Ivoire."
+    },
+    {
+     "qui": "autre",
+     "en": "However, mass tourism can damage beaches and local cultures.",
+     "fr": "Cependant, le tourisme de masse peut abîmer les plages et les cultures locales."
+    },
+    {
+     "qui": "autre",
+     "en": "Eco-tourism tries to protect nature while helping communities.",
+     "fr": "L'écotourisme essaie de protéger la nature tout en aidant les communautés."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que peut abîmer le tourisme de masse ?",
+   "choix": [
+    "les plages et les cultures locales",
+    "les avions",
+    "les devises"
+   ],
+   "bonne": 0,
+   "explication": "« damage beaches and local cultures »."
+  },
+  {
+   "type": "qcm",
+   "question": "« \"Where are you going?\" → He asked me where ___ . »",
+   "choix": [
+    "was I going",
+    "I was going",
+    "I am going"
+   ],
+   "bonne": 1,
+   "explication": "Pas d'inversion : where I was going."
+  },
+  {
+   "type": "ordre",
+   "en": "She asked me if I liked the country",
+   "fr": "Elle m'a demandé si j'aimais le pays"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il m'a demandé où j'habitais.",
+   "reponses": [
+    "He asked me where I lived."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Eco-tourism protects nature and helps communities.",
+   "choix": [
+    "L'écotourisme protège la nature et aide les communautés.",
+    "Le tourisme détruit tout.",
+    "Les touristes sont interdits."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Tourism creates jobs for local people.",
+   "fr": "Le tourisme crée des emplois pour les populations locales."
+  },
+  {
+   "type": "dictee",
+   "en": "Tourism brings foreign currency and creates jobs. However, mass tourism can damage beaches and local cultures.",
+   "fr": "Le tourisme apporte des devises et crée des emplois. Cependant, le tourisme de masse peut abîmer les plages et les cultures locales.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Tourism: a blessing or a threat?",
+   "consignes": "Essai : en 15 lignes environ, présente les avantages et les dangers du tourisme pour un pays comme la Côte d'Ivoire, puis donne ton avis.",
+   "mots": [
+    "foreign currency",
+    "jobs",
+    "However",
+    "eco-tourism",
+    "In my view"
+   ],
+   "modele": "Tourism is an important industry for many developing countries. First, it brings foreign currency, which helps the economy. Second, it creates jobs for guides, drivers, cooks and craftsmen. Tourists also discover our culture, our food and our hospitality. However, tourism can have negative effects. Mass tourism pollutes beaches and raises prices for local people. Some traditions are turned into shows only for money. In my view, Côte d'Ivoire should develop eco-tourism, which respects nature and involves local communities. That way, tourism will be a blessing, not a threat."
+  }
+ ]
+}

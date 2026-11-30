@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-1ère-l06",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 6,
+ "theme": "Technology and our lives",
+ "titre": "Technology and our lives",
+ "objectifs": [
+  "Débattre de la place des écrans et de l'IA",
+  "Rapporter des ordres et des conseils"
+ ],
+ "resume": "The teacher told us to switch off our phones. — screen time / addiction / artificial intelligence / privacy",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Ordres et conseils rapportés : tell / ask / advise + quelqu'un + to + verbe. « Switch off your phone! » → The teacher told us to switch off our phones. Négatif : not to.",
+   "en": "The teacher told us to switch off our phones.",
+   "exemples": [
+    {
+     "en": "My mother asked me not to stay online all night.",
+     "fr": "Ma mère m'a demandé de ne pas rester en ligne toute la nuit."
+    },
+    {
+     "en": "The doctor advised him to reduce screen time.",
+     "fr": "Le médecin lui a conseillé de réduire le temps d'écran."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "screen time",
+     "fr": "le temps d'écran",
+     "pron": ""
+    },
+    {
+     "en": "addiction",
+     "fr": "la dépendance",
+     "pron": ""
+    },
+    {
+     "en": "artificial intelligence",
+     "fr": "l'intelligence artificielle",
+     "pron": ""
+    },
+    {
+     "en": "privacy",
+     "fr": "la vie privée",
+     "pron": ""
+    },
+    {
+     "en": "to rely on",
+     "fr": "dépendre de",
+     "pron": ""
+    },
+    {
+     "en": "a chatbot",
+     "fr": "un agent conversationnel",
+     "pron": ""
+    },
+    {
+     "en": "to cheat",
+     "fr": "tricher",
+     "pron": ""
+    },
+    {
+     "en": "a skill",
+     "fr": "une compétence",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Technology has become part of every moment of our lives.",
+     "fr": "La technologie fait désormais partie de chaque instant de nos vies."
+    },
+    {
+     "qui": "autre",
+     "en": "Some teenagers spend more than six hours a day on their screens.",
+     "fr": "Certains adolescents passent plus de six heures par jour sur leurs écrans."
+    },
+    {
+     "qui": "autre",
+     "en": "Doctors advise young people to reduce screen time to protect their sleep.",
+     "fr": "Les médecins conseillent aux jeunes de réduire le temps d'écran pour protéger leur sommeil."
+    },
+    {
+     "qui": "autre",
+     "en": "Artificial intelligence can help students learn, but some use it to cheat.",
+     "fr": "L'intelligence artificielle peut aider les élèves à apprendre, mais certains l'utilisent pour tricher."
+    },
+    {
+     "qui": "autre",
+     "en": "Our teacher told us to use technology as a tool, not as a master.",
+     "fr": "Notre professeur nous a dit d'utiliser la technologie comme un outil, pas comme un maître."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que conseillent les médecins ?",
+   "choix": [
+    "réduire le temps d'écran",
+    "acheter un ordinateur",
+    "dormir moins"
+   ],
+   "bonne": 0,
+   "explication": "« reduce screen time »."
+  },
+  {
+   "type": "qcm",
+   "question": "« \"Don't cheat!\" → The teacher told us ___ . »",
+   "choix": [
+    "to not cheat",
+    "not to cheat",
+    "don't cheat"
+   ],
+   "bonne": 1,
+   "explication": "Ordre négatif rapporté : not to + verbe."
+  },
+  {
+   "type": "ordre",
+   "en": "Use technology as a tool not as a master",
+   "fr": "Utilise la technologie comme un outil pas comme un maître"
+  },
+  {
+   "type": "traduire",
+   "fr": "Mon père m'a dit d'éteindre mon téléphone.",
+   "reponses": [
+    "My father told me to switch off my phone.",
+    "My father told me to turn off my phone."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Some students use AI to cheat.",
+   "choix": [
+    "Certains élèves utilisent l'IA pour tricher.",
+    "L'IA est interdite.",
+    "Personne n'utilise l'IA."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Technology should be a tool, not a master.",
+   "fr": "La technologie doit être un outil, pas un maître."
+  },
+  {
+   "type": "dictee",
+   "en": "Doctors advise young people to reduce screen time. Our teacher told us to use technology as a tool, not as a master.",
+   "fr": "Les médecins conseillent aux jeunes de réduire le temps d'écran. Notre professeur nous a dit d'utiliser la technologie comme un outil, pas comme un maître.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Screens and young people",
+   "consignes": "Essai : en 15 lignes environ, discute : « Les jeunes sont-ils devenus esclaves de leurs écrans ? »",
+   "mots": [
+    "screen time",
+    "addiction",
+    "advise … to",
+    "artificial intelligence",
+    "balance"
+   ],
+   "modele": "Today, most young people cannot imagine a day without their phones. Screens help us to communicate, learn and have fun. With artificial intelligence, students can get explanations at any time. However, many teenagers spend too much time online. They sleep less, read less and sometimes feel lonely or anxious. Some even use AI to cheat instead of learning. Doctors advise young people to limit their screen time to two hours a day for leisure. Parents should also ask their children not to use phones at night. In my opinion, we are not slaves of our screens if we find the right balance. Technology must stay a tool, not a master."
+  }
+ ]
+}

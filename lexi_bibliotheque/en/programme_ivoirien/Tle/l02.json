@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-Tle-l02",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 2,
+ "theme": "Freedom and civil rights",
+ "titre": "Freedom and civil rights",
+ "objectifs": [
+  "Parler des droits civiques",
+  "Utiliser les modaux au passé (should have, could have, must have)"
+ ],
+ "resume": "Rosa Parks must have felt very brave that day. — civil rights / segregation / a boycott / to protest",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Modaux au passé : should have + participe (reproche : aurait dû), could have (aurait pu), must have (a dû, déduction), can't have (n'a pas pu). « The government should have listened to the people. »",
+   "en": "Rosa Parks must have felt very brave that day.",
+   "exemples": [
+    {
+     "en": "They should have respected the law.",
+     "fr": "Ils auraient dû respecter la loi."
+    },
+    {
+     "en": "He could have escaped, but he stayed.",
+     "fr": "Il aurait pu s'enfuir, mais il est resté."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "civil rights",
+     "fr": "les droits civiques",
+     "pron": ""
+    },
+    {
+     "en": "segregation",
+     "fr": "la ségrégation",
+     "pron": ""
+    },
+    {
+     "en": "a boycott",
+     "fr": "un boycott",
+     "pron": ""
+    },
+    {
+     "en": "to protest",
+     "fr": "manifester, protester",
+     "pron": ""
+    },
+    {
+     "en": "non-violence",
+     "fr": "la non-violence",
+     "pron": ""
+    },
+    {
+     "en": "a march",
+     "fr": "une marche",
+     "pron": ""
+    },
+    {
+     "en": "justice",
+     "fr": "la justice",
+     "pron": ""
+    },
+    {
+     "en": "freedom",
+     "fr": "la liberté",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "In 1955, in Montgomery, Alabama, Rosa Parks refused to give up her bus seat to a white man.",
+     "fr": "En 1955, à Montgomery en Alabama, Rosa Parks a refusé de céder sa place dans le bus à un homme blanc."
+    },
+    {
+     "qui": "autre",
+     "en": "She was arrested, and black people boycotted the buses for more than a year.",
+     "fr": "Elle a été arrêtée, et les Noirs ont boycotté les bus pendant plus d'un an."
+    },
+    {
+     "qui": "autre",
+     "en": "Martin Luther King led the movement with non-violence.",
+     "fr": "Martin Luther King a mené le mouvement par la non-violence."
+    },
+    {
+     "qui": "autre",
+     "en": "In 1963, he gave his famous speech \"I Have a Dream\" in Washington.",
+     "fr": "En 1963, il a prononcé son célèbre discours « I Have a Dream » à Washington."
+    },
+    {
+     "qui": "autre",
+     "en": "Rosa Parks must have felt afraid, but she could not accept injustice.",
+     "fr": "Rosa Parks a dû avoir peur, mais elle ne pouvait pas accepter l'injustice."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Qu'a refusé Rosa Parks ?",
+   "choix": [
+    "de payer le bus",
+    "de céder sa place",
+    "de parler"
+   ],
+   "bonne": 1,
+   "explication": "« refused to give up her bus seat »."
+  },
+  {
+   "type": "qcm",
+   "question": "« They ___ him earlier. » (reproche : auraient dû écouter)",
+   "choix": [
+    "should listen",
+    "should have listened",
+    "must listen"
+   ],
+   "bonne": 1,
+   "explication": "Reproche passé : should have + participe."
+  },
+  {
+   "type": "ordre",
+   "en": "Martin Luther King led the movement with non-violence",
+   "fr": "Martin Luther King a mené le mouvement par la non-violence"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le gouvernement aurait dû écouter le peuple.",
+   "reponses": [
+    "The government should have listened to the people."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "She must have felt very brave.",
+   "choix": [
+    "Elle a dû se sentir très courageuse.",
+    "Elle était lâche.",
+    "Elle devait partir."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "I have a dream that all people will be equal.",
+   "fr": "Je fais le rêve que tous les hommes seront égaux."
+  },
+  {
+   "type": "dictee",
+   "en": "In 1955, Rosa Parks refused to give up her seat on a bus. She was arrested, and Martin Luther King led a peaceful boycott.",
+   "fr": "En 1955, Rosa Parks a refusé de céder sa place dans un bus. Elle a été arrêtée, et Martin Luther King a mené un boycott pacifique.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Non-violence",
+   "consignes": "Sujet type BAC : « La non-violence est-elle une arme efficace pour obtenir la justice ? » Appuie-toi sur un exemple (Rosa Parks, Martin Luther King, Gandhi, Mandela).",
+   "mots": [
+    "non-violence",
+    "civil rights",
+    "should have",
+    "could have",
+    "In conclusion"
+   ],
+   "modele": "Non-violence is a way of fighting injustice without using weapons. The American civil rights movement is a good example. In 1955, Rosa Parks refused to give up her seat on a bus in Montgomery. Black people then boycotted the buses for more than a year, and the city finally lost a lot of money. Martin Luther King led marches and gave powerful speeches like \"I Have a Dream\". He could have called for violence, but he chose peace. In 1964, the Civil Rights Act ended legal segregation. Of course, non-violence demands courage and patience, and many activists were arrested or killed. In conclusion, non-violence can be a powerful weapon when it is supported by many people."
+  }
+ ]
+}

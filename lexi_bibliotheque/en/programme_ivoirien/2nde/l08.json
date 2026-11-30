@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-2nde-l08",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 8,
+ "theme": "Science",
+ "titre": "Science",
+ "objectifs": [
+  "Parler des découvertes scientifiques",
+  "Raconter avec le past perfect et le passif"
+ ],
+ "resume": "Penicillin was discovered in 1928. — a scientist / a discovery / to discover / research",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour raconter une découverte : prétérit + past perfect + passif. « Before Fleming discovered penicillin, many people had died of infections. » « Penicillin was discovered in 1928. »",
+   "en": "Penicillin was discovered in 1928.",
+   "exemples": [
+    {
+     "en": "Scientists had studied the disease for years.",
+     "fr": "Les scientifiques avaient étudié la maladie pendant des années."
+    },
+    {
+     "en": "A vaccine was developed.",
+     "fr": "Un vaccin a été mis au point."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a scientist",
+     "fr": "un scientifique",
+     "pron": ""
+    },
+    {
+     "en": "a discovery",
+     "fr": "une découverte",
+     "pron": ""
+    },
+    {
+     "en": "to discover",
+     "fr": "découvrir",
+     "pron": ""
+    },
+    {
+     "en": "research",
+     "fr": "la recherche",
+     "pron": ""
+    },
+    {
+     "en": "a laboratory",
+     "fr": "un laboratoire",
+     "pron": ""
+    },
+    {
+     "en": "an experiment",
+     "fr": "une expérience",
+     "pron": ""
+    },
+    {
+     "en": "a vaccine",
+     "fr": "un vaccin",
+     "pron": ""
+    },
+    {
+     "en": "to cure",
+     "fr": "guérir",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Science has improved our lives in many ways.",
+     "fr": "La science a amélioré nos vies de bien des façons."
+    },
+    {
+     "qui": "autre",
+     "en": "In 1928, Alexander Fleming discovered penicillin by accident.",
+     "fr": "En 1928, Alexander Fleming a découvert la pénicilline par accident."
+    },
+    {
+     "qui": "autre",
+     "en": "Before this discovery, many people had died from simple infections.",
+     "fr": "Avant cette découverte, beaucoup de gens étaient morts de simples infections."
+    },
+    {
+     "qui": "autre",
+     "en": "Today, vaccines protect millions of children against deadly diseases.",
+     "fr": "Aujourd'hui, des vaccins protègent des millions d'enfants contre des maladies mortelles."
+    },
+    {
+     "qui": "autre",
+     "en": "Africa needs more young scientists to solve its own problems.",
+     "fr": "L'Afrique a besoin de plus de jeunes scientifiques pour résoudre ses propres problèmes."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Qu'a découvert Fleming ?",
+   "choix": [
+    "la pénicilline",
+    "l'électricité",
+    "le vaccin contre le paludisme"
+   ],
+   "bonne": 0,
+   "explication": "« discovered penicillin »."
+  },
+  {
+   "type": "qcm",
+   "question": "« Before 1928, people ___ from simple infections. »",
+   "choix": [
+    "died",
+    "had died",
+    "have died"
+   ],
+   "bonne": 1,
+   "explication": "Antériorité : had died."
+  },
+  {
+   "type": "ordre",
+   "en": "Science has improved our lives",
+   "fr": "La science a amélioré nos vies"
+  },
+  {
+   "type": "traduire",
+   "fr": "Un nouveau vaccin a été découvert.",
+   "reponses": [
+    "A new vaccine has been discovered.",
+    "A new vaccine was discovered."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Africa needs more young scientists.",
+   "choix": [
+    "L'Afrique a besoin de plus de jeunes scientifiques.",
+    "L'Afrique a trop de scientifiques.",
+    "La science est inutile."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Science can help us solve our problems.",
+   "fr": "La science peut nous aider à résoudre nos problèmes."
+  },
+  {
+   "type": "dictee",
+   "en": "Before vaccines were discovered, many children had died of measles. Today, vaccines save millions of lives every year.",
+   "fr": "Avant la découverte des vaccins, beaucoup d'enfants étaient morts de la rougeole. Aujourd'hui, les vaccins sauvent des millions de vies chaque année.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Science and progress",
+   "consignes": "Essai : en 12 à 15 lignes, montre les bienfaits de la science et explique pourquoi l'Afrique a besoin de ses propres scientifiques.",
+   "mots": [
+    "has improved",
+    "was discovered",
+    "had",
+    "research",
+    "young Africans"
+   ],
+   "modele": "Science has improved our lives in many ways. Thanks to medicine, many diseases which had killed millions of people can now be cured. Penicillin was discovered in 1928 and vaccines have saved countless children. Electricity, computers and phones were also made possible by science. However, most research is done outside Africa. Our continent has its own problems, like malaria, drought or poor soils, which need African solutions. That is why young Africans should study science and become researchers. If our governments invest in laboratories, Africa will build its own future."
+  }
+ ]
+}

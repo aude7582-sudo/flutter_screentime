@@ -1,0 +1,181 @@
+{
+ "id": "en-ci-1ère-l10",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 10,
+ "theme": "Friends, dating and entertainment",
+ "titre": "Friends, dating and entertainment",
+ "objectifs": [
+  "Parler de l'amitié et des loisirs",
+  "Utiliser le conditionnel type 2 et 3 pour conseiller"
+ ],
+ "resume": "If I were you, I would talk to her. — a true friend / peer pressure / to trust / to betray",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour conseiller un ami : « If I were you, I would… » (type 2). Pour un regret : « If you had told me, I would have helped you » (type 3).",
+   "en": "If I were you, I would talk to her.",
+   "exemples": [
+    {
+     "en": "If you had told me, I would have helped you.",
+     "fr": "Si tu me l'avais dit, je t'aurais aidé."
+    },
+    {
+     "en": "A true friend tells you the truth.",
+     "fr": "Un vrai ami te dit la vérité."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a true friend",
+     "fr": "un vrai ami",
+     "pron": ""
+    },
+    {
+     "en": "peer pressure",
+     "fr": "la pression des pairs",
+     "pron": ""
+    },
+    {
+     "en": "to trust",
+     "fr": "faire confiance",
+     "pron": ""
+    },
+    {
+     "en": "to betray",
+     "fr": "trahir",
+     "pron": ""
+    },
+    {
+     "en": "entertainment",
+     "fr": "les loisirs, le divertissement",
+     "pron": ""
+    },
+    {
+     "en": "a concert",
+     "fr": "un concert",
+     "pron": ""
+    },
+    {
+     "en": "to hang out",
+     "fr": "traîner, sortir",
+     "pron": ""
+    },
+    {
+     "en": "respect",
+     "fr": "le respect",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Friendship is very important during adolescence.",
+     "fr": "L'amitié est très importante à l'adolescence."
+    },
+    {
+     "qui": "autre",
+     "en": "A true friend supports you and tells you the truth.",
+     "fr": "Un vrai ami te soutient et te dit la vérité."
+    },
+    {
+     "qui": "autre",
+     "en": "But peer pressure can push teenagers to do dangerous things.",
+     "fr": "Mais la pression des pairs peut pousser les ados à faire des choses dangereuses."
+    },
+    {
+     "qui": "autre",
+     "en": "Concerts, sport and social media are popular forms of entertainment.",
+     "fr": "Les concerts, le sport et les réseaux sociaux sont des loisirs populaires."
+    },
+    {
+     "qui": "autre",
+     "en": "In any relationship, respect and trust are essential.",
+     "fr": "Dans toute relation, le respect et la confiance sont essentiels."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que fait un vrai ami selon le texte ?",
+   "choix": [
+    "il te soutient et te dit la vérité",
+    "il te ment",
+    "il te pousse à boire"
+   ],
+   "bonne": 0,
+   "explication": "« supports you and tells you the truth »."
+  },
+  {
+   "type": "qcm",
+   "question": "« If I ___ you, I would study more. »",
+   "choix": [
+    "am",
+    "were",
+    "had been"
+   ],
+   "bonne": 1,
+   "explication": "Conseil : If I were you."
+  },
+  {
+   "type": "ordre",
+   "en": "A true friend tells you the truth",
+   "fr": "Un vrai ami te dit la vérité"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si j'étais toi, je lui parlerais.",
+   "reponses": [
+    "If I were you, I would talk to him.",
+    "If I were you, I would talk to her.",
+    "If I were you I would speak to him."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Respect and trust are essential.",
+   "choix": [
+    "Le respect et la confiance sont essentiels.",
+    "Les amis sont inutiles.",
+    "Il faut trahir ses amis."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "If I were you, I would say no to peer pressure.",
+   "fr": "Si j'étais toi, je dirais non à la pression des pairs."
+  },
+  {
+   "type": "dictee",
+   "en": "A true friend supports you and tells you the truth. Peer pressure can push teenagers to do dangerous things.",
+   "fr": "Un vrai ami te soutient et te dit la vérité. La pression des pairs peut pousser les ados à faire des choses dangereuses.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "What is a true friend?",
+   "consignes": "Essai : en 15 lignes environ, explique ce qu'est un vrai ami et comment résister à la mauvaise influence (pression des pairs).",
+   "mots": [
+    "a true friend",
+    "to trust",
+    "peer pressure",
+    "If I were you",
+    "respect"
+   ],
+   "modele": "During adolescence, friends become very important. We share our secrets, our hobbies and our dreams with them. But what is a true friend? A true friend is someone you can trust. He supports you when you are sad and tells you the truth, even when it is difficult to hear. He respects your choices and never asks you to do something dangerous. Unfortunately, some \"friends\" use peer pressure to push others to smoke, drink or skip school. If I were in that situation, I would say no and choose better friends. As the proverb says: \"Tell me who your friends are, and I will tell you who you are.\""
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-2nde-l10",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 10,
+ "theme": "Culture and civilization",
+ "titre": "Culture and civilization",
+ "objectifs": [
+  "Parler du patrimoine culturel ivoirien",
+  "Utiliser les relatives et les connecteurs"
+ ],
+ "resume": "Grand-Bassam, which was the first capital, is a World Heritage site. — heritage / a festival / a mask / a custom",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les relatives donnent des précisions : who (personnes), which (choses), where (lieux), whose (possession). « Grand-Bassam, which was the first capital, is a UNESCO site. »",
+   "en": "Grand-Bassam, which was the first capital, is a World Heritage site.",
+   "exemples": [
+    {
+     "en": "The Abissa is a festival where the N'zima celebrate.",
+     "fr": "L'Abissa est une fête où les N'zima célèbrent."
+    },
+    {
+     "en": "Masks, whose meaning is sacred, are used in ceremonies.",
+     "fr": "Les masques, dont le sens est sacré, sont utilisés dans les cérémonies."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "heritage",
+     "fr": "le patrimoine",
+     "pron": ""
+    },
+    {
+     "en": "a festival",
+     "fr": "une fête, un festival",
+     "pron": ""
+    },
+    {
+     "en": "a mask",
+     "fr": "un masque",
+     "pron": ""
+    },
+    {
+     "en": "a custom",
+     "fr": "une coutume",
+     "pron": ""
+    },
+    {
+     "en": "ancestors",
+     "fr": "les ancêtres",
+     "pron": ""
+    },
+    {
+     "en": "a griot",
+     "fr": "un griot",
+     "pron": ""
+    },
+    {
+     "en": "to preserve",
+     "fr": "préserver",
+     "pron": ""
+    },
+    {
+     "en": "identity",
+     "fr": "l'identité",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Côte d'Ivoire has a rich cultural heritage.",
+     "fr": "La Côte d'Ivoire a un riche patrimoine culturel."
+    },
+    {
+     "qui": "autre",
+     "en": "Grand-Bassam, which was the first colonial capital, is a UNESCO World Heritage site.",
+     "fr": "Grand-Bassam, qui fut la première capitale coloniale, est inscrite au patrimoine mondial de l'UNESCO."
+    },
+    {
+     "qui": "autre",
+     "en": "Every year, the Abissa festival is celebrated there by the N'zima people.",
+     "fr": "Chaque année, la fête de l'Abissa y est célébrée par le peuple N'zima."
+    },
+    {
+     "qui": "autre",
+     "en": "Griots, who keep the history of families, tell stories with music.",
+     "fr": "Les griots, qui gardent l'histoire des familles, racontent des récits en musique."
+    },
+    {
+     "qui": "autre",
+     "en": "Young people must preserve this heritage, which is part of their identity.",
+     "fr": "Les jeunes doivent préserver ce patrimoine, qui fait partie de leur identité."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Quelle ville fut la première capitale coloniale ?",
+   "choix": [
+    "Yamoussoukro",
+    "Grand-Bassam",
+    "Bouaké"
+   ],
+   "bonne": 1,
+   "explication": "« Grand-Bassam, which was the first colonial capital »."
+  },
+  {
+   "type": "qcm",
+   "question": "« Griots, ___ keep the history of families, tell stories. »",
+   "choix": [
+    "which",
+    "who",
+    "where"
+   ],
+   "bonne": 1,
+   "explication": "Personnes → who."
+  },
+  {
+   "type": "ordre",
+   "en": "Our heritage is part of our identity",
+   "fr": "Notre patrimoine fait partie de notre identité"
+  },
+  {
+   "type": "traduire",
+   "fr": "Les griots sont des gens qui racontent l'histoire.",
+   "reponses": [
+    "Griots are people who tell history.",
+    "Griots are people who tell the history."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "The Abissa festival is celebrated every year.",
+   "choix": [
+    "La fête de l'Abissa est célébrée chaque année.",
+    "L'Abissa a disparu.",
+    "L'Abissa est une danse moderne."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "We must preserve our cultural heritage.",
+   "fr": "Nous devons préserver notre patrimoine culturel."
+  },
+  {
+   "type": "dictee",
+   "en": "Grand-Bassam, which was the first capital of Côte d'Ivoire, is a World Heritage site. Every year, the Abissa festival is celebrated there.",
+   "fr": "Grand-Bassam, qui fut la première capitale de la Côte d'Ivoire, est inscrite au patrimoine mondial. Chaque année, la fête de l'Abissa y est célébrée.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Preserving our culture",
+   "consignes": "Essai : en 12 à 15 lignes, présente un élément du patrimoine culturel ivoirien (fête, danse, masque, langue) et explique pourquoi les jeunes doivent le préserver.",
+   "mots": [
+    "heritage",
+    "which / who / where",
+    "is celebrated",
+    "identity",
+    "globalization"
+   ],
+   "modele": "Côte d'Ivoire has more than sixty ethnic groups, each with its own language, music and customs. One of the most famous festivals is the Abissa, which is celebrated every year in Grand-Bassam by the N'zima people. During this festival, people dance, sing and are allowed to criticize the community freely. It is a moment of forgiveness and unity. Today, with globalization, many young people prefer foreign music and fashion. Some of them cannot even speak their mother tongue. Yet our heritage is part of our identity. Young people should learn their languages, take part in festivals and be proud of their culture."
+  }
+ ]
+}

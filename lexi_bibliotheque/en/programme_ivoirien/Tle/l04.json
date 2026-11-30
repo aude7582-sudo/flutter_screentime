@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-Tle-l04",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 4,
+ "theme": "What the future holds",
+ "titre": "What the future holds",
+ "objectifs": [
+  "Faire des prévisions sur l'avenir",
+  "Utiliser le futur perfect et le futur continu"
+ ],
+ "resume": "By 2050, Africa's population will have almost doubled. — the future / a prediction / climate change / a robot",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Futur continu (will be + -ing) : action en cours à un moment du futur. Futur perfect (will have + participe) : action terminée avant un moment du futur. « By 2050, Africa's population will have almost doubled. »",
+   "en": "By 2050, Africa's population will have almost doubled.",
+   "exemples": [
+    {
+     "en": "This time next year, I will be studying at university.",
+     "fr": "L'an prochain à la même heure, je serai en train d'étudier à l'université."
+    },
+    {
+     "en": "By 2030, we will have built new schools.",
+     "fr": "D'ici 2030, nous aurons construit de nouvelles écoles."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "the future",
+     "fr": "l'avenir",
+     "pron": ""
+    },
+    {
+     "en": "a prediction",
+     "fr": "une prédiction",
+     "pron": ""
+    },
+    {
+     "en": "climate change",
+     "fr": "le changement climatique",
+     "pron": ""
+    },
+    {
+     "en": "a robot",
+     "fr": "un robot",
+     "pron": ""
+    },
+    {
+     "en": "a smart city",
+     "fr": "une ville intelligente",
+     "pron": ""
+    },
+    {
+     "en": "renewable energy",
+     "fr": "les énergies renouvelables",
+     "pron": ""
+    },
+    {
+     "en": "to predict",
+     "fr": "prédire",
+     "pron": ""
+    },
+    {
+     "en": "by 2050",
+     "fr": "d'ici 2050",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Nobody knows exactly what the future holds.",
+     "fr": "Personne ne sait exactement ce que réserve l'avenir."
+    },
+    {
+     "qui": "autre",
+     "en": "However, experts predict that Africa's population will have almost doubled by 2050.",
+     "fr": "Cependant, les experts prévoient que la population de l'Afrique aura presque doublé d'ici 2050."
+    },
+    {
+     "qui": "autre",
+     "en": "Many people will be working in jobs that do not exist today.",
+     "fr": "Beaucoup de gens exerceront des métiers qui n'existent pas aujourd'hui."
+    },
+    {
+     "qui": "autre",
+     "en": "Solar energy will be powering many villages.",
+     "fr": "L'énergie solaire alimentera beaucoup de villages."
+    },
+    {
+     "qui": "autre",
+     "en": "But climate change will remain one of the biggest challenges.",
+     "fr": "Mais le changement climatique restera l'un des plus grands défis."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que prévoient les experts pour 2050 ?",
+   "choix": [
+    "la population de l'Afrique aura presque doublé",
+    "il n'y aura plus de villages",
+    "le climat sera stable"
+   ],
+   "bonne": 0,
+   "explication": "« will have almost doubled by 2050 »."
+  },
+  {
+   "type": "qcm",
+   "question": "« By next June, I ___ my BAC. »",
+   "choix": [
+    "will pass",
+    "will have passed",
+    "pass"
+   ],
+   "bonne": 1,
+   "explication": "Action terminée avant un moment futur : will have passed."
+  },
+  {
+   "type": "ordre",
+   "en": "By 2050 Africa will have changed a lot",
+   "fr": "D'ici 2050 l'Afrique aura beaucoup changé"
+  },
+  {
+   "type": "traduire",
+   "fr": "L'an prochain, je serai en train d'étudier à l'université.",
+   "reponses": [
+    "Next year, I will be studying at university.",
+    "This time next year, I will be studying at university."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Solar energy will be powering many villages.",
+   "choix": [
+    "L'énergie solaire alimentera beaucoup de villages.",
+    "Le soleil disparaîtra.",
+    "Les villages n'auront pas d'énergie."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "By 2050, Africa will have changed a lot.",
+   "fr": "D'ici 2050, l'Afrique aura beaucoup changé."
+  },
+  {
+   "type": "dictee",
+   "en": "By 2050, Africa's population will have almost doubled. Many young people will be working in jobs that do not exist today.",
+   "fr": "D'ici 2050, la population de l'Afrique aura presque doublé. Beaucoup de jeunes exerceront des métiers qui n'existent pas aujourd'hui.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Africa in 2050",
+   "consignes": "Sujet type BAC : imagine la Côte d'Ivoire en 2050 (population, technologie, emploi, environnement) en 15 à 20 lignes, avec le futur continu et le futur perfect.",
+   "mots": [
+    "By 2050",
+    "will have",
+    "will be …ing",
+    "renewable energy",
+    "However"
+   ],
+   "modele": "By 2050, Côte d'Ivoire will have changed a lot. Its population will have grown and most people will be living in cities. Thanks to technology, many students will be learning online and doctors will be treating patients at a distance. Solar farms will be producing clean electricity for villages. New jobs will have appeared in digital services, renewable energy and agriculture. However, the country will also face serious challenges. Climate change will be threatening our coasts and our cocoa farms, and the government will have to create millions of jobs for young people. If we prepare now, 2050 will be a great opportunity."
+  }
+ ]
+}

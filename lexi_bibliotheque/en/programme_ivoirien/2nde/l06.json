@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-2nde-l06",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 6,
+ "theme": "Citizenship",
+ "titre": "Citizenship",
+ "objectifs": [
+  "Parler des devoirs du citoyen",
+  "Utiliser les modaux (must, should, ought to)"
+ ],
+ "resume": "Every citizen must respect the law. — a citizen / citizenship / to vote / taxes",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour les devoirs du citoyen : must (obligation), should / ought to (conseil moral), mustn't (interdiction). « Every citizen must respect the law. » « We ought to vote. »",
+   "en": "Every citizen must respect the law.",
+   "exemples": [
+    {
+     "en": "We ought to protect public property.",
+     "fr": "Nous devrions protéger les biens publics."
+    },
+    {
+     "en": "You mustn't damage school buildings.",
+     "fr": "Tu ne dois pas abîmer les bâtiments de l'école."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a citizen",
+     "fr": "un citoyen",
+     "pron": ""
+    },
+    {
+     "en": "citizenship",
+     "fr": "la citoyenneté",
+     "pron": ""
+    },
+    {
+     "en": "to vote",
+     "fr": "voter",
+     "pron": ""
+    },
+    {
+     "en": "taxes",
+     "fr": "les impôts",
+     "pron": ""
+    },
+    {
+     "en": "public property",
+     "fr": "les biens publics",
+     "pron": ""
+    },
+    {
+     "en": "civic duty",
+     "fr": "le devoir civique",
+     "pron": ""
+    },
+    {
+     "en": "corruption",
+     "fr": "la corruption",
+     "pron": ""
+    },
+    {
+     "en": "to volunteer",
+     "fr": "faire du bénévolat",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Being a good citizen is not only about having rights.",
+     "fr": "Être un bon citoyen, ce n'est pas seulement avoir des droits."
+    },
+    {
+     "qui": "autre",
+     "en": "Citizens must respect the law and pay their taxes.",
+     "fr": "Les citoyens doivent respecter la loi et payer leurs impôts."
+    },
+    {
+     "qui": "autre",
+     "en": "They ought to protect public property, like schools and roads.",
+     "fr": "Ils devraient protéger les biens publics, comme les écoles et les routes."
+    },
+    {
+     "qui": "autre",
+     "en": "They should also vote and refuse corruption.",
+     "fr": "Ils devraient aussi voter et refuser la corruption."
+    },
+    {
+     "qui": "autre",
+     "en": "Young people can volunteer to clean their neighbourhood.",
+     "fr": "Les jeunes peuvent faire du bénévolat pour nettoyer leur quartier."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Selon le texte, que doivent payer les citoyens ?",
+   "choix": [
+    "leurs impôts",
+    "leurs voisins",
+    "leurs vacances"
+   ],
+   "bonne": 0,
+   "explication": "« pay their taxes »."
+  },
+  {
+   "type": "qcm",
+   "question": "« You ___ throw rubbish in the street. » (interdit)",
+   "choix": [
+    "mustn't",
+    "ought to",
+    "should"
+   ],
+   "bonne": 0,
+   "explication": "Interdiction : mustn't."
+  },
+  {
+   "type": "ordre",
+   "en": "Every citizen must respect the law",
+   "fr": "Chaque citoyen doit respecter la loi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nous devrions refuser la corruption.",
+   "reponses": [
+    "We should refuse corruption.",
+    "We ought to refuse corruption."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Young people can volunteer to help their community.",
+   "choix": [
+    "Les jeunes peuvent faire du bénévolat pour aider leur communauté.",
+    "Les jeunes ne votent pas.",
+    "La communauté est riche."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "A good citizen respects the law and refuses corruption.",
+   "fr": "Un bon citoyen respecte la loi et refuse la corruption."
+  },
+  {
+   "type": "dictee",
+   "en": "A good citizen must respect the law and pay taxes. He ought to protect public property and refuse corruption.",
+   "fr": "Un bon citoyen doit respecter la loi et payer ses impôts. Il devrait protéger les biens publics et refuser la corruption.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Be a good citizen",
+   "consignes": "Essai : en 12 à 15 lignes, explique ce qu'est un bon citoyen et ce que les jeunes peuvent faire pour leur pays.",
+   "mots": [
+    "must",
+    "ought to",
+    "mustn't",
+    "volunteer",
+    "our country"
+   ],
+   "modele": "A good citizen is someone who loves his country and respects its rules. First, every citizen must respect the law and pay taxes, because taxes build schools and hospitals. Second, we ought to protect public property: we mustn't damage roads, buses or school desks. A good citizen also refuses corruption, even when it seems easier. Young people have a role to play too. They can volunteer to clean their neighbourhood, help old people or teach younger children. When they are eighteen, they should register and vote. If every young person acts responsibly, our country will develop faster."
+  }
+ ]
+}

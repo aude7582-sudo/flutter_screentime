@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-1ère-l08",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 8,
+ "theme": "African cultural heritage",
+ "titre": "African cultural heritage",
+ "objectifs": [
+  "Valoriser le patrimoine africain",
+  "Utiliser les relatives et le passif"
+ ],
+ "resume": "Timbuktu, which is in Mali, is famous for its ancient manuscripts. — heritage / ancient / a manuscript / to weave",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour présenter un élément du patrimoine : passif (« The kente cloth is woven by hand ») et relatives (« Timbuktu, which is in Mali, has ancient manuscripts »).",
+   "en": "Timbuktu, which is in Mali, is famous for its ancient manuscripts.",
+   "exemples": [
+    {
+     "en": "Kente is woven by hand in Ghana.",
+     "fr": "Le kente est tissé à la main au Ghana."
+    },
+    {
+     "en": "Many African masks are kept in foreign museums.",
+     "fr": "Beaucoup de masques africains sont gardés dans des musées étrangers."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "heritage",
+     "fr": "le patrimoine",
+     "pron": ""
+    },
+    {
+     "en": "ancient",
+     "fr": "ancien",
+     "pron": ""
+    },
+    {
+     "en": "a manuscript",
+     "fr": "un manuscrit",
+     "pron": ""
+    },
+    {
+     "en": "to weave",
+     "fr": "tisser",
+     "pron": ""
+    },
+    {
+     "en": "an artefact",
+     "fr": "un objet d'art",
+     "pron": ""
+    },
+    {
+     "en": "to return",
+     "fr": "restituer",
+     "pron": ""
+    },
+    {
+     "en": "oral tradition",
+     "fr": "la tradition orale",
+     "pron": ""
+    },
+    {
+     "en": "a museum",
+     "fr": "un musée",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Africa has a very rich cultural heritage.",
+     "fr": "L'Afrique a un patrimoine culturel très riche."
+    },
+    {
+     "qui": "autre",
+     "en": "Timbuktu, which is in Mali, kept thousands of ancient manuscripts.",
+     "fr": "Tombouctou, qui se trouve au Mali, a conservé des milliers de manuscrits anciens."
+    },
+    {
+     "qui": "autre",
+     "en": "Our history was also transmitted orally by griots.",
+     "fr": "Notre histoire a aussi été transmise oralement par les griots."
+    },
+    {
+     "qui": "autre",
+     "en": "Many African artefacts were taken during colonization and are kept in European museums.",
+     "fr": "Beaucoup d'objets d'art africains ont été pris pendant la colonisation et sont gardés dans des musées européens."
+    },
+    {
+     "qui": "autre",
+     "en": "Some of them have recently been returned to their countries.",
+     "fr": "Certains ont récemment été restitués à leurs pays."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Où se trouve Tombouctou ?",
+   "choix": [
+    "au Mali",
+    "au Niger",
+    "au Ghana"
+   ],
+   "bonne": 0,
+   "explication": "« Timbuktu, which is in Mali »."
+  },
+  {
+   "type": "qcm",
+   "question": "Comment l'histoire était-elle aussi transmise ?",
+   "choix": [
+    "par les griots, oralement",
+    "par Internet",
+    "par la télévision"
+   ],
+   "bonne": 0,
+   "explication": "« transmitted orally by griots »."
+  },
+  {
+   "type": "ordre",
+   "en": "Our history was transmitted by griots",
+   "fr": "Notre histoire a été transmise par les griots"
+  },
+  {
+   "type": "traduire",
+   "fr": "Beaucoup d'objets d'art ont été restitués.",
+   "reponses": [
+    "Many artefacts have been returned.",
+    "Many works of art have been returned."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Some artefacts have been returned to Africa.",
+   "choix": [
+    "Certains objets d'art ont été restitués à l'Afrique.",
+    "Les musées africains sont fermés.",
+    "Les griots ont disparu."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Africa has a very rich cultural heritage.",
+   "fr": "L'Afrique a un patrimoine culturel très riche."
+  },
+  {
+   "type": "dictee",
+   "en": "Many African artefacts were taken during colonization. Some of them have recently been returned to their countries of origin.",
+   "fr": "Beaucoup d'objets d'art africains ont été pris pendant la colonisation. Certains ont récemment été restitués à leurs pays d'origine.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Africa's heritage",
+   "consignes": "Essai : en 15 lignes environ, explique pourquoi l'Afrique doit préserver et récupérer son patrimoine culturel.",
+   "mots": [
+    "heritage",
+    "which",
+    "were taken",
+    "have been returned",
+    "future generations"
+   ],
+   "modele": "Africa has an exceptional cultural heritage: ancient cities like Timbuktu, beautiful masks, textiles like kente and bogolan, and a rich oral tradition kept by griots. This heritage tells the story of our ancestors and shapes our identity. Unfortunately, many artefacts were taken during colonization and are still kept in foreign museums. Recently, some objects have been returned to countries like Benin and Senegal, which is a step forward. But returning objects is not enough. African countries must build good museums, train specialists and teach their history at school. If young Africans know their heritage, they will be proud of it and will transmit it to future generations."
+  }
+ ]
+}

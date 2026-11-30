@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-2nde-l09",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 9,
+ "theme": "Wildlife",
+ "titre": "Wildlife",
+ "objectifs": [
+  "Parler de la protection des animaux",
+  "Utiliser le conditionnel de type 2 et le passif"
+ ],
+ "resume": "Elephants are killed for their ivory. — wildlife / a species / endangered / poaching",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour la protection de la nature : passif (« Elephants are killed for their ivory ») et conditionnel type 2 (« If people stopped poaching, elephants would survive »).",
+   "en": "Elephants are killed for their ivory.",
+   "exemples": [
+    {
+     "en": "If forests were protected, animals would survive.",
+     "fr": "Si les forêts étaient protégées, les animaux survivraient."
+    },
+    {
+     "en": "Many species are threatened.",
+     "fr": "Beaucoup d'espèces sont menacées."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "wildlife",
+     "fr": "la faune",
+     "pron": ""
+    },
+    {
+     "en": "a species",
+     "fr": "une espèce",
+     "pron": ""
+    },
+    {
+     "en": "endangered",
+     "fr": "en danger",
+     "pron": ""
+    },
+    {
+     "en": "poaching",
+     "fr": "le braconnage",
+     "pron": ""
+    },
+    {
+     "en": "ivory",
+     "fr": "l'ivoire",
+     "pron": ""
+    },
+    {
+     "en": "a national park",
+     "fr": "un parc national",
+     "pron": ""
+    },
+    {
+     "en": "deforestation",
+     "fr": "la déforestation",
+     "pron": ""
+    },
+    {
+     "en": "to protect",
+     "fr": "protéger",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "The elephant is the symbol of Côte d'Ivoire.",
+     "fr": "L'éléphant est le symbole de la Côte d'Ivoire."
+    },
+    {
+     "qui": "autre",
+     "en": "However, very few elephants still live in our forests.",
+     "fr": "Pourtant, très peu d'éléphants vivent encore dans nos forêts."
+    },
+    {
+     "qui": "autre",
+     "en": "They have been killed for their ivory and their forests have been cut down.",
+     "fr": "Ils ont été tués pour leur ivoire et leurs forêts ont été abattues."
+    },
+    {
+     "qui": "autre",
+     "en": "Taï National Park protects chimpanzees, pygmy hippos and many other species.",
+     "fr": "Le parc national de Taï protège les chimpanzés, les hippopotames nains et beaucoup d'autres espèces."
+    },
+    {
+     "qui": "autre",
+     "en": "If poaching stopped, our wildlife would have a future.",
+     "fr": "Si le braconnage cessait, notre faune aurait un avenir."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Quel est le symbole de la Côte d'Ivoire ?",
+   "choix": [
+    "le lion",
+    "l'éléphant",
+    "le chimpanzé"
+   ],
+   "bonne": 1,
+   "explication": "« The elephant is the symbol of Côte d'Ivoire »."
+  },
+  {
+   "type": "qcm",
+   "question": "Pourquoi les éléphants ont-ils été tués ?",
+   "choix": [
+    "pour leur viande seulement",
+    "pour leur ivoire",
+    "par accident"
+   ],
+   "bonne": 1,
+   "explication": "« killed for their ivory »."
+  },
+  {
+   "type": "ordre",
+   "en": "Many species are threatened by deforestation",
+   "fr": "Beaucoup d'espèces sont menacées par la déforestation"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si les forêts étaient protégées, les animaux survivraient.",
+   "reponses": [
+    "If forests were protected, animals would survive.",
+    "If the forests were protected, the animals would survive."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Taï National Park protects many species.",
+   "choix": [
+    "Le parc national de Taï protège beaucoup d'espèces.",
+    "Le parc de Taï est fermé.",
+    "Il n'y a pas d'animaux à Taï."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "We must protect our wildlife.",
+   "fr": "Nous devons protéger notre faune."
+  },
+  {
+   "type": "dictee",
+   "en": "The elephant is the symbol of our country, but it is endangered. If poaching stopped, elephants would live in our forests again.",
+   "fr": "L'éléphant est le symbole de notre pays, mais il est en danger. Si le braconnage cessait, les éléphants vivraient de nouveau dans nos forêts.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Save our wildlife",
+   "consignes": "Essai : en 12 à 15 lignes, explique pourquoi la faune ivoirienne est menacée et propose des solutions (passif + conditionnel type 2).",
+   "mots": [
+    "endangered",
+    "is threatened by",
+    "poaching",
+    "If … would",
+    "national parks"
+   ],
+   "modele": "Côte d'Ivoire is famous for its rich wildlife, but many species are endangered today. Elephants, chimpanzees and pygmy hippos are threatened by poaching and deforestation. Forests are cut down for cocoa farms and wood, so animals lose their homes. Some animals are also killed for bushmeat or ivory. National parks like Taï and Comoé are important, but they are not always well protected. If more rangers were trained, poachers would be arrested. If farmers were helped to grow more on less land, forests would be saved. Protecting wildlife means protecting our heritage."
+  }
+ ]
+}

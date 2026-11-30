@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-2nde-l02",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 2,
+ "theme": "Health and lifestyle",
+ "titre": "Health and lifestyle",
+ "objectifs": [
+  "Parler d'un mode de vie sain",
+  "Utiliser le conditionnel de type 2"
+ ],
+ "resume": "If I were you, I would eat more vegetables. — a lifestyle / junk food / obesity / to exercise",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Conditionnel de type 2 : If + prétérit, would + verbe. Pour une situation imaginaire ou peu probable : « If I had more time, I would do more sport. » Avec be : « If I were you… ».",
+   "en": "If I were you, I would eat more vegetables.",
+   "exemples": [
+    {
+     "en": "If people walked more, they would be healthier.",
+     "fr": "Si les gens marchaient plus, ils seraient en meilleure santé."
+    },
+    {
+     "en": "What would you do if you were ill?",
+     "fr": "Que ferais-tu si tu étais malade ?"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a lifestyle",
+     "fr": "un mode de vie",
+     "pron": ""
+    },
+    {
+     "en": "junk food",
+     "fr": "la malbouffe",
+     "pron": ""
+    },
+    {
+     "en": "obesity",
+     "fr": "l'obésité",
+     "pron": ""
+    },
+    {
+     "en": "to exercise",
+     "fr": "faire du sport",
+     "pron": ""
+    },
+    {
+     "en": "stress",
+     "fr": "le stress",
+     "pron": ""
+    },
+    {
+     "en": "diabetes",
+     "fr": "le diabète",
+     "pron": ""
+    },
+    {
+     "en": "a balanced diet",
+     "fr": "une alimentation équilibrée",
+     "pron": ""
+    },
+    {
+     "en": "to give up smoking",
+     "fr": "arrêter de fumer",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "More and more young people in our cities eat junk food.",
+     "fr": "De plus en plus de jeunes dans nos villes mangent de la malbouffe."
+    },
+    {
+     "qui": "autre",
+     "en": "They spend hours in front of screens and rarely exercise.",
+     "fr": "Ils passent des heures devant les écrans et font rarement du sport."
+    },
+    {
+     "qui": "autre",
+     "en": "As a result, obesity and diabetes are increasing.",
+     "fr": "En conséquence, l'obésité et le diabète augmentent."
+    },
+    {
+     "qui": "autre",
+     "en": "If young people walked or played sport every day, they would be healthier.",
+     "fr": "Si les jeunes marchaient ou faisaient du sport chaque jour, ils seraient en meilleure santé."
+    },
+    {
+     "qui": "autre",
+     "en": "A balanced diet and enough sleep are the keys to a healthy lifestyle.",
+     "fr": "Une alimentation équilibrée et assez de sommeil sont les clés d'un mode de vie sain."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Quelles maladies augmentent selon le texte ?",
+   "choix": [
+    "le paludisme et le choléra",
+    "l'obésité et le diabète",
+    "le rhume et la grippe"
+   ],
+   "bonne": 1,
+   "explication": "« obesity and diabetes are increasing »."
+  },
+  {
+   "type": "qcm",
+   "question": "« If I ___ rich, I would build a hospital. »",
+   "choix": [
+    "am",
+    "were",
+    "will be"
+   ],
+   "bonne": 1,
+   "explication": "Type 2 : If I were…"
+  },
+  {
+   "type": "ordre",
+   "en": "If I had time I would exercise every day",
+   "fr": "Si j'avais le temps je ferais du sport tous les jours"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si j'étais toi, j'arrêterais de fumer.",
+   "reponses": [
+    "If I were you, I would give up smoking.",
+    "If I were you, I would stop smoking."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "A balanced diet keeps you healthy.",
+   "choix": [
+    "Une alimentation équilibrée te garde en bonne santé.",
+    "La malbouffe est bonne.",
+    "Le sport est dangereux."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "If I were you, I would eat more fruit.",
+   "fr": "Si j'étais toi, je mangerais plus de fruits."
+  },
+  {
+   "type": "dictee",
+   "en": "Junk food and lack of exercise cause obesity. If people ate more vegetables and walked more, they would live longer.",
+   "fr": "La malbouffe et le manque d'exercice causent l'obésité. Si les gens mangeaient plus de légumes et marchaient plus, ils vivraient plus longtemps.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A healthy lifestyle",
+   "consignes": "Essai : en 12 à 15 lignes, explique les dangers d'un mode de vie malsain chez les jeunes et propose des solutions (utilise le conditionnel de type 2).",
+   "mots": [
+    "junk food",
+    "If … would",
+    "a balanced diet",
+    "exercise",
+    "In conclusion"
+   ],
+   "modele": "Today, many young people have an unhealthy lifestyle. They eat junk food, drink sugary drinks and spend hours on their phones. They rarely exercise and go to bed late. As a result, more and more teenagers suffer from obesity, stress and even diabetes. If schools organized more sports activities, students would be fitter. If parents cooked balanced meals, children would eat better. If young people slept eight hours a night, they would concentrate better in class. In conclusion, a healthy lifestyle depends on small daily choices."
+  }
+ ]
+}

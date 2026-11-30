@@ -1,0 +1,55 @@
+{
+ "classe": "1ère",
+ "lecons": [
+  {
+   "n": 1,
+   "theme": "Travel and world tourism",
+   "titre": "Travel and world tourism"
+  },
+  {
+   "n": 2,
+   "theme": "Natural resources",
+   "titre": "Natural resources"
+  },
+  {
+   "n": 3,
+   "theme": "Deadly viruses and diseases",
+   "titre": "Deadly viruses and diseases"
+  },
+  {
+   "n": 4,
+   "theme": "Crime and violence",
+   "titre": "Crime and violence"
+  },
+  {
+   "n": 5,
+   "theme": "Human rights",
+   "titre": "Human rights"
+  },
+  {
+   "n": 6,
+   "theme": "Technology and our lives",
+   "titre": "Technology and our lives"
+  },
+  {
+   "n": 7,
+   "theme": "Political change",
+   "titre": "Political change"
+  },
+  {
+   "n": 8,
+   "theme": "African cultural heritage",
+   "titre": "African cultural heritage"
+  },
+  {
+   "n": 9,
+   "theme": "Our consumer society",
+   "titre": "Our consumer society"
+  },
+  {
+   "n": 10,
+   "theme": "Friends, dating and entertainment",
+   "titre": "Friends, dating and entertainment"
+  }
+ ]
+}

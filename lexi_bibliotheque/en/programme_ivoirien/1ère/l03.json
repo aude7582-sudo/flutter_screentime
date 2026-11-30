@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-1ère-l03",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 3,
+ "theme": "Deadly viruses and diseases",
+ "titre": "Deadly viruses and diseases",
+ "objectifs": [
+  "Parler des épidémies",
+  "Utiliser wish / if only"
+ ],
+ "resume": "If only people had washed their hands more often! — a virus / an epidemic / a pandemic / to spread",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« I wish / If only » + prétérit = regret sur le présent (« I wish I knew » = j'aimerais savoir). + past perfect = regret sur le passé (« If only they had been vaccinated! »).",
+   "en": "If only people had washed their hands more often!",
+   "exemples": [
+    {
+     "en": "I wish there were a vaccine.",
+     "fr": "J'aimerais qu'il y ait un vaccin."
+    },
+    {
+     "en": "I wish they had listened to the doctors.",
+     "fr": "J'aurais aimé qu'ils écoutent les médecins."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a virus",
+     "fr": "un virus",
+     "pron": ""
+    },
+    {
+     "en": "an epidemic",
+     "fr": "une épidémie",
+     "pron": ""
+    },
+    {
+     "en": "a pandemic",
+     "fr": "une pandémie",
+     "pron": ""
+    },
+    {
+     "en": "to spread",
+     "fr": "se propager",
+     "pron": ""
+    },
+    {
+     "en": "a lockdown",
+     "fr": "un confinement",
+     "pron": ""
+    },
+    {
+     "en": "to quarantine",
+     "fr": "mettre en quarantaine",
+     "pron": ""
+    },
+    {
+     "en": "Ebola",
+     "fr": "Ebola",
+     "pron": ""
+    },
+    {
+     "en": "a health worker",
+     "fr": "un agent de santé",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "In 2014, the Ebola virus spread in Guinea, Liberia and Sierra Leone.",
+     "fr": "En 2014, le virus Ebola s'est propagé en Guinée, au Liberia et en Sierra Leone."
+    },
+    {
+     "qui": "autre",
+     "en": "Thousands of people died, including many health workers.",
+     "fr": "Des milliers de personnes sont mortes, dont beaucoup d'agents de santé."
+    },
+    {
+     "qui": "autre",
+     "en": "Then, in 2020, COVID-19 became a pandemic and countries went into lockdown.",
+     "fr": "Puis, en 2020, le COVID-19 est devenu une pandémie et les pays se sont confinés."
+    },
+    {
+     "qui": "autre",
+     "en": "Many people said: \"If only we had been better prepared!\"",
+     "fr": "Beaucoup ont dit : « Si seulement nous avions été mieux préparés ! »"
+    },
+    {
+     "qui": "autre",
+     "en": "Simple actions like washing hands can save lives.",
+     "fr": "Des gestes simples comme se laver les mains peuvent sauver des vies."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Dans quels pays Ebola s'est-il propagé en 2014 ?",
+   "choix": [
+    "Guinée, Liberia, Sierra Leone",
+    "Ghana, Togo, Bénin",
+    "Mali, Niger, Tchad"
+   ],
+   "bonne": 0,
+   "explication": "« Guinea, Liberia and Sierra Leone »."
+  },
+  {
+   "type": "qcm",
+   "question": "« I wish I ___ the answer. » (maintenant)",
+   "choix": [
+    "know",
+    "knew",
+    "had known"
+   ],
+   "bonne": 1,
+   "explication": "Regret présent : wish + prétérit."
+  },
+  {
+   "type": "ordre",
+   "en": "If only we had been better prepared",
+   "fr": "Si seulement nous avions été mieux préparés"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aimerais qu'il y ait un vaccin contre le paludisme pour tous.",
+   "reponses": [
+    "I wish there were a malaria vaccine for everyone.",
+    "I wish there was a malaria vaccine for everyone."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Washing hands can save lives.",
+   "choix": [
+    "Se laver les mains peut sauver des vies.",
+    "Les virus sont inoffensifs.",
+    "Le confinement est terminé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Simple actions can stop a virus from spreading.",
+   "fr": "Des gestes simples peuvent empêcher un virus de se propager."
+  },
+  {
+   "type": "dictee",
+   "en": "In 2020, COVID-19 became a pandemic. Many people said: if only we had been better prepared! Washing hands can save lives.",
+   "fr": "En 2020, le COVID-19 est devenu une pandémie. Beaucoup ont dit : si seulement nous avions été mieux préparés ! Se laver les mains peut sauver des vies.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Fighting epidemics",
+   "consignes": "Essai : en 15 lignes environ, explique ce que les épidémies (Ebola, COVID-19) nous ont appris et comment mieux s'y préparer.",
+   "mots": [
+    "epidemic",
+    "to spread",
+    "If only",
+    "health workers",
+    "prevention"
+   ],
+   "modele": "In recent years, Africa and the world have faced terrible epidemics. In 2014, Ebola spread in West Africa and killed thousands of people. In 2020, COVID-19 became a pandemic which stopped schools, trade and travel. These crises taught us important lessons. First, prevention is essential: washing hands, wearing masks and getting vaccinated save lives. Second, we need more health workers and better hospitals. Many leaders said: \"If only we had invested more in health!\" Finally, people must trust science and refuse fake news. If we learn these lessons, we will be ready for the next epidemic."
+  }
+ ]
+}

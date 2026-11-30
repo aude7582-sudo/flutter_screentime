@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-2nde-l01",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 1,
+ "theme": "People",
+ "titre": "People",
+ "objectifs": [
+  "Décrire une personne (physique et caractère)",
+  "Utiliser le past perfect"
+ ],
+ "resume": "By the time she was twenty, she had already written two books. — tall / slim / curly hair / generous",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le past perfect (had + participe passé) exprime une action antérieure à une autre action passée : « When I arrived, the film had already started. »",
+   "en": "By the time she was twenty, she had already written two books.",
+   "exemples": [
+    {
+     "en": "He had never met a famous person before.",
+     "fr": "Il n'avait jamais rencontré de personne célèbre avant."
+    },
+    {
+     "en": "When we arrived, the bus had left.",
+     "fr": "Quand nous sommes arrivés, le car était parti."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "tall",
+     "fr": "grand",
+     "pron": ""
+    },
+    {
+     "en": "slim",
+     "fr": "mince",
+     "pron": ""
+    },
+    {
+     "en": "curly hair",
+     "fr": "cheveux frisés",
+     "pron": ""
+    },
+    {
+     "en": "generous",
+     "fr": "généreux",
+     "pron": ""
+    },
+    {
+     "en": "hard-working",
+     "fr": "travailleur",
+     "pron": ""
+    },
+    {
+     "en": "shy",
+     "fr": "timide",
+     "pron": ""
+    },
+    {
+     "en": "a role model",
+     "fr": "un modèle",
+     "pron": ""
+    },
+    {
+     "en": "to admire",
+     "fr": "admirer",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "My role model is my aunt Mariam.",
+     "fr": "Mon modèle est ma tante Mariam."
+    },
+    {
+     "qui": "autre",
+     "en": "She is a tall, elegant woman with a warm smile.",
+     "fr": "C'est une grande femme élégante au sourire chaleureux."
+    },
+    {
+     "qui": "autre",
+     "en": "Before she became a doctor, she had sold vegetables at the market to pay for her studies.",
+     "fr": "Avant de devenir médecin, elle avait vendu des légumes au marché pour payer ses études."
+    },
+    {
+     "qui": "autre",
+     "en": "She is generous and hard-working.",
+     "fr": "Elle est généreuse et travailleuse."
+    },
+    {
+     "qui": "autre",
+     "en": "Every Saturday, she treats poor patients for free.",
+     "fr": "Chaque samedi, elle soigne gratuitement les patients pauvres."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Qu'avait fait Mariam AVANT de devenir médecin ?",
+   "choix": [
+    "Elle avait été enseignante",
+    "Elle avait vendu des légumes",
+    "Elle avait voyagé"
+   ],
+   "bonne": 1,
+   "explication": "« she had sold vegetables at the market »."
+  },
+  {
+   "type": "qcm",
+   "question": "Quel mot décrit le caractère de Mariam ?",
+   "choix": [
+    "shy",
+    "generous",
+    "lazy"
+   ],
+   "bonne": 1,
+   "explication": "She is generous and hard-working."
+  },
+  {
+   "type": "ordre",
+   "en": "She had already left when I arrived",
+   "fr": "Elle était déjà partie quand je suis arrivé"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il n'avait jamais vu la mer avant.",
+   "reponses": [
+    "He had never seen the sea before."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "My grandfather is a wise and patient man.",
+   "choix": [
+    "Mon grand-père est un homme sage et patient.",
+    "Mon grand-père est malade.",
+    "Mon grand-père est jeune."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "My role model is generous and hard-working.",
+   "fr": "Mon modèle est généreux et travailleur."
+  },
+  {
+   "type": "dictee",
+   "en": "My best friend is tall and slim. She is shy but very generous. Before we met, she had lived in Korhogo for ten years.",
+   "fr": "Ma meilleure amie est grande et mince. Elle est timide mais très généreuse. Avant notre rencontre, elle avait vécu à Korhogo pendant dix ans.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My role model",
+   "consignes": "Essai : décris en 12 à 15 lignes une personne que tu admires (physique, caractère, parcours) et explique pourquoi c'est ton modèle.",
+   "mots": [
+    "My role model is",
+    "He / She is",
+    "had already",
+    "I admire him / her because",
+    "I would like to"
+   ],
+   "modele": "My role model is my mother. She is a slim woman with a beautiful smile. She is patient, honest and very hard-working. When she was young, her parents had no money, so she had stopped school early. But she never gave up. She learnt sewing and opened her own workshop. Today, she employs five young women. I admire her because she taught me that hard work always pays. I would like to be as courageous as she is."
+  }
+ ]
+}

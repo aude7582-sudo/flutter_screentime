@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-Tle-l08",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 8,
+ "theme": "Cultural differences",
+ "titre": "Cultural differences",
+ "objectifs": [
+  "Parler des différences culturelles",
+  "Utiliser les connecteurs de concession et d'opposition"
+ ],
+ "resume": "Despite our cultural differences, we can understand each other. — culture shock / a custom / a stereotype / a misunderstanding",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Connecteurs avancés : despite / in spite of + nom ou -ing, even though + proposition, on the other hand, nevertheless. « Despite our differences, we can understand each other. »",
+   "en": "Despite our cultural differences, we can understand each other.",
+   "exemples": [
+    {
+     "en": "Even though they speak different languages, they became friends.",
+     "fr": "Bien qu'ils parlent des langues différentes, ils sont devenus amis."
+    },
+    {
+     "en": "Nevertheless, misunderstandings can happen.",
+     "fr": "Néanmoins, des malentendus peuvent arriver."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "culture shock",
+     "fr": "le choc culturel",
+     "pron": ""
+    },
+    {
+     "en": "a custom",
+     "fr": "une coutume",
+     "pron": ""
+    },
+    {
+     "en": "a stereotype",
+     "fr": "un stéréotype",
+     "pron": ""
+    },
+    {
+     "en": "a misunderstanding",
+     "fr": "un malentendu",
+     "pron": ""
+    },
+    {
+     "en": "to greet",
+     "fr": "saluer",
+     "pron": ""
+    },
+    {
+     "en": "politeness",
+     "fr": "la politesse",
+     "pron": ""
+    },
+    {
+     "en": "open-minded",
+     "fr": "ouvert d'esprit",
+     "pron": ""
+    },
+    {
+     "en": "diversity",
+     "fr": "la diversité",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "When Awa arrived in London to study, she experienced culture shock.",
+     "fr": "Quand Awa est arrivée à Londres pour étudier, elle a vécu un choc culturel."
+    },
+    {
+     "qui": "autre",
+     "en": "In Côte d'Ivoire, she used to greet everybody, even strangers.",
+     "fr": "En Côte d'Ivoire, elle saluait tout le monde, même les inconnus."
+    },
+    {
+     "qui": "autre",
+     "en": "In London, people were polite but rarely talked to strangers.",
+     "fr": "À Londres, les gens étaient polis mais parlaient rarement aux inconnus."
+    },
+    {
+     "qui": "autre",
+     "en": "Despite these differences, she made friends from many countries.",
+     "fr": "Malgré ces différences, elle s'est fait des amis de nombreux pays."
+    },
+    {
+     "qui": "autre",
+     "en": "She learnt that being open-minded is the key to living together.",
+     "fr": "Elle a appris qu'être ouvert d'esprit est la clé pour vivre ensemble."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Qu'a vécu Awa à son arrivée à Londres ?",
+   "choix": [
+    "un choc culturel",
+    "un accident",
+    "une fête"
+   ],
+   "bonne": 0,
+   "explication": "« culture shock »."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ the rain, we went out. »",
+   "choix": [
+    "Even though",
+    "Despite",
+    "Although"
+   ],
+   "bonne": 1,
+   "explication": "Despite + nom."
+  },
+  {
+   "type": "ordre",
+   "en": "Being open-minded is the key to living together",
+   "fr": "Être ouvert d'esprit est la clé pour vivre ensemble"
+  },
+  {
+   "type": "traduire",
+   "fr": "Malgré nos différences, nous sommes amis.",
+   "reponses": [
+    "Despite our differences, we are friends.",
+    "In spite of our differences, we are friends."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Stereotypes can lead to misunderstandings.",
+   "choix": [
+    "Les stéréotypes peuvent mener à des malentendus.",
+    "Les stéréotypes sont vrais.",
+    "Les malentendus sont impossibles."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Diversity is a richness, not a problem.",
+   "fr": "La diversité est une richesse, pas un problème."
+  },
+  {
+   "type": "dictee",
+   "en": "When Awa arrived in London, she experienced culture shock. Despite the differences, she made friends from many countries.",
+   "fr": "Quand Awa est arrivée à Londres, elle a vécu un choc culturel. Malgré les différences, elle s'est fait des amis de nombreux pays.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Living with cultural differences",
+   "consignes": "Sujet type BAC : « Les différences culturelles sont-elles une source de conflit ou de richesse ? » Discute en 15 à 20 lignes.",
+   "mots": [
+    "Despite",
+    "Even though",
+    "stereotypes",
+    "open-minded",
+    "Nevertheless"
+   ],
+   "modele": "Every culture has its own customs, languages and ways of thinking. When people from different cultures meet, misunderstandings can happen. For example, in Côte d'Ivoire we greet everybody, whereas in some Western countries people rarely talk to strangers. Stereotypes and prejudice can even lead to racism and conflicts. Nevertheless, cultural differences are above all a richness. Thanks to them, we discover new foods, music, ideas and ways of life. Even though it is not always easy, living with other cultures makes us more tolerant and open-minded. Despite our differences, we all share the same human values. In conclusion, diversity is a source of richness when we accept to learn from each other."
+  }
+ ]
+}

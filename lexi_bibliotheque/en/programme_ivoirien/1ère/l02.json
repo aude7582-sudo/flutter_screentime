@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-1ère-l02",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 2,
+ "theme": "Natural resources",
+ "titre": "Natural resources",
+ "objectifs": [
+  "Parler des ressources naturelles",
+  "Utiliser le conditionnel de type 3"
+ ],
+ "resume": "If we had protected our forests, the climate would have changed less. — natural resources / cocoa / gold / oil",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Conditionnel de type 3 (regret, passé imaginaire) : If + past perfect, would have + participe passé. « If we had protected our forests, we would have kept our rain. »",
+   "en": "If we had protected our forests, the climate would have changed less.",
+   "exemples": [
+    {
+     "en": "If they had planted trees, the land wouldn't have become dry.",
+     "fr": "S'ils avaient planté des arbres, la terre ne serait pas devenue sèche."
+    },
+    {
+     "en": "If oil had been managed well, the people would have benefited.",
+     "fr": "Si le pétrole avait été bien géré, la population en aurait profité."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "natural resources",
+     "fr": "les ressources naturelles",
+     "pron": ""
+    },
+    {
+     "en": "cocoa",
+     "fr": "le cacao",
+     "pron": ""
+    },
+    {
+     "en": "gold",
+     "fr": "l'or",
+     "pron": ""
+    },
+    {
+     "en": "oil",
+     "fr": "le pétrole",
+     "pron": ""
+    },
+    {
+     "en": "to exploit",
+     "fr": "exploiter",
+     "pron": ""
+    },
+    {
+     "en": "to process",
+     "fr": "transformer",
+     "pron": ""
+    },
+    {
+     "en": "renewable",
+     "fr": "renouvelable",
+     "pron": ""
+    },
+    {
+     "en": "to deplete",
+     "fr": "épuiser",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Côte d'Ivoire is the world's leading cocoa producer.",
+     "fr": "La Côte d'Ivoire est le premier producteur mondial de cacao."
+    },
+    {
+     "qui": "autre",
+     "en": "The country also has gold, oil, gas and rich farmland.",
+     "fr": "Le pays a aussi de l'or, du pétrole, du gaz et des terres fertiles."
+    },
+    {
+     "qui": "autre",
+     "en": "For decades, most cocoa was exported raw, without being processed.",
+     "fr": "Pendant des décennies, la plupart du cacao a été exporté brut, sans être transformé."
+    },
+    {
+     "qui": "autre",
+     "en": "If more cocoa had been processed locally, more jobs would have been created.",
+     "fr": "Si plus de cacao avait été transformé sur place, plus d'emplois auraient été créés."
+    },
+    {
+     "qui": "autre",
+     "en": "Today, the challenge is to manage these resources sustainably.",
+     "fr": "Aujourd'hui, le défi est de gérer ces ressources de façon durable."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Quel est le premier produit cité ?",
+   "choix": [
+    "l'or",
+    "le cacao",
+    "le pétrole"
+   ],
+   "bonne": 1,
+   "explication": "« the world's leading cocoa producer »."
+  },
+  {
+   "type": "qcm",
+   "question": "« If they had worked harder, they ___ . »",
+   "choix": [
+    "would pass",
+    "would have passed",
+    "will pass"
+   ],
+   "bonne": 1,
+   "explication": "Type 3 : would have passed."
+  },
+  {
+   "type": "ordre",
+   "en": "We must manage our resources sustainably",
+   "fr": "Nous devons gérer nos ressources de façon durable"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si nous avions planté des arbres, il aurait plu davantage.",
+   "reponses": [
+    "If we had planted trees, it would have rained more."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Most cocoa is exported raw.",
+   "choix": [
+    "La plupart du cacao est exporté brut.",
+    "Le cacao est transformé sur place.",
+    "Le cacao n'est plus cultivé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Natural resources must benefit everyone.",
+   "fr": "Les ressources naturelles doivent profiter à tous."
+  },
+  {
+   "type": "dictee",
+   "en": "Côte d'Ivoire is the world's leading cocoa producer. If more cocoa had been processed locally, more jobs would have been created.",
+   "fr": "La Côte d'Ivoire est le premier producteur mondial de cacao. Si plus de cacao avait été transformé sur place, plus d'emplois auraient été créés.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Our natural resources",
+   "consignes": "Essai : en 15 lignes environ, explique comment la Côte d'Ivoire devrait gérer ses ressources naturelles pour le bien de tous (utilise au moins une phrase de type 3).",
+   "mots": [
+    "natural resources",
+    "to process",
+    "If … had …, … would have",
+    "sustainable",
+    "future generations"
+   ],
+   "modele": "Côte d'Ivoire is blessed with many natural resources: cocoa, coffee, rubber, gold, oil and fertile land. These resources are the basis of our economy. However, for a long time, most of them were exported raw, so the added value went to other countries. If we had processed more cocoa locally, thousands of jobs would have been created. Forests have also been destroyed to grow cocoa, which threatens rain and wildlife. Today, we must transform our products here, protect our forests and invest the profits in schools and hospitals. Natural resources are not infinite: we must think of future generations."
+  }
+ ]
+}

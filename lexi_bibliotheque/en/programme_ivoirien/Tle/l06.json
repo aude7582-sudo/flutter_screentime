@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-Tle-l06",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 6,
+ "theme": "Contemporary Africa",
+ "titre": "Contemporary Africa",
+ "objectifs": [
+  "Parler de l'Afrique d'aujourd'hui",
+  "Utiliser les phrases clivées (It is… that / What… is)"
+ ],
+ "resume": "What Africa needs is good leadership. — the African Union / integration / a free trade area / entrepreneurship",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les phrases clivées mettent en valeur une idée : « It is the youth that will change Africa. » « What Africa needs is good leadership. »",
+   "en": "What Africa needs is good leadership.",
+   "exemples": [
+    {
+     "en": "It is the youth that will change Africa.",
+     "fr": "C'est la jeunesse qui changera l'Afrique."
+    },
+    {
+     "en": "What impresses me is African creativity.",
+     "fr": "Ce qui m'impressionne, c'est la créativité africaine."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "the African Union",
+     "fr": "l'Union africaine",
+     "pron": ""
+    },
+    {
+     "en": "integration",
+     "fr": "l'intégration",
+     "pron": ""
+    },
+    {
+     "en": "a free trade area",
+     "fr": "une zone de libre-échange",
+     "pron": ""
+    },
+    {
+     "en": "entrepreneurship",
+     "fr": "l'entrepreneuriat",
+     "pron": ""
+    },
+    {
+     "en": "creativity",
+     "fr": "la créativité",
+     "pron": ""
+    },
+    {
+     "en": "a challenge",
+     "fr": "un défi",
+     "pron": ""
+    },
+    {
+     "en": "leadership",
+     "fr": "le leadership",
+     "pron": ""
+    },
+    {
+     "en": "Afrobeats",
+     "fr": "l'afrobeats",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Contemporary Africa is young, creative and full of energy.",
+     "fr": "L'Afrique contemporaine est jeune, créative et pleine d'énergie."
+    },
+    {
+     "qui": "autre",
+     "en": "The African Continental Free Trade Area aims to create a single market for the continent.",
+     "fr": "La Zone de libre-échange continentale africaine vise à créer un marché unique pour le continent."
+    },
+    {
+     "qui": "autre",
+     "en": "African music, like Afrobeats and coupé-décalé, is now famous all over the world.",
+     "fr": "La musique africaine, comme l'afrobeats et le coupé-décalé, est désormais célèbre dans le monde entier."
+    },
+    {
+     "qui": "autre",
+     "en": "However, conflicts, corruption and unemployment remain serious challenges.",
+     "fr": "Cependant, les conflits, la corruption et le chômage restent de sérieux défis."
+    },
+    {
+     "qui": "autre",
+     "en": "It is young Africans that will write the next chapter of the continent.",
+     "fr": "Ce sont les jeunes Africains qui écriront le prochain chapitre du continent."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que vise la Zone de libre-échange ?",
+   "choix": [
+    "un marché unique",
+    "une seule langue",
+    "une seule monnaie mondiale"
+   ],
+   "bonne": 0,
+   "explication": "« a single market »."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ Africa needs is peace. »",
+   "choix": [
+    "That",
+    "What",
+    "It"
+   ],
+   "bonne": 1,
+   "explication": "Phrase clivée : What … is."
+  },
+  {
+   "type": "ordre",
+   "en": "It is the youth that will change Africa",
+   "fr": "C'est la jeunesse qui changera l'Afrique"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ce dont l'Afrique a besoin, c'est de paix.",
+   "reponses": [
+    "What Africa needs is peace."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "African music is famous all over the world.",
+   "choix": [
+    "La musique africaine est célèbre dans le monde entier.",
+    "La musique africaine est inconnue.",
+    "Il n'y a pas de musique en Afrique."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "It is young Africans that will change the continent.",
+   "fr": "Ce sont les jeunes Africains qui changeront le continent."
+  },
+  {
+   "type": "dictee",
+   "en": "Contemporary Africa is young and creative. What it needs is peace, good leadership and jobs for its youth.",
+   "fr": "L'Afrique contemporaine est jeune et créative. Ce dont elle a besoin, c'est de paix, d'un bon leadership et d'emplois pour sa jeunesse.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Africa today",
+   "consignes": "Sujet type BAC : « L'Afrique est le continent de l'avenir. » Discute cette affirmation en 15 à 20 lignes.",
+   "mots": [
+    "What Africa needs is",
+    "It is … that",
+    "challenges",
+    "integration",
+    "In conclusion"
+   ],
+   "modele": "Many experts say that Africa is the continent of the future. First, it is the youngest continent: most Africans are under twenty-five. Second, it has huge natural resources and fertile land. Third, African creativity is admired everywhere, from music and fashion to technology start-ups. The African Continental Free Trade Area could also boost trade between our countries. However, serious challenges remain: conflicts, corruption, poverty and youth unemployment. Many young people still risk their lives to emigrate. What Africa needs is peace, good leadership, quality education and jobs. In conclusion, Africa can be the continent of the future, but it is Africans themselves who must build it."
+  }
+ ]
+}

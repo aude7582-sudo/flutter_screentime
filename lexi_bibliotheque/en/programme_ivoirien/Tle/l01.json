@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-Tle-l01",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 1,
+ "theme": "Lifestyles: moving with the times",
+ "titre": "Lifestyles: moving with the times",
+ "objectifs": [
+  "Comparer les modes de vie d'hier et d'aujourd'hui",
+  "Utiliser used to / would / be used to"
+ ],
+ "resume": "My grandparents used to write letters, whereas we are used to sending instant messages. — a lifestyle / the generation gap / values / individualism",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« used to » et « would » pour les habitudes passées ; « be used to + -ing » = être habitué à. « My grandparents used to write letters; we are used to sending messages. »",
+   "en": "My grandparents used to write letters, whereas we are used to sending instant messages.",
+   "exemples": [
+    {
+     "en": "Families would eat together every evening.",
+     "fr": "Les familles mangeaient ensemble chaque soir."
+    },
+    {
+     "en": "I am used to studying with my phone.",
+     "fr": "J'ai l'habitude d'étudier avec mon téléphone."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a lifestyle",
+     "fr": "un mode de vie",
+     "pron": ""
+    },
+    {
+     "en": "the generation gap",
+     "fr": "le fossé des générations",
+     "pron": ""
+    },
+    {
+     "en": "values",
+     "fr": "les valeurs",
+     "pron": ""
+    },
+    {
+     "en": "individualism",
+     "fr": "l'individualisme",
+     "pron": ""
+    },
+    {
+     "en": "to adapt",
+     "fr": "s'adapter",
+     "pron": ""
+    },
+    {
+     "en": "the extended family",
+     "fr": "la famille élargie",
+     "pron": ""
+    },
+    {
+     "en": "urbanization",
+     "fr": "l'urbanisation",
+     "pron": ""
+    },
+    {
+     "en": "modernity",
+     "fr": "la modernité",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Our lifestyles have changed more in fifty years than in centuries.",
+     "fr": "Nos modes de vie ont plus changé en cinquante ans qu'en des siècles."
+    },
+    {
+     "qui": "autre",
+     "en": "Our grandparents used to live in big extended families in the village.",
+     "fr": "Nos grands-parents vivaient dans de grandes familles élargies au village."
+    },
+    {
+     "qui": "autre",
+     "en": "Elders would tell stories in the evening and everybody listened.",
+     "fr": "Les aînés racontaient des histoires le soir et tout le monde écoutait."
+    },
+    {
+     "qui": "autre",
+     "en": "Today, young people are used to living in cities and communicating online.",
+     "fr": "Aujourd'hui, les jeunes ont l'habitude de vivre en ville et de communiquer en ligne."
+    },
+    {
+     "qui": "autre",
+     "en": "The challenge is to move with the times without losing our values.",
+     "fr": "Le défi est d'évoluer avec son temps sans perdre nos valeurs."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Comment vivaient nos grands-parents ?",
+   "choix": [
+    "dans de grandes familles élargies",
+    "seuls en ville",
+    "à l'étranger"
+   ],
+   "bonne": 0,
+   "explication": "« in big extended families »."
+  },
+  {
+   "type": "qcm",
+   "question": "« I am used to ___ early. »",
+   "choix": [
+    "wake up",
+    "waking up",
+    "woke up"
+   ],
+   "bonne": 1,
+   "explication": "be used to + -ing."
+  },
+  {
+   "type": "ordre",
+   "en": "We must move with the times without losing our values",
+   "fr": "Nous devons évoluer avec notre temps sans perdre nos valeurs"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nos grands-parents écrivaient des lettres.",
+   "reponses": [
+    "Our grandparents used to write letters.",
+    "Our grandparents would write letters."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "The generation gap is growing.",
+   "choix": [
+    "Le fossé entre les générations se creuse.",
+    "Les générations se ressemblent.",
+    "Il n'y a plus de jeunes."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "We must move with the times without losing our values.",
+   "fr": "Nous devons évoluer avec notre temps sans perdre nos valeurs."
+  },
+  {
+   "type": "dictee",
+   "en": "Our grandparents used to live in extended families. Today, young people are used to living in cities and communicating online.",
+   "fr": "Nos grands-parents vivaient dans des familles élargies. Aujourd'hui, les jeunes ont l'habitude de vivre en ville et de communiquer en ligne.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Tradition and modernity",
+   "consignes": "Sujet type BAC : « Les jeunes Africains doivent-ils choisir entre tradition et modernité ? » Discute en 15 à 20 lignes.",
+   "mots": [
+    "used to",
+    "be used to",
+    "whereas",
+    "values",
+    "To sum up"
+   ],
+   "modele": "In the past, African societies were based on the extended family. Children used to grow up surrounded by grandparents, uncles and cousins, and elders would transmit values through stories. Today, with urbanization and technology, lifestyles have changed. Young people are used to living in nuclear families, watching foreign series and communicating on social media. Some people think that modernity destroys our traditions, whereas others believe that traditions prevent progress. In my opinion, we do not have to choose. We can use modern tools while keeping our values of respect, solidarity and hospitality. To sum up, moving with the times does not mean forgetting who we are."
+  }
+ ]
+}

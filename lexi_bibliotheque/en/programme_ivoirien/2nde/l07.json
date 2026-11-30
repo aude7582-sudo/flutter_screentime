@@ -1,0 +1,181 @@
+{
+ "id": "en-ci-2nde-l07",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 7,
+ "theme": "Sports",
+ "titre": "Sports",
+ "objectifs": [
+  "Parler du sport et de ses valeurs",
+  "Utiliser les modaux de déduction (must / can't / might)"
+ ],
+ "resume": "He trains every day, so he must be very fit. — a tournament / to host / team spirit / fair play",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Modaux de déduction : must (sûrement), can't (impossible), might / may (peut-être). « He trains every day; he must be very fit. » « She can't be tired, she just woke up. »",
+   "en": "He trains every day, so he must be very fit.",
+   "exemples": [
+    {
+     "en": "They might win the match.",
+     "fr": "Ils pourraient gagner le match."
+    },
+    {
+     "en": "That can't be true!",
+     "fr": "Ça ne peut pas être vrai !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a tournament",
+     "fr": "un tournoi",
+     "pron": ""
+    },
+    {
+     "en": "to host",
+     "fr": "accueillir (une compétition)",
+     "pron": ""
+    },
+    {
+     "en": "team spirit",
+     "fr": "l'esprit d'équipe",
+     "pron": ""
+    },
+    {
+     "en": "fair play",
+     "fr": "le fair-play",
+     "pron": ""
+    },
+    {
+     "en": "doping",
+     "fr": "le dopage",
+     "pron": ""
+    },
+    {
+     "en": "a referee",
+     "fr": "un arbitre",
+     "pron": ""
+    },
+    {
+     "en": "a supporter",
+     "fr": "un supporter",
+     "pron": ""
+    },
+    {
+     "en": "to qualify",
+     "fr": "se qualifier",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "In 2024, Côte d'Ivoire hosted the Africa Cup of Nations.",
+     "fr": "En 2024, la Côte d'Ivoire a accueilli la Coupe d'Afrique des Nations."
+    },
+    {
+     "qui": "autre",
+     "en": "The Elephants almost lost in the first round, but they qualified.",
+     "fr": "Les Éléphants ont failli perdre au premier tour, mais ils se sont qualifiés."
+    },
+    {
+     "qui": "autre",
+     "en": "In the final, they beat Nigeria and won the cup.",
+     "fr": "En finale, ils ont battu le Nigeria et gagné la coupe."
+    },
+    {
+     "qui": "autre",
+     "en": "The whole country celebrated: it must have been an unforgettable night.",
+     "fr": "Tout le pays a fait la fête : ça a dû être une nuit inoubliable."
+    },
+    {
+     "qui": "autre",
+     "en": "Sport teaches team spirit, discipline and fair play.",
+     "fr": "Le sport enseigne l'esprit d'équipe, la discipline et le fair-play."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Qui la Côte d'Ivoire a-t-elle battu en finale ?",
+   "choix": [
+    "le Ghana",
+    "le Nigeria",
+    "le Sénégal"
+   ],
+   "bonne": 1,
+   "explication": "« they beat Nigeria and won the cup »."
+  },
+  {
+   "type": "qcm",
+   "question": "« Look at the crowd! The match ___ be very important. »",
+   "choix": [
+    "can't",
+    "must",
+    "mustn't"
+   ],
+   "bonne": 1,
+   "explication": "Déduction logique : must."
+  },
+  {
+   "type": "ordre",
+   "en": "Sport teaches team spirit and fair play",
+   "fr": "Le sport enseigne l'esprit d'équipe et le fair-play"
+  },
+  {
+   "type": "traduire",
+   "fr": "Ils pourraient gagner la coupe.",
+   "reponses": [
+    "They might win the cup.",
+    "They may win the cup.",
+    "They could win the cup."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Doping is cheating and it can destroy your health.",
+   "choix": [
+    "Le dopage, c'est tricher et ça peut détruire ta santé.",
+    "Le dopage aide à gagner honnêtement.",
+    "Le sport est mauvais."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Sport teaches discipline and fair play.",
+   "fr": "Le sport enseigne la discipline et le fair-play."
+  },
+  {
+   "type": "dictee",
+   "en": "In 2024, Côte d'Ivoire hosted the Africa Cup of Nations. The Elephants beat Nigeria in the final and won the cup.",
+   "fr": "En 2024, la Côte d'Ivoire a accueilli la Coupe d'Afrique des Nations. Les Éléphants ont battu le Nigeria en finale et gagné la coupe.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "The values of sport",
+   "consignes": "Essai : en 12 à 15 lignes, montre ce que le sport apporte aux jeunes et à un pays, en t'appuyant sur l'exemple de la CAN 2024.",
+   "mots": [
+    "team spirit",
+    "discipline",
+    "must have",
+    "fair play",
+    "However"
+   ],
+   "modele": "Sport is much more than a game. In 2024, Côte d'Ivoire hosted the Africa Cup of Nations and the Elephants won the cup. The whole country was united: people of all regions and religions celebrated together. For young people, sport teaches team spirit, discipline and respect for the rules. It also keeps the body and mind healthy. Some athletes become role models for children. However, sport has dangers: doping, violence between supporters and corruption. To conclude, sport must remain a school of fair play and unity."
+  }
+ ]
+}

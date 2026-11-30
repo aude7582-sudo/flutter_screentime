@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-1ère-l05",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 5,
+ "theme": "Human rights",
+ "titre": "Human rights",
+ "objectifs": [
+  "Défendre les droits humains",
+  "Utiliser les relatives non déterminatives (avec virgules)"
+ ],
+ "resume": "Nelson Mandela, who spent 27 years in prison, became president of South Africa. — human rights / freedom of speech / discrimination / apartheid",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les relatives non déterminatives ajoutent une information entre virgules ; on n'utilise jamais « that » : « Nelson Mandela, who spent 27 years in prison, became president. »",
+   "en": "Nelson Mandela, who spent 27 years in prison, became president of South Africa.",
+   "exemples": [
+    {
+     "en": "The Universal Declaration, which was adopted in 1948, protects human rights.",
+     "fr": "La Déclaration universelle, qui a été adoptée en 1948, protège les droits humains."
+    },
+    {
+     "en": "Malala, whose school was attacked, fights for girls' education.",
+     "fr": "Malala, dont l'école a été attaquée, se bat pour l'éducation des filles."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "human rights",
+     "fr": "les droits humains",
+     "pron": ""
+    },
+    {
+     "en": "freedom of speech",
+     "fr": "la liberté d'expression",
+     "pron": ""
+    },
+    {
+     "en": "discrimination",
+     "fr": "la discrimination",
+     "pron": ""
+    },
+    {
+     "en": "apartheid",
+     "fr": "l'apartheid",
+     "pron": ""
+    },
+    {
+     "en": "to fight for",
+     "fr": "se battre pour",
+     "pron": ""
+    },
+    {
+     "en": "dignity",
+     "fr": "la dignité",
+     "pron": ""
+    },
+    {
+     "en": "child labour",
+     "fr": "le travail des enfants",
+     "pron": ""
+    },
+    {
+     "en": "to violate",
+     "fr": "violer (un droit)",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "The Universal Declaration of Human Rights, which was adopted in 1948, says that all humans are born free and equal.",
+     "fr": "La Déclaration universelle des droits de l'homme, adoptée en 1948, dit que tous les humains naissent libres et égaux."
+    },
+    {
+     "qui": "autre",
+     "en": "Nelson Mandela, who fought against apartheid, spent 27 years in prison.",
+     "fr": "Nelson Mandela, qui a combattu l'apartheid, a passé 27 ans en prison."
+    },
+    {
+     "qui": "autre",
+     "en": "He became president of South Africa in 1994.",
+     "fr": "Il est devenu président de l'Afrique du Sud en 1994."
+    },
+    {
+     "qui": "autre",
+     "en": "Today, human rights are still violated, for example through child labour.",
+     "fr": "Aujourd'hui, les droits humains sont encore violés, par exemple avec le travail des enfants."
+    },
+    {
+     "qui": "autre",
+     "en": "Every person deserves dignity and respect.",
+     "fr": "Chaque personne mérite dignité et respect."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Combien d'années Mandela a-t-il passé en prison ?",
+   "choix": [
+    "17",
+    "27",
+    "37"
+   ],
+   "bonne": 1,
+   "explication": "« spent 27 years in prison »."
+  },
+  {
+   "type": "qcm",
+   "question": "Dans une relative entre virgules, on ne peut pas utiliser…",
+   "choix": [
+    "who",
+    "which",
+    "that"
+   ],
+   "bonne": 2,
+   "explication": "Pas de « that » entre virgules."
+  },
+  {
+   "type": "ordre",
+   "en": "All humans are born free and equal",
+   "fr": "Tous les humains naissent libres et égaux"
+  },
+  {
+   "type": "traduire",
+   "fr": "Mandela, qui a passé 27 ans en prison, est devenu président.",
+   "reponses": [
+    "Mandela, who spent 27 years in prison, became president."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Child labour violates children's rights.",
+   "choix": [
+    "Le travail des enfants viole les droits des enfants.",
+    "Les enfants doivent travailler.",
+    "Les droits sont respectés partout."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Every person deserves dignity and respect.",
+   "fr": "Chaque personne mérite dignité et respect."
+  },
+  {
+   "type": "dictee",
+   "en": "Nelson Mandela, who fought against apartheid, spent twenty-seven years in prison. He became president of South Africa in 1994.",
+   "fr": "Nelson Mandela, qui a combattu l'apartheid, a passé vingt-sept ans en prison. Il est devenu président de l'Afrique du Sud en 1994.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A human rights hero",
+   "consignes": "Essai : en 15 lignes environ, présente une personne qui s'est battue pour les droits humains et ce que son combat nous apprend aujourd'hui.",
+   "mots": [
+    "who",
+    "which",
+    "fought for",
+    "dignity",
+    "Today"
+   ],
+   "modele": "Nelson Mandela, who was born in 1918 in South Africa, is a symbol of the fight for human rights. At that time, South Africa was ruled by apartheid, which separated black and white people. Black people had no right to vote and lived in poor areas. Mandela fought against this injustice and was sent to prison, where he stayed for twenty-seven years. When he was released in 1990, he chose forgiveness instead of revenge. In 1994, he became the first black president of his country. Today, his message is still important: every person, whatever his colour, religion or origin, deserves dignity and equal rights."
+  }
+ ]
+}

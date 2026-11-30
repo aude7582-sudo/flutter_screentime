@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-2nde-l05",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 5,
+ "theme": "Gender and education",
+ "titre": "Gender and education",
+ "objectifs": [
+  "Débattre de l'égalité filles-garçons à l'école",
+  "Utiliser although / however / whereas"
+ ],
+ "resume": "Although girls are good students, many of them leave school early. — gender / equality / early marriage / housework",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les connecteurs d'opposition : although (bien que) + proposition ; however (cependant) en début de phrase ; whereas (alors que) pour comparer. « Although girls are good students, many leave school early. »",
+   "en": "Although girls are good students, many of them leave school early.",
+   "exemples": [
+    {
+     "en": "Boys go to school. However, some girls stay at home.",
+     "fr": "Les garçons vont à l'école. Cependant, certaines filles restent à la maison."
+    },
+    {
+     "en": "Boys play, whereas girls do the housework.",
+     "fr": "Les garçons jouent, alors que les filles font les tâches ménagères."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "gender",
+     "fr": "le genre",
+     "pron": ""
+    },
+    {
+     "en": "equality",
+     "fr": "l'égalité",
+     "pron": ""
+    },
+    {
+     "en": "early marriage",
+     "fr": "le mariage précoce",
+     "pron": ""
+    },
+    {
+     "en": "housework",
+     "fr": "les tâches ménagères",
+     "pron": ""
+    },
+    {
+     "en": "to drop out",
+     "fr": "abandonner l'école",
+     "pron": ""
+    },
+    {
+     "en": "a stereotype",
+     "fr": "un stéréotype",
+     "pron": ""
+    },
+    {
+     "en": "to empower",
+     "fr": "autonomiser",
+     "pron": ""
+    },
+    {
+     "en": "free education",
+     "fr": "l'école gratuite",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "In many rural areas, girls still drop out of school early.",
+     "fr": "Dans beaucoup de zones rurales, des filles abandonnent encore l'école tôt."
+    },
+    {
+     "qui": "autre",
+     "en": "Some parents think that boys' education is more important.",
+     "fr": "Certains parents pensent que l'éducation des garçons est plus importante."
+    },
+    {
+     "qui": "autre",
+     "en": "Although school is compulsory, early marriage remains a problem.",
+     "fr": "Bien que l'école soit obligatoire, le mariage précoce reste un problème."
+    },
+    {
+     "qui": "autre",
+     "en": "However, things are changing: more and more girls succeed in science.",
+     "fr": "Cependant, les choses changent : de plus en plus de filles réussissent en sciences."
+    },
+    {
+     "qui": "autre",
+     "en": "Educating a girl means educating a whole nation.",
+     "fr": "Éduquer une fille, c'est éduquer toute une nation."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Selon le texte, quel problème reste fréquent ?",
+   "choix": [
+    "le mariage précoce",
+    "le chômage",
+    "la pollution"
+   ],
+   "bonne": 0,
+   "explication": "« early marriage remains a problem »."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ she was tired, she finished her homework. »",
+   "choix": [
+    "However",
+    "Although",
+    "Whereas"
+   ],
+   "bonne": 1,
+   "explication": "Although + proposition = bien que."
+  },
+  {
+   "type": "ordre",
+   "en": "Educating a girl means educating a nation",
+   "fr": "Éduquer une fille c'est éduquer une nation"
+  },
+  {
+   "type": "traduire",
+   "fr": "Bien qu'elle soit pauvre, elle a réussi.",
+   "reponses": [
+    "Although she is poor, she succeeded.",
+    "Although she was poor, she succeeded."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Girls and boys must have equal chances.",
+   "choix": [
+    "Filles et garçons doivent avoir les mêmes chances.",
+    "Les garçons sont meilleurs.",
+    "Les filles restent à la maison."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Educating a girl means educating a whole nation.",
+   "fr": "Éduquer une fille, c'est éduquer toute une nation."
+  },
+  {
+   "type": "dictee",
+   "en": "Although school is free and compulsory, some girls still drop out early. However, more and more girls now succeed in science.",
+   "fr": "Bien que l'école soit gratuite et obligatoire, certaines filles abandonnent encore tôt. Cependant, de plus en plus de filles réussissent maintenant en sciences.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Girls' education",
+   "consignes": "Essai : « Éduquer une fille, c'est éduquer une nation. » Commente cette affirmation en 12 à 15 lignes (causes de l'abandon, solutions). Utilise although / however / whereas.",
+   "mots": [
+    "Although",
+    "However",
+    "whereas",
+    "early marriage",
+    "To conclude"
+   ],
+   "modele": "Education is a right for every child. However, in many villages, girls still leave school before the end of primary school. Some parents think that a girl's place is at home, whereas boys must study. Girls are also given more housework, so they have less time for homework. Although the law forbids it, early marriage stops many girls' education. Yet an educated girl will have a better job, healthier children and a stronger voice in society. That is why educating a girl means educating a nation. To conclude, parents, teachers and the government must work together so that every girl stays at school."
+  }
+ ]
+}

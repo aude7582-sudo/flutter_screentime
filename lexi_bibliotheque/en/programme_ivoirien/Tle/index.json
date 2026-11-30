@@ -1,0 +1,56 @@
+{
+ "classe": "Tle",
+ "lecons": [
+  {
+   "n": 1,
+   "theme": "Lifestyles: moving with the times",
+   "titre": "Lifestyles: moving with the times"
+  },
+  {
+   "n": 2,
+   "theme": "Freedom and civil rights",
+   "titre": "Freedom and civil rights"
+  },
+  {
+   "n": 3,
+   "theme": "Development issues",
+   "titre": "Development issues"
+  },
+  {
+   "n": 4,
+   "theme": "What the future holds",
+   "titre": "What the future holds"
+  },
+  {
+   "n": 5,
+   "theme": "Managing resources",
+   "titre": "Managing resources"
+  },
+  {
+   "n": 6,
+   "theme": "Contemporary Africa",
+   "titre": "Contemporary Africa"
+  },
+  {
+   "n": 7,
+   "theme": "International issues",
+   "titre": "International issues"
+  },
+  {
+   "n": 8,
+   "theme": "Cultural differences",
+   "titre": "Cultural differences"
+  },
+  {
+   "n": 9,
+   "theme": "Justice",
+   "titre": "Justice"
+  },
+  {
+   "n": 10,
+   "theme": "Demography",
+   "titre": "Demography"
+  }
+ ],
+ "examen": "BAC"
+}

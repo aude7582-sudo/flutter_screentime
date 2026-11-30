@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-1ère-l09",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 9,
+ "theme": "Our consumer society",
+ "titre": "Our consumer society",
+ "objectifs": [
+  "Parler de la société de consommation",
+  "Utiliser wish et les connecteurs"
+ ],
+ "resume": "Although we buy more and more, we are not happier. — consumer / to consume / advertising / a brand",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour critiquer la surconsommation : connecteurs (although, whereas, moreover, as a result) et « wish » (« I wish people bought less plastic »).",
+   "en": "Although we buy more and more, we are not happier.",
+   "exemples": [
+    {
+     "en": "Moreover, plastic pollutes our streets.",
+     "fr": "De plus, le plastique pollue nos rues."
+    },
+    {
+     "en": "I wish people repaired things instead of throwing them away.",
+     "fr": "J'aimerais que les gens réparent les choses au lieu de les jeter."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "consumer",
+     "fr": "le consommateur",
+     "pron": ""
+    },
+    {
+     "en": "to consume",
+     "fr": "consommer",
+     "pron": ""
+    },
+    {
+     "en": "advertising",
+     "fr": "la publicité",
+     "pron": ""
+    },
+    {
+     "en": "a brand",
+     "fr": "une marque",
+     "pron": ""
+    },
+    {
+     "en": "waste",
+     "fr": "les déchets",
+     "pron": ""
+    },
+    {
+     "en": "to recycle",
+     "fr": "recycler",
+     "pron": ""
+    },
+    {
+     "en": "second-hand",
+     "fr": "d'occasion",
+     "pron": ""
+    },
+    {
+     "en": "to waste",
+     "fr": "gaspiller",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "We live in a consumer society where advertising is everywhere.",
+     "fr": "Nous vivons dans une société de consommation où la publicité est partout."
+    },
+    {
+     "qui": "autre",
+     "en": "Young people want the latest phones and famous brands.",
+     "fr": "Les jeunes veulent les derniers téléphones et les marques célèbres."
+    },
+    {
+     "qui": "autre",
+     "en": "As a result, families spend money they do not have.",
+     "fr": "En conséquence, des familles dépensent de l'argent qu'elles n'ont pas."
+    },
+    {
+     "qui": "autre",
+     "en": "Moreover, we produce huge amounts of plastic waste.",
+     "fr": "De plus, nous produisons d'énormes quantités de déchets plastiques."
+    },
+    {
+     "qui": "autre",
+     "en": "Buying less and recycling more would help both our wallets and our planet.",
+     "fr": "Acheter moins et recycler plus aiderait à la fois notre porte-monnaie et notre planète."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que veulent les jeunes selon le texte ?",
+   "choix": [
+    "les derniers téléphones et les marques",
+    "des livres",
+    "des légumes"
+   ],
+   "bonne": 0,
+   "explication": "« the latest phones and famous brands »."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ , families spend money they do not have. »",
+   "choix": [
+    "Although",
+    "As a result",
+    "Whereas"
+   ],
+   "bonne": 1,
+   "explication": "Conséquence : As a result."
+  },
+  {
+   "type": "ordre",
+   "en": "Buying less would help our planet",
+   "fr": "Acheter moins aiderait notre planète"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aimerais que les gens recyclent plus.",
+   "reponses": [
+    "I wish people recycled more.",
+    "I wish people would recycle more."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Advertising pushes us to buy more.",
+   "choix": [
+    "La publicité nous pousse à acheter plus.",
+    "La publicité est interdite.",
+    "Nous achetons moins."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "We should buy less and recycle more.",
+   "fr": "Nous devrions acheter moins et recycler plus."
+  },
+  {
+   "type": "dictee",
+   "en": "We live in a consumer society. Moreover, we produce huge amounts of plastic waste. Buying less would help our planet.",
+   "fr": "Nous vivons dans une société de consommation. De plus, nous produisons d'énormes quantités de déchets plastiques. Acheter moins aiderait notre planète.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "The consumer society",
+   "consignes": "Essai : en 15 lignes environ, discute : « Consommer plus rend-il plus heureux ? »",
+   "mots": [
+    "advertising",
+    "brands",
+    "Moreover",
+    "As a result",
+    "I wish"
+   ],
+   "modele": "We live in a consumer society. Every day, advertising on TV and social media tells us to buy new phones, clothes and gadgets. Many young people believe that famous brands will make them popular and happy. As a result, some families spend money they do not have, and some students even steal to look rich. Moreover, overconsumption produces huge amounts of plastic waste which pollutes our streets and lagoons. Yet buying more does not make us happier: true happiness comes from family, friends and success in our projects. I wish people bought only what they need, repaired their things and recycled more. Consuming wisely is good for us and for our planet."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "classe": "2nde",
+ "lecons": [
+  {
+   "n": 1,
+   "theme": "People",
+   "titre": "People"
+  },
+  {
+   "n": 2,
+   "theme": "Health and lifestyle",
+   "titre": "Health and lifestyle"
+  },
+  {
+   "n": 3,
+   "theme": "Technology",
+   "titre": "Technology"
+  },
+  {
+   "n": 4,
+   "theme": "Looking forward",
+   "titre": "Looking forward"
+  },
+  {
+   "n": 5,
+   "theme": "Gender and education",
+   "titre": "Gender and education"
+  },
+  {
+   "n": 6,
+   "theme": "Citizenship",
+   "titre": "Citizenship"
+  },
+  {
+   "n": 7,
+   "theme": "Sports",
+   "titre": "Sports"
+  },
+  {
+   "n": 8,
+   "theme": "Science",
+   "titre": "Science"
+  },
+  {
+   "n": 9,
+   "theme": "Wildlife",
+   "titre": "Wildlife"
+  },
+  {
+   "n": 10,
+   "theme": "Culture and civilization",
+   "titre": "Culture and civilization"
+  }
+ ]
+}

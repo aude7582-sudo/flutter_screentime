@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-Tle-l09",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 9,
+ "theme": "Justice",
+ "titre": "Justice",
+ "objectifs": [
+  "Parler de la justice et de la corruption",
+  "Utiliser les modaux au passé et le passif"
+ ],
+ "resume": "The judge should have been more independent. — justice / a judge / a lawyer / a trial",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour juger une situation passée : should have / shouldn't have + participe. Passif au présent perfect : « Many corrupt officials have been arrested. »",
+   "en": "The judge should have been more independent.",
+   "exemples": [
+    {
+     "en": "He shouldn't have accepted the bribe.",
+     "fr": "Il n'aurait pas dû accepter le pot-de-vin."
+    },
+    {
+     "en": "Several officials have been arrested.",
+     "fr": "Plusieurs responsables ont été arrêtés."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "justice",
+     "fr": "la justice",
+     "pron": ""
+    },
+    {
+     "en": "a judge",
+     "fr": "un juge",
+     "pron": ""
+    },
+    {
+     "en": "a lawyer",
+     "fr": "un avocat",
+     "pron": ""
+    },
+    {
+     "en": "a trial",
+     "fr": "un procès",
+     "pron": ""
+    },
+    {
+     "en": "a bribe",
+     "fr": "un pot-de-vin",
+     "pron": ""
+    },
+    {
+     "en": "corruption",
+     "fr": "la corruption",
+     "pron": ""
+    },
+    {
+     "en": "guilty",
+     "fr": "coupable",
+     "pron": ""
+    },
+    {
+     "en": "innocent",
+     "fr": "innocent",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Justice is the foundation of a peaceful society.",
+     "fr": "La justice est le fondement d'une société en paix."
+    },
+    {
+     "qui": "autre",
+     "en": "Everybody should be equal before the law, rich or poor.",
+     "fr": "Tout le monde devrait être égal devant la loi, riche ou pauvre."
+    },
+    {
+     "qui": "autre",
+     "en": "Unfortunately, corruption sometimes prevents justice from being done.",
+     "fr": "Malheureusement, la corruption empêche parfois que justice soit faite."
+    },
+    {
+     "qui": "autre",
+     "en": "A judge who accepts a bribe betrays the people.",
+     "fr": "Un juge qui accepte un pot-de-vin trahit le peuple."
+    },
+    {
+     "qui": "autre",
+     "en": "An independent justice system is essential for democracy.",
+     "fr": "Une justice indépendante est essentielle à la démocratie."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que fait un juge qui accepte un pot-de-vin ?",
+   "choix": [
+    "il trahit le peuple",
+    "il aide la justice",
+    "il devient innocent"
+   ],
+   "bonne": 0,
+   "explication": "« betrays the people »."
+  },
+  {
+   "type": "qcm",
+   "question": "« He ___ the money. » (reproche : n'aurait pas dû accepter)",
+   "choix": [
+    "shouldn't accept",
+    "shouldn't have accepted",
+    "mustn't accept"
+   ],
+   "bonne": 1,
+   "explication": "Reproche passé : shouldn't have + participe."
+  },
+  {
+   "type": "ordre",
+   "en": "Everybody should be equal before the law",
+   "fr": "Tout le monde devrait être égal devant la loi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il n'aurait pas dû accepter le pot-de-vin.",
+   "reponses": [
+    "He shouldn't have accepted the bribe.",
+    "He should not have accepted the bribe."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "An independent justice system is essential.",
+   "choix": [
+    "Une justice indépendante est essentielle.",
+    "La justice est inutile.",
+    "Les juges doivent obéir aux riches."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Justice is the foundation of peace.",
+   "fr": "La justice est le fondement de la paix."
+  },
+  {
+   "type": "dictee",
+   "en": "Everybody should be equal before the law. Unfortunately, corruption sometimes prevents justice from being done.",
+   "fr": "Tout le monde devrait être égal devant la loi. Malheureusement, la corruption empêche parfois que justice soit faite.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Corruption",
+   "consignes": "Sujet type BAC : « La corruption est le premier frein au développement. » Discute en 15 à 20 lignes et propose des solutions.",
+   "mots": [
+    "corruption",
+    "bribe",
+    "should have",
+    "have been",
+    "In conclusion"
+   ],
+   "modele": "Corruption means using one's power for personal gain, for example by asking for or accepting a bribe. It exists in many sectors: administration, police, health, education and even justice. Corruption is a serious obstacle to development. Money that should have been used to build schools and hospitals ends up in private pockets. Competent people do not get jobs, whereas those who pay are promoted. As a result, citizens lose trust in their institutions. Some progress has been made: anti-corruption agencies have been created and some officials have been punished. But we must go further: protect whistle-blowers, use digital payments and teach integrity at school. In conclusion, fighting corruption is everyone's duty."
+  }
+ ]
+}

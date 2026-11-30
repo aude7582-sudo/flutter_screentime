@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-2nde-l04",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 4,
+ "theme": "Looking forward",
+ "titre": "Looking forward",
+ "objectifs": [
+  "Parler de ses projets d'avenir",
+  "Utiliser le gérondif et l'infinitif"
+ ],
+ "resume": "I hope to study medicine and I enjoy helping people. — a career / a goal / to achieve / a scholarship",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Après certains verbes on met -ing (enjoy, finish, consider, avoid), après d'autres to + verbe (want, hope, plan, decide). « I hope to become an engineer. » « I enjoy solving problems. »",
+   "en": "I hope to study medicine and I enjoy helping people.",
+   "exemples": [
+    {
+     "en": "She decided to become a journalist.",
+     "fr": "Elle a décidé de devenir journaliste."
+    },
+    {
+     "en": "He is considering studying abroad.",
+     "fr": "Il envisage d'étudier à l'étranger."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a career",
+     "fr": "une carrière",
+     "pron": ""
+    },
+    {
+     "en": "a goal",
+     "fr": "un objectif",
+     "pron": ""
+    },
+    {
+     "en": "to achieve",
+     "fr": "atteindre, réaliser",
+     "pron": ""
+    },
+    {
+     "en": "a scholarship",
+     "fr": "une bourse d'études",
+     "pron": ""
+    },
+    {
+     "en": "university",
+     "fr": "l'université",
+     "pron": ""
+    },
+    {
+     "en": "an engineer",
+     "fr": "un ingénieur",
+     "pron": ""
+    },
+    {
+     "en": "ambitious",
+     "fr": "ambitieux",
+     "pron": ""
+    },
+    {
+     "en": "to succeed",
+     "fr": "réussir",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Kofi is in Seconde and he has big dreams.",
+     "fr": "Kofi est en Seconde et il a de grands rêves."
+    },
+    {
+     "qui": "autre",
+     "en": "He hopes to become a computer engineer.",
+     "fr": "Il espère devenir ingénieur informaticien."
+    },
+    {
+     "qui": "autre",
+     "en": "He enjoys solving maths problems and building small robots.",
+     "fr": "Il aime résoudre des problèmes de maths et construire de petits robots."
+    },
+    {
+     "qui": "autre",
+     "en": "He has decided to work hard to get a scholarship.",
+     "fr": "Il a décidé de travailler dur pour obtenir une bourse."
+    },
+    {
+     "qui": "autre",
+     "en": "One day, he wants to create a start-up in Abidjan.",
+     "fr": "Un jour, il veut créer une start-up à Abidjan."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que veut devenir Kofi ?",
+   "choix": [
+    "médecin",
+    "ingénieur informaticien",
+    "footballeur"
+   ],
+   "bonne": 1,
+   "explication": "« a computer engineer »."
+  },
+  {
+   "type": "qcm",
+   "question": "« I enjoy ___ books. »",
+   "choix": [
+    "to read",
+    "reading",
+    "read"
+   ],
+   "bonne": 1,
+   "explication": "enjoy + -ing."
+  },
+  {
+   "type": "ordre",
+   "en": "I hope to get a scholarship",
+   "fr": "J'espère obtenir une bourse"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle a décidé d'étudier le droit.",
+   "reponses": [
+    "She decided to study law.",
+    "She has decided to study law."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "He wants to create his own company.",
+   "choix": [
+    "Il veut créer sa propre entreprise.",
+    "Il travaille dans une entreprise.",
+    "Il a perdu son travail."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "I hope to achieve my goals.",
+   "fr": "J'espère atteindre mes objectifs."
+  },
+  {
+   "type": "dictee",
+   "en": "After the baccalaureate, I hope to go to university. I enjoy learning languages and I would like to become a translator.",
+   "fr": "Après le baccalauréat, j'espère aller à l'université. J'aime apprendre les langues et j'aimerais devenir traducteur.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My future",
+   "consignes": "Essai : en 12 à 15 lignes, présente tes projets d'avenir (études, métier, rêves) et ce que tu fais pour y arriver.",
+   "mots": [
+    "I hope to",
+    "I enjoy …ing",
+    "I have decided to",
+    "In ten years",
+    "I will"
+   ],
+   "modele": "I am in Seconde and I am thinking about my future. I hope to pass my baccalaureate with good marks. I enjoy studying biology and helping people, so I would like to become a doctor. I have decided to work harder in science subjects. I also want to improve my English because many medical books are in English. After the BAC, I hope to get a scholarship to study medicine. In ten years, I will work in a hospital in my region. I know it will be difficult, but I am ready to succeed."
+  }
+ ]
+}

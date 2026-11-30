@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-Tle-l07",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 7,
+ "theme": "International issues",
+ "titre": "International issues",
+ "objectifs": [
+  "Parler des grands problèmes mondiaux",
+  "Rapporter des opinions (it is said that…)"
+ ],
+ "resume": "It is estimated that millions of people have to leave their homes every year. — the United Nations / a refugee / migration / terrorism",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le passif impersonnel rapporte une opinion générale : « It is said that… » (on dit que), « It is believed that… », « X is thought to be… ». « It is estimated that 280 million people are migrants. »",
+   "en": "It is estimated that millions of people have to leave their homes every year.",
+   "exemples": [
+    {
+     "en": "It is said that climate change causes more migration.",
+     "fr": "On dit que le changement climatique provoque plus de migrations."
+    },
+    {
+     "en": "The UN is believed to be essential for peace.",
+     "fr": "On pense que l'ONU est essentielle pour la paix."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "the United Nations",
+     "fr": "les Nations unies",
+     "pron": ""
+    },
+    {
+     "en": "a refugee",
+     "fr": "un réfugié",
+     "pron": ""
+    },
+    {
+     "en": "migration",
+     "fr": "la migration",
+     "pron": ""
+    },
+    {
+     "en": "terrorism",
+     "fr": "le terrorisme",
+     "pron": ""
+    },
+    {
+     "en": "global warming",
+     "fr": "le réchauffement climatique",
+     "pron": ""
+    },
+    {
+     "en": "cooperation",
+     "fr": "la coopération",
+     "pron": ""
+    },
+    {
+     "en": "a conflict",
+     "fr": "un conflit",
+     "pron": ""
+    },
+    {
+     "en": "humanitarian aid",
+     "fr": "l'aide humanitaire",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Our world faces many international issues.",
+     "fr": "Notre monde fait face à de nombreux problèmes internationaux."
+    },
+    {
+     "qui": "autre",
+     "en": "It is estimated that more than 100 million people have been forced to leave their homes.",
+     "fr": "On estime que plus de 100 millions de personnes ont été forcées de quitter leur foyer."
+    },
+    {
+     "qui": "autre",
+     "en": "Wars, terrorism and climate change push people to migrate.",
+     "fr": "Les guerres, le terrorisme et le changement climatique poussent les gens à migrer."
+    },
+    {
+     "qui": "autre",
+     "en": "No country can solve these problems alone.",
+     "fr": "Aucun pays ne peut résoudre ces problèmes seul."
+    },
+    {
+     "qui": "autre",
+     "en": "It is believed that international cooperation is the only solution.",
+     "fr": "On pense que la coopération internationale est la seule solution."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Qu'est-ce qui pousse les gens à migrer selon le texte ?",
+   "choix": [
+    "les guerres, le terrorisme et le climat",
+    "les vacances",
+    "les études uniquement"
+   ],
+   "bonne": 0,
+   "explication": "« Wars, terrorism and climate change »."
+  },
+  {
+   "type": "qcm",
+   "question": "« It ___ that the economy will grow. »",
+   "choix": [
+    "says",
+    "is said",
+    "said"
+   ],
+   "bonne": 1,
+   "explication": "Passif impersonnel : It is said that."
+  },
+  {
+   "type": "ordre",
+   "en": "No country can solve these problems alone",
+   "fr": "Aucun pays ne peut résoudre ces problèmes seul"
+  },
+  {
+   "type": "traduire",
+   "fr": "On dit que le climat change rapidement.",
+   "reponses": [
+    "It is said that the climate is changing fast.",
+    "It is said that the climate is changing quickly."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "International cooperation is the only solution.",
+   "choix": [
+    "La coopération internationale est la seule solution.",
+    "Chaque pays doit rester seul.",
+    "Il n'y a pas de solution."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "No country can solve global problems alone.",
+   "fr": "Aucun pays ne peut résoudre seul les problèmes mondiaux."
+  },
+  {
+   "type": "dictee",
+   "en": "It is estimated that more than one hundred million people have been forced to leave their homes because of wars and climate change.",
+   "fr": "On estime que plus de cent millions de personnes ont été forcées de quitter leur foyer à cause des guerres et du changement climatique.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Illegal migration",
+   "consignes": "Sujet type BAC : « Beaucoup de jeunes Africains risquent leur vie pour émigrer en Europe. » Analyse les causes et propose des solutions en 15 à 20 lignes.",
+   "mots": [
+    "It is said that",
+    "migration",
+    "unemployment",
+    "cooperation",
+    "To conclude"
+   ],
+   "modele": "Every year, thousands of young Africans try to reach Europe by crossing the desert and the Mediterranean Sea. It is estimated that many of them die on the way. Why do they take such risks? First, many young people have no job and no hope at home. Second, some flee wars, terrorism or the effects of climate change. Third, social media shows them an easy life in Europe, which is often an illusion. To solve this problem, African governments should create jobs and train young people. Rich countries should cooperate with Africa through fair trade and legal paths for migration. Families should also stop pressuring their children to leave. To conclude, the future of young Africans must be built in Africa."
+  }
+ ]
+}

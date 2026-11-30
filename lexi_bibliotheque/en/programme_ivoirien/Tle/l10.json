@@ -1,0 +1,181 @@
+{
+ "id": "en-ci-Tle-l10",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 10,
+ "theme": "Demography",
+ "titre": "Demography",
+ "objectifs": [
+  "Parler de la croissance démographique",
+  "Utiliser les comparatifs avancés (the more…, the more…)"
+ ],
+ "resume": "The faster the population grows, the more schools we need. — demography / population growth / the birth rate / life expectancy",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Comparatifs avancés : « the more…, the more… » (plus…, plus…), « more and more » (de plus en plus), « twice as… as » (deux fois plus). « The more children families have, the more they need schools. »",
+   "en": "The faster the population grows, the more schools we need.",
+   "exemples": [
+    {
+     "en": "Cities are becoming more and more crowded.",
+     "fr": "Les villes sont de plus en plus surpeuplées."
+    },
+    {
+     "en": "Lagos is twice as big as many European capitals.",
+     "fr": "Lagos est deux fois plus grande que beaucoup de capitales européennes."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "demography",
+     "fr": "la démographie",
+     "pron": ""
+    },
+    {
+     "en": "population growth",
+     "fr": "la croissance démographique",
+     "pron": ""
+    },
+    {
+     "en": "the birth rate",
+     "fr": "le taux de natalité",
+     "pron": ""
+    },
+    {
+     "en": "life expectancy",
+     "fr": "l'espérance de vie",
+     "pron": ""
+    },
+    {
+     "en": "family planning",
+     "fr": "la planification familiale",
+     "pron": ""
+    },
+    {
+     "en": "overpopulation",
+     "fr": "la surpopulation",
+     "pron": ""
+    },
+    {
+     "en": "a demographic dividend",
+     "fr": "un dividende démographique",
+     "pron": ""
+    },
+    {
+     "en": "to double",
+     "fr": "doubler",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Africa has the fastest-growing population in the world.",
+     "fr": "L'Afrique a la population qui croît le plus vite au monde."
+    },
+    {
+     "qui": "autre",
+     "en": "The birth rate is high and life expectancy is increasing.",
+     "fr": "Le taux de natalité est élevé et l'espérance de vie augmente."
+    },
+    {
+     "qui": "autre",
+     "en": "The faster the population grows, the more schools, jobs and hospitals are needed.",
+     "fr": "Plus la population croît vite, plus il faut d'écoles, d'emplois et d'hôpitaux."
+    },
+    {
+     "qui": "autre",
+     "en": "If young people are well educated, they can become a demographic dividend.",
+     "fr": "Si les jeunes sont bien formés, ils peuvent devenir un dividende démographique."
+    },
+    {
+     "qui": "autre",
+     "en": "Otherwise, population growth may increase poverty.",
+     "fr": "Sinon, la croissance démographique risque d'augmenter la pauvreté."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Quel continent a la population qui croît le plus vite ?",
+   "choix": [
+    "l'Europe",
+    "l'Afrique",
+    "l'Asie"
+   ],
+   "bonne": 1,
+   "explication": "« Africa has the fastest-growing population »."
+  },
+  {
+   "type": "qcm",
+   "question": "« The more you read, ___ you learn. »",
+   "choix": [
+    "the more",
+    "more",
+    "the most"
+   ],
+   "bonne": 0,
+   "explication": "the more…, the more…"
+  },
+  {
+   "type": "ordre",
+   "en": "The more you study the more you learn",
+   "fr": "Plus tu étudies plus tu apprends"
+  },
+  {
+   "type": "traduire",
+   "fr": "Les villes sont de plus en plus peuplées.",
+   "reponses": [
+    "Cities are more and more populated.",
+    "Cities are becoming more and more crowded.",
+    "Cities are more and more crowded."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Life expectancy is increasing in Africa.",
+   "choix": [
+    "L'espérance de vie augmente en Afrique.",
+    "Les gens vivent moins longtemps.",
+    "La natalité baisse partout."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Our youth can be a great opportunity.",
+   "fr": "Notre jeunesse peut être une grande chance."
+  },
+  {
+   "type": "dictee",
+   "en": "Africa has the fastest-growing population in the world. The faster it grows, the more schools and jobs are needed.",
+   "fr": "L'Afrique a la population qui croît le plus vite au monde. Plus elle croît vite, plus il faut d'écoles et d'emplois.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Population growth: a chance or a danger?",
+   "consignes": "Sujet type BAC : « La croissance démographique est-elle une chance ou un danger pour l'Afrique ? » Discute en 15 à 20 lignes.",
+   "mots": [
+    "population growth",
+    "the more …, the more",
+    "demographic dividend",
+    "family planning",
+    "To conclude"
+   ],
+   "modele": "Africa has the fastest-growing population in the world, and by 2050 one person in four on Earth may be African. Is this a chance or a danger? On the one hand, a young population is a great opportunity. Young people are dynamic, creative and can make the economy grow: this is called the demographic dividend. On the other hand, the faster the population grows, the more schools, hospitals, houses and jobs are needed. If governments cannot provide them, unemployment, poverty and emigration will increase. Cities are also becoming more and more crowded. To benefit from population growth, African countries must invest in education, health, family planning and job creation. To conclude, our demography will be a chance only if we prepare for it."
+  }
+ ]
+}

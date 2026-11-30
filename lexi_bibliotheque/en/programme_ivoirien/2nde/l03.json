@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-2nde-l03",
+ "langue": "en",
+ "classe": "2nde",
+ "lecon": 3,
+ "theme": "Technology",
+ "titre": "Technology",
+ "objectifs": [
+  "Parler de l'impact de la technologie",
+  "Utiliser le passif à tous les temps"
+ ],
+ "resume": "The first computer was built in the 1940s. — an invention / to invent / a device / artificial intelligence",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le passif se forme avec be (au temps voulu) + participe passé : is made / was invented / has been used / will be built. « The telephone was invented in 1876. »",
+   "en": "The first computer was built in the 1940s.",
+   "exemples": [
+    {
+     "en": "Millions of messages are sent every second.",
+     "fr": "Des millions de messages sont envoyés chaque seconde."
+    },
+    {
+     "en": "A new tech hub will be built in Abidjan.",
+     "fr": "Un nouveau pôle technologique sera construit à Abidjan."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "an invention",
+     "fr": "une invention",
+     "pron": ""
+    },
+    {
+     "en": "to invent",
+     "fr": "inventer",
+     "pron": ""
+    },
+    {
+     "en": "a device",
+     "fr": "un appareil",
+     "pron": ""
+    },
+    {
+     "en": "artificial intelligence",
+     "fr": "l'intelligence artificielle",
+     "pron": ""
+    },
+    {
+     "en": "a drone",
+     "fr": "un drone",
+     "pron": ""
+    },
+    {
+     "en": "to improve",
+     "fr": "améliorer",
+     "pron": ""
+    },
+    {
+     "en": "a start-up",
+     "fr": "une start-up",
+     "pron": ""
+    },
+    {
+     "en": "a digital skill",
+     "fr": "une compétence numérique",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Technology has changed the way Africans live and work.",
+     "fr": "La technologie a changé la façon dont les Africains vivent et travaillent."
+    },
+    {
+     "qui": "autre",
+     "en": "Mobile money was launched in Kenya in 2007.",
+     "fr": "Le mobile money a été lancé au Kenya en 2007."
+    },
+    {
+     "qui": "autre",
+     "en": "Today, it is used by millions of people across the continent.",
+     "fr": "Aujourd'hui, il est utilisé par des millions de personnes sur le continent."
+    },
+    {
+     "qui": "autre",
+     "en": "Drones have been used to deliver medicines to remote villages.",
+     "fr": "Des drones ont été utilisés pour livrer des médicaments dans des villages isolés."
+    },
+    {
+     "qui": "autre",
+     "en": "In the future, many jobs will be done by artificial intelligence.",
+     "fr": "À l'avenir, beaucoup de métiers seront faits par l'intelligence artificielle."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Où le mobile money a-t-il été lancé ?",
+   "choix": [
+    "au Kenya",
+    "au Ghana",
+    "en Côte d'Ivoire"
+   ],
+   "bonne": 0,
+   "explication": "« launched in Kenya in 2007 »."
+  },
+  {
+   "type": "qcm",
+   "question": "« The medicines ___ by drones last year. »",
+   "choix": [
+    "delivered",
+    "were delivered",
+    "are delivering"
+   ],
+   "bonne": 1,
+   "explication": "Passif au passé : were delivered."
+  },
+  {
+   "type": "ordre",
+   "en": "Mobile money is used by millions of people",
+   "fr": "Le mobile money est utilisé par des millions de personnes"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le téléphone a été inventé en 1876.",
+   "reponses": [
+    "The telephone was invented in 1876."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Many jobs will be done by robots.",
+   "choix": [
+    "Beaucoup de métiers seront faits par des robots.",
+    "Les robots sont interdits.",
+    "Les métiers disparaissent."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Technology has changed the way we live.",
+   "fr": "La technologie a changé notre façon de vivre."
+  },
+  {
+   "type": "dictee",
+   "en": "Mobile money was launched in 2007. Today it is used by millions of Africans, and new services are created every year.",
+   "fr": "Le mobile money a été lancé en 2007. Aujourd'hui il est utilisé par des millions d'Africains, et de nouveaux services sont créés chaque année.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Technology in Africa",
+   "consignes": "Essai : en 12 à 15 lignes, montre comment la technologie change la vie en Côte d'Ivoire (santé, école, argent, agriculture). Utilise le passif.",
+   "mots": [
+    "has been used",
+    "is used by",
+    "will be",
+    "However",
+    "In my opinion"
+   ],
+   "modele": "Technology has changed life in Côte d'Ivoire. Mobile money is used by millions of people to send money and pay bills. In schools, computers have been introduced and students can learn online. In hospitals, appointments are booked by phone and some results are sent by text message. Even farmers are helped by apps which give the weather and market prices. However, not everybody has access to the Internet, especially in villages. In my opinion, technology will be a great opportunity if it is made available to everyone."
+  }
+ ]
+}

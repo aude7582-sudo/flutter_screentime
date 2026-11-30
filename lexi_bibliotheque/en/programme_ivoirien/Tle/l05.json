@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-Tle-l05",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 5,
+ "theme": "Managing resources",
+ "titre": "Managing resources",
+ "objectifs": [
+  "Parler de la gestion de l'eau et de l'énergie",
+  "Utiliser l'inversion pour insister"
+ ],
+ "resume": "Not only do we waste water, but we also pollute it. — water scarcity / to waste / to save / drought",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "L'inversion après une négation en début de phrase donne de la force : « Never have we used so much water. » « Not only do we waste water, but we also pollute it. »",
+   "en": "Not only do we waste water, but we also pollute it.",
+   "exemples": [
+    {
+     "en": "Never have resources been so threatened.",
+     "fr": "Jamais les ressources n'ont été autant menacées."
+    },
+    {
+     "en": "Rarely do people think about the future.",
+     "fr": "Les gens pensent rarement à l'avenir."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "water scarcity",
+     "fr": "la pénurie d'eau",
+     "pron": ""
+    },
+    {
+     "en": "to waste",
+     "fr": "gaspiller",
+     "pron": ""
+    },
+    {
+     "en": "to save",
+     "fr": "économiser",
+     "pron": ""
+    },
+    {
+     "en": "drought",
+     "fr": "la sécheresse",
+     "pron": ""
+    },
+    {
+     "en": "a power cut",
+     "fr": "une coupure d'électricité",
+     "pron": ""
+    },
+    {
+     "en": "solar panels",
+     "fr": "des panneaux solaires",
+     "pron": ""
+    },
+    {
+     "en": "to manage",
+     "fr": "gérer",
+     "pron": ""
+    },
+    {
+     "en": "sustainable",
+     "fr": "durable",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Water and energy are precious resources.",
+     "fr": "L'eau et l'énergie sont des ressources précieuses."
+    },
+    {
+     "qui": "autre",
+     "en": "Not only do we waste them, but we also pollute our rivers and lagoons.",
+     "fr": "Non seulement nous les gaspillons, mais nous polluons aussi nos rivières et lagunes."
+    },
+    {
+     "qui": "autre",
+     "en": "In some regions, droughts and power cuts are becoming frequent.",
+     "fr": "Dans certaines régions, les sécheresses et les coupures d'électricité deviennent fréquentes."
+    },
+    {
+     "qui": "autre",
+     "en": "Solar panels could bring electricity to remote villages.",
+     "fr": "Des panneaux solaires pourraient apporter l'électricité aux villages isolés."
+    },
+    {
+     "qui": "autre",
+     "en": "Never has it been so urgent to manage our resources wisely.",
+     "fr": "Jamais il n'a été aussi urgent de gérer nos ressources avec sagesse."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que pourraient apporter les panneaux solaires ?",
+   "choix": [
+    "de l'électricité aux villages",
+    "de l'eau salée",
+    "des coupures"
+   ],
+   "bonne": 0,
+   "explication": "« bring electricity to remote villages »."
+  },
+  {
+   "type": "qcm",
+   "question": "« Never ___ so much plastic. »",
+   "choix": [
+    "we have seen",
+    "have we seen",
+    "we saw"
+   ],
+   "bonne": 1,
+   "explication": "Inversion : Never have we seen."
+  },
+  {
+   "type": "ordre",
+   "en": "We must manage our resources wisely",
+   "fr": "Nous devons gérer nos ressources avec sagesse"
+  },
+  {
+   "type": "traduire",
+   "fr": "Non seulement nous gaspillons l'eau, mais nous la polluons aussi.",
+   "reponses": [
+    "Not only do we waste water, but we also pollute it."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Droughts are becoming more frequent.",
+   "choix": [
+    "Les sécheresses deviennent plus fréquentes.",
+    "Il pleut tous les jours.",
+    "L'eau est infinie."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Never has it been so urgent to save water.",
+   "fr": "Jamais il n'a été aussi urgent d'économiser l'eau."
+  },
+  {
+   "type": "dictee",
+   "en": "Water and energy are precious resources. Not only do we waste them, but we also pollute our rivers and lagoons.",
+   "fr": "L'eau et l'énergie sont des ressources précieuses. Non seulement nous les gaspillons, mais nous polluons aussi nos rivières et lagunes.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Water: a precious resource",
+   "consignes": "Sujet type BAC : en 15 à 20 lignes, montre pourquoi l'eau est menacée et ce que chacun peut faire pour mieux la gérer.",
+   "mots": [
+    "water scarcity",
+    "Not only … but also",
+    "Never have",
+    "to save",
+    "responsibility"
+   ],
+   "modele": "Water is life, yet it is one of the most threatened resources in the world. Not only do we waste it at home, but we also pollute it with plastic, chemicals and household waste. In some regions of Africa, droughts are longer and women must walk for hours to fetch water. In our cities, lagoons are full of rubbish. Never has the protection of water been so urgent. Governments must build water treatment plants and punish polluters. Farmers can use drip irrigation. At home, each of us can close the tap, repair leaks and avoid throwing rubbish into gutters. Managing water is everyone's responsibility."
+  }
+ ]
+}

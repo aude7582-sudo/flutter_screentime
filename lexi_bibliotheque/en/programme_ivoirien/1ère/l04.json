@@ -1,0 +1,181 @@
+{
+ "id": "en-ci-1ère-l04",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 4,
+ "theme": "Crime and violence",
+ "titre": "Crime and violence",
+ "objectifs": [
+  "Parler de la délinquance et de la violence",
+  "Utiliser le causatif (have something done) et le passif"
+ ],
+ "resume": "She had her phone stolen at the market. — crime / a thief / to steal / a gang",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le causatif : have / get + objet + participe passé = faire faire quelque chose par quelqu'un. « I had my phone repaired. » Au négatif, on l'utilise aussi pour un dommage subi : « She had her bag stolen » (on lui a volé son sac).",
+   "en": "She had her phone stolen at the market.",
+   "exemples": [
+    {
+     "en": "We had the door repaired.",
+     "fr": "Nous avons fait réparer la porte."
+    },
+    {
+     "en": "He got his car checked.",
+     "fr": "Il a fait vérifier sa voiture."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "crime",
+     "fr": "la criminalité",
+     "pron": ""
+    },
+    {
+     "en": "a thief",
+     "fr": "un voleur",
+     "pron": ""
+    },
+    {
+     "en": "to steal",
+     "fr": "voler",
+     "pron": ""
+    },
+    {
+     "en": "a gang",
+     "fr": "un gang",
+     "pron": ""
+    },
+    {
+     "en": "drugs",
+     "fr": "la drogue",
+     "pron": ""
+    },
+    {
+     "en": "to arrest",
+     "fr": "arrêter",
+     "pron": ""
+    },
+    {
+     "en": "juvenile delinquency",
+     "fr": "la délinquance juvénile",
+     "pron": ""
+    },
+    {
+     "en": "to prevent",
+     "fr": "prévenir",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Crime is a growing concern in many African cities.",
+     "fr": "La criminalité est une préoccupation croissante dans beaucoup de villes africaines."
+    },
+    {
+     "qui": "autre",
+     "en": "Last month, my cousin had her phone stolen at the bus station.",
+     "fr": "Le mois dernier, ma cousine s'est fait voler son téléphone à la gare routière."
+    },
+    {
+     "qui": "autre",
+     "en": "Some young people join gangs because they have no job and no hope.",
+     "fr": "Certains jeunes rejoignent des gangs parce qu'ils n'ont ni travail ni espoir."
+    },
+    {
+     "qui": "autre",
+     "en": "Drugs and school dropout often lead to violence.",
+     "fr": "La drogue et l'abandon scolaire mènent souvent à la violence."
+    },
+    {
+     "qui": "autre",
+     "en": "Prevention is better than punishment: young people need education and jobs.",
+     "fr": "Mieux vaut prévenir que punir : les jeunes ont besoin d'éducation et d'emplois."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Qu'est-il arrivé à la cousine ?",
+   "choix": [
+    "Elle a perdu son sac",
+    "On lui a volé son téléphone",
+    "Elle a eu un accident"
+   ],
+   "bonne": 1,
+   "explication": "« had her phone stolen »."
+  },
+  {
+   "type": "qcm",
+   "question": "Pourquoi certains jeunes rejoignent-ils des gangs ?",
+   "choix": [
+    "ils sont riches",
+    "ils n'ont ni travail ni espoir",
+    "ils aiment l'école"
+   ],
+   "bonne": 1,
+   "explication": "« no job and no hope »."
+  },
+  {
+   "type": "ordre",
+   "en": "Prevention is better than punishment",
+   "fr": "Mieux vaut prévenir que punir"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il s'est fait voler son vélo.",
+   "reponses": [
+    "He had his bike stolen.",
+    "He got his bike stolen.",
+    "He had his bicycle stolen."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Drugs often lead to violence.",
+   "choix": [
+    "La drogue mène souvent à la violence.",
+    "La violence est rare.",
+    "Les jeunes ne se droguent pas."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Young people need education and jobs.",
+   "fr": "Les jeunes ont besoin d'éducation et d'emplois."
+  },
+  {
+   "type": "dictee",
+   "en": "My cousin had her phone stolen at the bus station. Many young people turn to crime because they have no job.",
+   "fr": "Ma cousine s'est fait voler son téléphone à la gare routière. Beaucoup de jeunes se tournent vers la délinquance parce qu'ils n'ont pas de travail.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Youth and violence",
+   "consignes": "Essai : en 15 lignes environ, analyse les causes de la délinquance juvénile dans nos villes et propose des solutions.",
+   "mots": [
+    "juvenile delinquency",
+    "causes",
+    "drugs",
+    "Prevention",
+    "To conclude"
+   ],
+   "modele": "Juvenile delinquency is becoming a serious problem in our big cities. Many people have had their phones or bags stolen in the street. Why do young people turn to crime? First, poverty and unemployment push some of them to steal. Second, many have dropped out of school and have no skills. Third, drugs and bad friends make them violent. To solve this problem, prevention is better than punishment. The government should create jobs and training centres for young people. Parents should spend more time with their children, and schools should organize sports and cultural activities. To conclude, a young person with hope does not need violence."
+  }
+ ]
+}

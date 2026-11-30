@@ -1,0 +1,180 @@
+{
+ "id": "en-ci-1ère-l07",
+ "langue": "en",
+ "classe": "1ère",
+ "lecon": 7,
+ "theme": "Political change",
+ "titre": "Political change",
+ "objectifs": [
+  "Parler de la démocratie et des élections",
+  "Utiliser le passif et le discours rapporté"
+ ],
+ "resume": "The president is elected by the people. — democracy / an election / a candidate / to vote",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour parler des institutions, on emploie souvent le passif : « The president is elected for five years. » « A new constitution was adopted. »",
+   "en": "The president is elected by the people.",
+   "exemples": [
+    {
+     "en": "Laws are voted by Parliament.",
+     "fr": "Les lois sont votées par le Parlement."
+    },
+    {
+     "en": "Elections are organized every five years.",
+     "fr": "Des élections sont organisées tous les cinq ans."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "democracy",
+     "fr": "la démocratie",
+     "pron": ""
+    },
+    {
+     "en": "an election",
+     "fr": "une élection",
+     "pron": ""
+    },
+    {
+     "en": "a candidate",
+     "fr": "un candidat",
+     "pron": ""
+    },
+    {
+     "en": "to vote",
+     "fr": "voter",
+     "pron": ""
+    },
+    {
+     "en": "the constitution",
+     "fr": "la constitution",
+     "pron": ""
+    },
+    {
+     "en": "Parliament",
+     "fr": "le Parlement",
+     "pron": ""
+    },
+    {
+     "en": "peaceful",
+     "fr": "pacifique",
+     "pron": ""
+    },
+    {
+     "en": "to campaign",
+     "fr": "faire campagne",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Democracy means that power belongs to the people.",
+     "fr": "La démocratie signifie que le pouvoir appartient au peuple."
+    },
+    {
+     "qui": "autre",
+     "en": "In a democracy, leaders are chosen in free and fair elections.",
+     "fr": "En démocratie, les dirigeants sont choisis lors d'élections libres et justes."
+    },
+    {
+     "qui": "autre",
+     "en": "Laws are voted by Parliament and must respect the constitution.",
+     "fr": "Les lois sont votées par le Parlement et doivent respecter la constitution."
+    },
+    {
+     "qui": "autre",
+     "en": "Citizens should vote, debate and accept the results peacefully.",
+     "fr": "Les citoyens devraient voter, débattre et accepter les résultats dans la paix."
+    },
+    {
+     "qui": "autre",
+     "en": "Young people, who are the majority in Africa, must take part in political life.",
+     "fr": "Les jeunes, qui sont la majorité en Afrique, doivent participer à la vie politique."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que signifie la démocratie selon le texte ?",
+   "choix": [
+    "le pouvoir appartient au peuple",
+    "le pouvoir appartient à l'armée",
+    "il n'y a pas de lois"
+   ],
+   "bonne": 0,
+   "explication": "« power belongs to the people »."
+  },
+  {
+   "type": "qcm",
+   "question": "« Laws ___ by Parliament. »",
+   "choix": [
+    "vote",
+    "are voted",
+    "voted"
+   ],
+   "bonne": 1,
+   "explication": "Passif : are voted."
+  },
+  {
+   "type": "ordre",
+   "en": "Power belongs to the people",
+   "fr": "Le pouvoir appartient au peuple"
+  },
+  {
+   "type": "traduire",
+   "fr": "Les dirigeants sont choisis par le peuple.",
+   "reponses": [
+    "Leaders are chosen by the people.",
+    "The leaders are chosen by the people."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Citizens should accept the results peacefully.",
+   "choix": [
+    "Les citoyens devraient accepter les résultats dans la paix.",
+    "Il ne faut pas voter.",
+    "Les élections sont inutiles."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Young people must take part in political life.",
+   "fr": "Les jeunes doivent participer à la vie politique."
+  },
+  {
+   "type": "dictee",
+   "en": "In a democracy, leaders are chosen in free elections. Citizens should vote and accept the results peacefully.",
+   "fr": "En démocratie, les dirigeants sont choisis lors d'élections libres. Les citoyens devraient voter et accepter les résultats dans la paix.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Youth and democracy",
+   "consignes": "Essai : en 15 lignes environ, explique pourquoi les jeunes doivent participer à la vie démocratique et comment ils peuvent le faire de façon pacifique.",
+   "mots": [
+    "democracy",
+    "elections",
+    "are chosen",
+    "peacefully",
+    "responsibility"
+   ],
+   "modele": "Democracy means that power belongs to the people. In a democratic country, leaders are chosen in free elections and laws are voted by Parliament. In Africa, young people are the majority of the population, so their voice is essential. Unfortunately, many of them do not vote because they think it is useless. However, if young people stay away from politics, others will decide for them. They can register on electoral lists, vote, join associations and debate respectfully. They must also refuse violence during elections and accept the results peacefully. Democracy is not only a right; it is also a responsibility."
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "en-ci-Tle-l03",
+ "langue": "en",
+ "classe": "Tle",
+ "lecon": 3,
+ "theme": "Development issues",
+ "titre": "Development issues",
+ "objectifs": [
+  "Analyser les problèmes de développement",
+  "Utiliser les conditionnels mixtes"
+ ],
+ "resume": "If more roads had been built, villages would be more developed today. — development / poverty / infrastructure / debt",
+ "devoir": "Relis le texte à voix haute et apprends le vocabulaire.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Conditionnel mixte : condition passée → conséquence présente. « If our leaders had invested in education, we would be richer today. » (If + past perfect, would + verbe).",
+   "en": "If more roads had been built, villages would be more developed today.",
+   "exemples": [
+    {
+     "en": "If I had studied engineering, I would have a good job now.",
+     "fr": "Si j'avais étudié l'ingénierie, j'aurais un bon travail maintenant."
+    },
+    {
+     "en": "If Africa had processed its raw materials, it would be richer now.",
+     "fr": "Si l'Afrique avait transformé ses matières premières, elle serait plus riche maintenant."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "development",
+     "fr": "le développement",
+     "pron": ""
+    },
+    {
+     "en": "poverty",
+     "fr": "la pauvreté",
+     "pron": ""
+    },
+    {
+     "en": "infrastructure",
+     "fr": "les infrastructures",
+     "pron": ""
+    },
+    {
+     "en": "debt",
+     "fr": "la dette",
+     "pron": ""
+    },
+    {
+     "en": "foreign aid",
+     "fr": "l'aide étrangère",
+     "pron": ""
+    },
+    {
+     "en": "to invest",
+     "fr": "investir",
+     "pron": ""
+    },
+    {
+     "en": "sustainable",
+     "fr": "durable",
+     "pron": ""
+    },
+    {
+     "en": "youth unemployment",
+     "fr": "le chômage des jeunes",
+     "pron": ""
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Lis le texte phrase par phrase. Touche une phrase pour l'écouter.",
+   "en": ""
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Africa has huge potential: young people, land and natural resources.",
+     "fr": "L'Afrique a un énorme potentiel : jeunesse, terres et ressources naturelles."
+    },
+    {
+     "qui": "autre",
+     "en": "Yet many countries still face poverty and youth unemployment.",
+     "fr": "Pourtant, beaucoup de pays font encore face à la pauvreté et au chômage des jeunes."
+    },
+    {
+     "qui": "autre",
+     "en": "If more had been invested in schools and roads, the continent would be more developed today.",
+     "fr": "Si l'on avait plus investi dans les écoles et les routes, le continent serait plus développé aujourd'hui."
+    },
+    {
+     "qui": "autre",
+     "en": "Foreign aid can help, but it cannot replace good governance.",
+     "fr": "L'aide étrangère peut aider, mais elle ne remplace pas la bonne gouvernance."
+    },
+    {
+     "qui": "autre",
+     "en": "Development must be sustainable and benefit everyone.",
+     "fr": "Le développement doit être durable et profiter à tous."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Que ne peut pas remplacer l'aide étrangère ?",
+   "choix": [
+    "la bonne gouvernance",
+    "les routes",
+    "la jeunesse"
+   ],
+   "bonne": 0,
+   "explication": "« cannot replace good governance »."
+  },
+  {
+   "type": "qcm",
+   "question": "« If I had saved money, I ___ a car now. »",
+   "choix": [
+    "would buy",
+    "would have",
+    "had"
+   ],
+   "bonne": 1,
+   "explication": "Mixte : conséquence présente → would have (posséder) now."
+  },
+  {
+   "type": "ordre",
+   "en": "Development must benefit everyone",
+   "fr": "Le développement doit profiter à tous"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si nous avions investi dans l'éducation, nous serions plus riches aujourd'hui.",
+   "reponses": [
+    "If we had invested in education, we would be richer today."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Foreign aid cannot replace good governance.",
+   "choix": [
+    "L'aide étrangère ne remplace pas la bonne gouvernance.",
+    "L'aide étrangère suffit.",
+    "La gouvernance est inutile."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Africa's future depends on its youth.",
+   "fr": "L'avenir de l'Afrique dépend de sa jeunesse."
+  },
+  {
+   "type": "dictee",
+   "en": "Africa has huge potential. If more had been invested in schools and roads, the continent would be more developed today.",
+   "fr": "L'Afrique a un énorme potentiel. Si l'on avait plus investi dans les écoles et les routes, le continent serait plus développé aujourd'hui.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Africa's development",
+   "consignes": "Sujet type BAC : « L'aide étrangère est-elle la solution au sous-développement de l'Afrique ? » Discute en 15 à 20 lignes.",
+   "mots": [
+    "foreign aid",
+    "good governance",
+    "If … had …, … would …",
+    "to invest",
+    "To conclude"
+   ],
+   "modele": "Since independence, many African countries have received foreign aid. This aid has built hospitals, schools and roads, and it has saved lives during crises. However, after decades, many countries are still poor. Some aid was badly used or stolen because of corruption, and loans have created heavy debts. If our countries had invested more in education and industry, they would be less dependent today. Real development comes from inside: good governance, education, agriculture and the transformation of raw materials. Young Africans must also be given opportunities to create businesses. To conclude, foreign aid can help, but Africa's development is first the responsibility of Africans."
+  }
+ ]
+}
