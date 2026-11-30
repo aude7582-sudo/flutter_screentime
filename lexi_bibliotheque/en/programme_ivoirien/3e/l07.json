@@ -1,0 +1,195 @@
+{
+ "id": "en-ci-3e-l07",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 7,
+ "theme": "Hygiene and health",
+ "titre": "Hygiene and health — Endemic diseases, hygiene at school, HIV/AIDS",
+ "objectifs": [
+  "Expliquer la transmission des maladies (passif)",
+  "Proposer des solutions (if … will)",
+  "Informer sans discriminer"
+ ],
+ "resume": "Malaria is transmitted by mosquitoes. If we clean our environment, there will be fewer diseases. People living with HIV must not be rejected.",
+ "devoir": "Écris une affiche de prévention contre le paludisme (5 phrases).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le passif pour expliquer comment une maladie se transmet : « Malaria is transmitted by mosquitoes. » « Cholera is caused by dirty water. »",
+   "en": "Malaria is transmitted by mosquitoes.",
+   "exemples": [
+    {
+     "en": "Cholera is caused by dirty water.",
+     "fr": "Le choléra est causé par l'eau sale."
+    },
+    {
+     "en": "HIV is not transmitted by a handshake.",
+     "fr": "Le VIH ne se transmet pas par une poignée de main."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "to transmit",
+     "fr": "transmettre",
+     "pron": "tou tranz-mit"
+    },
+    {
+     "en": "to be caused by",
+     "fr": "être causé par",
+     "pron": "tou bi kozd baï"
+    },
+    {
+     "en": "stagnant water",
+     "fr": "eau stagnante",
+     "pron": "stag-nant oua-teur"
+    },
+    {
+     "en": "a mosquito net",
+     "fr": "une moustiquaire",
+     "pron": "è mos-ki-to nèt"
+    },
+    {
+     "en": "a blood test",
+     "fr": "une prise de sang",
+     "pron": "è blad tèst"
+    },
+    {
+     "en": "a condom",
+     "fr": "un préservatif",
+     "pron": "è kon-dom"
+    },
+    {
+     "en": "stigma",
+     "fr": "stigmatisation",
+     "pron": "stig-ma"
+    },
+    {
+     "en": "fewer",
+     "fr": "moins de",
+     "pron": "fiou-eur"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour le VIH/SIDA : il se transmet par le sang, les rapports sexuels non protégés et de la mère à l'enfant. Il ne se transmet PAS en partageant un repas ou en se serrant la main. Le dépistage et le traitement sauvent des vies.",
+   "en": "HIV can be prevented and treated.",
+   "exemples": [
+    {
+     "en": "Get tested and know your status.",
+     "fr": "Fais-toi dépister et connais ton statut."
+    },
+    {
+     "en": "We must not reject people living with HIV.",
+     "fr": "Nous ne devons pas rejeter les personnes vivant avec le VIH."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "How is malaria transmitted?",
+     "fr": "Comment le paludisme se transmet-il ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "It is transmitted by female anopheles mosquitoes.",
+     "fr": "Il est transmis par les moustiques anophèles femelles."
+    },
+    {
+     "qui": "prof",
+     "en": "How can we fight it?",
+     "fr": "Comment le combattre ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "If we sleep under nets and remove stagnant water, there will be fewer cases.",
+     "fr": "Si nous dormons sous des moustiquaires et supprimons l'eau stagnante, il y aura moins de cas."
+    },
+    {
+     "qui": "prof",
+     "en": "Can you get HIV by sharing a meal?",
+     "fr": "Peut-on attraper le VIH en partageant un repas ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No! It is not transmitted that way. We must not reject sick people.",
+     "fr": "Non ! Il ne se transmet pas ainsi. Nous ne devons pas rejeter les malades."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Malaria ___ by mosquitoes. »",
+   "choix": [
+    "transmits",
+    "is transmitted",
+    "transmitted"
+   ],
+   "bonne": 1,
+   "explication": "Passif : is transmitted."
+  },
+  {
+   "type": "qcm",
+   "question": "Le VIH se transmet…",
+   "choix": [
+    "par une poignée de main",
+    "par le sang",
+    "en partageant un repas"
+   ],
+   "bonne": 1,
+   "explication": "Par le sang, les rapports non protégés, de la mère à l'enfant."
+  },
+  {
+   "type": "ordre",
+   "en": "If we clean our yard there will be fewer mosquitoes",
+   "fr": "Si nous nettoyons notre cour il y aura moins de moustiques"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le choléra est causé par l'eau sale.",
+   "reponses": [
+    "Cholera is caused by dirty water."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Get tested and know your status.",
+   "choix": [
+    "Fais-toi dépister et connais ton statut.",
+    "Prends ce médicament.",
+    "Va à l'école."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "People living with HIV must not be rejected.",
+   "fr": "Les personnes vivant avec le VIH ne doivent pas être rejetées."
+  },
+  {
+   "type": "dictee",
+   "en": "Malaria is transmitted by mosquitoes, which breed in stagnant water. If we clean our environment and sleep under nets, fewer people will be sick.",
+   "fr": "Le paludisme est transmis par les moustiques, qui se reproduisent dans l'eau stagnante. Si nous nettoyons notre environnement et dormons sous des moustiquaires, moins de gens seront malades.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Fight malaria in your neighbourhood",
+   "consignes": "Sujet type BEPC : en 8 à 10 lignes, explique comment le paludisme se transmet et ce que chacun peut faire pour le combattre.",
+   "mots": [
+    "is transmitted by",
+    "stagnant water",
+    "If … will",
+    "mosquito nets",
+    "hospital"
+   ],
+   "modele": "Malaria is one of the most dangerous diseases in our country. It is transmitted by mosquitoes, which live in stagnant water and dirty places. Children and pregnant women are the most affected. To fight malaria, we must clean our neighbourhood and remove stagnant water. Everybody should sleep under a treated mosquito net. If someone has a fever, he must go to the hospital quickly. If we all work together, malaria will be defeated."
+  }
+ ]
+}

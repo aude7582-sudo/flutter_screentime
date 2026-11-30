@@ -1,0 +1,197 @@
+{
+ "id": "en-ci-3e-l02",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 2,
+ "theme": "Women at work",
+ "titre": "Women at work — Village women, rights and duties, girls at school",
+ "objectifs": [
+  "Décrire les activités avec la voix passive",
+  "Parler des droits des femmes",
+  "Argumenter pour l'école des filles"
+ ],
+ "resume": "Attiéké is made by women. Cocoa is grown in the south. Women's rights must be respected.",
+ "devoir": "Écris 4 phrases à la voix passive sur les produits de ta région.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "La voix passive : be + participe passé. On l'utilise quand l'action est plus importante que celui qui la fait. « Attiéké is made from cassava. » Pour dire par qui : « by ».",
+   "en": "Attiéké is made by women.",
+   "exemples": [
+    {
+     "en": "Cocoa is grown in many regions.",
+     "fr": "Le cacao est cultivé dans beaucoup de régions."
+    },
+    {
+     "en": "The fish is sold at the market.",
+     "fr": "Le poisson est vendu au marché."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "to grow",
+     "fr": "cultiver",
+     "pron": "tou grô"
+    },
+    {
+     "en": "to produce",
+     "fr": "produire",
+     "pron": "tou pro-dious"
+    },
+    {
+     "en": "cassava",
+     "fr": "manioc",
+     "pron": "ka-sa-va"
+    },
+    {
+     "en": "to smoke fish",
+     "fr": "fumer le poisson",
+     "pron": "tou smôk fich"
+    },
+    {
+     "en": "income",
+     "fr": "revenu",
+     "pron": "in-kam"
+    },
+    {
+     "en": "a loan",
+     "fr": "un prêt",
+     "pron": "è lôn"
+    },
+    {
+     "en": "equality",
+     "fr": "égalité",
+     "pron": "i-koua-li-ti"
+    },
+    {
+     "en": "to empower",
+     "fr": "donner du pouvoir à",
+     "pron": "tou im-paou-eur"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Participes passés irréguliers fréquents : make → made, grow → grown, sell → sold, give → given, write → written. « Loans are given to women's cooperatives. »",
+   "en": "Cocoa is grown in the south.",
+   "exemples": [
+    {
+     "en": "The pagnes are sold at the market.",
+     "fr": "Les pagnes sont vendus au marché."
+    },
+    {
+     "en": "Loans are given to women.",
+     "fr": "Des prêts sont accordés aux femmes."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What do the women of your village do?",
+     "fr": "Que font les femmes de ton village ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "They grow cassava and make attiéké. It is sold in Abidjan.",
+     "fr": "Elles cultivent le manioc et font l'attiéké. Il est vendu à Abidjan."
+    },
+    {
+     "qui": "prof",
+     "en": "Do they earn enough money?",
+     "fr": "Gagnent-elles assez d'argent ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Not always. But now loans are given to their cooperative.",
+     "fr": "Pas toujours. Mais maintenant, des prêts sont accordés à leur coopérative."
+    },
+    {
+     "qui": "prof",
+     "en": "And their daughters?",
+     "fr": "Et leurs filles ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "They go to school. Girls' education must be supported.",
+     "fr": "Elles vont à l'école. L'éducation des filles doit être soutenue."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Attiéké ___ from cassava. »",
+   "choix": [
+    "makes",
+    "is made",
+    "made"
+   ],
+   "bonne": 1,
+   "explication": "Passif : is made."
+  },
+  {
+   "type": "qcm",
+   "question": "Le participe passé de « sell » est…",
+   "choix": [
+    "selled",
+    "sold",
+    "sell"
+   ],
+   "bonne": 1,
+   "explication": "sell → sold → sold."
+  },
+  {
+   "type": "ordre",
+   "en": "Cocoa is grown by many farmers",
+   "fr": "Le cacao est cultivé par beaucoup de paysans"
+  },
+  {
+   "type": "traduire",
+   "fr": "Le poisson est fumé par les femmes.",
+   "reponses": [
+    "The fish is smoked by the women.",
+    "The fish is smoked by women.",
+    "Fish is smoked by women."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Women's rights must be respected.",
+   "choix": [
+    "Les droits des femmes doivent être respectés.",
+    "Les femmes n'ont pas de droits.",
+    "Les femmes respectent la loi."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Girls' education must be supported by everyone.",
+   "fr": "L'éducation des filles doit être soutenue par tout le monde."
+  },
+  {
+   "type": "dictee",
+   "en": "In my village, cassava is grown by women. It is used to make attiéké, which is sold in the big cities. The money is used for the children's education.",
+   "fr": "Dans mon village, le manioc est cultivé par les femmes. Il est utilisé pour faire l'attiéké, qui est vendu dans les grandes villes. L'argent sert à l'éducation des enfants.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Village women",
+   "consignes": "Sujet type BEPC : décris en 8 à 10 lignes les activités des femmes de ton village, en utilisant au moins 3 phrases à la voix passive.",
+   "mots": [
+    "is grown",
+    "is made",
+    "is sold",
+    "income",
+    "should be helped"
+   ],
+   "modele": "In my village, women are very active. They wake up early to fetch water and cook. Cassava and vegetables are grown by women in small fields. Attiéké is made at home and it is sold at the market. Fish is also smoked and sold in town. With this income, they pay for their children's school fees. Women work harder than men, but they earn little money. They should be helped by the government."
+  }
+ ]
+}

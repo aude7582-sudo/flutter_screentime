@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-3e-l03",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 3,
+ "theme": "Travelling",
+ "titre": "Travelling — Means of transport, travelling by plane, visiting the USA",
+ "objectifs": [
+  "Utiliser le present perfect (expérience)",
+  "Parler d'un voyage en avion",
+  "Découvrir les États-Unis"
+ ],
+ "resume": "Have you ever travelled by plane? — No, I have never been abroad. I have visited Yamoussoukro twice.",
+ "devoir": "Écris 5 phrases sur des choses que tu as déjà faites ou jamais faites (ever / never).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le present perfect (have / has + participe passé) parle d'une expérience, sans date précise : « Have you ever been to Ghana? » « I have never travelled by plane. »",
+   "en": "Have you ever travelled by plane?",
+   "exemples": [
+    {
+     "en": "I have never been abroad.",
+     "fr": "Je ne suis jamais allé à l'étranger."
+    },
+    {
+     "en": "She has visited the USA twice.",
+     "fr": "Elle a visité les États-Unis deux fois."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "abroad",
+     "fr": "à l'étranger",
+     "pron": "a-brod"
+    },
+    {
+     "en": "a flight",
+     "fr": "un vol",
+     "pron": "è flaït"
+    },
+    {
+     "en": "to take off",
+     "fr": "décoller",
+     "pron": "tou téïk of"
+    },
+    {
+     "en": "a visa",
+     "fr": "un visa",
+     "pron": "è vi-za"
+    },
+    {
+     "en": "the USA",
+     "fr": "les États-Unis",
+     "pron": "ze you-ès-éï"
+    },
+    {
+     "en": "a skyscraper",
+     "fr": "un gratte-ciel",
+     "pron": "è skaï-skréï-peur"
+    },
+    {
+     "en": "ever",
+     "fr": "déjà (question)",
+     "pron": "è-veur"
+    },
+    {
+     "en": "never",
+     "fr": "jamais",
+     "pron": "nè-veur"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Avec une date précise, on reprend le prétérit : « I have been to Accra » (expérience) MAIS « I went to Accra last year » (date précise).",
+   "en": "I went to Accra last year.",
+   "exemples": [
+    {
+     "en": "I have been to Accra.",
+     "fr": "Je suis déjà allé à Accra."
+    },
+    {
+     "en": "I went there in 2024.",
+     "fr": "J'y suis allé en 2024."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Have you ever travelled by plane?",
+     "fr": "As-tu déjà voyagé en avion ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes, once. I flew to Dakar to visit my aunt.",
+     "fr": "Oui, une fois. J'ai pris l'avion pour Dakar pour voir ma tante."
+    },
+    {
+     "qui": "prof",
+     "en": "Have you ever been to the USA?",
+     "fr": "Es-tu déjà allé aux États-Unis ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No, never. But I would like to see New York and its skyscrapers.",
+     "fr": "Non, jamais. Mais j'aimerais voir New York et ses gratte-ciel."
+    },
+    {
+     "qui": "prof",
+     "en": "What do you need to travel there?",
+     "fr": "De quoi as-tu besoin pour y aller ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "A passport, a visa and a plane ticket.",
+     "fr": "Un passeport, un visa et un billet d'avion."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ you ever been to Ghana? »",
+   "choix": [
+    "Did",
+    "Have",
+    "Are"
+   ],
+   "bonne": 1,
+   "explication": "Expérience : Have you ever been…"
+  },
+  {
+   "type": "qcm",
+   "question": "« I ___ to Bouaké last month. »",
+   "choix": [
+    "have gone",
+    "went",
+    "have been"
+   ],
+   "bonne": 1,
+   "explication": "Date précise (last month) → prétérit."
+  },
+  {
+   "type": "ordre",
+   "en": "I have never travelled by plane",
+   "fr": "Je n'ai jamais voyagé en avion"
+  },
+  {
+   "type": "traduire",
+   "fr": "As-tu déjà visité Grand-Bassam ?",
+   "reponses": [
+    "Have you ever visited Grand-Bassam?",
+    "Have you ever been to Grand-Bassam?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "The plane is going to take off in five minutes.",
+   "choix": [
+    "L'avion va décoller dans cinq minutes.",
+    "L'avion a atterri.",
+    "Le vol est annulé."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Have you ever been abroad?",
+   "fr": "Es-tu déjà allé à l'étranger ?"
+  },
+  {
+   "type": "dictee",
+   "en": "I have never travelled abroad, but I have visited many towns in my country. One day, I will take a plane and visit the USA.",
+   "fr": "Je n'ai jamais voyagé à l'étranger, mais j'ai visité beaucoup de villes de mon pays. Un jour, je prendrai l'avion et je visiterai les États-Unis.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A letter to a pen friend",
+   "consignes": "Sujet type BEPC : écris une lettre (8 à 10 lignes) à un correspondant américain pour lui présenter les endroits que tu as visités en Côte d'Ivoire et l'inviter.",
+   "mots": [
+    "Dear",
+    "I have visited",
+    "Have you ever",
+    "I would like to invite you",
+    "Best wishes"
+   ],
+   "modele": "Dear John, I hope you are fine. I have visited many places in my country and I want to tell you about them. I have been to Yamoussoukro and I have seen the big Basilica. I have also swum in the sea in Assinie. Have you ever eaten attiéké? It is delicious! I would like to invite you to Côte d'Ivoire next summer. I am sure you will love it. Best wishes, Ange."
+  }
+ ]
+}

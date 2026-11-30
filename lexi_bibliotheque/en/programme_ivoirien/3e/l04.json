@@ -1,0 +1,197 @@
+{
+ "id": "en-ci-3e-l04",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 4,
+ "theme": "Fashion",
+ "titre": "Fashion — Modern and traditional clothes, fashion show, cosmetics",
+ "objectifs": [
+  "Utiliser les pronoms relatifs who / which / that",
+  "Comparer mode moderne et traditionnelle",
+  "Parler des produits cosmétiques"
+ ],
+ "resume": "The girl who is wearing a kita is my cousin. The cream which she uses is dangerous.",
+ "devoir": "Écris 4 phrases avec who et 4 phrases avec which.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les pronoms relatifs relient deux phrases : « who » pour les personnes, « which » pour les choses, « that » pour les deux. « The designer who made this dress is Ivorian. »",
+   "en": "The girl who is wearing a kita is my cousin.",
+   "exemples": [
+    {
+     "en": "The dress which I bought is red.",
+     "fr": "La robe que j'ai achetée est rouge."
+    },
+    {
+     "en": "Pathé'O is a designer who is famous in Africa.",
+     "fr": "Pathé'O est un styliste qui est célèbre en Afrique."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "traditional",
+     "fr": "traditionnel",
+     "pron": "tra-di-cho-nal"
+    },
+    {
+     "en": "modern",
+     "fr": "moderne",
+     "pron": "mo-deurn"
+    },
+    {
+     "en": "a cream",
+     "fr": "une crème",
+     "pron": "è krim"
+    },
+    {
+     "en": "cosmetics",
+     "fr": "produits de beauté",
+     "pron": "koz-mè-tiks"
+    },
+    {
+     "en": "harmful",
+     "fr": "nocif",
+     "pron": "harm-ful"
+    },
+    {
+     "en": "a trend",
+     "fr": "une tendance",
+     "pron": "è trènd"
+    },
+    {
+     "en": "a tailor",
+     "fr": "un couturier",
+     "pron": "è téï-leur"
+    },
+    {
+     "en": "elegant",
+     "fr": "élégant",
+     "pron": "è-li-gant"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« which » peut aussi reprendre une idée : « Some creams contain dangerous products, which can burn the skin. »",
+   "en": "Some creams contain mercury, which is very harmful.",
+   "exemples": [
+    {
+     "en": "The model that won is from Bouaké.",
+     "fr": "Le mannequin qui a gagné vient de Bouaké."
+    },
+    {
+     "en": "This is the tailor who made my boubou.",
+     "fr": "Voici le couturier qui a fait mon boubou."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Do you prefer modern or traditional clothes?",
+     "fr": "Tu préfères les vêtements modernes ou traditionnels ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Both! I wear jeans at school and a boubou which my grandmother made for parties.",
+     "fr": "Les deux ! Je porte un jean à l'école et un boubou que ma grand-mère a fait pour les fêtes."
+    },
+    {
+     "qui": "prof",
+     "en": "Who is your favourite designer?",
+     "fr": "Qui est ton styliste préféré ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Pathé'O, the designer who dresses many African presidents.",
+     "fr": "Pathé'O, le styliste qui habille beaucoup de présidents africains."
+    },
+    {
+     "qui": "prof",
+     "en": "And what about cosmetics?",
+     "fr": "Et les produits de beauté ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I avoid creams which contain dangerous products.",
+     "fr": "J'évite les crèmes qui contiennent des produits dangereux."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« The man ___ sells pagnes is my uncle. »",
+   "choix": [
+    "which",
+    "who",
+    "what"
+   ],
+   "bonne": 1,
+   "explication": "Personne → who."
+  },
+  {
+   "type": "qcm",
+   "question": "« The cream ___ she uses is dangerous. »",
+   "choix": [
+    "who",
+    "which",
+    "whose"
+   ],
+   "bonne": 1,
+   "explication": "Chose → which."
+  },
+  {
+   "type": "ordre",
+   "en": "The designer who made my dress is Ivorian",
+   "fr": "Le styliste qui a fait ma robe est ivoirien"
+  },
+  {
+   "type": "traduire",
+   "fr": "C'est le couturier qui a fait mon boubou.",
+   "reponses": [
+    "This is the tailor who made my boubou.",
+    "He is the tailor who made my boubou.",
+    "This is the tailor that made my boubou."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Avoid creams which contain mercury.",
+   "choix": [
+    "Évite les crèmes qui contiennent du mercure.",
+    "Utilise beaucoup de crème.",
+    "Le mercure est bon pour la peau."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "The girl who is wearing a kita is my cousin.",
+   "fr": "La fille qui porte un kita est ma cousine."
+  },
+  {
+   "type": "dictee",
+   "en": "Pathé'O is a famous designer who was born in Burkina Faso and works in Abidjan. The shirts which he makes are worn by many presidents.",
+   "fr": "Pathé'O est un styliste célèbre qui est né au Burkina Faso et travaille à Abidjan. Les chemises qu'il fabrique sont portées par beaucoup de présidents.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Modern or traditional clothes?",
+   "consignes": "Sujet type BEPC : en 8 à 10 lignes, compare les vêtements modernes et traditionnels et dis ce que tu préfères. Utilise who, which ou that.",
+   "mots": [
+    "which",
+    "who",
+    "I prefer",
+    "because",
+    "our culture"
+   ],
+   "modele": "Today, many young people prefer modern clothes like jeans and T-shirts, which are comfortable and cheap. But traditional clothes are part of our culture. The boubou, the kita and the pagne are worn for weddings and festivals. Our tailors, who are very talented, make beautiful outfits. I prefer modern clothes at school because they are practical. But for parties, I love wearing a pagne which my mother chose for me. We should be proud of our traditions."
+  }
+ ]
+}

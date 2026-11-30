@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-3e-l08",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 8,
+ "theme": "ICTs",
+ "titre": "ICTs — The computer revolution, the cellphone, the magic of the Internet",
+ "objectifs": [
+  "Utiliser le present perfect avec since / for",
+  "Parler de la révolution numérique",
+  "Débattre du téléphone portable"
+ ],
+ "resume": "I have had a phone since 2025. Computers have changed our lives. We have used the Internet for ten years.",
+ "devoir": "Écris 5 phrases avec since et 5 avec for.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Present perfect + since / for pour une action qui a commencé dans le passé et continue : « since » + point de départ (since 2020), « for » + durée (for two years).",
+   "en": "I have had a phone since 2025.",
+   "exemples": [
+    {
+     "en": "We have lived here for ten years.",
+     "fr": "Nous habitons ici depuis dix ans."
+    },
+    {
+     "en": "She has used a computer since primary school.",
+     "fr": "Elle utilise un ordinateur depuis l'école primaire."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a revolution",
+     "fr": "une révolution",
+     "pron": "è rè-vo-lou-cheun"
+    },
+    {
+     "en": "a cellphone",
+     "fr": "un téléphone portable",
+     "pron": "è sèl-fôn"
+    },
+    {
+     "en": "a network",
+     "fr": "un réseau",
+     "pron": "è nèt-weurk"
+    },
+    {
+     "en": "to connect",
+     "fr": "connecter",
+     "pron": "tou ko-nèkt"
+    },
+    {
+     "en": "cyberbullying",
+     "fr": "cyberharcèlement",
+     "pron": "saï-beur-bou-li-ing"
+    },
+    {
+     "en": "fake news",
+     "fr": "fausses informations",
+     "pron": "féïk niouz"
+    },
+    {
+     "en": "an app",
+     "fr": "une application",
+     "pron": "èn ap"
+    },
+    {
+     "en": "mobile money",
+     "fr": "mobile money",
+     "pron": "mô-baïl ma-ni"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« Computers have changed our lives » : le present perfect montre un changement dont on voit le résultat aujourd'hui.",
+   "en": "The Internet has changed the world.",
+   "exemples": [
+    {
+     "en": "Mobile money has made life easier.",
+     "fr": "Le mobile money a rendu la vie plus facile."
+    },
+    {
+     "en": "Phones have become indispensable.",
+     "fr": "Les téléphones sont devenus indispensables."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "How long have you had a cellphone?",
+     "fr": "Depuis combien de temps as-tu un portable ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I have had one for two years.",
+     "fr": "J'en ai un depuis deux ans."
+    },
+    {
+     "qui": "prof",
+     "en": "How has it changed your life?",
+     "fr": "Comment a-t-il changé ta vie ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I can call my family, pay with mobile money and learn English with apps.",
+     "fr": "Je peux appeler ma famille, payer par mobile money et apprendre l'anglais avec des applis."
+    },
+    {
+     "qui": "prof",
+     "en": "Are there any dangers?",
+     "fr": "Y a-t-il des dangers ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes, fake news and cyberbullying. And too much time on the phone is bad for studies.",
+     "fr": "Oui, les fausses infos et le cyberharcèlement. Et trop de temps sur le téléphone nuit aux études."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« I have lived in Abidjan ___ 2019. »",
+   "choix": [
+    "for",
+    "since",
+    "during"
+   ],
+   "bonne": 1,
+   "explication": "Point de départ (2019) → since."
+  },
+  {
+   "type": "qcm",
+   "question": "« We have studied English ___ three years. »",
+   "choix": [
+    "since",
+    "for",
+    "ago"
+   ],
+   "bonne": 1,
+   "explication": "Durée → for."
+  },
+  {
+   "type": "ordre",
+   "en": "Computers have changed our lives",
+   "fr": "Les ordinateurs ont changé nos vies"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'utilise Internet depuis trois ans.",
+   "reponses": [
+    "I have used the Internet for three years.",
+    "I have been using the Internet for three years."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Don't share fake news on social media.",
+   "choix": [
+    "Ne partage pas de fausses infos sur les réseaux sociaux.",
+    "Lis les journaux.",
+    "Les réseaux sociaux sont interdits."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "The Internet has changed the world.",
+   "fr": "Internet a changé le monde."
+  },
+  {
+   "type": "dictee",
+   "en": "Cellphones have changed our lives. Since the arrival of mobile money, people have paid their bills easily. But we must be careful with fake news.",
+   "fr": "Les téléphones portables ont changé nos vies. Depuis l'arrivée du mobile money, les gens paient leurs factures facilement. Mais nous devons faire attention aux fausses informations.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "The cellphone: a blessing or a curse?",
+   "consignes": "Sujet type BEPC : en 8 à 10 lignes, présente les avantages et les inconvénients du téléphone portable pour les élèves, puis donne ton avis.",
+   "mots": [
+    "has changed",
+    "since / for",
+    "advantages",
+    "disadvantages",
+    "In my opinion"
+   ],
+   "modele": "The cellphone has changed our lives in many ways. Since its arrival, communication has become easier and faster. Students can search for information and learn with educational apps. Mobile money has also made payments simple. However, the cellphone has disadvantages. Some students spend too much time on social media and neglect their studies. Others are victims of cyberbullying or believe fake news. In my opinion, the cellphone is a blessing if we use it wisely."
+  }
+ ]
+}

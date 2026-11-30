@@ -1,0 +1,46 @@
+{
+ "classe": "3e",
+ "examen": "BEPC",
+ "lecons": [
+  {
+   "n": 1,
+   "theme": "Life at school",
+   "titre": "Life at school — Holidays in my village, memories, school work"
+  },
+  {
+   "n": 2,
+   "theme": "Women at work",
+   "titre": "Women at work — Village women, rights and duties, girls at school"
+  },
+  {
+   "n": 3,
+   "theme": "Travelling",
+   "titre": "Travelling — Means of transport, travelling by plane, visiting the USA"
+  },
+  {
+   "n": 4,
+   "theme": "Fashion",
+   "titre": "Fashion — Modern and traditional clothes, fashion show, cosmetics"
+  },
+  {
+   "n": 5,
+   "theme": "City or village?",
+   "titre": "City or village? — City life, village life, Zoko moves to the city"
+  },
+  {
+   "n": 6,
+   "theme": "Human rights",
+   "titre": "Human rights — My rights, my duties, tolerance"
+  },
+  {
+   "n": 7,
+   "theme": "Hygiene and health",
+   "titre": "Hygiene and health — Endemic diseases, hygiene at school, HIV/AIDS"
+  },
+  {
+   "n": 8,
+   "theme": "ICTs",
+   "titre": "ICTs — The computer revolution, the cellphone, the magic of the Internet"
+  }
+ ]
+}

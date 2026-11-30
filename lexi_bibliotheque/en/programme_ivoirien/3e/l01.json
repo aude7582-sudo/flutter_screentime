@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-3e-l01",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 1,
+ "theme": "Life at school",
+ "titre": "Life at school — Holidays in my village, memories, school work",
+ "objectifs": [
+  "Raconter avec le prétérit continu",
+  "Parler de souvenirs d'école",
+  "Se préparer au BEPC"
+ ],
+ "resume": "I was walking to the river when it started to rain. While we were eating, my grandfather told stories.",
+ "devoir": "Raconte un souvenir d'école en 5 phrases (prétérit + prétérit continu).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Le prétérit continu (was / were + -ing) décrit une action en cours dans le passé. On l'utilise souvent avec une action courte au prétérit : « I was sleeping when the phone rang. »",
+   "en": "I was walking to the river when it started to rain.",
+   "exemples": [
+    {
+     "en": "We were eating when grandpa arrived.",
+     "fr": "Nous mangions quand grand-père est arrivé."
+    },
+    {
+     "en": "While she was cooking, I was sweeping.",
+     "fr": "Pendant qu'elle cuisinait, je balayais."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "memories",
+     "fr": "souvenirs",
+     "pron": "mè-mo-riz"
+    },
+    {
+     "en": "while",
+     "fr": "pendant que",
+     "pron": "ouaïl"
+    },
+    {
+     "en": "to tell stories",
+     "fr": "raconter des contes",
+     "pron": "tou tèl sto-riz"
+    },
+    {
+     "en": "the fireside",
+     "fr": "le coin du feu",
+     "pron": "ze faï-eur-saïd"
+    },
+    {
+     "en": "an exam",
+     "fr": "un examen",
+     "pron": "èn ig-zam"
+    },
+    {
+     "en": "to revise",
+     "fr": "réviser",
+     "pron": "tou ri-vaïz"
+    },
+    {
+     "en": "to pass",
+     "fr": "réussir (un examen)",
+     "pron": "tou pass"
+    },
+    {
+     "en": "to fail",
+     "fr": "échouer",
+     "pron": "tou féïl"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« when » + action courte (prétérit), « while » + action longue (prétérit continu). « While I was revising, my brother was watching TV. »",
+   "en": "While I was revising, my brother was watching TV.",
+   "exemples": [
+    {
+     "en": "It started to rain while we were playing.",
+     "fr": "Il a commencé à pleuvoir pendant que nous jouions."
+    },
+    {
+     "en": "What were you doing at eight?",
+     "fr": "Que faisais-tu à huit heures ?"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Tell me about your first holidays in your village.",
+     "fr": "Parle-moi de tes premières vacances au village."
+    },
+    {
+     "qui": "eleve",
+     "en": "I was ten. Every evening, my grandfather was telling stories by the fire.",
+     "fr": "J'avais dix ans. Chaque soir, mon grand-père racontait des contes au coin du feu."
+    },
+    {
+     "qui": "prof",
+     "en": "What happened one day?",
+     "fr": "Que s'est-il passé un jour ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "One day, I was fishing in the river when a big snake appeared!",
+     "fr": "Un jour, je pêchais dans la rivière quand un gros serpent est apparu !"
+    },
+    {
+     "qui": "prof",
+     "en": "Oh no! And now, are you ready for the BEPC?",
+     "fr": "Oh non ! Et maintenant, es-tu prêt pour le BEPC ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I'm revising every day. I want to pass with good marks.",
+     "fr": "Je révise chaque jour. Je veux réussir avec de bonnes notes."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« I ___ TV when the light went off. »",
+   "choix": [
+    "watched",
+    "was watching",
+    "am watching"
+   ],
+   "bonne": 1,
+   "explication": "Action en cours dans le passé : was watching."
+  },
+  {
+   "type": "qcm",
+   "question": "« ___ we were eating, the phone rang. »",
+   "choix": [
+    "While",
+    "During",
+    "For"
+   ],
+   "bonne": 0,
+   "explication": "while + action longue."
+  },
+  {
+   "type": "ordre",
+   "en": "I was sleeping when my mother called me",
+   "fr": "Je dormais quand ma mère m'a appelé"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nous jouions quand il a commencé à pleuvoir.",
+   "reponses": [
+    "We were playing when it started to rain.",
+    "We were playing when it began to rain."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "While I was revising, my friends were playing football.",
+   "choix": [
+    "Pendant que je révisais, mes amis jouaient au foot.",
+    "J'ai joué au foot avec mes amis.",
+    "Mes amis révisaient."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "I am revising every day for the BEPC.",
+   "fr": "Je révise tous les jours pour le BEPC."
+  },
+  {
+   "type": "dictee",
+   "en": "When I was in my village, I was helping my grandmother every morning. One day, while we were working in the field, it started to rain.",
+   "fr": "Quand j'étais au village, j'aidais ma grand-mère chaque matin. Un jour, pendant que nous travaillions au champ, il a commencé à pleuvoir.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A memorable day",
+   "consignes": "Sujet type BEPC : raconte en 8 à 10 lignes une journée inoubliable, en utilisant le prétérit et le prétérit continu.",
+   "mots": [
+    "One day",
+    "I was …ing when",
+    "while",
+    "suddenly",
+    "I will never forget"
+   ],
+   "modele": "One day last year, I was walking home from school with my friends. The sun was shining and we were laughing. Suddenly, we saw an old woman who was carrying a heavy basket. She was very tired. We helped her to carry it to her house. While we were walking, she told us stories about her childhood. When we arrived, she gave us some oranges. I will never forget that day."
+  }
+ ]
+}

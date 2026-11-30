@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-3e-l06",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 6,
+ "theme": "Human rights",
+ "titre": "Human rights — My rights, my duties, tolerance",
+ "objectifs": [
+  "Rapporter des paroles (discours rapporté)",
+  "Parler des droits et devoirs",
+  "Défendre la tolérance"
+ ],
+ "resume": "The teacher said that every child had the right to education. She told us that we must respect others.",
+ "devoir": "Rapporte 4 phrases que ton professeur a dites aujourd'hui (He / She said that…).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour rapporter des paroles : « He said that… » ou « He told me that… ». Le temps recule souvent d'un cran : « I am tired » → She said that she was tired.",
+   "en": "She said that she was tired.",
+   "exemples": [
+    {
+     "en": "\"I am happy.\" → He said that he was happy.",
+     "fr": "« Je suis content. » → Il a dit qu'il était content."
+    },
+    {
+     "en": "\"We need peace.\" → They said that they needed peace.",
+     "fr": "« Nous avons besoin de paix. » → Ils ont dit qu'ils avaient besoin de paix."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "to say (said)",
+     "fr": "dire",
+     "pron": "tou séï (sèd)"
+    },
+    {
+     "en": "to tell (told)",
+     "fr": "dire à",
+     "pron": "tou tèl (tôld)"
+    },
+    {
+     "en": "discrimination",
+     "fr": "discrimination",
+     "pron": "dis-kri-mi-néï-cheun"
+    },
+    {
+     "en": "ethnic group",
+     "fr": "ethnie",
+     "pron": "èz-nik group"
+    },
+    {
+     "en": "religion",
+     "fr": "religion",
+     "pron": "ri-li-djeun"
+    },
+    {
+     "en": "to accept",
+     "fr": "accepter",
+     "pron": "tou ak-sèpt"
+    },
+    {
+     "en": "a citizen",
+     "fr": "un citoyen",
+     "pron": "è si-ti-zeun"
+    },
+    {
+     "en": "the law",
+     "fr": "la loi",
+     "pron": "ze lo"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« tell » est toujours suivi de la personne : « She told ME that… ». « say » non : « She said that… ». « The teacher told us that we must respect the law. »",
+   "en": "The teacher told us that we must respect the law.",
+   "exemples": [
+    {
+     "en": "He said he was Ivorian.",
+     "fr": "Il a dit qu'il était ivoirien."
+    },
+    {
+     "en": "She told me she loved peace.",
+     "fr": "Elle m'a dit qu'elle aimait la paix."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What did the speaker say at the conference?",
+     "fr": "Qu'a dit l'orateur à la conférence ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "He said that all citizens had the same rights.",
+     "fr": "Il a dit que tous les citoyens avaient les mêmes droits."
+    },
+    {
+     "qui": "prof",
+     "en": "Did he talk about duties?",
+     "fr": "A-t-il parlé des devoirs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes, he told us that we had to respect the law and pay taxes.",
+     "fr": "Oui, il nous a dit que nous devions respecter la loi et payer les impôts."
+    },
+    {
+     "qui": "prof",
+     "en": "And about tolerance?",
+     "fr": "Et de la tolérance ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "He said that differences of religion or ethnic group made us richer.",
+     "fr": "Il a dit que les différences de religion ou d'ethnie nous rendaient plus riches."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« \"I am hungry.\" → She said that she ___ hungry. »",
+   "choix": [
+    "is",
+    "was",
+    "were"
+   ],
+   "bonne": 1,
+   "explication": "Le présent recule au prétérit : was."
+  },
+  {
+   "type": "qcm",
+   "question": "« He ___ me that he was busy. »",
+   "choix": [
+    "said",
+    "told",
+    "say"
+   ],
+   "bonne": 1,
+   "explication": "tell + personne : told me."
+  },
+  {
+   "type": "ordre",
+   "en": "She said that she was proud of her country",
+   "fr": "Elle a dit qu'elle était fière de son pays"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il a dit qu'il aimait la paix.",
+   "reponses": [
+    "He said that he loved peace.",
+    "He said he loved peace."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Tolerance means accepting people who are different.",
+   "choix": [
+    "La tolérance, c'est accepter les gens différents.",
+    "La tolérance est une loi.",
+    "Il faut rejeter les autres."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Our differences make us richer.",
+   "fr": "Nos différences nous rendent plus riches."
+  },
+  {
+   "type": "dictee",
+   "en": "The headmaster told us that every child had the right to education. He said that we also had duties and that we must respect each other.",
+   "fr": "Le directeur nous a dit que tout enfant avait droit à l'éducation. Il a dit que nous avions aussi des devoirs et que nous devions nous respecter les uns les autres.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Let's live together in peace",
+   "consignes": "Sujet type BEPC : en 8 à 10 lignes, explique pourquoi la tolérance est importante en Côte d'Ivoire et propose des solutions.",
+   "mots": [
+    "tolerance",
+    "ethnic groups",
+    "religions",
+    "we must",
+    "peace"
+   ],
+   "modele": "Côte d'Ivoire has more than sixty ethnic groups and many religions. This diversity is a richness for our country. But sometimes people reject others because they are different. Tolerance means accepting and respecting people who are different from us. We must teach tolerance at school and at home. We should play, work and celebrate together. Political leaders must also promote peace. If we are tolerant, we will build a strong and united nation."
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-3e-l05",
+ "langue": "en",
+ "classe": "3e",
+ "lecon": 5,
+ "theme": "City or village?",
+ "titre": "City or village? — City life, village life, Zoko moves to the city",
+ "objectifs": [
+  "Utiliser le conditionnel de type 1 (if + présent, will)",
+  "Peser le pour et le contre",
+  "Raconter l'histoire de Zoko"
+ ],
+ "resume": "If Zoko stays in the city, he will find a job. If you go to the village, you will breathe fresh air.",
+ "devoir": "Écris 5 phrases avec « If … , … will … » sur ton avenir.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Conditionnel de type 1 : If + présent, will + verbe. Pour une condition réaliste dans le futur. « If it rains, we will stay at home. »",
+   "en": "If Zoko stays in the city, he will find a job.",
+   "exemples": [
+    {
+     "en": "If you study hard, you will pass.",
+     "fr": "Si tu travailles dur, tu réussiras."
+    },
+    {
+     "en": "If he goes back, his parents will be happy.",
+     "fr": "S'il rentre, ses parents seront contents."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "rural exodus",
+     "fr": "exode rural",
+     "pron": "rou-ral èk-so-deus"
+    },
+    {
+     "en": "to find a job",
+     "fr": "trouver un emploi",
+     "pron": "tou faïnd è djob"
+    },
+    {
+     "en": "to miss",
+     "fr": "manquer (à quelqu'un)",
+     "pron": "tou miss"
+    },
+    {
+     "en": "unemployment",
+     "fr": "chômage",
+     "pron": "an-im-ploï-mènt"
+    },
+    {
+     "en": "the cost of living",
+     "fr": "le coût de la vie",
+     "pron": "ze kost ov li-ving"
+    },
+    {
+     "en": "a neighbour",
+     "fr": "un voisin",
+     "pron": "è néï-beur"
+    },
+    {
+     "en": "crowded",
+     "fr": "surpeuplé",
+     "pron": "kraou-did"
+    },
+    {
+     "en": "peaceful",
+     "fr": "paisible",
+     "pron": "pis-ful"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Attention : pas de « will » après « if » ! On dit « If he comes, I will tell him » (et pas « If he will come »).",
+   "en": "If he comes, I will tell him.",
+   "exemples": [
+    {
+     "en": "If I go to Abidjan, I will visit the zoo.",
+     "fr": "Si je vais à Abidjan, je visiterai le zoo."
+    },
+    {
+     "en": "If it doesn't rain, the harvest will be bad.",
+     "fr": "S'il ne pleut pas, la récolte sera mauvaise."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Why did Zoko move to the city?",
+     "fr": "Pourquoi Zoko est-il parti en ville ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Because there were no jobs in his village.",
+     "fr": "Parce qu'il n'y avait pas de travail dans son village."
+    },
+    {
+     "qui": "prof",
+     "en": "Is he happy now?",
+     "fr": "Est-il content maintenant ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Not really. Life is expensive and he misses his family.",
+     "fr": "Pas vraiment. La vie est chère et sa famille lui manque."
+    },
+    {
+     "qui": "prof",
+     "en": "What will happen if he goes back?",
+     "fr": "Que se passera-t-il s'il rentre ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "If he goes back, he will help his father on the farm.",
+     "fr": "S'il rentre, il aidera son père à la ferme."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« If you ___ hard, you will succeed. »",
+   "choix": [
+    "will work",
+    "work",
+    "worked"
+   ],
+   "bonne": 1,
+   "explication": "Après if : présent."
+  },
+  {
+   "type": "qcm",
+   "question": "« If it rains, we ___ at home. »",
+   "choix": [
+    "stay",
+    "will stay",
+    "stayed"
+   ],
+   "bonne": 1,
+   "explication": "Conséquence : will stay."
+  },
+  {
+   "type": "ordre",
+   "en": "If I pass my exam I will go to high school",
+   "fr": "Si je réussis mon examen j'irai au lycée"
+  },
+  {
+   "type": "traduire",
+   "fr": "Si tu vas au village, tu respireras l'air pur.",
+   "reponses": [
+    "If you go to the village, you will breathe fresh air.",
+    "If you go to the village you will breathe fresh air."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "If young people leave the villages, nobody will grow our food.",
+   "choix": [
+    "Si les jeunes quittent les villages, personne ne cultivera notre nourriture.",
+    "Les jeunes aiment le village.",
+    "La nourriture est chère en ville."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "If I pass the BEPC, I will go to high school.",
+   "fr": "Si je réussis le BEPC, j'irai au lycée."
+  },
+  {
+   "type": "dictee",
+   "en": "Many young people leave their villages to find jobs in the city. If the government builds schools and roads in the villages, young people will stay.",
+   "fr": "Beaucoup de jeunes quittent leurs villages pour trouver du travail en ville. Si le gouvernement construit des écoles et des routes dans les villages, les jeunes resteront.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Should young people stay in the village?",
+   "consignes": "Sujet type BEPC : en 8 à 10 lignes, donne ton avis sur l'exode rural. Utilise au moins 3 phrases avec « if … will ».",
+   "mots": [
+    "rural exodus",
+    "If … will",
+    "In my opinion",
+    "jobs",
+    "the government should"
+   ],
+   "modele": "Rural exodus is a big problem in our country. Many young people leave the villages because there are no jobs. In the city, life is expensive and some of them become unemployed. In my opinion, young people should stay in the villages if they have opportunities there. If the government builds roads, schools and hospitals, villages will develop. If young people modernize farming, they will earn money. If nobody stays in the village, who will grow our food?"
+  }
+ ]
+}
