@@ -1,0 +1,45 @@
+{
+ "classe": "4e",
+ "lecons": [
+  {
+   "n": 1,
+   "theme": "Life at school",
+   "titre": "Life at school — My last holidays, we used to…"
+  },
+  {
+   "n": 2,
+   "theme": "Women at work",
+   "titre": "Women at work — Rural women, rights, girls at school"
+  },
+  {
+   "n": 3,
+   "theme": "Travelling",
+   "titre": "Travelling — Means of transport, at the airport, tourism"
+  },
+  {
+   "n": 4,
+   "theme": "Fashion",
+   "titre": "Fashion — What would you like to wear? A fashion show"
+  },
+  {
+   "n": 5,
+   "theme": "City or village?",
+   "titre": "City or village? — City life, village life, Zoko moves"
+  },
+  {
+   "n": 6,
+   "theme": "Human rights",
+   "titre": "Human rights — My rights, my duties, tolerance"
+  },
+  {
+   "n": 7,
+   "theme": "Hygiene and health",
+   "titre": "Hygiene and health — Endemic diseases, hygiene at school, HIV/AIDS"
+  },
+  {
+   "n": 8,
+   "theme": "ICTs",
+   "titre": "ICTs — Computers, smartphones, the Internet"
+  }
+ ]
+}

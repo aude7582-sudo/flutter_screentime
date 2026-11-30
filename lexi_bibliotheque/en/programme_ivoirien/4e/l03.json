@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-4e-l03",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 3,
+ "theme": "Travelling",
+ "titre": "Travelling — Means of transport, at the airport, tourism",
+ "objectifs": [
+  "Parler des moyens de transport",
+  "Se débrouiller à l'aéroport",
+  "Parler de ses projets avec going to"
+ ],
+ "resume": "I'm going to travel by plane. Can I see your passport, please? Côte d'Ivoire is a beautiful country for tourism.",
+ "devoir": "Prépare ton voyage de rêve : où tu vas aller, comment, ce que tu vas faire (5 phrases avec going to).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« be going to » + verbe = un projet déjà décidé. « I'm going to visit Assinie next week. » Avec « will », c'est plutôt une décision sur le moment ou une prédiction.",
+   "en": "I'm going to travel by plane.",
+   "exemples": [
+    {
+     "en": "We are going to visit Assinie.",
+     "fr": "Nous allons visiter Assinie."
+    },
+    {
+     "en": "It will be fun!",
+     "fr": "Ce sera amusant !"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "by bus",
+     "fr": "en car",
+     "pron": "baï bas"
+    },
+    {
+     "en": "by plane",
+     "fr": "en avion",
+     "pron": "baï pléïn"
+    },
+    {
+     "en": "by boat",
+     "fr": "en bateau",
+     "pron": "baï bôt"
+    },
+    {
+     "en": "a passport",
+     "fr": "un passeport",
+     "pron": "è pas-port"
+    },
+    {
+     "en": "a ticket",
+     "fr": "un billet",
+     "pron": "è ti-kèt"
+    },
+    {
+     "en": "luggage",
+     "fr": "bagages",
+     "pron": "la-guidj"
+    },
+    {
+     "en": "a tourist",
+     "fr": "un touriste",
+     "pron": "è tou-rist"
+    },
+    {
+     "en": "to land",
+     "fr": "atterrir",
+     "pron": "tou land"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "À l'aéroport, phrases utiles : « Here is my passport. » « Where is gate five? » (où est la porte 5 ?) « My flight is delayed » (mon vol est retardé).",
+   "en": "Where is gate five, please?",
+   "exemples": [
+    {
+     "en": "Here is my ticket.",
+     "fr": "Voici mon billet."
+    },
+    {
+     "en": "My flight is delayed.",
+     "fr": "Mon vol est retardé."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Good morning. Can I see your passport and ticket, please?",
+     "fr": "Bonjour. Je peux voir votre passeport et votre billet ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Here they are.",
+     "fr": "Les voici."
+    },
+    {
+     "qui": "autre",
+     "en": "Thank you. How many bags have you got?",
+     "fr": "Merci. Combien de bagages avez-vous ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Just one suitcase.",
+     "fr": "Juste une valise."
+    },
+    {
+     "qui": "autre",
+     "en": "Your flight to Accra leaves from gate three at ten.",
+     "fr": "Votre vol pour Accra part de la porte trois à dix heures."
+    },
+    {
+     "qui": "eleve",
+     "en": "Thank you very much!",
+     "fr": "Merci beaucoup !"
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Next month, we ___ visit Yamoussoukro. » (projet)",
+   "choix": [
+    "are going to",
+    "going to",
+    "will to"
+   ],
+   "bonne": 0,
+   "explication": "Projet décidé : be going to."
+  },
+  {
+   "type": "qcm",
+   "question": "« luggage » veut dire…",
+   "choix": [
+    "bagages",
+    "billet",
+    "passeport"
+   ],
+   "bonne": 0,
+   "explication": "luggage = bagages."
+  },
+  {
+   "type": "ordre",
+   "en": "I am going to travel by boat",
+   "fr": "Je vais voyager en bateau"
+  },
+  {
+   "type": "traduire",
+   "fr": "Où est la porte numéro deux ?",
+   "reponses": [
+    "Where is gate number two?",
+    "Where is gate two?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Our plane is going to land in ten minutes.",
+   "choix": [
+    "Notre avion va atterrir dans dix minutes.",
+    "Notre avion a du retard.",
+    "Notre avion part maintenant."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Can I see your passport, please?",
+   "fr": "Je peux voir votre passeport, s'il vous plaît ?"
+  },
+  {
+   "type": "dictee",
+   "en": "Next holidays, I am going to visit Assinie with my friends. We are going to travel by bus and we will swim in the sea.",
+   "fr": "Aux prochaines vacances, je vais visiter Assinie avec mes amis. Nous allons voyager en car et nous nagerons dans la mer.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Visit Côte d'Ivoire!",
+   "consignes": "Écris un petit texte de 6 phrases pour donner envie à un touriste de visiter la Côte d'Ivoire (lieux, transports, activités).",
+   "mots": [
+    "You can visit",
+    "by bus / by plane",
+    "the most beautiful",
+    "you will",
+    "Welcome"
+   ],
+   "modele": "Welcome to Côte d'Ivoire! You can visit the Basilica of Our Lady of Peace in Yamoussoukro. You can travel by bus or by plane. Grand-Bassam is one of the most beautiful old towns in West Africa. In Assinie, you will swim in the sea and eat grilled fish. You will love our country!"
+  }
+ ]
+}

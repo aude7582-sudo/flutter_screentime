@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-4e-l02",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 2,
+ "theme": "Women at work",
+ "titre": "Women at work — Rural women, rights, girls at school",
+ "objectifs": [
+  "Parler du travail des femmes",
+  "Exprimer l'obligation : must / have to",
+  "Défendre l'école des filles"
+ ],
+ "resume": "Rural women work very hard. Girls must go to school. Parents have to send all their children to school.",
+ "devoir": "Écris 4 raisons pour lesquelles les filles doivent aller à l'école.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« must » = obligation forte (souvent une règle ou un devoir moral). « have to » = obligation qui vient de l'extérieur. « mustn't » = interdiction.",
+   "en": "Girls must go to school.",
+   "exemples": [
+    {
+     "en": "Women have to work in the fields.",
+     "fr": "Les femmes doivent travailler aux champs."
+    },
+    {
+     "en": "You mustn't stop girls from studying.",
+     "fr": "On ne doit pas empêcher les filles d'étudier."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "rural",
+     "fr": "rural, du village",
+     "pron": "rou-ral"
+    },
+    {
+     "en": "a field",
+     "fr": "un champ",
+     "pron": "è fild"
+    },
+    {
+     "en": "to fetch water",
+     "fr": "puiser de l'eau",
+     "pron": "tou fètch oua-teur"
+    },
+    {
+     "en": "rights",
+     "fr": "droits",
+     "pron": "raïts"
+    },
+    {
+     "en": "duties",
+     "fr": "devoirs",
+     "pron": "diou-tiz"
+    },
+    {
+     "en": "equal",
+     "fr": "égal",
+     "pron": "i-koual"
+    },
+    {
+     "en": "education",
+     "fr": "l'éducation",
+     "pron": "è-diou-ké-cheun"
+    },
+    {
+     "en": "a cooperative",
+     "fr": "une coopérative",
+     "pron": "è ko-o-pe-ra-tiv"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le superlatif : the + adjectif court + -est (the hardest), ou the most + adjectif long (the most important). « Education is the most important right. »",
+   "en": "They are the hardest workers.",
+   "exemples": [
+    {
+     "en": "It's the best solution.",
+     "fr": "C'est la meilleure solution."
+    },
+    {
+     "en": "Education is the most important thing.",
+     "fr": "L'éducation est la chose la plus importante."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What do rural women do every day?",
+     "fr": "Que font les femmes rurales chaque jour ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "They fetch water, work in the fields and sell at the market.",
+     "fr": "Elles puisent l'eau, travaillent aux champs et vendent au marché."
+    },
+    {
+     "qui": "prof",
+     "en": "Is it easy?",
+     "fr": "C'est facile ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "No, they are the hardest workers in the village.",
+     "fr": "Non, ce sont les plus grandes travailleuses du village."
+    },
+    {
+     "qui": "prof",
+     "en": "What can help them?",
+     "fr": "Qu'est-ce qui peut les aider ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Cooperatives, and their daughters must go to school.",
+     "fr": "Les coopératives, et leurs filles doivent aller à l'école."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« You ___ stop girls from going to school. » (interdit)",
+   "choix": [
+    "mustn't",
+    "don't have to",
+    "should"
+   ],
+   "bonne": 0,
+   "explication": "Interdiction = mustn't."
+  },
+  {
+   "type": "qcm",
+   "question": "Le superlatif de « important » est…",
+   "choix": [
+    "the importantest",
+    "the most important",
+    "the more important"
+   ],
+   "bonne": 1,
+   "explication": "Adjectif long → the most."
+  },
+  {
+   "type": "ordre",
+   "en": "Girls and boys have equal rights",
+   "fr": "Les filles et les garçons ont des droits égaux"
+  },
+  {
+   "type": "traduire",
+   "fr": "Les filles doivent aller à l'école.",
+   "reponses": [
+    "Girls must go to school.",
+    "Girls have to go to school."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Rural women are the backbone of our economy.",
+   "choix": [
+    "Les femmes rurales sont le pilier de notre économie.",
+    "Les femmes rurales sont fatiguées.",
+    "L'économie est faible."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Education is the most important right.",
+   "fr": "L'éducation est le droit le plus important."
+  },
+  {
+   "type": "dictee",
+   "en": "In our villages, women work very hard. They have to fetch water and work in the fields. Their daughters must go to school.",
+   "fr": "Dans nos villages, les femmes travaillent très dur. Elles doivent puiser l'eau et travailler aux champs. Leurs filles doivent aller à l'école.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Girls must go to school",
+   "consignes": "En 7 phrases, explique pourquoi les filles doivent aller à l'école. Donne au moins 3 raisons.",
+   "mots": [
+    "must",
+    "have to",
+    "the most important",
+    "rights",
+    "future"
+   ],
+   "modele": "Girls must go to school like boys. First, education is the most important right of every child. Second, an educated girl can get a good job and help her family. Third, she will take better care of her children's health. Parents have to send all their children to school. Girls and boys have equal rights. Educated women build a better country."
+  }
+ ]
+}

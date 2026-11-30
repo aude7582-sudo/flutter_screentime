@@ -1,0 +1,197 @@
+{
+ "id": "en-ci-4e-l06",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 6,
+ "theme": "Human rights",
+ "titre": "Human rights — My rights, my duties, tolerance",
+ "objectifs": [
+  "Nommer les droits de l'enfant",
+  "Parler de ses devoirs",
+  "Promouvoir la tolérance"
+ ],
+ "resume": "Every child has the right to education and health. We have the duty to respect others. Let's promote tolerance!",
+ "devoir": "Écris 3 droits et 3 devoirs de l'enfant.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour parler des droits : « Every child has the right to… » (tout enfant a le droit de / à…). Pour les devoirs : « We have the duty to… » ou « We must… ».",
+   "en": "Every child has the right to education.",
+   "exemples": [
+    {
+     "en": "Children have the right to play.",
+     "fr": "Les enfants ont le droit de jouer."
+    },
+    {
+     "en": "We must respect our elders.",
+     "fr": "Nous devons respecter nos aînés."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a right",
+     "fr": "un droit",
+     "pron": "è raït"
+    },
+    {
+     "en": "a duty",
+     "fr": "un devoir",
+     "pron": "è diou-ti"
+    },
+    {
+     "en": "to respect",
+     "fr": "respecter",
+     "pron": "tou ris-pèkt"
+    },
+    {
+     "en": "tolerance",
+     "fr": "la tolérance",
+     "pron": "to-le-rans"
+    },
+    {
+     "en": "peace",
+     "fr": "la paix",
+     "pron": "pis"
+    },
+    {
+     "en": "freedom",
+     "fr": "la liberté",
+     "pron": "fri-deum"
+    },
+    {
+     "en": "violence",
+     "fr": "la violence",
+     "pron": "vaï-o-lèns"
+    },
+    {
+     "en": "to protect",
+     "fr": "protéger",
+     "pron": "tou pro-tèkt"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« Let's » + verbe = proposer d'agir ensemble : « Let's promote tolerance! » (Promouvons la tolérance !) « Let's live in peace. »",
+   "en": "Let's promote tolerance!",
+   "exemples": [
+    {
+     "en": "Let's respect each other.",
+     "fr": "Respectons-nous les uns les autres."
+    },
+    {
+     "en": "Let's say no to violence.",
+     "fr": "Disons non à la violence."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Can you name some children's rights?",
+     "fr": "Peux-tu citer des droits de l'enfant ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "The right to education, to health and to play.",
+     "fr": "Le droit à l'éducation, à la santé et de jouer."
+    },
+    {
+     "qui": "prof",
+     "en": "Very good. And what are your duties?",
+     "fr": "Très bien. Et quels sont tes devoirs ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I must respect my parents, my teachers and the rules.",
+     "fr": "Je dois respecter mes parents, mes professeurs et les règles."
+    },
+    {
+     "qui": "prof",
+     "en": "How can we live together in peace?",
+     "fr": "Comment vivre ensemble en paix ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Let's respect people from all regions and religions.",
+     "fr": "Respectons les gens de toutes les régions et religions."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Every child ___ the right to education. »",
+   "choix": [
+    "have",
+    "has",
+    "is"
+   ],
+   "bonne": 1,
+   "explication": "Every child = singulier → has."
+  },
+  {
+   "type": "qcm",
+   "question": "« Let's ___ no to violence. »",
+   "choix": [
+    "say",
+    "saying",
+    "to say"
+   ],
+   "bonne": 0,
+   "explication": "Let's + verbe simple."
+  },
+  {
+   "type": "ordre",
+   "en": "Every child has the right to play",
+   "fr": "Tout enfant a le droit de jouer"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nous devons respecter les autres.",
+   "reponses": [
+    "We must respect others.",
+    "We must respect other people.",
+    "We have to respect others."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Tolerance helps us to live together in peace.",
+   "choix": [
+    "La tolérance nous aide à vivre ensemble en paix.",
+    "La paix est impossible.",
+    "Il faut se battre."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Let's promote tolerance and peace!",
+   "fr": "Promouvons la tolérance et la paix !"
+  },
+  {
+   "type": "dictee",
+   "en": "Every child has the right to education, health and protection. We also have duties: we must respect others and live in peace.",
+   "fr": "Tout enfant a droit à l'éducation, à la santé et à la protection. Nous avons aussi des devoirs : nous devons respecter les autres et vivre en paix.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Rights and duties",
+   "consignes": "En 7 phrases, présente 3 droits de l'enfant et 3 devoirs, puis termine par un message de tolérance.",
+   "mots": [
+    "has the right to",
+    "We must",
+    "duty",
+    "Let's",
+    "peace"
+   ],
+   "modele": "Every child has the right to go to school. Every child has the right to health and food. Children also have the right to play. But we have duties too. We must respect our parents and teachers. We must protect our environment. Let's respect everybody and live together in peace!"
+  }
+ ]
+}

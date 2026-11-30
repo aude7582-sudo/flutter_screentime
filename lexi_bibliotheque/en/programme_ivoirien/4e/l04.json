@@ -1,0 +1,195 @@
+{
+ "id": "en-ci-4e-l04",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 4,
+ "theme": "Fashion",
+ "titre": "Fashion — What would you like to wear? A fashion show",
+ "objectifs": [
+  "Exprimer un souhait avec would like",
+  "Décrire un défilé de mode",
+  "Parler de la beauté naturelle"
+ ],
+ "resume": "I would like to wear a traditional outfit. The models are wearing beautiful dresses. Keep your natural skin colour: skin bleaching is dangerous.",
+ "devoir": "Décris la tenue que tu voudrais porter pour une fête (4 phrases avec would like).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "« would like » = voudrais (poli). « I'd like to wear a boubou » = je voudrais porter un boubou. Question : « What would you like to wear? »",
+   "en": "I would like to wear a traditional outfit.",
+   "exemples": [
+    {
+     "en": "What would you like to wear?",
+     "fr": "Que voudrais-tu porter ?"
+    },
+    {
+     "en": "She'd like a new pair of shoes.",
+     "fr": "Elle voudrait une nouvelle paire de chaussures."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "fashion",
+     "fr": "la mode",
+     "pron": "fa-cheun"
+    },
+    {
+     "en": "a fashion show",
+     "fr": "un défilé de mode",
+     "pron": "è fa-cheun chô"
+    },
+    {
+     "en": "a model",
+     "fr": "un mannequin",
+     "pron": "è mo-dèl"
+    },
+    {
+     "en": "an outfit",
+     "fr": "une tenue",
+     "pron": "èn aout-fit"
+    },
+    {
+     "en": "a designer",
+     "fr": "un styliste",
+     "pron": "è di-zaï-neur"
+    },
+    {
+     "en": "stylish",
+     "fr": "élégant",
+     "pron": "staï-lich"
+    },
+    {
+     "en": "the skin",
+     "fr": "la peau",
+     "pron": "ze skin"
+    },
+    {
+     "en": "bleaching",
+     "fr": "la dépigmentation",
+     "pron": "bli-tching"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le présent continu pour décrire ce qu'on voit : « The model is wearing a green dress. » « The audience is clapping. »",
+   "en": "The model is wearing a kita dress.",
+   "exemples": [
+    {
+     "en": "They are walking on the catwalk.",
+     "fr": "Ils défilent sur le podium."
+    },
+    {
+     "en": "Everybody is clapping.",
+     "fr": "Tout le monde applaudit."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What would you like to wear for the party?",
+     "fr": "Que voudrais-tu porter pour la fête ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I'd like to wear a dress made with kita fabric.",
+     "fr": "Je voudrais porter une robe en pagne kita."
+    },
+    {
+     "qui": "prof",
+     "en": "Great choice! Did you watch the fashion show on TV?",
+     "fr": "Bon choix ! As-tu regardé le défilé à la télé ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes! The models were wearing beautiful African outfits.",
+     "fr": "Oui ! Les mannequins portaient de belles tenues africaines."
+    },
+    {
+     "qui": "prof",
+     "en": "Some people bleach their skin to look beautiful. What do you think?",
+     "fr": "Certains se dépigmentent pour être beaux. Qu'en penses-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's dangerous. We should keep our natural skin colour.",
+     "fr": "C'est dangereux. Nous devrions garder notre couleur de peau naturelle."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« I ___ like a new outfit. »",
+   "choix": [
+    "will",
+    "would",
+    "want"
+   ],
+   "bonne": 1,
+   "explication": "Souhait poli : would like."
+  },
+  {
+   "type": "qcm",
+   "question": "« The models ___ beautiful dresses. » (en ce moment)",
+   "choix": [
+    "wear",
+    "are wearing",
+    "wore"
+   ],
+   "bonne": 1,
+   "explication": "Description en cours : are wearing."
+  },
+  {
+   "type": "ordre",
+   "en": "I would like to become a fashion designer",
+   "fr": "Je voudrais devenir styliste"
+  },
+  {
+   "type": "traduire",
+   "fr": "Que voudrais-tu porter ?",
+   "reponses": [
+    "What would you like to wear?"
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Skin bleaching can cause serious diseases.",
+   "choix": [
+    "La dépigmentation peut causer de graves maladies.",
+    "La peau a besoin de soleil.",
+    "La mode change vite."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Keep your natural skin colour. You are beautiful!",
+   "fr": "Garde ta couleur de peau naturelle. Tu es beau / belle !"
+  },
+  {
+   "type": "dictee",
+   "en": "At the fashion show, the models were wearing beautiful African outfits. I would like to become a designer one day.",
+   "fr": "Au défilé, les mannequins portaient de belles tenues africaines. Je voudrais devenir styliste un jour.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Natural beauty",
+   "consignes": "En 6 phrases, explique pourquoi il faut garder sa couleur de peau naturelle (dangers de la dépigmentation, confiance en soi).",
+   "mots": [
+    "should",
+    "dangerous",
+    "natural",
+    "proud of",
+    "beautiful"
+   ],
+   "modele": "Many young people bleach their skin to look beautiful. But skin bleaching is very dangerous. It can cause burns, spots and serious diseases. We should be proud of our natural skin colour. Real beauty comes from confidence and good health. Black is beautiful!"
+  }
+ ]
+}

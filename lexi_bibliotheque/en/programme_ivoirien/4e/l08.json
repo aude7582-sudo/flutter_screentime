@@ -1,0 +1,195 @@
+{
+ "id": "en-ci-4e-l08",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 8,
+ "theme": "ICTs",
+ "titre": "ICTs — Computers, smartphones, the Internet",
+ "objectifs": [
+  "Parler de l'informatique et du téléphone",
+  "Expliquer à quoi sert Internet",
+  "Parler des dangers d'Internet"
+ ],
+ "resume": "Can you use a computer? — Yes, I can type and send emails. The Internet is useful for research, but we must be careful.",
+ "devoir": "Écris 3 avantages et 3 dangers d'Internet.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "ICTs = Information and Communication Technologies (TIC). « can » pour la capacité : « I can send an email. » « Can you use a computer? »",
+   "en": "Can you use a computer?",
+   "exemples": [
+    {
+     "en": "I can type fast.",
+     "fr": "Je sais taper vite."
+    },
+    {
+     "en": "She can't use a laptop yet.",
+     "fr": "Elle ne sait pas encore utiliser un ordinateur portable."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a computer",
+     "fr": "un ordinateur",
+     "pron": "è kom-piou-teur"
+    },
+    {
+     "en": "a smartphone",
+     "fr": "un smartphone",
+     "pron": "è smart-fôn"
+    },
+    {
+     "en": "the Internet",
+     "fr": "Internet",
+     "pron": "zi in-teur-nèt"
+    },
+    {
+     "en": "to download",
+     "fr": "télécharger",
+     "pron": "tou daoun-lôd"
+    },
+    {
+     "en": "a password",
+     "fr": "un mot de passe",
+     "pron": "è pas-weurd"
+    },
+    {
+     "en": "a website",
+     "fr": "un site web",
+     "pron": "è wèb-saït"
+    },
+    {
+     "en": "social media",
+     "fr": "les réseaux sociaux",
+     "pron": "sô-chal mi-dia"
+    },
+    {
+     "en": "to search",
+     "fr": "chercher",
+     "pron": "tou seurtch"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour parler des dangers : « You must never share your password. » « Don't talk to strangers online. » Et « will » pour prédire l'avenir : « Computers will change our lives. »",
+   "en": "Never share your password.",
+   "exemples": [
+    {
+     "en": "Don't believe everything online.",
+     "fr": "Ne crois pas tout ce qui est en ligne."
+    },
+    {
+     "en": "Technology will help us learn.",
+     "fr": "La technologie nous aidera à apprendre."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Look at my new smartphone!",
+     "fr": "Regarde mon nouveau smartphone !"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's beautiful! What can you do with it?",
+     "fr": "Il est beau ! Que peux-tu faire avec ?"
+    },
+    {
+     "qui": "prof",
+     "en": "I can search on the Internet, send messages and learn English with apps.",
+     "fr": "Je peux chercher sur Internet, envoyer des messages et apprendre l'anglais avec des applis."
+    },
+    {
+     "qui": "eleve",
+     "en": "Do you use social media?",
+     "fr": "Tu utilises les réseaux sociaux ?"
+    },
+    {
+     "qui": "prof",
+     "en": "A little. But I never share my password and I don't spend all day on my phone.",
+     "fr": "Un peu. Mais je ne partage jamais mon mot de passe et je ne passe pas toute la journée sur mon téléphone."
+    },
+    {
+     "qui": "eleve",
+     "en": "Good idea! Too much screen time is bad for studies.",
+     "fr": "Bonne idée ! Trop d'écran, c'est mauvais pour les études."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« download » veut dire…",
+   "choix": [
+    "télécharger",
+    "effacer",
+    "imprimer"
+   ],
+   "bonne": 0,
+   "explication": "download = télécharger."
+  },
+  {
+   "type": "qcm",
+   "question": "« In the future, computers ___ help everybody. »",
+   "choix": [
+    "will",
+    "would",
+    "are"
+   ],
+   "bonne": 0,
+   "explication": "Prédiction : will."
+  },
+  {
+   "type": "ordre",
+   "en": "Never share your password with strangers",
+   "fr": "Ne partage jamais ton mot de passe avec des inconnus"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je sais utiliser un ordinateur.",
+   "reponses": [
+    "I can use a computer."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Too much screen time is bad for your studies.",
+   "choix": [
+    "Trop d'écran est mauvais pour tes études.",
+    "L'écran aide à dormir.",
+    "Les études sont difficiles."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "The Internet is useful, but we must be careful.",
+   "fr": "Internet est utile, mais nous devons faire attention."
+  },
+  {
+   "type": "dictee",
+   "en": "The Internet is very useful for students. We can search for information and learn new things. But we must never share our password.",
+   "fr": "Internet est très utile pour les élèves. Nous pouvons chercher des informations et apprendre de nouvelles choses. Mais nous ne devons jamais partager notre mot de passe.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "The Internet: good or bad?",
+   "consignes": "En 7 phrases, donne les avantages et les dangers d'Internet pour les élèves, puis ton avis.",
+   "mots": [
+    "useful",
+    "we can",
+    "we must",
+    "dangerous",
+    "In my opinion"
+   ],
+   "modele": "The Internet is very useful for students. We can find information for our homework. We can also learn languages with apps. But the Internet can be dangerous. Some people tell lies online, and some students spend too much time on social media. We must protect our passwords. In my opinion, the Internet is good if we use it wisely."
+  }
+ ]
+}

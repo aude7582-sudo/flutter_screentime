@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-4e-l05",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 5,
+ "theme": "City or village?",
+ "titre": "City or village? — City life, village life, Zoko moves",
+ "objectifs": [
+  "Comparer la ville et le village",
+  "Utiliser comparatifs et superlatifs",
+  "Donner son opinion"
+ ],
+ "resume": "Life in the city is busier than life in the village. The village is the quietest place. In my opinion, …",
+ "devoir": "Fais une liste de 3 avantages et 3 inconvénients de la ville.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour donner ton avis : « In my opinion… » (à mon avis), « I think that… », « I prefer… because… ».",
+   "en": "In my opinion, village life is better.",
+   "exemples": [
+    {
+     "en": "I think the city is noisier.",
+     "fr": "Je pense que la ville est plus bruyante."
+    },
+    {
+     "en": "I prefer the village because it's calmer.",
+     "fr": "Je préfère le village parce que c'est plus calme."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "busy",
+     "fr": "animé, occupé",
+     "pron": "bi-zi"
+    },
+    {
+     "en": "noisy",
+     "fr": "bruyant",
+     "pron": "noï-zi"
+    },
+    {
+     "en": "quiet",
+     "fr": "calme",
+     "pron": "kouaï-èt"
+    },
+    {
+     "en": "traffic jams",
+     "fr": "embouteillages",
+     "pron": "tra-fik djamz"
+    },
+    {
+     "en": "pollution",
+     "fr": "pollution",
+     "pron": "po-lou-cheun"
+    },
+    {
+     "en": "fresh air",
+     "fr": "air pur",
+     "pron": "frèch èr"
+    },
+    {
+     "en": "opportunities",
+     "fr": "opportunités",
+     "pron": "o-por-tiou-ni-tiz"
+    },
+    {
+     "en": "to move",
+     "fr": "déménager",
+     "pron": "tou mouv"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Comparatif et superlatif : big → bigger → the biggest ; noisy → noisier → the noisiest ; good → better → the best ; bad → worse → the worst.",
+   "en": "Abidjan is the biggest city in Côte d'Ivoire.",
+   "exemples": [
+    {
+     "en": "The village is quieter than the city.",
+     "fr": "Le village est plus calme que la ville."
+    },
+    {
+     "en": "Traffic is worse in the morning.",
+     "fr": "La circulation est pire le matin."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Zoko moved from his village to Abidjan. Is he happy?",
+     "fr": "Zoko a quitté son village pour Abidjan. Est-il content ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes and no. The city has more opportunities, but it's noisier.",
+     "fr": "Oui et non. La ville a plus d'opportunités, mais elle est plus bruyante."
+    },
+    {
+     "qui": "prof",
+     "en": "What does he miss?",
+     "fr": "Qu'est-ce qui lui manque ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "He misses the fresh air and his friends.",
+     "fr": "L'air pur et ses amis lui manquent."
+    },
+    {
+     "qui": "prof",
+     "en": "And you, where would you like to live?",
+     "fr": "Et toi, où voudrais-tu vivre ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "In my opinion, the village is the best place to live.",
+     "fr": "À mon avis, le village est le meilleur endroit pour vivre."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Le comparatif de « bad » est…",
+   "choix": [
+    "badder",
+    "worse",
+    "more bad"
+   ],
+   "bonne": 1,
+   "explication": "bad → worse → the worst."
+  },
+  {
+   "type": "qcm",
+   "question": "« Abidjan is ___ city in Côte d'Ivoire. »",
+   "choix": [
+    "the bigger",
+    "the biggest",
+    "bigger"
+   ],
+   "bonne": 1,
+   "explication": "Superlatif : the biggest."
+  },
+  {
+   "type": "ordre",
+   "en": "Life in the village is quieter than in the city",
+   "fr": "La vie au village est plus calme qu'en ville"
+  },
+  {
+   "type": "traduire",
+   "fr": "À mon avis, la ville est plus intéressante.",
+   "reponses": [
+    "In my opinion, the city is more interesting.",
+    "I think the city is more interesting."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "There are too many traffic jams in Abidjan.",
+   "choix": [
+    "Il y a trop d'embouteillages à Abidjan.",
+    "Abidjan est très calme.",
+    "Il n'y a pas de voitures."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "In my opinion, the village is the best place to live.",
+   "fr": "À mon avis, le village est le meilleur endroit pour vivre."
+  },
+  {
+   "type": "dictee",
+   "en": "Zoko moved to the city last year. Life in Abidjan is busier and noisier than in his village, but there are more opportunities.",
+   "fr": "Zoko a déménagé en ville l'année dernière. La vie à Abidjan est plus animée et plus bruyante qu'au village, mais il y a plus d'opportunités.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "City or village?",
+   "consignes": "Où préfères-tu vivre : en ville ou au village ? Donne ton avis en 7 phrases avec des comparatifs.",
+   "mots": [
+    "In my opinion",
+    "I prefer",
+    "-er than",
+    "the most",
+    "because"
+   ],
+   "modele": "In my opinion, life in the city is more interesting than life in the village. There are more schools, hospitals and jobs. The city is also more modern. However, it is noisier and more expensive. The village is quieter and the air is fresher. But I prefer the city because I want to study at university. Later, I will help my village."
+  }
+ ]
+}

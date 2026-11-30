@@ -1,0 +1,195 @@
+{
+ "id": "en-ci-4e-l07",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 7,
+ "theme": "Hygiene and health",
+ "titre": "Hygiene and health — Endemic diseases, hygiene at school, HIV/AIDS",
+ "objectifs": [
+  "Parler des maladies fréquentes",
+  "Donner des règles d'hygiène",
+  "Parler de la prévention du VIH/SIDA"
+ ],
+ "resume": "Malaria and cholera are endemic diseases. You should wash your hands. HIV/AIDS has no cure yet, but it can be prevented and treated.",
+ "devoir": "Fais une affiche de 5 règles d'hygiène pour ta classe.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Une maladie « endémique » est présente en permanence dans une région : malaria (paludisme), cholera (choléra), typhoid (typhoïde). Pour prévenir : « To prevent malaria, sleep under a mosquito net. »",
+   "en": "Malaria is an endemic disease.",
+   "exemples": [
+    {
+     "en": "Cholera comes from dirty water.",
+     "fr": "Le choléra vient de l'eau sale."
+    },
+    {
+     "en": "To prevent malaria, use a mosquito net.",
+     "fr": "Pour éviter le paludisme, utilise une moustiquaire."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a disease",
+     "fr": "une maladie",
+     "pron": "è di-ziz"
+    },
+    {
+     "en": "to prevent",
+     "fr": "prévenir, éviter",
+     "pron": "tou pri-vènt"
+    },
+    {
+     "en": "a vaccine",
+     "fr": "un vaccin",
+     "pron": "è vak-sin"
+    },
+    {
+     "en": "a symptom",
+     "fr": "un symptôme",
+     "pron": "è simp-teum"
+    },
+    {
+     "en": "a cure",
+     "fr": "un remède, une guérison",
+     "pron": "è kiour"
+    },
+    {
+     "en": "a treatment",
+     "fr": "un traitement",
+     "pron": "è trit-mènt"
+    },
+    {
+     "en": "to get tested",
+     "fr": "se faire dépister",
+     "pron": "tou guèt tès-tid"
+    },
+    {
+     "en": "hygiene",
+     "fr": "l'hygiène",
+     "pron": "haï-djin"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Le VIH/SIDA (HIV/AIDS) se prévient : on peut se faire dépister, et les traitements permettent de vivre longtemps. Il ne faut jamais rejeter une personne malade : « We shouldn't reject people living with HIV. »",
+   "en": "HIV can be prevented.",
+   "exemples": [
+    {
+     "en": "Get tested to know your status.",
+     "fr": "Fais-toi dépister pour connaître ton statut."
+    },
+    {
+     "en": "We shouldn't reject sick people.",
+     "fr": "Nous ne devrions pas rejeter les malades."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What are the most common diseases in our country?",
+     "fr": "Quelles sont les maladies les plus fréquentes dans notre pays ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Malaria, typhoid and cholera.",
+     "fr": "Le paludisme, la typhoïde et le choléra."
+    },
+    {
+     "qui": "prof",
+     "en": "How can we prevent cholera?",
+     "fr": "Comment éviter le choléra ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "We should drink clean water and wash our hands with soap.",
+     "fr": "Nous devrions boire de l'eau propre et nous laver les mains au savon."
+    },
+    {
+     "qui": "prof",
+     "en": "And what do you know about HIV/AIDS?",
+     "fr": "Et que sais-tu du VIH/SIDA ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "There is no cure yet, but treatment helps people live a long life.",
+     "fr": "Il n'y a pas encore de guérison, mais le traitement aide à vivre longtemps."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Le choléra est souvent causé par…",
+   "choix": [
+    "l'eau sale",
+    "le soleil",
+    "le sport"
+   ],
+   "bonne": 0,
+   "explication": "Cholera comes from dirty water."
+  },
+  {
+   "type": "qcm",
+   "question": "« To prevent » veut dire…",
+   "choix": [
+    "prévenir, éviter",
+    "soigner",
+    "attraper"
+   ],
+   "bonne": 0,
+   "explication": "prevent = prévenir."
+  },
+  {
+   "type": "ordre",
+   "en": "Wash your hands with soap before eating",
+   "fr": "Lave-toi les mains au savon avant de manger"
+  },
+  {
+   "type": "traduire",
+   "fr": "Nous devrions boire de l'eau propre.",
+   "reponses": [
+    "We should drink clean water."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Don't reject people living with HIV.",
+   "choix": [
+    "Ne rejette pas les personnes vivant avec le VIH.",
+    "Le VIH n'existe pas.",
+    "Il faut avoir peur des malades."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Hygiene is the best way to prevent diseases.",
+   "fr": "L'hygiène est la meilleure façon de prévenir les maladies."
+  },
+  {
+   "type": "dictee",
+   "en": "Malaria and cholera are endemic diseases in our country. To prevent them, we should sleep under mosquito nets and drink clean water.",
+   "fr": "Le paludisme et le choléra sont des maladies endémiques dans notre pays. Pour les prévenir, nous devrions dormir sous des moustiquaires et boire de l'eau propre.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Hygiene at school",
+   "consignes": "Écris 6 règles d'hygiène pour ton école et explique pourquoi elles sont importantes.",
+   "mots": [
+    "You should",
+    "You mustn't",
+    "to prevent",
+    "diseases",
+    "clean"
+   ],
+   "modele": "Hygiene at school is very important to prevent diseases. You should wash your hands with soap before eating. You mustn't throw rubbish on the ground. You should use clean toilets. We should drink only clean water. A clean school is a healthy school."
+  }
+ ]
+}

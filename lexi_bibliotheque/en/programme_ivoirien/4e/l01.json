@@ -1,0 +1,197 @@
+{
+ "id": "en-ci-4e-l01",
+ "langue": "en",
+ "classe": "4e",
+ "lecon": 1,
+ "theme": "Life at school",
+ "titre": "Life at school — My last holidays, we used to…",
+ "objectifs": [
+  "Raconter ses vacances (prétérit irrégulier)",
+  "Parler des habitudes passées avec used to",
+  "Parler du travail scolaire"
+ ],
+ "resume": "Last holidays, I went to Man and I saw the waterfall. When I was in primary school, we used to sing the national anthem every morning.",
+ "devoir": "Écris 6 verbes irréguliers et leur prétérit, puis une phrase avec chacun.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Beaucoup de verbes courants sont irréguliers au passé : go → went, see → saw, eat → ate, have → had, take → took, come → came. Il faut les apprendre par cœur.",
+   "en": "Last holidays, I went to Man.",
+   "exemples": [
+    {
+     "en": "I saw the waterfall.",
+     "fr": "J'ai vu la cascade."
+    },
+    {
+     "en": "We ate a lot of fruit.",
+     "fr": "Nous avons mangé beaucoup de fruits."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "holidays",
+     "fr": "vacances",
+     "pron": "ho-li-déïz"
+    },
+    {
+     "en": "went",
+     "fr": "suis allé (go)",
+     "pron": "ouènt"
+    },
+    {
+     "en": "saw",
+     "fr": "ai vu (see)",
+     "pron": "so"
+    },
+    {
+     "en": "took",
+     "fr": "ai pris (take)",
+     "pron": "touk"
+    },
+    {
+     "en": "the national anthem",
+     "fr": "l'hymne national",
+     "pron": "ze na-cho-nal an-zeum"
+    },
+    {
+     "en": "the flag",
+     "fr": "le drapeau",
+     "pron": "ze flag"
+    },
+    {
+     "en": "used to",
+     "fr": "avoir l'habitude de (avant)",
+     "pron": "yous-tou"
+    },
+    {
+     "en": "a report card",
+     "fr": "un bulletin",
+     "pron": "è ri-port kard"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "« used to » + verbe = une habitude du passé qui n'existe plus. « I used to walk to school » = avant, j'allais à l'école à pied (plus maintenant).",
+   "en": "We used to sing the national anthem.",
+   "exemples": [
+    {
+     "en": "I used to live in Korhogo.",
+     "fr": "Avant, j'habitais à Korhogo."
+    },
+    {
+     "en": "She used to be shy.",
+     "fr": "Avant, elle était timide."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Did you have good holidays?",
+     "fr": "As-tu passé de bonnes vacances ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes! I went to Man with my cousins.",
+     "fr": "Oui ! Je suis allé à Man avec mes cousins."
+    },
+    {
+     "qui": "prof",
+     "en": "What did you see there?",
+     "fr": "Qu'as-tu vu là-bas ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "We saw the waterfall and we climbed the Tonkpi mountain.",
+     "fr": "Nous avons vu la cascade et nous avons escaladé le mont Tonkpi."
+    },
+    {
+     "qui": "prof",
+     "en": "Wonderful! Do you still go to the village every year?",
+     "fr": "Super ! Tu vas encore au village chaque année ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Not now. But when I was younger, I used to spend every holiday there.",
+     "fr": "Plus maintenant. Mais quand j'étais plus jeune, j'y passais toutes mes vacances."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Le prétérit de « take » est…",
+   "choix": [
+    "taked",
+    "took",
+    "taken"
+   ],
+   "bonne": 1,
+   "explication": "take → took (→ taken est le participe)."
+  },
+  {
+   "type": "qcm",
+   "question": "« When I was a child, I ___ play marbles. »",
+   "choix": [
+    "use to",
+    "used to",
+    "was used"
+   ],
+   "bonne": 1,
+   "explication": "Habitude passée : used to + verbe."
+  },
+  {
+   "type": "ordre",
+   "en": "We used to sing the national anthem every morning",
+   "fr": "Nous chantions l'hymne national chaque matin"
+  },
+  {
+   "type": "traduire",
+   "fr": "Pendant les vacances, je suis allé à Yamoussoukro.",
+   "reponses": [
+    "During the holidays, I went to Yamoussoukro.",
+    "In the holidays, I went to Yamoussoukro.",
+    "During the holidays I went to Yamoussoukro."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "I got a good report card this term.",
+   "choix": [
+    "J'ai eu un bon bulletin ce trimestre.",
+    "J'ai perdu mon bulletin.",
+    "Mon bulletin est mauvais."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Last holidays, I went to the village and I saw my grandparents.",
+   "fr": "Aux dernières vacances, je suis allé au village et j'ai vu mes grands-parents."
+  },
+  {
+   "type": "dictee",
+   "en": "Last holidays, I went to Man with my family. We took a bus and we saw the famous waterfall. I had a great time.",
+   "fr": "Aux dernières vacances, je suis allé à Man avec ma famille. Nous avons pris un car et nous avons vu la célèbre cascade. Je me suis bien amusé.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My last holidays",
+   "consignes": "Raconte tes dernières vacances en 7 phrases au prétérit : où, avec qui, ce que tu as vu, mangé, fait.",
+   "mots": [
+    "Last holidays",
+    "I went to",
+    "we saw",
+    "we ate",
+    "I had a great time"
+   ],
+   "modele": "Last holidays, I went to San Pedro with my parents. We took a bus from Abidjan. We stayed at my uncle's house near the sea. Every morning, we went to the beach. We ate fresh fish and coconuts. I saw the port and many big ships. I had a great time."
+  }
+ ]
+}
