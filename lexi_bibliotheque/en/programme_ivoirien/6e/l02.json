@@ -1,0 +1,198 @@
+{
+ "id": "en-ci-6e-l02",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 2,
+ "theme": "At home",
+ "titre": "At home — My family, my house, the kitchen",
+ "objectifs": [
+  "Présenter sa famille",
+  "Décrire sa maison",
+  "Nommer les objets de la cuisine"
+ ],
+ "resume": "This is my father / my mother. I have got two brothers. There are three rooms in my house. In the kitchen there is a pot.",
+ "devoir": "Dessine ton arbre généalogique et écris le nom de chaque personne en anglais (father, mother, sister…).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour présenter ta famille : « This is my father » (voici mon père). Avec « have got », tu dis ce que tu as : « I have got two sisters ».",
+   "en": "This is my mother.",
+   "exemples": [
+    {
+     "en": "This is my father.",
+     "fr": "Voici mon père."
+    },
+    {
+     "en": "I have got one brother.",
+     "fr": "J'ai un frère."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "father",
+     "fr": "père",
+     "pron": "fâ-zeur"
+    },
+    {
+     "en": "mother",
+     "fr": "mère",
+     "pron": "ma-zeur"
+    },
+    {
+     "en": "brother",
+     "fr": "frère",
+     "pron": "bra-zeur"
+    },
+    {
+     "en": "sister",
+     "fr": "sœur",
+     "pron": "sis-teur"
+    },
+    {
+     "en": "grandmother",
+     "fr": "grand-mère",
+     "pron": "grand-ma-zeur"
+    },
+    {
+     "en": "uncle",
+     "fr": "oncle",
+     "pron": "an-keul"
+    },
+    {
+     "en": "bedroom",
+     "fr": "chambre",
+     "pron": "bèd-roum"
+    },
+    {
+     "en": "kitchen",
+     "fr": "cuisine",
+     "pron": "kit-chin"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour décrire la maison : « There is » + un seul objet, « There are » + plusieurs. Exemple : « There is a kitchen. There are two bedrooms. »",
+   "en": "There are three rooms in my house.",
+   "exemples": [
+    {
+     "en": "There is a big yard.",
+     "fr": "Il y a une grande cour."
+    },
+    {
+     "en": "There are two bedrooms.",
+     "fr": "Il y a deux chambres."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Kevin, tell me about your family.",
+     "fr": "Kevin, parle-moi de ta famille."
+    },
+    {
+     "qui": "eleve",
+     "en": "I have got a father, a mother and two sisters.",
+     "fr": "J'ai un père, une mère et deux sœurs."
+    },
+    {
+     "qui": "prof",
+     "en": "What is your father's job?",
+     "fr": "Quel est le métier de ton père ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "He is a driver.",
+     "fr": "Il est chauffeur."
+    },
+    {
+     "qui": "prof",
+     "en": "And where do you live?",
+     "fr": "Et où habites-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I live in Yopougon, in a small house.",
+     "fr": "J'habite à Yopougon, dans une petite maison."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« There ___ two bedrooms in my house. »",
+   "choix": [
+    "is",
+    "are",
+    "am"
+   ],
+   "bonne": 1,
+   "explication": "Deux chambres = pluriel → there are."
+  },
+  {
+   "type": "qcm",
+   "question": "La sœur de ta mère est ta…",
+   "choix": [
+    "aunt",
+    "uncle",
+    "cousin"
+   ],
+   "bonne": 0,
+   "explication": "aunt = tante ; uncle = oncle."
+  },
+  {
+   "type": "ordre",
+   "en": "My mother is in the kitchen",
+   "fr": "Ma mère est dans la cuisine"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai un frère et deux sœurs.",
+   "reponses": [
+    "I have got one brother and two sisters.",
+    "I have one brother and two sisters.",
+    "I've got one brother and two sisters.",
+    "I have a brother and two sisters."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "My grandmother lives in the village.",
+   "choix": [
+    "Ma grand-mère habite au village.",
+    "Mon grand-père travaille en ville.",
+    "Ma tante cuisine."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "This is my family. I love my mother and my father.",
+   "fr": "Voici ma famille. J'aime ma mère et mon père."
+  },
+  {
+   "type": "dictee",
+   "en": "My name is Fanta. I live with my parents. We have got a small house with two bedrooms and a kitchen.",
+   "fr": "Je m'appelle Fanta. J'habite avec mes parents. Nous avons une petite maison avec deux chambres et une cuisine.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My family",
+   "consignes": "Présente ta famille en 5 phrases : le nom de chaque personne, son âge ou son métier, et où vous habitez.",
+   "mots": [
+    "This is",
+    "He is / She is",
+    "I have got",
+    "years old",
+    "We live in"
+   ],
+   "modele": "My name is Koffi. I am eleven years old. I have got a father, a mother and one sister. My father is a teacher and my mother is a trader. We live in Bouaké."
+  }
+ ]
+}

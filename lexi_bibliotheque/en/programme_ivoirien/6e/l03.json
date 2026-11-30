@@ -1,0 +1,197 @@
+{
+ "id": "en-ci-6e-l03",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 3,
+ "theme": "Time and date",
+ "titre": "Time and date — The date, the time, the timetable",
+ "objectifs": [
+  "Dire la date",
+  "Dire l'heure",
+  "Lire un emploi du temps"
+ ],
+ "resume": "What day is it today? — It's Monday. What time is it? — It's eight o'clock. We have English on Tuesday.",
+ "devoir": "Recopie ton emploi du temps de la semaine en anglais (jours + matières).",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les jours de la semaine s'écrivent avec une MAJUSCULE en anglais : Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+   "en": "Today is Monday.",
+   "exemples": [
+    {
+     "en": "What day is it today?",
+     "fr": "Quel jour sommes-nous ?"
+    },
+    {
+     "en": "It's Friday.",
+     "fr": "C'est vendredi."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "Monday",
+     "fr": "lundi",
+     "pron": "man-dé"
+    },
+    {
+     "en": "Tuesday",
+     "fr": "mardi",
+     "pron": "tious-dé"
+    },
+    {
+     "en": "Wednesday",
+     "fr": "mercredi",
+     "pron": "ouènz-dé"
+    },
+    {
+     "en": "Thursday",
+     "fr": "jeudi",
+     "pron": "zeurz-dé"
+    },
+    {
+     "en": "o'clock",
+     "fr": "heure(s) pile",
+     "pron": "o-klok"
+    },
+    {
+     "en": "half past",
+     "fr": "et demie",
+     "pron": "haf past"
+    },
+    {
+     "en": "a timetable",
+     "fr": "un emploi du temps",
+     "pron": "è taïm-téï-beul"
+    },
+    {
+     "en": "a subject",
+     "fr": "une matière",
+     "pron": "è sab-djèkt"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour l'heure : « It's seven o'clock » = il est 7 h. « Half past seven » = 7 h 30. « Quarter past seven » = 7 h 15.",
+   "en": "It's half past seven.",
+   "exemples": [
+    {
+     "en": "It's eight o'clock.",
+     "fr": "Il est huit heures."
+    },
+    {
+     "en": "It's quarter past ten.",
+     "fr": "Il est dix heures et quart."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What time is it, Aya?",
+     "fr": "Quelle heure est-il, Aya ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's ten o'clock.",
+     "fr": "Il est dix heures."
+    },
+    {
+     "qui": "prof",
+     "en": "What subject have we got now?",
+     "fr": "Quelle matière avons-nous maintenant ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "We have got Maths.",
+     "fr": "Nous avons maths."
+    },
+    {
+     "qui": "prof",
+     "en": "And when do we have English?",
+     "fr": "Et quand avons-nous anglais ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "On Tuesday and Thursday.",
+     "fr": "Le mardi et le jeudi."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Comment écrit-on « mercredi » ?",
+   "choix": [
+    "wednesday",
+    "Wednesday",
+    "Wensday"
+   ],
+   "bonne": 1,
+   "explication": "Majuscule et un « d » muet : Wednesday."
+  },
+  {
+   "type": "qcm",
+   "question": "« Half past eight » =",
+   "choix": [
+    "8 h 30",
+    "8 h 15",
+    "7 h 30"
+   ],
+   "bonne": 0,
+   "explication": "half past = et demie."
+  },
+  {
+   "type": "ordre",
+   "en": "We have English on Monday",
+   "fr": "Nous avons anglais le lundi"
+  },
+  {
+   "type": "traduire",
+   "fr": "Il est neuf heures.",
+   "reponses": [
+    "It's nine o'clock.",
+    "It is nine o'clock.",
+    "It's nine."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "School starts at half past seven.",
+   "choix": [
+    "L'école commence à 7 h 30.",
+    "L'école finit à 7 h.",
+    "Le cours dure une heure."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Today is Monday. It's eight o'clock.",
+   "fr": "Aujourd'hui c'est lundi. Il est huit heures."
+  },
+  {
+   "type": "dictee",
+   "en": "Today is Wednesday. School starts at half past seven. We have English at ten o'clock.",
+   "fr": "Aujourd'hui c'est mercredi. L'école commence à sept heures et demie. Nous avons anglais à dix heures.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My school day",
+   "consignes": "Raconte ta journée d'école en 5 phrases : l'heure où tu te lèves, où l'école commence, tes matières, l'heure où tu rentres.",
+   "mots": [
+    "I get up at",
+    "School starts at",
+    "We have",
+    "o'clock",
+    "I go home at"
+   ],
+   "modele": "I get up at six o'clock. School starts at half past seven. On Monday we have English, Maths and French. I eat at twelve o'clock. I go home at five o'clock."
+  }
+ ]
+}

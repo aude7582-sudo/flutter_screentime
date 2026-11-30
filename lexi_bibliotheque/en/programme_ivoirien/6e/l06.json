@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-6e-l06",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 6,
+ "theme": "Food and drinks",
+ "titre": "Food and drinks — Meals, fruit and vegetables, recipes",
+ "objectifs": [
+  "Nommer les repas et les boissons",
+  "Dire ce qu'on aime manger",
+  "Lire une recette simple"
+ ],
+ "resume": "For breakfast I eat bread. I like attiéké with fish. I don't like okra. Wash, cut, cook.",
+ "devoir": "Écris ton plat préféré et 4 ingrédients en anglais.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Les 3 repas : breakfast (petit-déjeuner), lunch (déjeuner), dinner (dîner). Pour dire ce que tu aimes : « I like… », et ce que tu n'aimes pas : « I don't like… ».",
+   "en": "I like rice.",
+   "exemples": [
+    {
+     "en": "I like fish.",
+     "fr": "J'aime le poisson."
+    },
+    {
+     "en": "I don't like okra.",
+     "fr": "Je n'aime pas le gombo."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "breakfast",
+     "fr": "petit-déjeuner",
+     "pron": "brèk-fast"
+    },
+    {
+     "en": "lunch",
+     "fr": "déjeuner",
+     "pron": "lanch"
+    },
+    {
+     "en": "dinner",
+     "fr": "dîner",
+     "pron": "di-neur"
+    },
+    {
+     "en": "rice",
+     "fr": "riz",
+     "pron": "raïss"
+    },
+    {
+     "en": "fish",
+     "fr": "poisson",
+     "pron": "fich"
+    },
+    {
+     "en": "a mango",
+     "fr": "une mangue",
+     "pron": "è man-go"
+    },
+    {
+     "en": "a tomato",
+     "fr": "une tomate",
+     "pron": "è to-mâ-to"
+    },
+    {
+     "en": "water",
+     "fr": "eau",
+     "pron": "oua-teur"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Dans une recette, on donne des ordres avec l'impératif : on commence directement par le verbe. « Wash the tomatoes. Cut the onions. Cook for twenty minutes. »",
+   "en": "Wash the tomatoes.",
+   "exemples": [
+    {
+     "en": "Cut the onions.",
+     "fr": "Coupe les oignons."
+    },
+    {
+     "en": "Add some salt.",
+     "fr": "Ajoute du sel."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What do you eat for breakfast?",
+     "fr": "Que manges-tu au petit-déjeuner ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I eat bread and I drink tea.",
+     "fr": "Je mange du pain et je bois du thé."
+    },
+    {
+     "qui": "prof",
+     "en": "What is your favourite food?",
+     "fr": "Quel est ton plat préféré ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I love attiéké with grilled fish!",
+     "fr": "J'adore l'attiéké avec du poisson braisé !"
+    },
+    {
+     "qui": "prof",
+     "en": "Me too! And do you like vegetables?",
+     "fr": "Moi aussi ! Et tu aimes les légumes ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes, I like tomatoes and carrots.",
+     "fr": "Oui, j'aime les tomates et les carottes."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Le repas du soir s'appelle…",
+   "choix": [
+    "breakfast",
+    "lunch",
+    "dinner"
+   ],
+   "bonne": 2,
+   "explication": "dinner = dîner."
+  },
+  {
+   "type": "qcm",
+   "question": "« I ___ like okra. »",
+   "choix": [
+    "don't",
+    "doesn't",
+    "not"
+   ],
+   "bonne": 0,
+   "explication": "Avec I : don't."
+  },
+  {
+   "type": "ordre",
+   "en": "I eat rice for lunch",
+   "fr": "Je mange du riz au déjeuner"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'aime les mangues.",
+   "reponses": [
+    "I like mangoes.",
+    "I love mangoes."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Cut the onions and add some salt.",
+   "choix": [
+    "Coupe les oignons et ajoute du sel.",
+    "Lave les tomates.",
+    "Fais cuire le riz."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "My favourite food is attiéké with fish.",
+   "fr": "Mon plat préféré est l'attiéké avec du poisson."
+  },
+  {
+   "type": "dictee",
+   "en": "For lunch, my mother cooks rice with peanut sauce. I drink water. I like mangoes and bananas.",
+   "fr": "Au déjeuner, ma mère prépare du riz avec de la sauce arachide. Je bois de l'eau. J'aime les mangues et les bananes.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My favourite meal",
+   "consignes": "Décris ton repas préféré en 5 phrases : ce que c'est, les ingrédients, qui le prépare, quand tu le manges.",
+   "mots": [
+    "My favourite meal is",
+    "It is made with",
+    "cooks",
+    "I eat it",
+    "delicious"
+   ],
+   "modele": "My favourite meal is foutou with seed sauce. It is made with plantain, cassava and palm nuts. My grandmother cooks it on Sunday. I eat it with my family. It is delicious!"
+  }
+ ]
+}

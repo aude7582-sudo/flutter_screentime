@@ -1,0 +1,193 @@
+{
+ "id": "en-ci-6e-l07",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 7,
+ "theme": "Health and environment",
+ "titre": "Health — The body, hygiene, water and diseases",
+ "objectifs": [
+  "Nommer les parties du corps",
+  "Donner des conseils d'hygiène",
+  "Parler de l'eau et des maladies"
+ ],
+ "resume": "I have got a headache. Wash your hands before eating. Drink clean water. Malaria is a common disease.",
+ "devoir": "Écris 5 règles d'hygiène en anglais pour ta classe.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour dire où on a mal : « I have got a headache » (j'ai mal à la tête), « I have got a stomach ache » (j'ai mal au ventre).",
+   "en": "I have got a headache.",
+   "exemples": [
+    {
+     "en": "My leg hurts.",
+     "fr": "J'ai mal à la jambe."
+    },
+    {
+     "en": "I am sick.",
+     "fr": "Je suis malade."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "the head",
+     "fr": "la tête",
+     "pron": "ze hèd"
+    },
+    {
+     "en": "the hand",
+     "fr": "la main",
+     "pron": "ze hand"
+    },
+    {
+     "en": "the teeth",
+     "fr": "les dents",
+     "pron": "ze tiz"
+    },
+    {
+     "en": "the stomach",
+     "fr": "le ventre",
+     "pron": "ze sta-mak"
+    },
+    {
+     "en": "soap",
+     "fr": "savon",
+     "pron": "sôp"
+    },
+    {
+     "en": "clean water",
+     "fr": "eau propre",
+     "pron": "klin oua-teur"
+    },
+    {
+     "en": "malaria",
+     "fr": "paludisme",
+     "pron": "ma-lè-ria"
+    },
+    {
+     "en": "a mosquito",
+     "fr": "un moustique",
+     "pron": "è mos-ki-to"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour donner un conseil, on utilise l'impératif ou « You must » : « Wash your hands with soap. » « You must sleep under a mosquito net. »",
+   "en": "Wash your hands with soap.",
+   "exemples": [
+    {
+     "en": "Brush your teeth every day.",
+     "fr": "Brosse-toi les dents tous les jours."
+    },
+    {
+     "en": "Don't drink dirty water.",
+     "fr": "Ne bois pas d'eau sale."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What's wrong, Moussa?",
+     "fr": "Qu'est-ce qui ne va pas, Moussa ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I have got a fever and a headache.",
+     "fr": "J'ai de la fièvre et mal à la tête."
+    },
+    {
+     "qui": "prof",
+     "en": "Maybe it's malaria. You must go to the hospital.",
+     "fr": "C'est peut-être le paludisme. Tu dois aller à l'hôpital."
+    },
+    {
+     "qui": "eleve",
+     "en": "OK. How can I avoid malaria?",
+     "fr": "D'accord. Comment éviter le paludisme ?"
+    },
+    {
+     "qui": "prof",
+     "en": "Sleep under a mosquito net and keep your yard clean.",
+     "fr": "Dors sous une moustiquaire et garde ta cour propre."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« Brush your ___ every morning. »",
+   "choix": [
+    "tooths",
+    "teeth",
+    "teeths"
+   ],
+   "bonne": 1,
+   "explication": "tooth → teeth (pluriel irrégulier)."
+  },
+  {
+   "type": "qcm",
+   "question": "Le paludisme est transmis par…",
+   "choix": [
+    "a mosquito",
+    "a dog",
+    "a fish"
+   ],
+   "bonne": 0,
+   "explication": "Le moustique transmet le paludisme (malaria)."
+  },
+  {
+   "type": "ordre",
+   "en": "Wash your hands before eating",
+   "fr": "Lave-toi les mains avant de manger"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai mal au ventre.",
+   "reponses": [
+    "I have got a stomach ache.",
+    "I have a stomach ache.",
+    "I've got a stomach ache.",
+    "My stomach hurts."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Don't drink dirty water.",
+   "choix": [
+    "Ne bois pas d'eau sale.",
+    "Bois beaucoup d'eau.",
+    "Lave l'eau."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "You must sleep under a mosquito net.",
+   "fr": "Tu dois dormir sous une moustiquaire."
+  },
+  {
+   "type": "dictee",
+   "en": "Malaria is a common disease. Mosquitoes carry it. Sleep under a mosquito net and drink clean water.",
+   "fr": "Le paludisme est une maladie fréquente. Les moustiques le transmettent. Dors sous une moustiquaire et bois de l'eau propre.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "A clean school",
+   "consignes": "Écris 5 conseils pour garder l'école propre et éviter les maladies.",
+   "mots": [
+    "You must",
+    "Don't",
+    "Wash",
+    "rubbish",
+    "clean"
+   ],
+   "modele": "Wash your hands with soap. Don't throw rubbish on the ground. You must clean the classroom every day. Drink clean water. Keep the toilets clean."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "classe": "6e",
+ "lecons": [
+  {
+   "n": 1,
+   "theme": "At school",
+   "titre": "At school — Greetings, the classroom, school things"
+  },
+  {
+   "n": 2,
+   "theme": "At home",
+   "titre": "At home — My family, my house, the kitchen"
+  },
+  {
+   "n": 3,
+   "theme": "Time and date",
+   "titre": "Time and date — The date, the time, the timetable"
+  },
+  {
+   "n": 4,
+   "theme": "Jobs and occupations",
+   "titre": "Jobs — Jobs and occupations, tools, workplaces"
+  },
+  {
+   "n": 5,
+   "theme": "Clothes and colours",
+   "titre": "Clothes and colours — Clothes, colours, buying clothes"
+  },
+  {
+   "n": 6,
+   "theme": "Food and drinks",
+   "titre": "Food and drinks — Meals, fruit and vegetables, recipes"
+  },
+  {
+   "n": 7,
+   "theme": "Health and environment",
+   "titre": "Health — The body, hygiene, water and diseases"
+  },
+  {
+   "n": 8,
+   "theme": "Sports and games",
+   "titre": "Sports and games — Sport, the CAN, traditional games"
+  }
+ ]
+}

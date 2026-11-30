@@ -336,6 +336,186 @@ class _LxTuteurState extends State<_LxTuteur> {
 
   bool get _bloque => _acces < 0;
 
+  // ---------------- Programme de l'école (Côte d'Ivoire, 6e → Tle) --------
+  static const _classes = ['6e', '5e', '4e', '3e', '2nde', '1ère', 'Tle'];
+  String _classe = '6e';
+  List<dynamic>? _ecoleLecons; // index de la classe
+  int _ecoleN = 0; // leçon ouverte
+  Map<String, List<int>> _ecoleFaites = {};
+
+  Future<Map<String, dynamic>?> _lireEcole(String chemin) async {
+    try {
+      final r = await http.get(Uri.parse(
+          _lxtBase + widget.langue + '/programme_ivoirien/' + chemin));
+      if (r.statusCode != 200) return null;
+      return jsonDecode(utf8.decode(r.bodyBytes)) as Map<String, dynamic>;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  Future<void> _chargerEcoleFaites() async {
+    try {
+      final pr = await SharedPreferences.getInstance();
+      final b = pr.getString('lexi_ecole_' + widget.langue);
+      if (b != null) {
+        _ecoleFaites = (jsonDecode(b) as Map<String, dynamic>).map((k, v) =>
+            MapEntry(k, (v as List).map((e) => (e as num).toInt()).toList()));
+      }
+    } catch (_) {}
+  }
+
+  Future<void> _ouvrirClasse(String classe) async {
+    _tts.stop();
+    await _chargerEcoleFaites();
+    final d = await _lireEcole(classe + '/index.json');
+    if (d == null) {
+      _message('Les leçons de ' + classe + ' arrivent bientôt 🦊');
+      return;
+    }
+    setState(() {
+      _classe = classe;
+      _ecoleLecons = d['lecons'] as List?;
+      _ecran = 'ecoleListe';
+    });
+  }
+
+  Future<void> _ouvrirLeconEcole(int n) async {
+    if (_bloque && n != 1) {
+      setState(() => _ecran = 'pro');
+      return;
+    }
+    final d = await _lireEcole(_classe + '/l' + n.toString().padLeft(2, '0') + '.json');
+    if (d == null) {
+      _message('Vérifie ta connexion internet et réessaie.');
+      return;
+    }
+    setState(() {
+      _doc = d;
+      _ecoleN = n;
+      _etape = 0;
+      _bonnes = 0;
+      _total = 0;
+      _ecran = 'leconEcole';
+    });
+    _direEtape();
+  }
+
+  Widget _ecranEcole(_LxtCouleurs c) {
+    return ListView(padding: const EdgeInsets.fromLTRB(8, 6, 18, 30), children: [
+      Row(children: [
+        IconButton(
+            icon: Icon(Icons.arrow_back_rounded, color: c.texte),
+            onPressed: () => setState(() => _ecran = 'choix')),
+        Expanded(
+          child: Text('🇨🇮 Programme de l\'école',
+              style: TextStyle(
+                  color: c.texte, fontSize: 21, fontWeight: FontWeight.w900)),
+        ),
+      ]),
+      Padding(
+        padding: const EdgeInsets.fromLTRB(12, 0, 0, 14),
+        child: Text(
+            'Les leçons d\'anglais du programme officiel, classe par classe, avec dictées et rédactions.',
+            style: TextStyle(color: c.gris, fontSize: 14, height: 1.35)),
+      ),
+      Padding(
+        padding: const EdgeInsets.only(left: 10),
+        child: GridView.count(
+          crossAxisCount: 3,
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          mainAxisSpacing: 12,
+          crossAxisSpacing: 12,
+          childAspectRatio: 1,
+          children: [
+            for (final k in _classes)
+              GestureDetector(
+                onTap: () => _ouvrirClasse(k),
+                child: Container(
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(20),
+                    gradient: const LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [Color(0xFFF97316), Color(0xFF16A34A)],
+                    ),
+                  ),
+                  child: Text(k,
+                      style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 24,
+                          fontWeight: FontWeight.w900)),
+                ),
+              ),
+          ],
+        ),
+      ),
+    ]);
+  }
+
+  Widget _ecranEcoleListe(_LxtCouleurs c) {
+    final l = _ecoleLecons ?? [];
+    final faites = _ecoleFaites[_classe] ?? const <int>[];
+    return ListView(padding: const EdgeInsets.fromLTRB(8, 6, 18, 30), children: [
+      Row(children: [
+        IconButton(
+            icon: Icon(Icons.arrow_back_rounded, color: c.texte),
+            onPressed: () => setState(() => _ecran = 'ecole')),
+        Expanded(
+          child: Text('Anglais · ' + _classe,
+              style: TextStyle(
+                  color: c.texte, fontSize: 21, fontWeight: FontWeight.w900)),
+        ),
+      ]),
+      const SizedBox(height: 6),
+      for (final x in l)
+        Padding(
+          padding: const EdgeInsets.only(left: 10, bottom: 10),
+          child: GestureDetector(
+            onTap: () => _ouvrirLeconEcole(((x as Map)['n'] as num).toInt()),
+            child: Container(
+              padding: const EdgeInsets.all(14),
+              decoration: BoxDecoration(
+                color: c.carte,
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(
+                    color: faites.contains((x as Map)['n'])
+                        ? _LxtCouleurs.vert
+                        : c.bord),
+              ),
+              child: Row(children: [
+                CircleAvatar(
+                  backgroundColor: faites.contains(x['n'])
+                      ? _LxtCouleurs.vert
+                      : _LxtCouleurs.orange,
+                  child: Text(faites.contains(x['n']) ? '✓' : x['n'].toString(),
+                      style: const TextStyle(
+                          color: Colors.white, fontWeight: FontWeight.w900)),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(x['theme'].toString(),
+                            style: TextStyle(
+                                color: c.texte,
+                                fontSize: 16,
+                                fontWeight: FontWeight.w800)),
+                        Text('Leçon · dictée · rédaction',
+                            style: TextStyle(color: c.gris, fontSize: 13)),
+                      ]),
+                ),
+                Icon(Icons.chevron_right, color: c.gris),
+              ]),
+            ),
+          ),
+        ),
+    ]);
+  }
+
   Future<void> _ouvrirLecon(int l) async {
     if (_bloque && !(_niveau == 1 && l == 1)) {
       _tts.stop();
@@ -391,7 +571,7 @@ class _LxTuteurState extends State<_LxTuteur> {
     if (e['type'] == 'explication') {
       final fr = (e['fr'] ?? '').toString();
       final en = (e['en'] ?? '').toString();
-      if (_niveau <= 2 && fr.isNotEmpty) {
+      if ((_niveau <= 2 || _ecran == 'leconEcole') && fr.isNotEmpty) {
         _dire(fr, francais: true);
       } else if (en.isNotEmpty) {
         _dire(en);
@@ -414,6 +594,22 @@ class _LxTuteurState extends State<_LxTuteur> {
 
   Future<void> _terminer() async {
     final doc = _doc!;
+    if (_ecran == 'leconEcole') {
+      final liste = _ecoleFaites[_classe] ?? <int>[];
+      if (!liste.contains(_ecoleN)) liste.add(_ecoleN);
+      _ecoleFaites[_classe] = liste;
+      try {
+        final pr = await SharedPreferences.getInstance();
+        await pr.setString('lexi_ecole_' + widget.langue, jsonEncode(_ecoleFaites));
+      } catch (_) {}
+      try {
+        await const FlutterScreentime().lexiSon('victoire');
+      } catch (_) {}
+      setState(() => _ecran = 'ecoleListe');
+      _message('Bravo, leçon terminée ! 🎉');
+      _dire('Bravo, leçon terminée !', francais: true);
+      return;
+    }
     if (_ecran == 'lecon') {
       final l = (doc['lecon'] as num?)?.toInt() ?? 0;
       final k = _niveau.toString();
@@ -608,9 +804,14 @@ class _LxTuteurState extends State<_LxTuteur> {
         return _ecranChoix(c);
       case 'profs':
         return _ecranProfs(c);
+      case 'ecole':
+        return _ecranEcole(c);
+      case 'ecoleListe':
+        return _ecranEcoleListe(c);
       case 'test':
       case 'lecon':
       case 'examen':
+      case 'leconEcole':
         return _ecranEtapes(c);
       case 'pro':
         return Column(children: [
@@ -945,6 +1146,36 @@ class _LxTuteurState extends State<_LxTuteur> {
             'Pour commencer plus haut que Débutant, je te fais passer un petit test.',
             textAlign: TextAlign.center,
             style: TextStyle(color: c.gris, fontSize: 13.5)),
+        const SizedBox(height: 16),
+        GestureDetector(
+          onTap: () => setState(() => _ecran = 'ecole'),
+          child: Container(
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              color: c.carte,
+              borderRadius: BorderRadius.circular(20),
+              border: Border.all(color: _LxtCouleurs.orange, width: 1.5),
+            ),
+            child: Row(children: [
+              const Text('🇨🇮', style: TextStyle(fontSize: 32)),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('Programme de l\'école',
+                          style: TextStyle(
+                              color: c.texte,
+                              fontSize: 17,
+                              fontWeight: FontWeight.w900)),
+                      Text('De la 6e à la Terminale : leçons, dictées, rédactions',
+                          style: TextStyle(color: c.gris, fontSize: 13)),
+                    ]),
+              ),
+              Icon(Icons.chevron_right, color: c.gris),
+            ]),
+          ),
+        ),
         if (_max > 0) ...[
           const SizedBox(height: 16),
           _bouton('Continuer ma leçon ▶', _LxtCouleurs.orange, () {
@@ -1273,8 +1504,9 @@ class _LxTuteurState extends State<_LxTuteur> {
               icon: Icon(Icons.close_rounded, color: c.texte),
               onPressed: () {
                 _tts.stop();
-                setState(() => _ecran =
-                    _ecran == 'test' || _max == 0 ? 'choix' : 'accueil');
+                setState(() => _ecran = _ecran == 'leconEcole'
+                    ? 'ecoleListe'
+                    : (_ecran == 'test' || _max == 0 ? 'choix' : 'accueil'));
               },
             ),
             Expanded(
@@ -1732,6 +1964,11 @@ class _LxtEtapeState extends State<_LxtEtape> {
         if (r.isEmpty) return;
         juste = ((e['reponses'] as List?) ?? []).any((x) => _norm(x.toString()) == r);
         break;
+      case 'dictee':
+        if (_norm(_champ.text).isEmpty) return;
+        _noteDictee = _corrigerDictee();
+        juste = _noteDictee! >= 10;
+        break;
     }
     widget.noter(juste);
     setState(() => _juste = juste);
@@ -1925,6 +2162,10 @@ class _LxtEtapeState extends State<_LxtEtape> {
                     color: _LxtCouleurs.vert, fontWeight: FontWeight.w700)),
           ],
         ]);
+      case 'dictee':
+        return _dictee();
+      case 'redaction':
+        return _redaction();
       case 'traduire':
         final reps = (e['reponses'] as List?) ?? [];
         return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -2019,7 +2260,203 @@ class _LxtEtapeState extends State<_LxtEtape> {
   bool get _micAFaire => _type == 'repeter' && _juste != true && _essais < 2;
 
   bool get _aVerifier =>
-      _type == 'qcm' || _type == 'ecoute' || _type == 'ordre' || _type == 'traduire';
+      _type == 'qcm' ||
+      _type == 'ecoute' ||
+      _type == 'ordre' ||
+      _type == 'traduire' ||
+      _type == 'dictee';
+
+  // ---- Dictée : note sur 20 selon les mots bien écrits (dans l'ordre).
+  int? _noteDictee;
+  List<bool> _motsDictee = [];
+  bool _voirModele = false;
+
+  List<String> _motsTexte(String t) => t
+      .toLowerCase()
+      .replaceAll('’', "'")
+      .replaceAll(RegExp(r"[^a-z0-9à-ÿ' ]"), ' ')
+      .split(RegExp(r'\s+'))
+      .where((m) => m.isNotEmpty)
+      .toList();
+
+  int _corrigerDictee() {
+    final attendu = _motsTexte((e['en'] ?? '').toString());
+    final ecrit = _motsTexte(_champ.text);
+    // Alignement simple : chaque mot attendu cherché un peu plus loin.
+    final ok = <bool>[];
+    var j = 0;
+    for (final m in attendu) {
+      var trouve = false;
+      for (var k = j; k < ecrit.length && k <= j + 2; k++) {
+        if (ecrit[k] == m) {
+          trouve = true;
+          j = k + 1;
+          break;
+        }
+      }
+      ok.add(trouve);
+    }
+    _motsDictee = ok;
+    final bons = ok.where((b) => b).length;
+    final bareme = (e['bareme'] as num?)?.toInt() ?? 20;
+    return attendu.isEmpty ? 0 : ((bareme * bons) / attendu.length).round();
+  }
+
+  Widget _dictee() {
+    final texte = (e['en'] ?? '').toString();
+    final phrases = texte
+        .split(RegExp(r'(?<=[.!?])\s+'))
+        .where((x) => x.trim().isNotEmpty)
+        .toList();
+    final bareme = (e['bareme'] as num?)?.toInt() ?? 20;
+    final mots = texte.split(' ');
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      _titre('📝 Dictée'),
+      Text(
+          'Écoute le texte en entier, puis phrase par phrase, et écris-le. Attention aux majuscules et à l\'orthographe !',
+          style: TextStyle(color: c.gris, fontSize: 14, height: 1.35)),
+      const SizedBox(height: 10),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        ActionChip(
+          avatar: const Icon(Icons.volume_up_rounded,
+              color: _LxtCouleurs.orange, size: 18),
+          label: const Text('Tout le texte'),
+          onPressed: () => widget.dire(texte),
+        ),
+        for (var i = 0; i < phrases.length; i++)
+          ActionChip(
+            label: Text('Phrase ' + (i + 1).toString()),
+            onPressed: () => widget.dire(phrases[i]),
+          ),
+      ]),
+      const SizedBox(height: 12),
+      TextField(
+        controller: _champ,
+        enabled: _juste == null,
+        textCapitalization: TextCapitalization.sentences,
+        minLines: 4,
+        maxLines: 8,
+        style: TextStyle(color: c.texte, fontSize: 16),
+        decoration: InputDecoration(
+          hintText: 'Écris la dictée ici…',
+          hintStyle: TextStyle(color: c.gris),
+          filled: true,
+          fillColor: c.carte,
+          border: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(14),
+              borderSide: BorderSide(color: c.bord)),
+        ),
+      ),
+      if (_noteDictee != null) ...[
+        const SizedBox(height: 14),
+        Text('Ta note : ' + _noteDictee.toString() + ' / ' + bareme.toString(),
+            style: TextStyle(
+                color: _noteDictee! >= bareme / 2
+                    ? _LxtCouleurs.vert
+                    : _LxtCouleurs.orange,
+                fontSize: 22,
+                fontWeight: FontWeight.w900)),
+        const SizedBox(height: 8),
+        Text('La correction (en rouge : les mots à revoir)',
+            style: TextStyle(color: c.gris, fontSize: 13)),
+        const SizedBox(height: 6),
+        Wrap(spacing: 5, runSpacing: 4, children: [
+          () {
+            var j = 0;
+            final w = <Widget>[];
+            for (final m in mots) {
+              final n = _motsTexte(m).length;
+              var ok = true;
+              for (var q = 0; q < n; q++) {
+                if (j + q >= _motsDictee.length || !_motsDictee[j + q]) ok = false;
+              }
+              j += n;
+              w.add(Text(m,
+                  style: TextStyle(
+                      color: ok ? _LxtCouleurs.vert : _LxtCouleurs.rouge,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w700)));
+            }
+            return Wrap(spacing: 5, runSpacing: 4, children: w);
+          }(),
+        ]),
+        const SizedBox(height: 8),
+        Text((e['fr'] ?? '').toString(),
+            style: TextStyle(
+                color: c.gris, fontSize: 14, fontStyle: FontStyle.italic)),
+      ],
+    ]);
+  }
+
+  Widget _redaction() {
+    final mots = ((e['mots'] as List?) ?? []).map((x) => x.toString()).toList();
+    final nbMots = _motsTexte(_champ.text).length;
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      _titre('✍️ Rédaction : ' + (e['sujet'] ?? '').toString()),
+      Text((e['consignes'] ?? '').toString(),
+          style: TextStyle(color: c.texte, fontSize: 15, height: 1.4)),
+      if (mots.isNotEmpty) ...[
+        const SizedBox(height: 10),
+        Text('Mots utiles :',
+            style: TextStyle(color: c.gris, fontSize: 13, fontWeight: FontWeight.w700)),
+        const SizedBox(height: 6),
+        Wrap(spacing: 6, runSpacing: 6, children: [
+          for (final m in mots)
+            ActionChip(label: Text(m), onPressed: () => widget.dire(m)),
+        ]),
+      ],
+      const SizedBox(height: 12),
+      TextField(
+        controller: _champ,
+        onChanged: (_) => setState(() {}),
+        textCapitalization: TextCapitalization.sentences,
+        minLines: 6,
+        maxLines: 12,
+        style: TextStyle(color: c.texte, fontSize: 16),
+        decoration: InputDecoration(
+          hintText: 'Écris ta rédaction ici…',
+          hintStyle: TextStyle(color: c.gris),
+          filled: true,
+          fillColor: c.carte,
+          border: OutlineInputBorder(
+              borderRadius: BorderRadius.circular(14),
+              borderSide: BorderSide(color: c.bord)),
+        ),
+      ),
+      const SizedBox(height: 6),
+      Text(nbMots.toString() + ' mots',
+          style: TextStyle(color: c.gris, fontSize: 13)),
+      const SizedBox(height: 10),
+      if (!_voirModele)
+        TextButton.icon(
+          onPressed: () => setState(() => _voirModele = true),
+          icon: const Icon(Icons.lightbulb_outline, color: _LxtCouleurs.violet),
+          label: const Text('Voir un modèle de réponse',
+              style: TextStyle(
+                  color: _LxtCouleurs.violet, fontWeight: FontWeight.w800)),
+        )
+      else
+        GestureDetector(
+          onTap: () => widget.dire((e['modele'] ?? '').toString()),
+          child: Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: _LxtCouleurs.violet.withOpacity(0.1),
+              borderRadius: BorderRadius.circular(14),
+            ),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              const Text('💡 Un modèle (touche pour l\'écouter)',
+                  style: TextStyle(
+                      color: _LxtCouleurs.violet, fontWeight: FontWeight.w800)),
+              const SizedBox(height: 6),
+              Text((e['modele'] ?? '').toString(),
+                  style: TextStyle(color: c.texte, fontSize: 15, height: 1.4)),
+            ]),
+          ),
+        ),
+    ]);
+  }
 
   @override
   Widget build(BuildContext context) {

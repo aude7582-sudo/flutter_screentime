@@ -1,0 +1,201 @@
+{
+ "id": "en-ci-6e-l01",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 1,
+ "theme": "At school",
+ "titre": "At school — Greetings, the classroom, school things",
+ "objectifs": [
+  "Saluer le professeur et les camarades",
+  "Nommer les objets de la classe",
+  "Compter de 1 à 20"
+ ],
+ "resume": "Good morning, teacher! — Sit down, please. — This is a pen / These are books. — Numbers: one, two, three … twenty.",
+ "devoir": "Écris 10 objets de ton cartable en anglais avec leur nombre : « two pens, one ruler… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Bienvenue en classe d'anglais ! Le matin, on salue le professeur : « Good morning, teacher! ». Le professeur répond : « Good morning, class! Sit down, please. »",
+   "en": "Good morning, teacher!",
+   "exemples": [
+    {
+     "en": "Good morning, teacher!",
+     "fr": "Bonjour, Madame / Monsieur !"
+    },
+    {
+     "en": "Stand up, please.",
+     "fr": "Levez-vous, s'il vous plaît."
+    },
+    {
+     "en": "Sit down, please.",
+     "fr": "Asseyez-vous, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a pen",
+     "fr": "un stylo",
+     "pron": "è pèn"
+    },
+    {
+     "en": "a pencil",
+     "fr": "un crayon",
+     "pron": "è pèn-sil"
+    },
+    {
+     "en": "a ruler",
+     "fr": "une règle",
+     "pron": "è rou-leur"
+    },
+    {
+     "en": "a book",
+     "fr": "un livre",
+     "pron": "è bouk"
+    },
+    {
+     "en": "a copybook",
+     "fr": "un cahier",
+     "pron": "è ko-pi-bouk"
+    },
+    {
+     "en": "a schoolbag",
+     "fr": "un cartable",
+     "pron": "è skoul-bag"
+    },
+    {
+     "en": "the blackboard",
+     "fr": "le tableau",
+     "pron": "ze blak-bord"
+    },
+    {
+     "en": "a desk",
+     "fr": "une table-banc",
+     "pron": "è dèsk"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour montrer un objet : « This is a pen » (c'est un stylo). Pour plusieurs objets : « These are pens » (ce sont des stylos). Au pluriel, on ajoute souvent -s.",
+   "en": "This is a book. These are books.",
+   "exemples": [
+    {
+     "en": "This is a ruler.",
+     "fr": "C'est une règle."
+    },
+    {
+     "en": "These are pencils.",
+     "fr": "Ce sont des crayons."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "Good morning, class!",
+     "fr": "Bonjour, la classe !"
+    },
+    {
+     "qui": "eleve",
+     "en": "Good morning, teacher!",
+     "fr": "Bonjour, Madame !"
+    },
+    {
+     "qui": "prof",
+     "en": "Awa, what is this?",
+     "fr": "Awa, qu'est-ce que c'est ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's a ruler.",
+     "fr": "C'est une règle."
+    },
+    {
+     "qui": "prof",
+     "en": "Very good! How many pens have you got?",
+     "fr": "Très bien ! Combien de stylos as-tu ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I've got three pens.",
+     "fr": "J'ai trois stylos."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Comment dit-on « Asseyez-vous » ?",
+   "choix": [
+    "Stand up",
+    "Sit down",
+    "Come in"
+   ],
+   "bonne": 1,
+   "explication": "« Sit down » = asseyez-vous. « Stand up » = levez-vous."
+  },
+  {
+   "type": "qcm",
+   "question": "« These are ___ . »",
+   "choix": [
+    "book",
+    "a book",
+    "books"
+   ],
+   "bonne": 2,
+   "explication": "Après « these are », le nom est au pluriel : books."
+  },
+  {
+   "type": "ordre",
+   "en": "This is my new schoolbag",
+   "fr": "C'est mon nouveau cartable"
+  },
+  {
+   "type": "traduire",
+   "fr": "J'ai deux crayons et une règle.",
+   "reponses": [
+    "I have two pencils and a ruler.",
+    "I've got two pencils and a ruler.",
+    "I have got two pencils and a ruler."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Open your books, please.",
+   "choix": [
+    "Ouvrez vos livres, s'il vous plaît.",
+    "Fermez la porte.",
+    "Écrivez au tableau."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Good morning, teacher! I've got a pen and a ruler.",
+   "fr": "Bonjour, Madame ! J'ai un stylo et une règle."
+  },
+  {
+   "type": "dictee",
+   "en": "This is my classroom. There are forty pupils. I have got a schoolbag, two pens and a ruler.",
+   "fr": "Voici ma salle de classe. Il y a quarante élèves. J'ai un cartable, deux stylos et une règle.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My classroom",
+   "consignes": "Écris 4 à 5 phrases pour présenter ta salle de classe : combien d'élèves, ce qu'il y a dedans, ce que tu as dans ton cartable.",
+   "mots": [
+    "There is / There are",
+    "pupils",
+    "desks",
+    "blackboard",
+    "I have got"
+   ],
+   "modele": "My classroom is big. There are fifty pupils and twenty-five desks. There is a big blackboard. I have got a schoolbag, three pens and a ruler. I like my classroom."
+  }
+ ]
+}

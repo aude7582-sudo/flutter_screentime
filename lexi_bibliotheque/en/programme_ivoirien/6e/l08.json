@@ -1,0 +1,195 @@
+{
+ "id": "en-ci-6e-l08",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 8,
+ "theme": "Sports and games",
+ "titre": "Sports and games — Sport, the CAN, traditional games",
+ "objectifs": [
+  "Parler de son sport préféré",
+  "Parler de la CAN",
+  "Expliquer un jeu traditionnel"
+ ],
+ "resume": "I can play football. My favourite sport is basketball. Côte d'Ivoire won the CAN in 2024. Awalé is a traditional game.",
+ "devoir": "Explique en 3 phrases anglaises les règles d'un jeu que tu joues dans ta cour.",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Avec « can », on dit ce qu'on sait faire : « I can swim » (je sais nager), « I can't run fast » (je ne cours pas vite). Après can, le verbe ne change jamais.",
+   "en": "I can play football.",
+   "exemples": [
+    {
+     "en": "She can run fast.",
+     "fr": "Elle court vite."
+    },
+    {
+     "en": "I can't swim.",
+     "fr": "Je ne sais pas nager."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "football",
+     "fr": "football",
+     "pron": "fout-bol"
+    },
+    {
+     "en": "basketball",
+     "fr": "basket",
+     "pron": "bas-kèt-bol"
+    },
+    {
+     "en": "a team",
+     "fr": "une équipe",
+     "pron": "è tim"
+    },
+    {
+     "en": "a match",
+     "fr": "un match",
+     "pron": "è match"
+    },
+    {
+     "en": "to win",
+     "fr": "gagner",
+     "pron": "tou ouin"
+    },
+    {
+     "en": "to lose",
+     "fr": "perdre",
+     "pron": "tou louz"
+    },
+    {
+     "en": "a player",
+     "fr": "un joueur",
+     "pron": "è pléï-eur"
+    },
+    {
+     "en": "a cup",
+     "fr": "une coupe",
+     "pron": "è kap"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour parler d'un grand événement passé : « Côte d'Ivoire won the CAN in 2024 » (la Côte d'Ivoire a gagné la CAN en 2024). « won » est le passé de « win ».",
+   "en": "Côte d'Ivoire won the CAN.",
+   "exemples": [
+    {
+     "en": "The Elephants won the cup.",
+     "fr": "Les Éléphants ont gagné la coupe."
+    },
+    {
+     "en": "Everybody was happy.",
+     "fr": "Tout le monde était content."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What is your favourite sport?",
+     "fr": "Quel est ton sport préféré ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Football! I play every Saturday.",
+     "fr": "Le foot ! Je joue tous les samedis."
+    },
+    {
+     "qui": "prof",
+     "en": "Did you watch the CAN in 2024?",
+     "fr": "Tu as regardé la CAN en 2024 ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes! Côte d'Ivoire won the cup!",
+     "fr": "Oui ! La Côte d'Ivoire a gagné la coupe !"
+    },
+    {
+     "qui": "prof",
+     "en": "Do you know any traditional games?",
+     "fr": "Tu connais des jeux traditionnels ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes, I can play awalé with my grandfather.",
+     "fr": "Oui, je sais jouer à l'awalé avec mon grand-père."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« She can ___ very fast. »",
+   "choix": [
+    "runs",
+    "run",
+    "running"
+   ],
+   "bonne": 1,
+   "explication": "Après can : verbe simple, sans -s."
+  },
+  {
+   "type": "qcm",
+   "question": "Le passé de « win » est…",
+   "choix": [
+    "winned",
+    "won",
+    "wan"
+   ],
+   "bonne": 1,
+   "explication": "win → won (verbe irrégulier)."
+  },
+  {
+   "type": "ordre",
+   "en": "My favourite sport is basketball",
+   "fr": "Mon sport préféré est le basket"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je sais jouer au football.",
+   "reponses": [
+    "I can play football."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "Our team won the match.",
+   "choix": [
+    "Notre équipe a gagné le match.",
+    "Notre équipe a perdu.",
+    "Le match est demain."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "Sport is good for our health.",
+   "fr": "Le sport est bon pour notre santé."
+  },
+  {
+   "type": "dictee",
+   "en": "Sport is good for our health. I play football with my friends every Saturday. We love the Elephants.",
+   "fr": "Le sport est bon pour notre santé. Je joue au foot avec mes amis tous les samedis. Nous aimons les Éléphants.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My favourite sport",
+   "consignes": "Écris 5 phrases sur ton sport ou ton jeu préféré : ce que c'est, avec qui tu joues, quand, et pourquoi tu l'aimes.",
+   "mots": [
+    "My favourite sport is",
+    "I play with",
+    "every",
+    "I can",
+    "because"
+   ],
+   "modele": "My favourite sport is football. I play with my friends every Saturday afternoon. I can run fast and I can score goals. I like football because it is fun. My favourite player is from Côte d'Ivoire."
+  }
+ ]
+}

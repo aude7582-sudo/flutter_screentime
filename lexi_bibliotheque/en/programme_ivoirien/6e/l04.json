@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-6e-l04",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 4,
+ "theme": "Jobs and occupations",
+ "titre": "Jobs — Jobs and occupations, tools, workplaces",
+ "objectifs": [
+  "Nommer les métiers",
+  "Dire où travaille quelqu'un",
+  "Dire avec quel outil"
+ ],
+ "resume": "He is a doctor. He works in a hospital. A farmer works in a field with a machete.",
+ "devoir": "Interroge 3 personnes de ta famille sur leur métier et écris : « My uncle is a … He works in a … ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "Pour un métier, on met toujours « a » ou « an » : « She is a nurse » (elle est infirmière), « He is an engineer ».",
+   "en": "She is a teacher.",
+   "exemples": [
+    {
+     "en": "He is a farmer.",
+     "fr": "Il est cultivateur."
+    },
+    {
+     "en": "She is a nurse.",
+     "fr": "Elle est infirmière."
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a doctor",
+     "fr": "un médecin",
+     "pron": "è dok-teur"
+    },
+    {
+     "en": "a nurse",
+     "fr": "un(e) infirmier(e)",
+     "pron": "è neurss"
+    },
+    {
+     "en": "a farmer",
+     "fr": "un cultivateur",
+     "pron": "è far-meur"
+    },
+    {
+     "en": "a trader",
+     "fr": "un(e) commerçant(e)",
+     "pron": "è tréï-deur"
+    },
+    {
+     "en": "a tailor",
+     "fr": "un couturier",
+     "pron": "è téï-leur"
+    },
+    {
+     "en": "a driver",
+     "fr": "un chauffeur",
+     "pron": "è draï-veur"
+    },
+    {
+     "en": "a hospital",
+     "fr": "un hôpital",
+     "pron": "è hos-pi-tal"
+    },
+    {
+     "en": "a field",
+     "fr": "un champ",
+     "pron": "è fild"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour dire où quelqu'un travaille : « He works in a hospital ». Attention au -s : he works, she works.",
+   "en": "She works at the market.",
+   "exemples": [
+    {
+     "en": "A teacher works in a school.",
+     "fr": "Un enseignant travaille dans une école."
+    },
+    {
+     "en": "A farmer works in a field.",
+     "fr": "Un cultivateur travaille dans un champ."
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "prof",
+     "en": "What does your mother do?",
+     "fr": "Que fait ta mère ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "She is a trader.",
+     "fr": "Elle est commerçante."
+    },
+    {
+     "qui": "prof",
+     "en": "Where does she work?",
+     "fr": "Où travaille-t-elle ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "She works at Adjamé market.",
+     "fr": "Elle travaille au marché d'Adjamé."
+    },
+    {
+     "qui": "prof",
+     "en": "And what do you want to be?",
+     "fr": "Et toi, que veux-tu devenir ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "I want to be a doctor.",
+     "fr": "Je veux devenir médecin."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "« She ___ in a hospital. »",
+   "choix": [
+    "work",
+    "works",
+    "working"
+   ],
+   "bonne": 1,
+   "explication": "she → works (avec -s)."
+  },
+  {
+   "type": "qcm",
+   "question": "Un « tailor » utilise…",
+   "choix": [
+    "a sewing machine",
+    "a machete",
+    "a car"
+   ],
+   "bonne": 0,
+   "explication": "Le couturier utilise une machine à coudre."
+  },
+  {
+   "type": "ordre",
+   "en": "My father is a farmer",
+   "fr": "Mon père est cultivateur"
+  },
+  {
+   "type": "traduire",
+   "fr": "Elle est infirmière.",
+   "reponses": [
+    "She is a nurse.",
+    "She's a nurse."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "He works in a garage.",
+   "choix": [
+    "Il travaille dans un garage.",
+    "Il travaille dans un champ.",
+    "Il est au marché."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "I want to be a teacher.",
+   "fr": "Je veux devenir enseignant."
+  },
+  {
+   "type": "dictee",
+   "en": "My uncle is a farmer. He works in a field. He grows cocoa and coffee.",
+   "fr": "Mon oncle est cultivateur. Il travaille dans un champ. Il cultive le cacao et le café.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "My dream job",
+   "consignes": "Écris 5 phrases sur le métier que tu veux faire plus tard : le métier, où on travaille, ce qu'on fait, pourquoi tu l'aimes.",
+   "mots": [
+    "I want to be",
+    "works in",
+    "helps",
+    "because",
+    "I like"
+   ],
+   "modele": "I want to be a doctor. A doctor works in a hospital. He helps sick people. I like this job because I want to help my country. I must work hard at school."
+  }
+ ]
+}

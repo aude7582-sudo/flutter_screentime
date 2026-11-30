@@ -1,0 +1,196 @@
+{
+ "id": "en-ci-6e-l05",
+ "langue": "en",
+ "classe": "6e",
+ "lecon": 5,
+ "theme": "Clothes and colours",
+ "titre": "Clothes and colours — Clothes, colours, buying clothes",
+ "objectifs": [
+  "Nommer les vêtements",
+  "Dire les couleurs",
+  "Acheter un vêtement"
+ ],
+ "resume": "I am wearing a blue shirt. How much is this dress? — It's five thousand francs.",
+ "devoir": "Décris en anglais ce que tu portes aujourd'hui : « I am wearing… ».",
+ "etapes": [
+  {
+   "type": "explication",
+   "fr": "En anglais, la couleur se place AVANT le vêtement : « a red dress » (une robe rouge), « blue trousers » (un pantalon bleu).",
+   "en": "a red dress",
+   "exemples": [
+    {
+     "en": "a white shirt",
+     "fr": "une chemise blanche"
+    },
+    {
+     "en": "black shoes",
+     "fr": "des chaussures noires"
+    }
+   ]
+  },
+  {
+   "type": "vocabulaire",
+   "mots": [
+    {
+     "en": "a shirt",
+     "fr": "une chemise",
+     "pron": "è cheurt"
+    },
+    {
+     "en": "a dress",
+     "fr": "une robe",
+     "pron": "è drèss"
+    },
+    {
+     "en": "trousers",
+     "fr": "un pantalon",
+     "pron": "traou-zeurz"
+    },
+    {
+     "en": "shoes",
+     "fr": "des chaussures",
+     "pron": "chouz"
+    },
+    {
+     "en": "a uniform",
+     "fr": "un uniforme",
+     "pron": "è you-ni-form"
+    },
+    {
+     "en": "red",
+     "fr": "rouge",
+     "pron": "rèd"
+    },
+    {
+     "en": "blue",
+     "fr": "bleu",
+     "pron": "blou"
+    },
+    {
+     "en": "green",
+     "fr": "vert",
+     "pron": "grin"
+    }
+   ]
+  },
+  {
+   "type": "explication",
+   "fr": "Pour acheter : « How much is this shirt? » (combien coûte cette chemise ?). « Can I try it on? » (je peux l'essayer ?).",
+   "en": "How much is it?",
+   "exemples": [
+    {
+     "en": "How much is this dress?",
+     "fr": "Combien coûte cette robe ?"
+    },
+    {
+     "en": "It's too expensive!",
+     "fr": "C'est trop cher !"
+    }
+   ]
+  },
+  {
+   "type": "dialogue",
+   "lignes": [
+    {
+     "qui": "autre",
+     "en": "Good morning! Can I help you?",
+     "fr": "Bonjour ! Je peux vous aider ?"
+    },
+    {
+     "qui": "eleve",
+     "en": "Yes, please. I want a white shirt for school.",
+     "fr": "Oui, s'il vous plaît. Je veux une chemise blanche pour l'école."
+    },
+    {
+     "qui": "autre",
+     "en": "Here it is. It's four thousand francs.",
+     "fr": "La voici. C'est quatre mille francs."
+    },
+    {
+     "qui": "eleve",
+     "en": "Can I try it on?",
+     "fr": "Je peux l'essayer ?"
+    },
+    {
+     "qui": "autre",
+     "en": "Of course!",
+     "fr": "Bien sûr !"
+    },
+    {
+     "qui": "eleve",
+     "en": "It's perfect. I'll take it.",
+     "fr": "Elle est parfaite. Je la prends."
+    }
+   ]
+  },
+  {
+   "type": "qcm",
+   "question": "Comment dit-on « une robe verte » ?",
+   "choix": [
+    "a dress green",
+    "a green dress",
+    "a greens dress"
+   ],
+   "bonne": 1,
+   "explication": "La couleur avant le nom, et jamais de -s."
+  },
+  {
+   "type": "qcm",
+   "question": "« How much is it? » veut dire…",
+   "choix": [
+    "Combien ça coûte ?",
+    "Quelle taille ?",
+    "C'est à qui ?"
+   ],
+   "bonne": 0,
+   "explication": "How much = combien (prix)."
+  },
+  {
+   "type": "ordre",
+   "en": "I am wearing a blue uniform",
+   "fr": "Je porte un uniforme bleu"
+  },
+  {
+   "type": "traduire",
+   "fr": "Je veux des chaussures noires.",
+   "reponses": [
+    "I want black shoes.",
+    "I want some black shoes."
+   ]
+  },
+  {
+   "type": "ecoute",
+   "en": "This dress is too expensive.",
+   "choix": [
+    "Cette robe est trop chère.",
+    "Cette robe est trop grande.",
+    "Cette robe est jolie."
+   ],
+   "bonne": 0
+  },
+  {
+   "type": "repeter",
+   "en": "How much is this shirt, please?",
+   "fr": "Combien coûte cette chemise, s'il vous plaît ?"
+  },
+  {
+   "type": "dictee",
+   "en": "At school, we wear a uniform. The boys wear a blue shirt and the girls wear a blue dress.",
+   "fr": "À l'école, nous portons un uniforme. Les garçons portent une chemise bleue et les filles une robe bleue.",
+   "bareme": 20
+  },
+  {
+   "type": "redaction",
+   "sujet": "Going to the market",
+   "consignes": "Écris un petit dialogue (6 répliques) entre toi et un vendeur de vêtements au marché.",
+   "mots": [
+    "Can I help you?",
+    "I want",
+    "How much is",
+    "francs",
+    "Can I try it on?"
+   ],
+   "modele": "Seller: Good morning! Can I help you? — Me: Yes, I want a red dress. — Seller: Here it is. — Me: How much is it? — Seller: It's six thousand francs. — Me: OK, I'll take it. Thank you!"
+  }
+ ]
+}
