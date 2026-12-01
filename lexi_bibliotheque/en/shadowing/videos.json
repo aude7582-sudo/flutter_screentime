@@ -7,68 +7,6 @@
    "court": "Niveau 1",
    "lecons": [
     {
-     "n": 1,
-     "titre": "Lesson 1: Welcome!",
-     "video": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/5/5f/5f00c78a-0f84-41e6-949d-bd808bcadf50_480p.mp4",
-     "page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-one/3111026.html",
-     "lignes": [
-      {
-       "qui": "Pete",
-       "en": "Hi! Are you Anna?",
-       "debut": 35.99,
-       "fin": 37.18
-      },
-      {
-       "qui": "Anna",
-       "en": "Yes! Hi there! Are you Pete?",
-       "debut": 37.38,
-       "fin": 39.94
-      },
-      {
-       "qui": "Pete",
-       "en": "I am Pete.",
-       "debut": 56.14,
-       "fin": 58.56
-      },
-      {
-       "qui": "Anna",
-       "en": "Nice to meet you.",
-       "debut": 84.84,
-       "fin": 88.5
-      },
-      {
-       "qui": "Anna",
-       "en": "Let's try that again. I'm Anna. Nice to meet you.",
-       "debut": 88.7,
-       "fin": 93.62
-      },
-      {
-       "qui": "Pete",
-       "en": "I'm Pete. \"Anna\" Is that A-N-A?",
-       "debut": 111.36,
-       "fin": 113.82
-      },
-      {
-       "qui": "Anna",
-       "en": "No. A-N-N-A",
-       "debut": 114.02,
-       "fin": 115.9
-      },
-      {
-       "qui": "Pete",
-       "en": "Well, Anna with two \"n's\" ... Welcome to ... 1400 Irving Street!",
-       "debut": 219.82,
-       "fin": 226.3
-      },
-      {
-       "qui": "Anna",
-       "en": "My new apartment! Yes!",
-       "debut": 226.5,
-       "fin": 228.04
-      }
-     ]
-    },
-    {
      "n": 2,
      "titre": "Lesson 2: Hello, I'm Anna!",
      "video": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/4/42/4298a2ba-d665-4b1c-aaa1-502bbcb9b88d_480p.mp4",
@@ -111,12 +49,6 @@
        "fin": 181.94
       },
       {
-       "qui": "Jonathan",
-       "en": "I am Jonathan. I am in apartment B4.",
-       "debut": 182.14,
-       "fin": 185.76
-      },
-      {
        "qui": "Anna",
        "en": "I am in apartment C2. Marsha is my roommate.",
        "debut": 185.96,
@@ -145,24 +77,6 @@
        "en": "Remember to call Marsha at work. Tell her you’re here.",
        "debut": 200.86,
        "fin": 203.92
-      },
-      {
-       "qui": "Anna",
-       "en": "Right, thanks, Pete. Nice to meet you!",
-       "debut": 204.12,
-       "fin": 206.98
-      },
-      {
-       "qui": "Jonathan",
-       "en": "You too, Bye.",
-       "debut": 207.18,
-       "fin": 208.15
-      },
-      {
-       "qui": "Anna",
-       "en": "Apartment C2, here I come!",
-       "debut": 208.35,
-       "fin": 210.31
       }
      ]
     },
@@ -177,24 +91,6 @@
        "en": "I am in my new apartment! Great!",
        "debut": 23.48,
        "fin": 28.84
-      },
-      {
-       "qui": "Man",
-       "en": "Hello.",
-       "debut": 29.04,
-       "fin": 30.52
-      },
-      {
-       "qui": "Anna",
-       "en": "Hello. Is this Marsha? It is Anna.",
-       "debut": 30.72,
-       "fin": 34.44
-      },
-      {
-       "qui": "Man",
-       "en": "I am sorry. You have the wrong number.",
-       "debut": 34.64,
-       "fin": 38.68
       },
       {
        "qui": "Anna",
@@ -213,18 +109,6 @@
        "en": "Oh. Excuse me!",
        "debut": 238.74,
        "fin": 241.44
-      },
-      {
-       "qui": "Man",
-       "en": "Okay. 'Bye.",
-       "debut": 241.64,
-       "fin": 243.52
-      },
-      {
-       "qui": "Anna",
-       "en": "One more time. 555-8986. Please be Marsha.",
-       "debut": 243.72,
-       "fin": 248.08
       },
       {
        "qui": "Marsha",
@@ -295,12 +179,6 @@
      "page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-4/3168920.html",
      "lignes": [
       {
-       "qui": "Anna",
-       "en": "Pete, hi! Hi, we are here!",
-       "debut": 183.9,
-       "fin": 185.72
-      },
-      {
        "qui": "Pete",
        "en": "Hi, Anna! Hi, Marsha!",
        "debut": 185.92,
@@ -311,12 +189,6 @@
        "en": "Hi!",
        "debut": 187.48,
        "fin": 187.72
-      },
-      {
-       "qui": "Pete",
-       "en": "How are you two?",
-       "debut": 187.92,
-       "fin": 189.84
       },
       {
        "qui": "Marsha",
@@ -427,12 +299,6 @@
        "fin": 289.22
       },
       {
-       "qui": "Marsha",
-       "en": "Anna.",
-       "debut": 289.42,
-       "fin": 289.92
-      },
-      {
        "qui": "Anna",
        "en": "I have a pen! Let’s get coffee!",
        "debut": 289.34,
@@ -493,18 +359,6 @@
        "en": "Marsha, I am in the bathroom! I wash in the bathroom.",
        "debut": 104.94,
        "fin": 111
-      },
-      {
-       "qui": "Marsha",
-       "en": "I am in the bedroom. We sleep in the bedroom.",
-       "debut": 111.2,
-       "fin": 114.48
-      },
-      {
-       "qui": "Anna",
-       "en": "I sleep in the bedroom!",
-       "debut": 114.68,
-       "fin": 116.36
       }
      ]
     },
@@ -587,18 +441,6 @@
        "fin": 102.7
       },
       {
-       "qui": "Jonathan",
-       "en": "‘Bye.",
-       "debut": 102.9,
-       "fin": 104.3
-      },
-      {
-       "qui": "Anna",
-       "en": "Hi, Amelia! Are you busy?",
-       "debut": 104.5,
-       "fin": 107.5
-      },
-      {
        "qui": "Amelia",
        "en": "I’m a little busy.",
        "debut": 140,
@@ -611,28 +453,10 @@
        "fin": 149.94
       },
       {
-       "qui": "Amelia",
-       "en": "It’s okay, Anna.",
-       "debut": 150.14,
-       "fin": 152.42
-      },
-      {
        "qui": "Anna",
        "en": "Well, I am sorry.",
        "debut": 155.1,
        "fin": 160.98
-      },
-      {
-       "qui": "Amelia",
-       "en": "It’s okay, Anna. Come by this afternoon.",
-       "debut": 161.18,
-       "fin": 165.38
-      },
-      {
-       "qui": "Anna",
-       "en": "Okay.",
-       "debut": 165.58,
-       "fin": 166.98
       },
       {
        "qui": "Caty",
@@ -663,24 +487,6 @@
        "en": "My office. 5:00 p.m.",
        "debut": 188.3,
        "fin": 189.02
-      },
-      {
-       "qui": "Anna",
-       "en": "5:00 p.m.",
-       "debut": 189.22,
-       "fin": 189.89
-      },
-      {
-       "qui": "Caty",
-       "en": "Come in.",
-       "debut": 190.09,
-       "fin": 190.69
-      },
-      {
-       "qui": "Anna",
-       "en": "A party! Awesome! And I still have my job! Phew!* Until next time!",
-       "debut": 190.89,
-       "fin": 195.83
       }
      ]
     },
@@ -703,12 +509,6 @@
        "fin": 32.72
       },
       {
-       "qui": "Ashley",
-       "en": "Hi Anna! I’m coming to your apartment. Where is your apartment?",
-       "debut": 32.92,
-       "fin": 38.96
-      },
-      {
        "qui": "Anna",
        "en": "My apartment is near the Columbia Heights Metro.",
        "debut": 63.72,
@@ -719,18 +519,6 @@
        "en": "It is near the Columbia Heights Metro?",
        "debut": 75.44,
        "fin": 83.6
-      },
-      {
-       "qui": "Anna",
-       "en": "Yes. Exit the Metro and turn right. Then at the bus station turn left. Then walk straight ahead.",
-       "debut": 83.8,
-       "fin": 92.48
-      },
-      {
-       "qui": "Ashley",
-       "en": "Okay. Exit Metro, turn right, turn left, then go straight ahead?",
-       "debut": 92.68,
-       "fin": 98.8
       },
       {
        "qui": "Anna",
@@ -757,12 +545,6 @@
        "fin": 161.38
       },
       {
-       "qui": "Anna",
-       "en": "Okay, my apartment is across from a big department store.",
-       "debut": 161.58,
-       "fin": 167.14
-      },
-      {
        "qui": "Ashley",
        "en": "A big department store? Ah, I see it!",
        "debut": 265.2,
@@ -782,21 +564,9 @@
       },
       {
        "qui": "Anna",
-       "en": "Ashley! Ashley! Ashley! Over here! It’s Anna! It’s Anna! Hi!",
-       "debut": 275.34,
-       "fin": 281.14
-      },
-      {
-       "qui": "Anna",
        "en": "I love having my friends over. Come on!",
        "debut": 289.14,
        "fin": 293.86
-      },
-      {
-       "qui": "Ashley",
-       "en": "Great!",
-       "debut": 294.06,
-       "fin": 294.56
       }
      ]
     },
@@ -806,12 +576,6 @@
      "video": "https://voa-video-ns.akamaized.net/pangeavideo/2016/05/9/93/932ae001-a462-4158-8e25-399289a46ec9.mp4",
      "page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-11-this-is-my-neighborhood/3293986.html",
      "lignes": [
-      {
-       "qui": "Anna",
-       "en": "Hello! DC is a city for walking. In our neighborhood, I can do all my errands. Marsha, before we get ice cream, I need to return three books to the library. Where is the library?",
-       "debut": 178.7,
-       "fin": 191.16
-      },
       {
        "qui": "Marsha",
        "en": "It is on this street on the corner.",
@@ -939,12 +703,6 @@
        "fin": 282.72
       },
       {
-       "qui": "Marsh and Anna",
-       "en": "Ice cream!!",
-       "debut": 282.92,
-       "fin": 284.8
-      },
-      {
        "qui": "Anna",
        "en": "I love my new neighborhood! Everything is near our apartment! Even hair salons*, and ice cream!",
        "debut": 286.56,
@@ -964,30 +722,6 @@
      "video": "https://voa-video-ns.akamaized.net/pangeavideo/2016/05/6/67/671fbaf2-668e-49a3-9828-a0639d1ce3d5.mp4",
      "page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-12-meet-my-family/3301733.html",
      "lignes": [
-      {
-       "qui": "Anna",
-       "en": "Hello! Washington, D.C. has many beautiful parks. In fact, this park reminds me of my home very far away.",
-       "debut": 27.54,
-       "fin": 35.29
-      },
-      {
-       "qui": "Marsha",
-       "en": "Anna, here's your coffee.",
-       "debut": 35.49,
-       "fin": 37.33
-      },
-      {
-       "qui": "Anna",
-       "en": "Thanks, Marsha.",
-       "debut": 37.53,
-       "fin": 38.64
-      },
-      {
-       "qui": "Marsha",
-       "en": "What's wrong?",
-       "debut": 38.84,
-       "fin": 39.8
-      },
       {
        "qui": "Anna",
        "en": "I'm thinking about my family. I'm feeling homesick.",
@@ -1023,18 +757,6 @@
        "en": "This is my mother and this is my father. They are rodeo clowns.",
        "debut": 63.94,
        "fin": 66.14
-      },
-      {
-       "qui": "Marsha",
-       "en": "What do rodeo clowns do?",
-       "debut": 66.34,
-       "fin": 69.26
-      },
-      {
-       "qui": "Anna",
-       "en": "They make jokes at a rodeo. They make people laugh.",
-       "debut": 69.46,
-       "fin": 74.54
       },
       {
        "qui": "Marsha",
@@ -1103,22 +825,10 @@
        "fin": 155.81
       },
       {
-       "qui": "Marsha",
-       "en": "What do they do?",
-       "debut": 156.01,
-       "fin": 157.56
-      },
-      {
        "qui": "Anna",
        "en": "They raise sheep and make sweaters.",
        "debut": 157.76,
        "fin": 160.56
-      },
-      {
-       "qui": "Marsha",
-       "en": "Yeah, that's not a surprise.",
-       "debut": 160.76,
-       "fin": 164.0
       },
       {
        "qui": "Marsha",
@@ -1143,92 +853,6 @@
        "en": "Washington, DC is my new home. But I like remembering my old home, too.",
        "debut": 217.92,
        "fin": 223.36
-      }
-     ]
-    },
-    {
-     "n": 13,
-     "titre": "Lesson 13: Happy Birthday, William Shakespeare!",
-     "video": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/7/73/73103ed5-8133-4a1a-9219-cfef86973f25_480p.mp4",
-     "page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-13-happy-birthday-william-shakespeare/3312239.html",
-     "lignes": [
-      {
-       "qui": "Anna",
-       "en": "Hello! In Washington D.C. there are many things to do on a Sunday afternoon. I like to exercise. I like to shop. I like to garden. But today I feel bored. When I feel bored I always look for something unusual to do! I hear music. Let’s go see! What is going on here?",
-       "debut": 60.96,
-       "fin": 79.58
-      },
-      {
-       "qui": "Rebecca",
-       "en": "It’s a big birthday party for the writer William Shakespeare.",
-       "debut": 79.78,
-       "fin": 82.59
-      },
-      {
-       "qui": "Anna",
-       "en": "This is a party for William Shakespeare?",
-       "debut": 83.12,
-       "fin": 85.52
-      },
-      {
-       "qui": "Rebecca",
-       "en": "Yes!",
-       "debut": 85.72,
-       "fin": 86.97
-      },
-      {
-       "qui": "Anna",
-       "en": "Awesome!",
-       "debut": 87.17,
-       "fin": 88.81
-      },
-      {
-       "qui": "Rebecca",
-       "en": "Awesome!",
-       "debut": 89.01,
-       "fin": 90.65
-      },
-      {
-       "qui": "Anna",
-       "en": "This is a drum band. I never listen to a drum band. But today I am listening to a drum band because it’s Shakespeare’s birthday!",
-       "debut": 90.85,
-       "fin": 102.09
-      },
-      {
-       "qui": "Anna",
-       "en": "This is a puppet show. I never watch puppet shows. But today I am watching a puppet show because it’s Shakespeare’s birthday!",
-       "debut": 102.29,
-       "fin": 113.29
-      },
-      {
-       "qui": "Anna",
-       "en": "My clothes are usual. His clothes are unusual.",
-       "debut": 113.49,
-       "fin": 118.17
-      },
-      {
-       "qui": "Anna",
-       "en": "In Washington, D.C. seeing a politician or even the President is usual. Seeing the Queen of England is very unusual! Your majesty!",
-       "debut": 118.37,
-       "fin": 129.77
-      },
-      {
-       "qui": "Anna",
-       "en": "This is sword fighting. I never sword fight. But today I am sword fighting because it’s Shakespeare’s birthday!",
-       "debut": 129.97,
-       "fin": 139.85
-      },
-      {
-       "qui": "Anna",
-       "en": "There are many things to do in Washington, D.C. -- some usual, some unusual.",
-       "debut": 140.05,
-       "fin": 147.13
-      },
-      {
-       "qui": "Anna",
-       "en": "Today, I am not bored because … it is William Shakespeare’s birthday!",
-       "debut": 285.6,
-       "fin": 291.8
       }
      ]
     },
@@ -1282,12 +906,6 @@
       },
       {
        "qui": "Anna",
-       "en": "Sure!",
-       "debut": 71.69,
-       "fin": 73.09
-      },
-      {
-       "qui": "Anna",
        "en": "Wow! Genie, this dress is beautiful. But it’s not the right size. It’s too small.",
        "debut": 73.76,
        "fin": 84.54
@@ -1311,12 +929,6 @@
        "fin": 100.26
       },
       {
-       "qui": "Anna",
-       "en": "Oh, Genie! This green shirt is too large and this orange skirt is too orange.",
-       "debut": 100.46,
-       "fin": 107.62
-      },
-      {
        "qui": "Genie",
        "en": "Yes, the right size for you is medium. Let’s try again.",
        "debut": 143.76,
@@ -1333,12 +945,6 @@
        "en": "No. That does not match.",
        "debut": 158.86,
        "fin": 161.63
-      },
-      {
-       "qui": "Anna",
-       "en": "Nothing.",
-       "debut": 161.83,
-       "fin": 163.47
       },
       {
        "qui": "Anna",
@@ -1437,12 +1043,6 @@
        "fin": 279.38
       },
       {
-       "qui": "Genie",
-       "en": "Goodbye!",
-       "debut": 279.58,
-       "fin": 281.22
-      },
-      {
        "qui": "Anna",
        "en": "There are many places in DC to go for a great evening out! And it’s nice to have a friend to help me look my best. Until next time! Bye!",
        "debut": 283.64,
@@ -1456,12 +1056,6 @@
      "video": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/b/b0/b07eac5a-cc3a-4f3e-821c-ecae337b5415_480p.mp4",
      "page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-15-i-love-people-watching/3343720.html",
      "lignes": [
-      {
-       "qui": "Anna",
-       "en": "Hello! People from all over the world come to Washington, D.C. When I’m at work, I love eating lunch outside. I like to watch people walking by. They all look very different. Today, my friend Ashley is eating lunch with me.",
-       "debut": 27.61,
-       "fin": 43.22
-      },
       {
        "qui": "Anna",
        "en": "Ashley, today the weather is beautiful, isn’t it?",
@@ -1479,12 +1073,6 @@
        "en": "No, we have time! Let’s people-watch a little more.",
        "debut": 54.62,
        "fin": 58.16
-      },
-      {
-       "qui": "Ashley",
-       "en": "Okay.",
-       "debut": 58.36,
-       "fin": 59.76
       },
       {
        "qui": "Anna",
@@ -1613,24 +1201,6 @@
        "fin": 194.58
       },
       {
-       "qui": "Anna",
-       "en": "How do you know that?",
-       "debut": 194.78,
-       "fin": 197.46
-      },
-      {
-       "qui": "Ashley",
-       "en": "She’s coming this way.",
-       "debut": 197.66,
-       "fin": 200.42
-      },
-      {
-       "qui": "Anna",
-       "en": "Oh no! Hide me!",
-       "debut": 200.62,
-       "fin": 202.82
-      },
-      {
        "qui": "Ashley",
        "en": "Um, bye, Anna. Call me later.",
        "debut": 244.16,
@@ -1735,12 +1305,6 @@
        "fin": 47.2
       },
       {
-       "qui": "Sabrina",
-       "en": "My name is Sabrina.",
-       "debut": 47.4,
-       "fin": 49.92
-      },
-      {
        "qui": "Anna",
        "en": "What country are you from?",
        "debut": 50.26,
@@ -1811,12 +1375,6 @@
        "en": "You’re welcome.",
        "debut": 107.96,
        "fin": 108.88
-      },
-      {
-       "qui": "Anna",
-       "en": "Let’s find another tourist.",
-       "debut": 109.08,
-       "fin": 112.24
       },
       {
        "qui": "Anna",
@@ -1901,36 +1459,6 @@
        "en": "You’re very welcome. Bye!",
        "debut": 176.6,
        "fin": 178.02
-      },
-      {
-       "qui": "Anna",
-       "en": "Now, let’s find another tourist!",
-       "debut": 178.22,
-       "fin": 181.78
-      },
-      {
-       "qui": "Anna",
-       "en": "Hello! I am Anna Matteo from The News. Do you have time to answer a couple of questions?",
-       "debut": 181.98,
-       "fin": 190.02
-      },
-      {
-       "qui": "Mehrnoush",
-       "en": "Sure!",
-       "debut": 190.22,
-       "fin": 191.25
-      },
-      {
-       "qui": "Anna",
-       "en": "What is your name and where’re you from?",
-       "debut": 191.45,
-       "fin": 195.65
-      },
-      {
-       "qui": "Mehrnoush",
-       "en": "My name is Mehrnoush. I am from Iran. I’m Iranian.",
-       "debut": 195.85,
-       "fin": 200.85
       },
       {
        "qui": "Anna",
@@ -2074,18 +1602,6 @@
       },
       {
        "qui": "Marsha",
-       "en": "Yes. Friday nights are when I visit my parents.",
-       "debut": 89.85,
-       "fin": 94.61
-      },
-      {
-       "qui": "Anna",
-       "en": "What do you and your family do together?",
-       "debut": 94.81,
-       "fin": 99.01
-      },
-      {
-       "qui": "Marsha",
        "en": "We always eat dinner together and sometimes we play board games.",
        "debut": 144.54,
        "fin": 146.36
@@ -2095,18 +1611,6 @@
        "en": "Playing board games is fun, too! The word game Scrabble is my favorite.",
        "debut": 146.46,
        "fin": 150.72
-      },
-      {
-       "qui": "Marsha",
-       "en": "I like Connect Four!",
-       "debut": 150.92,
-       "fin": 153.52
-      },
-      {
-       "qui": "Anna",
-       "en": "I’m not busy Monday night. Are you?",
-       "debut": 153.72,
-       "fin": 157.52
       },
       {
        "qui": "Marsha",
@@ -2125,18 +1629,6 @@
        "en": "I always feel great after I jog.",
        "debut": 189.54,
        "fin": 197.44
-      },
-      {
-       "qui": "Marsha",
-       "en": "How about on Wednesday night?",
-       "debut": 197.64,
-       "fin": 200.96
-      },
-      {
-       "qui": "Anna",
-       "en": "Wednesday night I am not busy. Oh, no, wait. This Wednesday night I will be busy.",
-       "debut": 201.16,
-       "fin": 208.64
       },
       {
        "qui": "Marsha",
@@ -2187,18 +1679,6 @@
        "fin": 278.07
       },
       {
-       "qui": "Marsha",
-       "en": "I’ll do my errands on Sunday. Let’s go!",
-       "debut": 278.27,
-       "fin": 282.0
-      },
-      {
-       "qui": "Anna",
-       "en": "Most days of the week, people are really busy. But it’s important to find time to be with your friends!",
-       "debut": 282.2,
-       "fin": 291.44
-      },
-      {
        "qui": "Anna",
        "en": "Until next time!",
        "debut": 292.24,
@@ -2212,12 +1692,6 @@
      "video": "https://voa-video-ns.akamaized.net/pangeavideo/2021/02/8/87/87817c7f-1ceb-47ae-9e56-c90081179223_480p.mp4",
      "page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-19-when-do-you-start/3357760.html",
      "lignes": [
-      {
-       "qui": "Anna",
-       "en": "Hi there! Summer in Washington, D.C. is hot and sunny. I always ride the Metro to work. Riding the Metro is cool and fast. But today it’s closed. So, I am walking to work.",
-       "debut": 40.55,
-       "fin": 52.52
-      },
       {
        "qui": "Caty",
        "en": "That’s too bad. It’s really hot today.",
@@ -2331,30 +1805,6 @@
        "en": "I have tons of ideas! I can show children what it’s like in outer space ...",
        "debut": 287.34,
        "fin": 294.84
-      },
-      {
-       "qui": "Caty",
-       "en": "Great …",
-       "debut": 295.04,
-       "fin": 295.54
-      },
-      {
-       "qui": "Anna",
-       "en": "… or in the deep, dark ocean …",
-       "debut": 295.74,
-       "fin": 297.91
-      },
-      {
-       "qui": "Caty",
-       "en": "Those are great ideas, Anna. Please go think of more … at your desk.",
-       "debut": 298.11,
-       "fin": 303.01
-      },
-      {
-       "qui": "Anna",
-       "en": "Yes. What other things can I show them? Mt. Everest! Everyone has different skills. You have skills. I have skills. The important thing is to know what you are good at. Until next time!",
-       "debut": 303.21,
-       "fin": 316.54
       }
      ]
     },
@@ -2369,12 +1819,6 @@
        "en": "Hi, there! Washington, D.C. is a great place to work. Many people here work in government and politics. But there are many other jobs. You can work at a hospital; a university. You can work in a coffee shop. Wait a minute, I think I see a friend of mine. Pete? Is that you?",
        "debut": 20,
        "fin": 48.5
-      },
-      {
-       "qui": "Pete",
-       "en": "Hi, Anna.",
-       "debut": 48.7,
-       "fin": 49.54
       },
       {
        "qui": "Anna",
@@ -2405,48 +1849,6 @@
        "en": "Sorry, I can’t hear you.",
        "debut": 70.42,
        "fin": 71.36
-      },
-      {
-       "qui": "Pete",
-       "en": "I do not have a job!",
-       "debut": 71.56,
-       "fin": 73.96
-      },
-      {
-       "qui": "Anna",
-       "en": "Oh. I’m sorry to hear that, Pete.",
-       "debut": 74.16,
-       "fin": 77.8
-      },
-      {
-       "qui": "Pete",
-       "en": "I don’t have a skill.",
-       "debut": 78.0,
-       "fin": 80.53
-      },
-      {
-       "qui": "Anna",
-       "en": "Everyone has a skill. You need to find yours.",
-       "debut": 80.73,
-       "fin": 85.33
-      },
-      {
-       "qui": "Pete",
-       "en": "I don’t know, Anna.",
-       "debut": 85.53,
-       "fin": 87.81
-      },
-      {
-       "qui": "Anna",
-       "en": "Pete, I am good at asking questions. Let me ask you some.",
-       "debut": 88.01,
-       "fin": 93.57
-      },
-      {
-       "qui": "Pete",
-       "en": "Really, Anna? Can you help me?",
-       "debut": 93.77,
-       "fin": 97.17
       },
       {
        "qui": "Anna",
@@ -2507,12 +1909,6 @@
        "en": "No, I always fall asleep when I drive.",
        "debut": 149.58,
        "fin": 152.64
-      },
-      {
-       "qui": "Anna",
-       "en": "Oh, that’s not good. Next question. Can you teach? You can be a teacher in a school.",
-       "debut": 152.84,
-       "fin": 160.56
       },
       {
        "qui": "Pete",
@@ -2599,18 +1995,6 @@
        "fin": 260.48
       },
       {
-       "qui": "Pete",
-       "en": "I’m going to be a writer!",
-       "debut": 260.68,
-       "fin": 263.68
-      },
-      {
-       "qui": "Marsha",
-       "en": "Good luck, Pete!",
-       "debut": 263.88,
-       "fin": 266.16
-      },
-      {
        "qui": "Anna",
        "en": "There are many different jobs you can have in Washington, D.C. Pete wants to be a writer. I wish him luck. Lots of luck. Until next time!",
        "debut": 283.74,
@@ -2653,24 +2037,6 @@
        "en": "Sorry, I can’t come with you. I have to get my driver’s license.",
        "debut": 42.7,
        "fin": 46.9
-      },
-      {
-       "qui": "Marsha",
-       "en": "Will you be busy all day?",
-       "debut": 47.1,
-       "fin": 50.1
-      },
-      {
-       "qui": "Anna",
-       "en": "I don’t know. First, I have to take a test on the computer. Then I have to take a test in the car.",
-       "debut": 50.3,
-       "fin": 59.14
-      },
-      {
-       "qui": "Marsha",
-       "en": "But you have to take the test during the day, don't you?",
-       "debut": 59.34,
-       "fin": 64.82
       },
       {
        "qui": "Anna",
@@ -2721,22 +2087,10 @@
        "fin": 147.64
       },
       {
-       "qui": "Anna",
-       "en": "Yes! I can recite poetry.",
-       "debut": 147.84,
-       "fin": 150.84
-      },
-      {
        "qui": "Marsha",
        "en": "In this country, nobody recites poetry at parties. Um … can you do anything else?",
        "debut": 162.78,
        "fin": 171.4
-      },
-      {
-       "qui": "Anna",
-       "en": "Hmm, yes. I can do a card trick.",
-       "debut": 171.6,
-       "fin": 175.16
       },
       {
        "qui": "Marsha",
@@ -2749,12 +2103,6 @@
        "en": "No, I can’t cook. And I really want to perform. You know, there is one thing I can do.",
        "debut": 196.46,
        "fin": 209.28
-      },
-      {
-       "qui": "Marsha",
-       "en": "That’s it! You can sing at the party. Now, I have to go shopping for food.",
-       "debut": 209.48,
-       "fin": 216.4
       },
       {
        "qui": "Anna",
@@ -2832,18 +2180,6 @@
       },
       {
        "qui": "Amelia",
-       "en": "So, Anna, what’s the plan for the show?",
-       "debut": 80.62,
-       "fin": 84.74
-      },
-      {
-       "qui": "Anna",
-       "en": "First, we’re going to introduce the subject. Then we can show pictures and video.",
-       "debut": 84.94,
-       "fin": 92.42
-      },
-      {
-       "qui": "Amelia",
        "en": "We can show tons of video!",
        "debut": 123.26,
        "fin": 124.9
@@ -2853,12 +2189,6 @@
        "en": "Right! We can interview children and have guests, too.",
        "debut": 124.9,
        "fin": 129.3
-      },
-      {
-       "qui": "Amelia",
-       "en": "Kids can ask us questions.",
-       "debut": 129.5,
-       "fin": 132.22
       },
       {
        "qui": "Anna",
@@ -3043,12 +2373,6 @@
        "fin": 56.7
       },
       {
-       "qui": "Jonathan",
-       "en": "11:50.",
-       "debut": 56.9,
-       "fin": 58.38
-      },
-      {
        "qui": "Anna",
        "en": "11:50! We have to go!",
        "debut": 65.8,
@@ -3091,24 +2415,6 @@
        "fin": 92.28
       },
       {
-       "qui": "Anna",
-       "en": "Wow!",
-       "debut": 92.48,
-       "fin": 93.8
-      },
-      {
-       "qui": "Jonathan",
-       "en": "Whoa!",
-       "debut": 94.0,
-       "fin": 95.4
-      },
-      {
-       "qui": "Caty",
-       "en": "Okay, Jonathan, you will buy the first dish. Here is $10. Surprise us!",
-       "debut": 95.6,
-       "fin": 102.2
-      },
-      {
        "qui": "Jonathan",
        "en": "Okay, I’ll be back in 15 minutes.",
        "debut": 124.3,
@@ -3137,18 +2443,6 @@
        "en": "The food truck, over there, has great chicken.",
        "debut": 139.36,
        "fin": 142.64
-      },
-      {
-       "qui": "Anna",
-       "en": "Awesome!",
-       "debut": 142.84,
-       "fin": 144.36
-      },
-      {
-       "qui": "Caty",
-       "en": "After you buy your food, meet me here.",
-       "debut": 144.56,
-       "fin": 148.6
       },
       {
        "qui": "Jonathan",
@@ -3181,52 +2475,10 @@
        "fin": 166.72
       },
       {
-       "qui": "Worker",
-       "en": "Yep.",
-       "debut": 166.92,
-       "fin": 167.95
-      },
-      {
-       "qui": "Anna",
-       "en": "I’ll try another food truck. Thanks!",
-       "debut": 168.15,
-       "fin": 172.03
-      },
-      {
-       "qui": "Worker",
-       "en": "You're welcome.",
-       "debut": 172.23,
-       "fin": 174.43
-      },
-      {
-       "qui": "Jonathan",
-       "en": "Okay, here is your change. The dish is $7. So, here is 1, 2, 3 dollars back from your 10.",
-       "debut": 174.63,
-       "fin": 182.75
-      },
-      {
        "qui": "Caty",
        "en": "Great.",
        "debut": 204.94,
        "fin": 205.56
-      },
-      {
-       "qui": "Jonathan",
-       "en": "Where’s Anna? Is she dancing by that food truck?",
-       "debut": 205.76,
-       "fin": 210.6
-      },
-      {
-       "qui": "Caty",
-       "en": "Yes. Yes, she is.",
-       "debut": 210.8,
-       "fin": 213.16
-      },
-      {
-       "qui": "Anna",
-       "en": "Ms. Weaver, here is your change. The dish costs $5. So - $5 back.",
-       "debut": 213.36,
-       "fin": 219.56
       },
       {
        "qui": "Caty",
@@ -3241,22 +2493,10 @@
        "fin": 244.86
       },
       {
-       "qui": "Caty",
-       "en": "Well, we still have $8! What do you want now?",
-       "debut": 245.06,
-       "fin": 249.66
-      },
-      {
        "qui": "Anna",
        "en": "We can buy dessert!",
        "debut": 280,
        "fin": 286.5
-      },
-      {
-       "qui": "Caty",
-       "en": "I’ll buy dessert.",
-       "debut": 286.7,
-       "fin": 287.2
       },
       {
        "qui": "Anna",

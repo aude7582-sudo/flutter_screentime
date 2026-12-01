@@ -144,6 +144,29 @@ class _LxsVideosState extends State<_LxsVideos> {
         }
       }
     }
+    // On ne garde que les moments où ils parlent : on saute le générique,
+    // la musique et les explications entre les répliques.
+    if (c.value.isPlaying && _arretA == null && l < 0 && _lignes.isNotEmpty) {
+      double? prochain;
+      for (var i = 0; i < _lignes.length; i++) {
+        final d = _deb(i);
+        if (d != null && d > p) {
+          prochain = d;
+          break;
+        }
+      }
+      if (prochain != null) {
+        if (prochain - p > 0.6 && !_saute) {
+          _saute = true;
+          c.seekTo(_ms(prochain - 0.2)).whenComplete(() => _saute = false);
+        }
+      } else {
+        c.pause();
+        c.seekTo(_ms((_deb(0) ?? 0) - 0.2));
+        setState(() => _ligne = 0);
+        return;
+      }
+    }
     if (l != _ligne || (p - _pos).abs() > 0.08) {
       final change = l != _ligne && l >= 0;
       setState(() {
@@ -169,8 +192,10 @@ class _LxsVideosState extends State<_LxsVideos> {
     final c = _ctrl;
     final d = _deb(i);
     if (c == null || d == null) return;
+    if (_shadowApres != null && _shadowApres != i) _shadowApres = null;
     setState(() {
       _ligne = i;
+      _pos = d;
       _score = null;
       _motsOk = [];
       _arretA = arret ? i : null;
@@ -204,6 +229,7 @@ class _LxsVideosState extends State<_LxsVideos> {
   // ------------------------------------------------------------ micro
 
   int? _shadowApres;
+  bool _saute = false;
 
   static List<String> _mots(String t) => t
       .toLowerCase()
@@ -231,7 +257,12 @@ class _LxsVideosState extends State<_LxsVideos> {
 
   // 🎤 Shadow : la vidéo joue la réplique, s'arrête, puis le micro s'ouvre.
   void _shadow() {
-    if (_ecoute) return;
+    if (_ecoute) {
+      try {
+        _stt.stop();
+      } catch (_) {}
+      return;
+    }
     final i = _ligne < 0 ? 0 : _ligne;
     _shadowApres = i;
     _jouerLigne(i);
@@ -513,7 +544,7 @@ class _LxsVideosState extends State<_LxsVideos> {
                         Align(
                           alignment: Alignment.bottomCenter,
                           child: VideoProgressIndicator(c2,
-                              allowScrubbing: true,
+                              allowScrubbing: false,
                               colors: const VideoProgressColors(
                                   playedColor: _LxtCouleurs.orange)),
                         ),

@@ -55,9 +55,11 @@ def main():
         connues = sum(1 for x in L['l'] if x[2] is not None)
         if connues < max(3, 0.5 * len(L['l'])):
             print(L['n'], 'trop peu calé', connues, '/', len(L['l'])); continue
-        lignes = estimer([list(x) for x in L['l']])
-        if not lignes:
-            continue
+        # On ne garde que les répliques vraiment entendues dans la vidéo :
+        # l'appli saute tout le reste (générique, explications, musique).
+        lignes = [list(x) for x in L['l'] if plausible(x)]
+        if len(lignes) < max(4, 0.6 * len(L['l'])):
+            print(L['n'], 'trop peu de répliques sûres', len(lignes), '/', len(L['l'])); continue
         d = {'n': L['n'], 'titre': 'Lesson %d: %s' % (L['n'], L['titre']), 'video': L['video'],
              'page': 'https://learningenglish.voanews.com' + L['url'],
              'lignes': [{'qui': q, 'en': e, 'debut': a, 'fin': b} for q, e, a, b in lignes]}

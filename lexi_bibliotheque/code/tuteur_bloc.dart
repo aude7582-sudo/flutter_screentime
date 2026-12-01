@@ -132,10 +132,18 @@ class _LxTuteurState extends State<_LxTuteur> {
   int _total = 0;
 
   String get _cle => 'lexi_tuteur_' + widget.langue;
+  int _jetonParole = 0; // change à chaque nouvelle phrase : coupe l'ancienne
+  String _derniereVoix = '';
+
+  void _taire() {
+    _jetonParole++;
+    _tts.stop();
+  }
 
   @override
   void initState() {
     super.initState();
+    _tts.awaitSpeakCompletion(true);
     _tts.setStartHandler(() {
       _bouche?.cancel();
       _bouche = Timer.periodic(const Duration(milliseconds: 180), (_) {
@@ -157,7 +165,7 @@ class _LxTuteurState extends State<_LxTuteur> {
   @override
   void dispose() {
     _bouche?.cancel();
-    _tts.stop();
+    _taire();
     super.dispose();
   }
 
@@ -264,15 +272,18 @@ class _LxTuteurState extends State<_LxTuteur> {
         .toList();
     if (voix.isEmpty) return;
     Map<String, String>? choix;
+    // D'abord une voix installée sur le téléphone (« local ») : elle démarre
+    // tout de suite et ne saccade pas. Sinon, une voix en ligne.
     for (final code in codes) {
       for (final v in voix) {
         final n = v['name']!.toLowerCase();
         if (n.contains('-x-' + code) && n.contains('local')) choix ??= v;
       }
+    }
+    for (final code in codes) {
       for (final v in voix) {
         if (v['name']!.toLowerCase().contains('-x-' + code)) choix ??= v;
       }
-      if (choix != null) break;
     }
     // Autres téléphones : on cherche « male » / « female » dans le nom.
     choix ??= voix.firstWhere(
@@ -288,24 +299,65 @@ class _LxTuteurState extends State<_LxTuteur> {
     } catch (_) {}
   }
 
+  // Découpe un texte français : ce qui est entre « … » ou "…" est dit avec la
+  // voix de la langue étudiée, le reste avec la voix française.
+  List<List<Object>> _morceaux(String t) {
+    final r = <List<Object>>[];
+    final re = RegExp(r'«\s*([^»]+?)\s*»|"([^"]+)"|“([^”]+)”');
+    var i = 0;
+    for (final m in re.allMatches(t)) {
+      final avant = t.substring(i, m.start).trim();
+      if (avant.isNotEmpty) r.add([avant, true]);
+      final dedans = (m.group(1) ?? m.group(2) ?? m.group(3) ?? '').trim();
+      if (dedans.isNotEmpty) r.add([dedans, false]);
+      i = m.end;
+    }
+    final reste = t.substring(i).trim();
+    if (reste.isNotEmpty) r.add([reste, true]);
+    return r;
+  }
+
   Future<void> _dire(String t, {bool francais = false}) async {
     if (t.trim().isEmpty) return;
+    final jeton = ++_jetonParole;
     try {
       await _tts.stop();
-      final langue = francais ? 'fr-FR' : _lxVoixLangue(widget.langue);
-      await _tts.setLanguage(langue);
-      await _voixDuProf(langue, francais);
-      final reglage = _lxtVoixProfs[_profActuel[0].toString()];
-      final vitesse = reglage == null ? 1.0 : (reglage[1] as num).toDouble();
-      await _tts.setSpeechRate((francais ? 0.5 : 0.42) * vitesse);
-      await _tts.speak(t);
+      final propre = t.replaceAll(RegExp(r'[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]', unicode: true), '');
+      final morceaux = francais && widget.langue != 'fr'
+          ? _morceaux(propre)
+          : <List<Object>>[
+              [propre, francais]
+            ];
+      for (final m in morceaux) {
+        if (jeton != _jetonParole) return;
+        final fr = m[1] as bool;
+        final langue = fr ? 'fr-FR' : _lxVoixLangue(widget.langue);
+        final cle = langue + '/' + _profActuel[0].toString();
+        if (cle != _derniereVoix) {
+          await _tts.setLanguage(langue);
+          await _voixDuProf(langue, fr);
+          _derniereVoix = cle;
+        }
+        final reglage = _lxtVoixProfs[_profActuel[0].toString()];
+        final vitesse = reglage == null ? 1.0 : (reglage[1] as num).toDouble();
+        await _tts.setSpeechRate((fr ? 0.5 : 0.42) * vitesse);
+        if (jeton != _jetonParole) return;
+        await _tts.speak(m[0] as String);
+      }
     } catch (_) {}
   }
 
+  // Pendant le petit test, c'est le prof du niveau demandé qui parle.
+  int get _niveauProf =>
+      (_ecran == 'introTest' || _ecran == 'test' || _ecran == 'finTest')
+          ? _niveauVise
+          : _niveau;
+
   List<Object> get _profActuel {
-    final id = _prof[_niveau.toString()];
+    final n = _niveauProf;
+    final id = _prof[n.toString()];
     return _lxtProfs.firstWhere((p) => p[0] == id,
-        orElse: () => _lxtProfs.firstWhere((p) => p[5] == _niveau));
+        orElse: () => _lxtProfs.firstWhere((p) => p[5] == n));
   }
 
   Future<Map<String, dynamic>?> _lire(String chemin) async {
@@ -345,8 +397,86 @@ class _LxTuteurState extends State<_LxTuteur> {
       _etape = 0;
       _bonnes = 0;
       _total = 0;
-      _ecran = 'test';
+      _ecran = 'introTest';
     });
+    _dire(_texteIntroTest(), francais: true);
+  }
+
+  // Le prof du niveau se présente avant le petit test.
+  String _texteIntroTest() {
+    final p = _profActuel;
+    final f = p[4] == 'f';
+    final prenom = widget.prenom.isEmpty ? '' : ' ' + widget.prenom;
+    final bonjour = DateTime.now().hour < 18 ? 'Bonjour' : 'Bonsoir';
+    final langue = _lxtNomsLangues[widget.langue] ?? 'anglais';
+    final niv = _lxtNiveaux[_niveauVise - 1].toLowerCase();
+    return bonjour +
+        prenom +
+        ' ! Moi, c\'est ' +
+        p[1].toString() +
+        ', ' +
+        (f ? 'ta professeure' : 'ton professeur') +
+        (RegExp(r'^[aeiouyéè]').hasMatch(langue) ? ' d\'' : ' de ') +
+        langue +
+        ' du niveau ' +
+        niv +
+        '. Avant d\'entrer dans ma classe, on va vérifier ensemble que ce niveau est bien fait pour toi. Je vais te poser 12 petites questions, sans stress. Si tu en réussis 9, tu commences directement ici. Sinon, pas grave : tu iras au niveau d\'avant, et on se retrouvera bientôt ! On y va ?';
+  }
+
+  Widget _ecranIntroTest(_LxtCouleurs c) {
+    final p = _profActuel;
+    final sombre = _LxtCouleurs().s;
+    return Container(
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: sombre
+              ? [const Color(0xFF3B1E7A), c.fond]
+              : [const Color(0xFFC4B5FD), c.fond],
+        ),
+      ),
+      child: Column(children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(4, 4, 16, 0),
+          child: Row(children: [
+            IconButton(
+              icon: Icon(Icons.arrow_back_rounded, color: c.texte),
+              onPressed: () {
+                _taire();
+                setState(() => _ecran = 'choix');
+              },
+            ),
+            Expanded(
+              child: Text(
+                  'Niveau ' + _lxtNiveaux[_niveauVise - 1],
+                  style: TextStyle(
+                      color: c.texte,
+                      fontSize: 18,
+                      fontWeight: FontWeight.w900)),
+            ),
+          ]),
+        ),
+        Expanded(child: _grandProf(p)),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+          child: _bulle(c, _texteIntroTest()),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 20),
+          child: Row(mainAxisAlignment: MainAxisAlignment.end, children: [
+            _puce('Plus tard', false, () {
+              _taire();
+              setState(() => _ecran = 'choix');
+            }),
+            _puce('C\'est parti !', true, () {
+              _taire();
+              setState(() => _ecran = 'test');
+            }),
+          ]),
+        ),
+      ]),
+    );
   }
 
   // ---------------- Leçons ----------------
@@ -392,7 +522,7 @@ class _LxTuteurState extends State<_LxTuteur> {
   }
 
   Future<void> _ouvrirClasse(String classe) async {
-    _tts.stop();
+    _taire();
     await _chargerEcoleFaites();
     final d = await _lireEcole(classe + '/index.json');
     if (d == null) {
@@ -544,7 +674,7 @@ class _LxTuteurState extends State<_LxTuteur> {
 
   Future<void> _ouvrirLecon(int l) async {
     if (_bloque && !(_niveau == 1 && l == 1)) {
-      _tts.stop();
+      _taire();
       setState(() => _ecran = 'pro');
       _dire(
           _parleFr
@@ -608,7 +738,7 @@ class _LxTuteurState extends State<_LxTuteur> {
   }
 
   void _suivant() {
-    _tts.stop();
+    _taire();
     _voirTrad = false;
     if (_etape + 1 < _etapes.length) {
       setState(() => _etape++);
@@ -716,10 +846,10 @@ class _LxTuteurState extends State<_LxTuteur> {
     String fr;
     String en;
     if (_dialogue == 1) {
-      fr = 'Tu es sûr(e) de ne pas vouloir continuer ?';
+      fr = 'Tu ne veux vraiment pas continuer ?';
       en = 'Are you sure you don\'t want to continue?';
     } else if (_dialogue == 2) {
-      fr = 'D\'accord, à tout à l\'heure ! Reviens quand tu es prêt(e) 👋';
+      fr = 'D\'accord, à tout à l\'heure ! Reviens quand tu veux 👋';
       en = 'Okay, see you later! Come back when you\'re ready.';
     } else {
       final presente = 'Je m\'appelle ' +
@@ -739,7 +869,7 @@ class _LxTuteurState extends State<_LxTuteur> {
                 : 'On continue avec la leçon ' + l.toString()) +
             ' : « ' +
             titre +
-            ' ». Est-ce que tu es prêt(e) ?';
+            ' ». On commence ?';
         en = 'Hi' +
             prenom +
             '! My name is ' +
@@ -763,7 +893,7 @@ class _LxTuteurState extends State<_LxTuteur> {
       } else {
         fr = bonjour +
             prenom +
-            ' ! Tu as fini les 10 leçons. On passe le grand examen ? Est-ce que tu es prêt(e) ?';
+            ' ! Tu as fini les 10 leçons. On passe le grand examen ?';
         en = 'Hi' +
             prenom +
             '! You finished all 10 lessons. Shall we take the final exam? Are you ready?';
@@ -781,7 +911,7 @@ class _LxTuteurState extends State<_LxTuteur> {
   }
 
   void _repondre(bool oui) {
-    _tts.stop();
+    _taire();
     if (_dialogue == 2 && oui) {
       setState(() => _dialogue = 0);
       _saluer();
@@ -834,6 +964,8 @@ class _LxTuteurState extends State<_LxTuteur> {
         return _ecranEcole(c);
       case 'ecoleListe':
         return _ecranEcoleListe(c);
+      case 'introTest':
+        return _ecranIntroTest(c);
       case 'test':
       case 'lecon':
       case 'examen':
@@ -847,7 +979,7 @@ class _LxTuteurState extends State<_LxTuteur> {
               IconButton(
                 icon: Icon(Icons.arrow_back_rounded, color: c.texte),
                 onPressed: () {
-                  _tts.stop();
+                  _taire();
                   setState(() {
                     _ecran = 'accueil';
                     _dialogue = 2;
@@ -1077,7 +1209,7 @@ class _LxTuteurState extends State<_LxTuteur> {
               ? 'En cours'
               : ouvert
                   ? (_max == 0 ? 'On commence' : 'Ouvert')
-                  : 'Petit test 📝';
+                  : 'Rencontre le prof 👋';
       return GestureDetector(
         onTap: () async {
           if (bientot) {
@@ -1468,7 +1600,7 @@ class _LxTuteurState extends State<_LxTuteur> {
       ];
     } else {
       reponses = [
-        _puce(fr ? 'Je suis prêt(e) !' : 'I\'m ready!', true,
+        _puce(fr ? 'C\'est parti !' : 'I\'m ready!', true,
             () => _repondre(true)),
       ];
     }
@@ -1490,14 +1622,14 @@ class _LxTuteurState extends State<_LxTuteur> {
               tooltip: 'Niveaux',
               icon: Icon(Icons.arrow_back_rounded, color: c.texte),
               onPressed: () {
-                _tts.stop();
+                _taire();
                 setState(() => _ecran = 'choix');
               },
             ),
             const Spacer(),
             TextButton(
               onPressed: () {
-                _tts.stop();
+                _taire();
                 Navigator.of(context).push(MaterialPageRoute(
                     builder: (_) => _LxtFiches(langue: widget.langue)));
               },
@@ -1511,7 +1643,7 @@ class _LxTuteurState extends State<_LxTuteur> {
             ),
             TextButton.icon(
               onPressed: () {
-                _tts.stop();
+                _taire();
                 setState(() => _ecran = 'profs');
               },
               icon: Icon(Icons.swap_horiz_rounded, color: c.texte, size: 20),
@@ -1550,7 +1682,7 @@ class _LxTuteurState extends State<_LxTuteur> {
     if (_etapes.isEmpty) return _vide(c, 'Leçon vide.');
     final e = Map<String, dynamic>.from(_etapes[_etape] as Map);
     final titre = _ecran == 'test'
-        ? 'Petit test · niveau ' + _lxtNiveaux[_niveauVise - 1]
+        ? 'Questions de ' + _profActuel[1].toString() + ' · ' + _lxtNiveaux[_niveauVise - 1]
         : _ecran == 'examen'
             ? 'Examen · ' + _lxtNiveaux[_niveau - 1]
             : (_doc?['titre'] ?? '').toString();
@@ -1574,7 +1706,7 @@ class _LxTuteurState extends State<_LxTuteur> {
             IconButton(
               icon: Icon(Icons.close_rounded, color: c.texte),
               onPressed: () {
-                _tts.stop();
+                _taire();
                 setState(() => _ecran = _ecran == 'leconEcole'
                     ? 'ecoleListe'
                     : (_ecran == 'test' || _max == 0 ? 'choix' : 'accueil'));
@@ -1687,7 +1819,7 @@ class _LxTuteurState extends State<_LxTuteur> {
             final fr = _parleFr;
             final question = l != null
                 ? (fr
-                    ? 'Passons à la leçon numéro ' + l.toString() + '. Tu es prêt(e) ?'
+                    ? 'Passons à la leçon numéro ' + l.toString() + '. On y va ?'
                     : 'Let\'s move on to lesson ' + l.toString() + '. Are you ready?')
                 : (fr
                     ? 'Tu as fini les 10 leçons ! On passe l\'examen ?'
@@ -1699,7 +1831,7 @@ class _LxTuteurState extends State<_LxTuteur> {
                 alignment: Alignment.centerRight,
                 child: Wrap(alignment: WrapAlignment.end, runSpacing: 8, children: [
                   _puce(fr ? 'Plus tard' : 'Later', false, () {
-                    _tts.stop();
+                    _taire();
                     setState(() {
                       _ecran = 'accueil';
                       _dialogue = 2;
@@ -1707,7 +1839,7 @@ class _LxTuteurState extends State<_LxTuteur> {
                     _saluer();
                   }),
                   _puce(fr ? 'Oui, on continue !' : 'Yes, let\'s go!', true, () {
-                    _tts.stop();
+                    _taire();
                     _dialogue = 0;
                     if (l != null) {
                       _ouvrirLecon(l);
