@@ -14,7 +14,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "Météo : está quente / faz calor (il fait chaud), está frio (il fait froid), está chovendo (il pleut), está ensolarado (il y a du soleil), está ventando (il y a du vent).",
+   "fr": "Météo : « está quente » / faz calor (il fait chaud), « está frio » (il fait froid), « está chovendo » (il pleut), « está ensolarado » (il y a du soleil), « está ventando » (il y a du vent).",
    "en": "Hoje está muito quente.",
    "exemples": [
     {
@@ -74,7 +74,7 @@
   },
   {
    "type": "explication",
-   "fr": "« Usar » = porter un vêtement. Les couleurs s'accordent : uma camisa branca, uns sapatos pretos.",
+   "fr": "« Usar » = porter un vêtement. Les couleurs s'accordent : « uma camisa branca », uns « sapatos » pretos.",
    "en": "Estou usando uma saia vermelha.",
    "exemples": [
     {

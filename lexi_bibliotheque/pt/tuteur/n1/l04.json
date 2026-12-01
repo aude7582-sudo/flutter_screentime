@@ -14,7 +14,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "Les nombres : um, dois, três, quatro, cinco, seis, sete, oito, nove, dez… vinte (20), trinta (30), cem (100).",
+   "fr": "Les nombres : « um », « dois », « três », quatro, cinco, seis, sete, « oito », « nove », « dez »… « vinte » (20), trinta (30), « cem » (100).",
    "en": "um, dois, três",
    "exemples": [
     {
@@ -78,7 +78,7 @@
   },
   {
    "type": "explication",
-   "fr": "Pour l'heure : « Que horas são? » → « É uma hora » (1 h), « São oito horas » (8 h), « São oito e meia » (8 h 30). Les jours de semaine se comptent : segunda (2e), terça (3e)…",
+   "fr": "Pour l'heure : « Que horas são? » → « É uma hora » (1 h), « São oito horas » (8 h), « São oito e meia » (8 h 30). Les jours de semaine se comptent : « segunda » (2e), « terça » (3e)…",
    "en": "São oito e meia.",
    "exemples": [
     {

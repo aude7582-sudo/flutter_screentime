@@ -13,7 +13,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "只要 A，就 B = il suffit de A pour B (condition suffisante). 只有 A，才 B = c'est seulement si A que B (condition nécessaire, plus stricte).",
+   "fr": "« 只要 » A，« 就 » B = il suffit de A pour B (condition suffisante). « 只有 » A，« 才 » B = c'est seulement si A que B (condition nécessaire, plus stricte).",
    "en": "只要你每天练习，就能说好中文。",
    "exemples": [
     {

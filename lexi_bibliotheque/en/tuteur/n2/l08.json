@@ -13,7 +13,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "Conditionnel de type 1 (situation possible) : If + présent, … will + verbe. Jamais de « will » juste après « if » !",
+   "fr": "Conditionnel de type 1 (situation possible) : « If » + présent, … « will » + verbe. Jamais de « will » juste après « if » !",
    "en": "If it rains, I will stay at home.",
    "exemples": [
     {
@@ -77,7 +77,7 @@
   },
   {
    "type": "explication",
-   "fr": "« unless » = sauf si (= if not).",
+   "fr": "« unless » = sauf si (= « if » not).",
    "en": "I'll come unless it rains.",
    "exemples": [
     {

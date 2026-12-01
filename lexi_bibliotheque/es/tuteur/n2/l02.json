@@ -14,7 +14,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "Pour la météo : hace calor (il fait chaud), hace frío (il fait froid), hace sol (il y a du soleil), llueve / está lloviendo (il pleut), hay nubes (il y a des nuages).",
+   "fr": "Pour la météo : « hace calor » (il fait chaud), « hace frío » (il fait froid), « hace sol » (il y a du soleil), « llueve » / « está lloviendo » (il pleut), hay nubes (il y a des nuages).",
    "en": "Hoy hace mucho calor.",
    "exemples": [
     {
@@ -74,7 +74,7 @@
   },
   {
    "type": "explication",
-   "fr": "« Llevar » = porter un vêtement. Les couleurs s'accordent : una camisa blanca, unos zapatos negros.",
+   "fr": "« Llevar » = porter un vêtement. Les couleurs s'accordent : « una camisa blanca », unos « zapatos » negros.",
    "en": "Llevo una falda roja.",
    "exemples": [
     {

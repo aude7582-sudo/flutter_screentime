@@ -13,7 +13,7 @@ def plausible(l):
     if l[2] is None or l[3] is None: return False
     mots = max(1, len(l[1].split()))
     d = l[3] - l[2]
-    return 0.12 * mots <= d <= 0.9 * mots + 4
+    return 0.15 * mots <= d <= 0.55 * mots + 2.5
 
 def estimer(lignes):
     for l in lignes:

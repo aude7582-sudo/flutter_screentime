@@ -13,7 +13,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "Le passé de « be » : I/he/she/it → was ; you/we/they → were.",
+   "fr": "Le passé de ‹ be › : I/he/« she »/« it » → « was » ; « you »/« we »/« they » → « were ».",
    "en": "I was tired. We were at home.",
    "exemples": [
     {
@@ -32,7 +32,7 @@
   },
   {
    "type": "explication",
-   "fr": "Pour les verbes réguliers, on ajoute -ed : work → worked, play → played, watch → watched. La même forme pour toutes les personnes !",
+   "fr": "Pour les verbes réguliers, on ajoute -ed : « work » → « worked », play → played, « watch » → « watched ». La même forme pour toutes les personnes !",
    "en": "I worked yesterday.",
    "exemples": [
     {
@@ -51,7 +51,7 @@
   },
   {
    "type": "explication",
-   "fr": "Négation et question au passé : « didn't » + verbe simple, « Did you…? ». Le -ed disparaît avec did !",
+   "fr": "Négation et question au passé : « didn't » + verbe simple, « Did you…? ». Le -ed disparaît avec « did » !",
    "en": "",
    "exemples": [
     {
@@ -101,7 +101,7 @@
   },
   {
    "type": "explication",
-   "fr": "Prononciation du -ed : parfois « t » (worked = workt), parfois « d » (played = plèïd), et « id » après t ou d (visited = vi-zi-tid).",
+   "fr": "Prononciation du -ed : parfois ‹ t › (« worked » = workt), parfois ‹ d › (played = plèïd), et ‹ id › après t ou d (« visited » = vi-zi-tid).",
    "en": ""
   },
   {

@@ -14,7 +14,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "Pas de conjugaison au passé : on met 昨天 (hier) et on ajoute 了 (le) après le verbe pour dire que c'est fini. 我去了市场 = je suis allé au marché.",
+   "fr": "Pas de conjugaison au passé : on met « 昨天 » (hier) et on ajoute « 了 » (le) après le verbe pour dire que c'est fini. « 我去了市场 » = je suis allé au marché.",
    "en": "昨天我去了市场。",
    "exemples": [
     {
@@ -74,7 +74,7 @@
   },
   {
    "type": "explication",
-   "fr": "La négation au passé : 没 (méi) + verbe, SANS 了. 我没去 = je ne suis pas allé.",
+   "fr": "La négation au passé : « 没 » (méi) + verbe, SANS « 了 ». « 我没去 » = je ne suis pas allé.",
    "en": "我昨天没去学校。",
    "exemples": [
     {

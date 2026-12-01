@@ -14,7 +14,7 @@
  "etapes": [
   {
    "type": "explication",
-   "fr": "Bienvenue en espagnol ! Pour dire bonjour : « ¡Hola! ». Le matin on dit aussi « Buenos días », l'après-midi « Buenas tardes », le soir « Buenas noches ». Remarque : en espagnol, on met un point d'exclamation à l'envers au début : ¡Hola!",
+   "fr": "Bienvenue en espagnol ! Pour dire bonjour : « ¡Hola! ». Le matin on dit aussi « Buenos días », l'après-midi « Buenas tardes », le soir « Buenas noches ». Remarque : en espagnol, on met un point d'exclamation à l'envers au début : ¡« Hola »!",
    "en": "¡Hola! Buenos días.",
    "exemples": [
     {
@@ -78,7 +78,7 @@
   },
   {
    "type": "explication",
-   "fr": "Pour dire ton nom : « Me llamo Awa » (je m'appelle Awa). Pour l'âge, on utilise « tengo » (j'ai), comme en français : « Tengo dieciocho años ». Le « ll » se prononce presque comme « y ».",
+   "fr": "Pour dire ton nom : « Me llamo Awa » (je m'appelle « Awa »). Pour l'âge, on utilise « tengo » (j'ai), comme en français : « Tengo dieciocho años ». Le ‹ ll › se prononce presque comme ‹ y ›.",
    "en": "Me llamo Awa. Tengo dieciocho años.",
    "exemples": [
     {
