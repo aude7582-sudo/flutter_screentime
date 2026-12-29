@@ -98,6 +98,8 @@ class _LxShadowingState extends State<_LxShadowing> {
   bool _ouverte = false;
   final Map<int, GlobalKey> _cles = {};
   bool _videos = false; // onglet 🎬 Vidéos
+  // 🔒 Vidéos verrouillées (mise à jour à venir). Passer à true pour rouvrir.
+  static const bool _videosOuvertes = false;
 
   String get _locale => _lxVoixLangue(widget.langue);
   String get _cleSave => 'lexi_shadow2_' + widget.langue;
@@ -439,7 +441,8 @@ class _LxShadowingState extends State<_LxShadowing> {
           textAlign: TextAlign.center,
           style: TextStyle(color: c.gris, fontSize: 14, height: 1.4)),
       const SizedBox(height: 18),
-      if (widget.langue == 'en')
+      // 🔒 Vidéos verrouillées : mettre à true pour rouvrir l'onglet
+      if (_videosOuvertes && widget.langue == 'en')
         GestureDetector(
           onTap: () {
             _tts.stop();
